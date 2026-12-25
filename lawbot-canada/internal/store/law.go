@@ -348,6 +348,8 @@ type lawIndex struct {
 	secDoc   []int32 // section id -> index in docs, -1 when hidden
 	secKind  []byte
 	secFlag  []byte
+	secNorm  []float32       // how much a match counts for the length of the section, 1 = average
+	became   map[int32]int32 // bill -> the Act as passed that it became
 	nSec     int
 	byCite   map[string][]int32 // folded citation or number -> documents
 	byTitle  map[string][]int32 // folded title or common name -> documents
@@ -386,7 +388,7 @@ func loadIndex(db *sql.DB) (*lawIndex, error) {
 	if v := x.meta["schema_version"]; v != SchemaVersion {
 		return nil, fmt.Errorf("%w: the library file was made for another version of LawBot", ErrNoLaw)
 	}
-	for _, f := range []func(*sql.DB) error{x.loadDocs, x.loadTopics, x.loadSummaries, x.loadSections, x.loadTerms, x.loadQuestions} {
+	for _, f := range []func(*sql.DB) error{x.loadDocs, x.loadTopics, x.loadSummaries, x.loadSections, x.loadLengths, x.loadBecame, x.loadTerms, x.loadQuestions} {
 		if err := f(db); err != nil {
 			return nil, err
 		}
@@ -538,6 +540,71 @@ func (x *lawIndex) loadSections(db *sql.DB) error {
 			x.secFlag[id] = flagRepealed
 		case "not_in_force":
 			x.secFlag[id] = flagNotInForce
+		}
+	}
+	return rows.Err()
+}
+
+// loadLengths reads how many words each section has from the full text index.
+// It only sharpens the order of results, so a file without it still opens.
+func (x *lawIndex) loadLengths(db *sql.DB) error {
+	x.secNorm = make([]float32, len(x.secDoc))
+	for i := range x.secNorm {
+		x.secNorm[i] = 1
+	}
+	rows, err := db.Query(`SELECT id, sz FROM sections_fts_docsize`)
+	if err != nil {
+		return nil
+	}
+	defer rows.Close()
+	total, n := 0.0, 0
+	var sz sql.RawBytes
+	for rows.Next() {
+		var id int64
+		if err := rows.Scan(&id, &sz); err != nil {
+			return err
+		}
+		if id < 0 || id >= int64(len(x.secNorm)) {
+			continue
+		}
+		// One SQLite varint per column.
+		words, v := 0, 0
+		for _, b := range sz {
+			v = v<<7 | int(b&0x7f)
+			if b < 0x80 {
+				words, v = words+v, 0
+			}
+		}
+		x.secNorm[id] = float32(words)
+		total, n = total+float64(words), n+1
+	}
+	if n == 0 || total == 0 {
+		return rows.Err()
+	}
+	// The usual bm25 length correction, for a word that occurs twice.
+	avg := total / float64(n)
+	for i, w := range x.secNorm {
+		x.secNorm[i] = float32(2 * 2.2 / (2 + 1.2*(0.25+0.75*float64(w)/avg)) / 1.375)
+	}
+	return rows.Err()
+}
+
+func (x *lawIndex) loadBecame(db *sql.DB) error {
+	rows, err := db.Query(`SELECT src, dst FROM relations WHERE type = 'same_bill'`)
+	if err != nil {
+		return err
+	}
+	defer rows.Close()
+	x.became = map[int32]int32{}
+	for rows.Next() {
+		var src, dst int64
+		if err := rows.Scan(&src, &dst); err != nil {
+			return err
+		}
+		a, okA := x.byRid[src]
+		b, okB := x.byRid[dst]
+		if okA && okB {
+			x.became[a] = b
 		}
 	}
 	return rows.Err()

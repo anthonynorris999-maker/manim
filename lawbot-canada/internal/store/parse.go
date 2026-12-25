@@ -29,7 +29,9 @@ type unit struct {
 	quoted bool
 	stop   bool
 	number bool
-	lo, hi int // range in query.toks
+	// negative marks the first half of "can't" and "won't".
+	negative bool
+	lo, hi   int // range in query.toks
 }
 
 // query is a parsed search.
@@ -59,6 +61,26 @@ var askWords = wordSet(`allowed allow legal legally illegal illegally law laws c
 	have must should shall may might ok okay please tell know want get got getting happen happens much many long
 	someone somebody anyone person people thing things rule rules mean means meaning definition define does difference
 	between really ever still also just explain find out show give let make sure way ways there here`)
+
+// Words that carry no meaning in a full question ("what happens after I get
+// fired"), though they may in a few bare words ("legal tender").
+var talkWords = wordSet(`not no yes use used using go goes going gone went take takes taking took put puts keep keeps
+	want wants wanted told said say says asked ask asks after before while because again other others another every
+	everyone everybody everything over under still never always only even too very im ive id dont doesnt didnt isnt
+	arent wasnt wont cant couldnt wouldnt shouldnt cannot supposed able back come comes coming gonna gotta kind sort
+	am been without until since try trying tries help guy guys friend`)
+
+// A query with one of these is somebody talking, not a list of terms.
+var talkSigns = wordSet(`how what when where who why which can could do does did is are am was were should would will
+	i im ive my me we our you your someone somebody dont doesnt didnt cant wont isnt he she his her they their`)
+
+// Pairs whose first or second word looks like filler but is not.
+var fixedPairs = wordSet(`legal_tender legal_aid legal_guardian canada_post canada_pension canada_day canada_council
+	missing_person work_permit working_conditions young_person law_enforcement law_society money_back legal_holiday
+	canadian_forces canadian_content canadian_citizen canadian_citizenship sick_person no_poach work_hours social_work
+	common_law bank_canada canada_disability canada_child canada_student canada_workers refugee_law`)
+
+var negations = wordSet(`can won don doesn didn isn aren wasn weren couldn wouldn shouldn hasn haven hadn ain mustn`)
 
 func wordSet(s string) map[string]bool {
 	m := map[string]bool{}
@@ -117,8 +139,48 @@ func (x *lawIndex) parse(raw string) *query {
 	q.typing = last.End == len(q.raw)
 	q.findReference(x)
 	q.makeUnits()
+	q.dropTalk()
 	q.expand(x)
 	return q
+}
+
+// dropTalk marks the filler of a query that is written as a sentence.
+func (q *query) dropTalk() {
+	talking := false
+	for _, t := range q.toks {
+		talking = talking || talkSigns[t.Word]
+	}
+	if !talking {
+		return
+	}
+	filler := func(i int) bool {
+		u := &q.units[i]
+		if u.quoted || u.stop || len(u.words) != 1 || !askWords[u.words[0]] && !talkWords[u.words[0]] {
+			return false
+		}
+		pair := func(a, b int) bool {
+			return a >= 0 && b < len(q.units) && len(q.units[a].words) == 1 && len(q.units[b].words) == 1 &&
+				fixedPairs[q.units[a].words[0]+"_"+q.units[b].words[0]]
+		}
+		return !pair(i-1, i) && !pair(i, i+1)
+	}
+	var drop []int
+	left := 0
+	for i := range q.units {
+		if filler(i) {
+			drop = append(drop, i)
+		} else if !q.units[i].stop {
+			left++
+		}
+	}
+	if left == 0 {
+		return // nothing but filler: use what there is
+	}
+	for _, i := range drop {
+		if q.docs == nil || !q.inDoc(&q.units[i]) {
+			q.units[i].stop = true
+		}
+	}
 }
 
 // makeUnits groups the tokens into words and phrases.
@@ -143,6 +205,7 @@ func (q *query) makeUnits() {
 		}
 		i = u.hi
 		if !u.quoted && i < len(q.toks) && q.gap(i-1) == "'" && elisions[q.toks[i].Word] {
+			u.negative = q.toks[i].Word == "t" && negations[t.Word]
 			i++ // dealer's: the "s" is not a word
 		}
 		for _, tok := range q.toks[u.lo:u.hi] {
@@ -150,7 +213,7 @@ func (q *query) makeUnits() {
 			u.stems = append(u.stems, tok.Stem)
 		}
 		u.number = isDigits(strings.Join(u.words, ""))
-		u.stop = !u.quoted && len(u.words) == 1 && stopWords[u.words[0]]
+		u.stop = !u.quoted && len(u.words) == 1 && (u.negative || stopWords[u.words[0]])
 		q.units = append(q.units, u)
 	}
 	// Leave out a unit that repeats an earlier one.
@@ -577,6 +640,24 @@ func (x *lawIndex) findTitle(q *query, free func(int) bool) {
 			}
 		}
 	}
+}
+
+// namesLaw reports whether the document was named as a law, with a citation or
+// a word like "act", and not just by a common name such as "GST".
+func (q *query) namesLaw() bool {
+	if q.docs == nil {
+		return false
+	}
+	if !q.byName {
+		return true
+	}
+	for _, t := range q.toks[q.docLo:q.docHi] {
+		switch t.Stem {
+		case "act", "code", "regul", "order", "rule", "charter", "constitut":
+			return true
+		}
+	}
+	return false
 }
 
 // inDoc and inSection report whether a unit is part of the reference.

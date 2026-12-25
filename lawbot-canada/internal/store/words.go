@@ -3,13 +3,14 @@ package store
 import "strings"
 
 // sameWords holds spellings that mean exactly the same thing. They always count.
-var sameWords = map[string][][]string{}
-
+//
 // likeWords maps everyday words to the words the law uses. They count when the
 // plain words find little, and always when answering a question. Keys are stems.
-var likeWords = map[string][][]string{}
-
-func init() {
+//
+// Other tables are built from these when the program starts, so they are filled
+// here and not in an init function, which would run after those tables.
+var sameWords, likeWords = func() (sameWords, likeWords map[string][][]string) {
+	sameWords, likeWords = map[string][][]string{}, map[string][][]string{}
 	// Each line is a group of spellings.
 	for _, line := range strings.Split(sameSpelling, "\n") {
 		var group [][]string
@@ -49,7 +50,8 @@ func init() {
 			}
 		}
 	}
-}
+	return sameWords, likeWords
+}()
 
 const sameSpelling = `
 license, licence

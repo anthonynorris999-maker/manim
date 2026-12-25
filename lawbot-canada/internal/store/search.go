@@ -20,6 +20,9 @@ import (
 //     misleading advertising"), then every section that holds all words.
 //  4. When that finds little: legal synonyms, then sections with most of the words.
 //
+// Sections that everyday words stand for (pointers.go), or that the matching
+// researched question cites, are put above 3 and 4.
+//
 // Each match gets FTS5's bm25 score with the section title far above the body,
 // then boosts for the document. The complete ranked list is kept in memory for
 // a while, so paging and filter chips do not search again.
@@ -31,7 +34,9 @@ const (
 	// words like "act" or "the") just the title matches are ranked.
 	maxRanked   = 40_000
 	fewResults  = 8
-	maxLoose    = 200 // how many "most of the words" matches are worth showing
+	maxLoose    = 200    // how many "most of the words" matches are worth showing
+	maxScan     = 12_000 // sections read for one word of a loose search
+	longSection = 0.55   // secNorm of a section about four times the average length
 	tierExact   = 100_000
 	tierScoped  = 10_000
 	tierAll     = 1_000
@@ -58,6 +63,7 @@ type SearchResult struct {
 	Items     []Hit                     `json:"items"`
 	Facets    map[string]map[string]int `json:"facets"`
 	Corrected string                    `json:"corrected,omitempty"` // the spelling searched for instead
+	Notice    *Notice                   `json:"notice,omitempty"`    // when the matter is mostly provincial
 }
 
 type scored struct {
@@ -162,6 +168,7 @@ func (r *Reader) Search(p SearchParams) (*SearchResult, error) {
 		return nil, err
 	}
 	if p.Page == 1 && scope == hiddenDoc {
+		res.Notice = rk.q.notice()
 		for _, i := range r.idx.titles(rk.q, 6, func(d *doc) bool { return want.kind(d) && want.topic(d) && want.status(d) }) {
 			res.Titles = append(res.Titles, r.idx.docs[i].card)
 		}
@@ -247,6 +254,18 @@ func (r *Reader) rankNew(q *query, scope int32) (*ranking, error) {
 	}
 	if scope == hiddenDoc && q.docs != nil && q.section == "" &&
 		len(q.content(func(u *unit) bool { return q.inDoc(u) || u.stop })) == 0 {
+		if q.billish {
+			// The text of a bill is that of the Act it became. The letters
+			// "C" and "5" themselves are in thousands of sections.
+			for _, d := range q.docs {
+				if act, ok := r.idx.became[d]; ok {
+					c.opening(act)
+					break
+				}
+			}
+			out.rows = c.sorted()
+			return out, nil
+		}
 		c.opening(q.docs[0])
 	}
 	all := q.content(nil)
@@ -259,17 +278,23 @@ func (r *Reader) rankNew(q *query, scope int32) (*ranking, error) {
 			return nil, err
 		}
 	}
-	out.rows = make([]scored, 0, len(c.best))
-	for id, s := range c.best {
-		out.rows = append(out.rows, scored{id, s})
-	}
-	sort.Slice(out.rows, func(a, b int) bool {
-		if out.rows[a].score != out.rows[b].score {
-			return out.rows[a].score > out.rows[b].score
-		}
-		return out.rows[a].id < out.rows[b].id
-	})
+	out.rows = c.sorted()
 	return out, nil
+}
+
+// sorted returns what was found, best first.
+func (c *collector) sorted() []scored {
+	rows := make([]scored, 0, len(c.best))
+	for id, s := range c.best {
+		rows = append(rows, scored{id, s})
+	}
+	sort.Slice(rows, func(a, b int) bool {
+		if rows[a].score != rows[b].score {
+			return rows[a].score > rows[b].score
+		}
+		return rows[a].id < rows[b].id
+	})
+	return rows
 }
 
 // add keeps the best score seen for a section.
@@ -528,23 +553,56 @@ func (c *collector) reference() error {
 
 // everyday puts the sections on top that everyday words stand for.
 func (c *collector) everyday() error {
-	x := c.r.idx
-	for i, p := range c.q.pointed() {
-		d, ok := x.byID[p[0]]
-		if !ok {
-			continue
-		}
-		s, err := c.r.findSection(&x.docs[d], p[1])
-		if err == ErrNotFound {
-			continue
-		} else if err != nil {
-			return err
-		}
-		if x.secFlag[s.id] == 0 {
-			c.add(s.id, tierExact-float64(i))
+	x, q := c.r.idx, c.q
+	if q.billish {
+		return nil
+	}
+	// A law that is named limits the choice to that law. When nothing but the
+	// name was typed, its first sections are what was asked for.
+	named := map[string]bool{}
+	for _, d := range q.docs {
+		switch x.docs[d].card.Kind {
+		case KindAct, KindReg:
+			named[x.docs[d].card.ID] = true
 		}
 	}
-	return nil
+	if len(named) > 0 && !q.namesLaw() {
+		named = nil // "gst" or "cra": a subject as much as a law
+	}
+	if q.docs != nil && len(q.content(func(u *unit) bool { return q.inDoc(u) || u.stop })) == 0 {
+		return nil
+	}
+	find := func(doc, label string) int64 {
+		d, ok := x.byID[doc]
+		if !ok || len(named) > 0 && !named[doc] || c.scope != hiddenDoc && c.scope != d {
+			return -1
+		}
+		s, err := c.r.findSection(&x.docs[d], label)
+		if err != nil || x.secFlag[s.id] != 0 {
+			return -1 // not in this library
+		}
+		return s.id
+	}
+	to := q.pointed(func(doc, label string) bool { return find(doc, label) >= 0 })
+	if len(to) == 0 {
+		to = c.r.citedBy(q)
+	}
+	for i, p := range to {
+		if id := find(p[0], p[1]); id >= 0 {
+			c.add(id, tierExact-float64(i))
+		}
+	}
+	return c.r.ctx.Err()
+}
+
+// has reports whether the library holds a section that is in force.
+func (r *Reader) has(doc, label string) bool {
+	d, ok := r.idx.byID[doc]
+	if !ok {
+		return false
+	}
+	s, err := r.findSection(&r.idx.docs[d], label)
+	return err == nil && r.idx.secFlag[s.id] == 0
 }
 
 // opening lists the first sections of the law whose name was typed, for a name
@@ -713,6 +771,23 @@ func (c *collector) loosen(all []*unit, found int) error {
 		}
 		found = n
 	}
+	// "drug product recall process canada": the words that shape a question
+	// need not be in the section.
+	if found < fewResults {
+		var core []*unit
+		for _, u := range all {
+			if u.quoted || len(u.words) != 1 || !askWords[u.words[0]] {
+				core = append(core, u)
+			}
+		}
+		if len(core) > 1 && len(core) < len(all) {
+			n, err := c.match(ftsJoin(core, " AND ", false), tierSynonym, 0, 0)
+			if err != nil {
+				return err
+			}
+			found = max(found, n)
+		}
+	}
 	hasLike := false
 	for _, u := range all {
 		hasLike = hasLike || len(u.like) > 0
@@ -736,59 +811,78 @@ func (r *Reader) docFreq(expr string) (n int, err error) {
 	return n, err
 }
 
-// mostWords adds sections that hold most of the words, rare words counting more.
+// mostWords adds sections that hold most of the words, rare words counting
+// more, words in the title more, and long sections less: an omnibus Act holds
+// every word somewhere.
 func (c *collector) mostWords(all []*unit, df []int) error {
-	total := float64(max(c.r.idx.nSec, 1))
+	x := c.r.idx
+	total := float64(max(x.nSec, 1))
 	type part struct {
 		u   *unit
 		n   int
 		idf float64
 	}
 	var parts []part
+	sum := 0.0
 	for i, u := range all {
 		if df[i] > 0 {
-			parts = append(parts, part{u, df[i], math.Log(1 + total/float64(df[i]))})
+			p := part{u, df[i], math.Log(1 + total/float64(df[i]))}
+			parts = append(parts, p)
+			sum += p.idf
 		}
 	}
 	sort.SliceStable(parts, func(a, b int) bool { return parts[a].n < parts[b].n })
-	cover := map[int32]float64{}
-	sum, rows := 0.0, 0
-	for i, p := range parts {
-		if i > 0 && rows+p.n > maxRanked {
-			break
-		}
-		rows += p.n
-		sum += p.idf
-		title := map[int32]bool{}
-		expr := ftsJoin([]*unit{p.u}, "", true)
-		for _, e := range []string{"{title} : " + expr, expr} {
-			if err := c.r.eachRow(func(rows *sql.Rows) error {
-				var id int64
-				if err := rows.Scan(&id); err != nil {
-					return err
-				}
-				if id >= int64(len(c.r.idx.secDoc)) || c.r.idx.secDoc[id] == hiddenDoc {
-					return nil
-				}
-				k := int32(id)
-				if e != expr {
-					title[k] = true
-					cover[k] += p.idf * 1.5
-				} else if !title[k] {
-					cover[k] += p.idf
-				}
-				return nil
-			}, `SELECT rowid FROM sections_fts WHERE sections_fts MATCH ? LIMIT 60000`, e); err != nil {
+	type found struct{ sum, title float32 }
+	cover := map[int32]found{}
+	scan := func(expr string, idf float64, title bool) (n int, err error) {
+		last := int32(-1)
+		return n, c.r.eachRow(func(rows *sql.Rows) error {
+			var id int64
+			if err := rows.Scan(&id); err != nil {
 				return err
 			}
+			n++
+			k := int32(id)
+			if id >= int64(len(x.secDoc)) || x.secDoc[id] == hiddenDoc || k == last {
+				return nil
+			}
+			last = k
+			f := cover[k]
+			if title {
+				f.title += float32(idf)
+			} else {
+				f.sum += float32(idf)
+			}
+			cover[k] = f
+			return nil
+		}, `SELECT rowid FROM sections_fts WHERE sections_fts MATCH ? LIMIT `+strconv.Itoa(maxScan), expr)
+	}
+	// The rare words choose the sections; a common word only adds to them.
+	var rare []*unit
+	seen := 0
+	for _, p := range parts {
+		expr := ftsJoin([]*unit{p.u}, "", true)
+		if len(rare) > 0 && seen+p.n > maxScan {
+			expr = "(" + ftsJoin(rare, " OR ", true) + ") AND " + expr
+		} else {
+			rare = append(rare, p.u)
+			seen += p.n
+		}
+		if _, err := scan(expr, p.idf, false); err != nil {
+			return err
+		}
+		if _, err := scan("{title} : "+ftsJoin([]*unit{p.u}, "", true), p.idf, true); err != nil {
+			return err
 		}
 	}
 	loose := make([]scored, 0, len(cover))
-	for id, s := range cover {
-		if _, ok := c.best[id]; ok || c.scope != hiddenDoc && c.r.idx.secDoc[id] != c.scope {
+	for id, f := range cover {
+		if c.scope != hiddenDoc && x.secDoc[id] != c.scope || f.sum == 0 {
 			continue
 		}
-		loose = append(loose, scored{id, float32(s / sum * 60 * c.weight(int64(id)))})
+		share := float64(f.sum) / sum
+		score := share * share * (1 + 0.6*float64(f.title)/sum) * float64(x.secNorm[id]) * c.weight(int64(id))
+		loose = append(loose, scored{id, float32(score * 45)})
 	}
 	sort.Slice(loose, func(a, b int) bool {
 		if loose[a].score != loose[b].score {
@@ -799,6 +893,14 @@ func (c *collector) mostWords(all []*unit, df []int) error {
 	for i, s := range loose {
 		if i == maxLoose {
 			break
+		}
+		if have, ok := c.best[s.id]; ok {
+			// A long section that happens to hold all the words is no better
+			// than a short one about most of them.
+			if have < tierScoped/2 && x.secNorm[s.id] < longSection {
+				c.best[s.id] = min(s.score, tierSynonym-1)
+			}
+			continue
 		}
 		c.best[s.id] = min(s.score, tierSynonym-1)
 	}

@@ -138,7 +138,7 @@ func mergeSpans(in []markSpan) []markSpan {
 	return out
 }
 
-const snippetChunk = 200_000 // schedules can be megabytes: read them piece by piece
+const snippetChunk = 32_000 // schedules can be megabytes: read them piece by piece, up to the first match
 
 // snippet cuts the most useful part out of a section's HTML.
 func (h *highlighter) snippet(src string, size int) string {
@@ -157,7 +157,7 @@ func (h *highlighter) snippet(src string, size int) string {
 		if len(s) > 0 || from == 0 {
 			text, spans = t, s
 		}
-		if from = to; len(s) > 0 || from >= len(src) || from > 12*snippetChunk {
+		if from = to; len(s) > 0 || from >= len(src) || from > 2_400_000 {
 			break
 		}
 	}

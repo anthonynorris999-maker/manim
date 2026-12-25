@@ -46,12 +46,15 @@ func newQuestionEntry(q Question) questionEntry {
 		m := map[string]bool{}
 		for _, t := range Tokenize(s) {
 			m[t.Stem] = true
+			if f := family(t.Word); f[0] == '~' { // stem or everyday family, see pointers.go
+				m[f] = true
+			}
 		}
 		return m
 	}
 	e.inQ, e.inTags, e.inA = set(q.Q), set(strings.Join(q.Tags, " ")+" "+q.Group), set(q.A)
-	for s := range e.inQ {
-		if !stopWords[s] && !askWords[s] {
+	for _, t := range Tokenize(q.Q) {
+		if !isSmall(t.Word) {
 			e.qLen++
 		}
 	}
@@ -99,7 +102,7 @@ func (r *Reader) Questions(topic, group, raw string, page, per int, mine []Quest
 	pool := r.questionPool(mine, topic)
 	var order []int
 	if strings.TrimSpace(raw) != "" {
-		for _, s := range scoreQuestions(r.idx.parse(raw), pool, true) {
+		for _, s := range scoreQuestions(r.idx.parse(raw), pool, nil, true) {
 			order = append(order, s.i)
 		}
 	} else {
@@ -146,14 +149,49 @@ func (r *Reader) questionPool(mine []Question, topic string) []*questionEntry {
 	return pool
 }
 
+// agrees compares the sections a question cites with those a query points at:
+// 2 for a shared section, 1 for a shared law, -1 for neither, 0 when the
+// question cites no law.
+func (e *questionEntry) agrees(to [][2]string) int {
+	cites, law := false, false
+	for _, c := range e.Cites {
+		label, _, _ := strings.Cut(c.Section, "(")
+		cites = cites || c.Doc != ""
+		for _, t := range to {
+			if t[0] == c.Doc && t[1] == strings.TrimSpace(label) {
+				return 2
+			}
+			law = law || t[0] == c.Doc
+		}
+	}
+	switch {
+	case law:
+		return 1
+	case cites:
+		return -1
+	}
+	return 0
+}
+
 type questionScore struct {
 	i     int
 	score float64 // 1 = every word of the query is in the question itself
 }
 
+// How much a word counts that is not in the question itself but in its tags, or
+// only in the answer. An answer mentions many things it is not about.
+const (
+	tagWeight    = 0.9
+	answerWeight = 0.25
+)
+
 // scoreQuestions ranks questions for a query. With all, every meaningful word
 // must occur somewhere in the question.
-func scoreQuestions(q *query, pool []*questionEntry, all bool) []questionScore {
+//
+// Without all, only questions that seem to be the one asked are returned. to
+// holds the sections the query points at: a question about the same section is
+// likelier to be the one, and a question about other laws less likely.
+func scoreQuestions(q *query, pool []*questionEntry, to [][2]string, all bool) []questionScore {
 	units := q.content(nil)
 	if len(units) == 0 || len(pool) == 0 {
 		return nil
@@ -181,6 +219,11 @@ func scoreQuestions(q *query, pool []*questionEntry, all bool) []questionScore {
 				return 0.95
 			}
 		}
+		if len(u.words) == 1 && !u.quoted {
+			if f := family(u.words[0]); f[0] == '~' && set[f] {
+				return 0.95
+			}
+		}
 		for _, a := range u.like {
 			if in(set, a) {
 				return 0.7
@@ -193,36 +236,95 @@ func scoreQuestions(q *query, pool []*questionEntry, all bool) []questionScore {
 	for i, e := range pool {
 		found[i] = make([]float64, len(units))
 		for j, u := range units {
-			v := math.Max(has(e.inQ, u), math.Max(0.8*has(e.inTags, u), 0.45*has(e.inA, u)))
+			v := math.Max(has(e.inQ, u), math.Max(tagWeight*has(e.inTags, u), answerWeight*has(e.inA, u)))
 			if found[i][j] = v; v > 0 {
 				df[j]++
 			}
 		}
 	}
-	idf, sum := make([]float64, len(units)), 0.0
+	idf, sum, telling := make([]float64, len(units)), 0.0, 0
 	for j := range units {
 		idf[j] = math.Log(1 + float64(len(pool)+1)/(df[j]+0.5))
 		sum += idf[j]
+		if idf[j] > idf[telling] {
+			telling = j
+		}
 	}
 	var out []questionScore
 	for i, e := range pool {
-		s, hits := 0.0, 0
+		s, hits, asked := 0.0, 0, 0
 		for j, v := range found[i] {
 			if v > 0 {
 				hits++
 				s += v * idf[j]
 			}
+			if v > answerWeight {
+				asked++
+			}
 		}
 		if hits == 0 || all && hits < len(units) {
 			continue
 		}
+		agree := 0
+		if !all && len(to) > 0 {
+			agree = e.agrees(to)
+		}
+		if !all {
+			// A question that lacks the most telling word of the query, or
+			// shares just one word with it, is about something else, unless
+			// that word is all there is and the question is filed under it.
+			if agree < 2 && found[i][telling] <= answerWeight {
+				continue
+			}
+			if agree < 2 && len(units) > 1 && asked < 2 && (idf[telling] < 0.6*sum || has(e.inTags, units[telling]) < 0.9) {
+				continue
+			}
+			if len(units) == 1 && !e.Mine && (has(e.inQ, units[0]) < 0.9 || has(e.inTags, units[0]) < 0.9) {
+				continue
+			}
+		}
 		s /= sum
 		// Prefer the question that asks this and nothing more.
-		s *= 0.8 + 0.2*math.Min(1, float64(hits)/float64(max(e.qLen, 1)))
+		s *= 0.75 + 0.25*math.Min(1, float64(asked)/float64(min(max(e.qLen, 1), 4)))
+		switch agree {
+		case 2:
+			s *= 1.35
+		case -1:
+			s *= 0.6
+		}
 		out = append(out, questionScore{i, s})
 	}
 	sort.SliceStable(out, func(a, b int) bool { return out[a].score > out[b].score })
 	return out
+}
+
+// sureQuestion is the score from which a researched question is taken to be
+// the one asked, so that its citations answer the search as well.
+const sureQuestion = 0.8
+
+// claimQuestion is the score from which a question is worth showing as the
+// answer. Showing none is better than showing the wrong one.
+const claimQuestion = 0.64
+
+// citedBy returns the sections that the question matching a search cites.
+func (r *Reader) citedBy(q *query) (to [][2]string) {
+	if len(q.content(nil)) < 2 {
+		return nil
+	}
+	pool := r.questionPool(nil, "")
+	for _, s := range scoreQuestions(q, pool, nil, false) {
+		if s.score < sureQuestion {
+			break
+		}
+		for _, cite := range pool[s.i].Cites {
+			if cite.Doc != "" && cite.Section != "" && len(to) < 3 {
+				label, _, _ := strings.Cut(cite.Section, "(")
+				to = append(to, [2]string{cite.Doc, strings.TrimSpace(label)})
+			}
+		}
+		break
+	}
+	return to
 }
 
 // ---- suggestions while typing ----
@@ -262,7 +364,7 @@ func (r *Reader) Suggest(raw string, mine []Question) *Suggestions {
 	}
 	if len([]rune(strings.TrimSpace(q.raw))) >= 3 {
 		pool := r.questionPool(mine, "")
-		for _, s := range scoreQuestions(q, pool, true) {
+		for _, s := range scoreQuestions(q, pool, nil, true) {
 			if len(out.Questions) == maxSuggest {
 				break
 			}
@@ -324,10 +426,13 @@ func (r *Reader) Ask(raw string, mine []Question) (*Answers, error) {
 	}
 	pool := r.questionPool(mine, "")
 	best := 0.0
-	for _, s := range scoreQuestions(q, pool, false) {
+	for _, s := range scoreQuestions(q, pool, q.pointed(r.has), false) {
 		best = math.Max(best, s.score)
-		if s.score < 0.34 || s.score < best*0.6 || len(out.Questions) == askQuestions {
+		if s.score < claimQuestion || len(out.Questions) == askQuestions {
 			break
+		}
+		if s.score < best*0.8 && !pool[s.i].Mine {
+			continue
 		}
 		out.Questions = append(out.Questions, pool[s.i].Question)
 	}
