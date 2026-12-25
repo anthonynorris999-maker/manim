@@ -1,0 +1,1168 @@
+[
+ {
+  "id": "ins-001",
+  "topic": "insurance",
+  "group": "Car insurance: what you must have",
+  "q": "What car insurance is mandatory in Ontario now?",
+  "a": "Every vehicle on an Ontario road needs third party liability of at least $200,000, accident benefits for medical, rehabilitation and attendant care, uninsured automobile coverage, and direct compensation for property damage unless you opt out of it.",
+  "more": "- **Third party liability** pays others when you are at fault. The legal minimum is $200,000 for each accident. Many drivers buy more.\n- **Accident benefits** pay you, whoever caused the crash. Since July 1, 2026 only medical, rehabilitation and attendant care are mandatory.\n- **Direct compensation for property damage** pays for your own car when someone else is at fault. Since January 1, 2024 you can opt out in writing, but then you also cannot buy collision coverage.\n- **Uninsured automobile coverage** helps if an uninsured or unidentified driver hits you.\n\nCollision and comprehensive are optional.",
+  "where": "Ontario",
+  "tags": [
+   "auto",
+   "mandatory",
+   "liability",
+   "ontario"
+  ],
+  "cites": [
+   {
+    "url": "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/what-standard-auto-insurance-policy",
+    "label": "FSRA: What is in a standard auto insurance policy?",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.fsrao.ca/industry/auto-insurance/changes-statutory-accident-benefits-coverage-ontario-july-1-2026",
+    "label": "FSRA: Changes in Statutory Accident Benefits coverage in Ontario on July 1, 2026",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/laws/statute/90i08",
+    "label": "Insurance Act (Ontario), s. 251",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.fsrao.ca/media/15011/download",
+    "label": "OPCF 49: Agreement not to recover for loss or damage from an automobile collision",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "ins-002",
+  "topic": "insurance",
+  "group": "Car insurance: what you must have",
+  "q": "What changed with Ontario accident benefits on July 1, 2026?",
+  "a": "Only medical, rehabilitation and attendant care benefits are still mandatory. Income replacement, non-earner, caregiver, death, funeral and the other accident benefits became optional.",
+  "more": "The insurer must still offer the optional benefits, but you decide whether to buy them.\n\n- If you do not buy **income replacement**, your auto insurer pays nothing for lost wages after a crash.\n- Optional benefits cover only you, your spouse, your dependants and the drivers listed on your policy.\n- The auto insurer now pays medical and rehabilitation costs (other than medication) before a supplementary health plan does.\n\nBefore you turn a benefit down, check what your workplace plan pays and whether it covers car accidents.",
+  "where": "Ontario",
+  "tags": [
+   "accident benefits",
+   "SABS",
+   "reform",
+   "2026",
+   "optional"
+  ],
+  "cites": [
+   {
+    "url": "https://www.fsrao.ca/industry/auto-insurance/changes-statutory-accident-benefits-coverage-ontario-july-1-2026",
+    "label": "FSRA: Changes in Statutory Accident Benefits coverage in Ontario on July 1, 2026",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.fsrao.ca/media/28526/download",
+    "label": "FSRA fact sheet: 2026 accident benefits reforms, what Ontario drivers need to know",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/laws/regulation/r24383",
+    "label": "O. Reg. 383/24 (Ontario), amending the Statutory Accident Benefits Schedule",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/laws/regulation/r25058",
+    "label": "O. Reg. 58/25 (Ontario), amending the Statutory Accident Benefits Schedule",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "ins-003",
+  "topic": "insurance",
+  "group": "Car insurance: what you must have",
+  "q": "Do I lose my old accident benefits when my Ontario policy renews?",
+  "a": "No. A policy that existed before July 1, 2026 renews with the same benefits and limits until you agree in writing to change them.",
+  "more": "The rule protects people who do nothing. The benefits that became optional carry on in the amounts you had before.\n\nOne thing did change for everyone: the newly optional benefits now protect only the named insured, their spouse, their dependants and the drivers named in the policy. If someone else drives your car often, have them added to the policy.",
+  "where": "Ontario",
+  "tags": [
+   "renewal",
+   "accident benefits",
+   "existing policy"
+  ],
+  "cites": [
+   {
+    "url": "https://www.fsrao.ca/industry/auto-insurance/changes-statutory-accident-benefits-coverage-ontario-july-1-2026/fsra-auto-reform-accident-benefits-optionality-qa-insurers",
+    "label": "FSRA: accident benefits optionality Q&A for insurers",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.fsrao.ca/media/28946/download",
+    "label": "Ontario Automobile Policy (OAP 1) owner's policy, 2026",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "ins-004",
+  "topic": "insurance",
+  "group": "Car insurance: what you must have",
+  "q": "Should I keep income replacement on my Ontario car insurance?",
+  "a": "Keep it unless you have other income cover that clearly pays after a car accident. Without it, your auto policy will not replace any lost wages.",
+  "more": "Ask yourself:\n\n- Do I have short and long term disability at work, and does it cover car accidents?\n- How long could I pay my bills with no income?\n- Am I self-employed or on contract with no group plan?\n\nThe basic level before the reform was 70% of gross income up to $400 a week. Higher weekly limits can be bought. Compare the price with and without the benefit before you decide.",
+  "where": "Ontario",
+  "tags": [
+   "income replacement",
+   "optional",
+   "wages"
+  ],
+  "cites": [
+   {
+    "url": "https://www.fsrao.ca/media/28526/download",
+    "label": "FSRA fact sheet: 2026 accident benefits reforms, what Ontario drivers need to know",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.fsrao.ca/sites/default/files/2025-05/OW%20Costing%20Report.pdf",
+    "label": "FSRA: Reform costing report on the accident benefits regulations",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "ins-005",
+  "topic": "insurance",
+  "group": "Car insurance: what you must have",
+  "q": "How much are the medical benefits after a crash in Ontario?",
+  "a": "The standard limit is $65,000 for a non-catastrophic injury and $1,000,000 for a catastrophic injury. Both cover medical, rehabilitation and attendant care together.",
+  "more": "You can buy higher limits. FSRA lists options of $130,000 or $1,000,000 for non-catastrophic injuries and $2,000,000 for catastrophic injuries.\n\nMost minor injuries, such as sprains and whiplash, are treated under a separate guideline with a limit of $3,500.",
+  "where": "Ontario",
+  "tags": [
+   "medical",
+   "rehabilitation",
+   "catastrophic",
+   "limits"
+  ],
+  "cites": [
+   {
+    "url": "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/customize-your-liability-and-accident-benefits-coverage",
+    "label": "FSRA: Customize your liability and accident benefits coverage",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/laws/regulation/100034",
+    "label": "O. Reg. 34/10, Statutory Accident Benefits Schedule (Ontario), s. 18",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "ins-006",
+  "topic": "insurance",
+  "group": "Car insurance: what you must have",
+  "q": "What is the fine for driving without insurance in Ontario?",
+  "a": "An owner or lessee faces a fine of $5,000 to $25,000 on a first conviction and $10,000 to $50,000 on a later one. The court can also suspend the driver's licence for up to one year.",
+  "more": "The offence covers the owner or lessee who drives an uninsured vehicle or lets someone else drive it. Your vehicle can also be impounded.\n\nNot being able to show proof of insurance when police ask is a separate offence with a fine of up to $400.\n\nThe money risk is bigger than the fine. If you hurt someone while uninsured, you can be personally responsible for their losses.",
+  "where": "Ontario",
+  "tags": [
+   "no insurance",
+   "fine",
+   "penalty",
+   "CAIA"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/laws/statute/90c25",
+    "label": "Compulsory Automobile Insurance Act (Ontario), s. 2(3)",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/laws/statute/90c25",
+    "label": "Compulsory Automobile Insurance Act (Ontario), s. 3",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/its-law-what-you-need-know",
+    "label": "FSRA: It's the law, what you need to know",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "ins-007",
+  "topic": "insurance",
+  "group": "Car insurance: what you must have",
+  "q": "What is the fine for driving without insurance in Alberta?",
+  "a": "A first conviction brings a fine of $2,500 to $10,000. A second conviction within five years brings $5,000 to $20,000.",
+  "more": "The offence is in section 54 of Alberta's Traffic Safety Act. If the fine is not paid the court can order jail time. Unpaid fines can also stop you from renewing your driver's licence or registration.",
+  "where": "Alberta",
+  "tags": [
+   "no insurance",
+   "fine",
+   "penalty",
+   "alberta"
+  ],
+  "cites": [
+   {
+    "url": "https://kings-printer.alberta.ca/1266.cfm?display=html&leg_type=Acts&page=T06.cfm",
+    "label": "Traffic Safety Act (Alberta), s. 54",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "ins-008",
+  "topic": "insurance",
+  "group": "Car insurance: what you must have",
+  "q": "What happens if I drive without insurance in British Columbia?",
+  "a": "You can get a $598 ticket and your vehicle can be towed. If you cause a crash you may also have to pay back what ICBC pays to the people you hurt.",
+  "more": "Police cameras read licence plates and flag vehicles with no insurance. ICBC says officers can then tow the vehicle and issue the ticket.",
+  "where": "British Columbia",
+  "tags": [
+   "no insurance",
+   "ticket",
+   "ICBC"
+  ],
+  "cites": [
+   {
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/89_97_04",
+    "label": "Violation Ticket Administration and Fines Regulation (British Columbia)",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://icbc.com/about-icbc/newsroom/2024-jun12-uninsured-drivers",
+    "label": "ICBC: Helping B.C. police identify uninsured drivers",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "ins-009",
+  "topic": "insurance",
+  "group": "Car insurance: what you must have",
+  "q": "What is Alberta's Care-First auto insurance?",
+  "a": "It is Alberta's new auto insurance system for crashes on or after January 1, 2027. Your own insurer pays for treatment and lost income no matter who caused the crash, and most lawsuits against the at-fault driver end.",
+  "more": "**What stays the same.** Private insurers still sell the policies.\n\n**What changes.**\n- Medical, rehabilitation and income benefits are richer and last longer.\n- Suing is limited to set cases, such as when the at-fault driver is convicted of certain serious offences.\n- Disputes with your insurer about care are meant to go to a new Alberta Automobile Care-First Tribunal.\n\nThe law is the Automobile Insurance Act (Bill 47), which received royal assent on May 15, 2025. A crash on or before December 31, 2026 is handled under the old rules.",
+  "where": "Alberta",
+  "tags": [
+   "care-first",
+   "no-fault",
+   "2027",
+   "alberta"
+  ],
+  "cites": [
+   {
+    "url": "https://www.alberta.ca/automobile-insurance-reform",
+    "label": "Alberta: Automobile insurance reform",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.alberta.ca/care-first-for-drivers",
+    "label": "Alberta: Care-First for drivers",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.alberta.ca/enabling-better-auto-insurance",
+    "label": "Alberta: Enabling better auto insurance (Bill 47)",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "ins-010",
+  "topic": "insurance",
+  "group": "Car insurance: what you must have",
+  "q": "Can I opt out of direct compensation for damage to my own car in Ontario?",
+  "a": "Yes, since January 1, 2024. You sign a form called OPCF 49, and after that you cannot claim from your insurer for damage to your car, even if the crash was not your fault.",
+  "more": "Opting out also means you cannot buy collision or upset coverage on that car. You would pay for repairs, a replacement and a rental yourself.\n\nIt only makes sense for a car you could afford to lose. Talk to your broker, agent or insurer first.",
+  "where": "Ontario",
+  "tags": [
+   "DCPD",
+   "OPCF 49",
+   "opt out"
+  ],
+  "cites": [
+   {
+    "url": "https://www.fsrao.ca/media/15011/download",
+    "label": "OPCF 49: Agreement not to recover for loss or damage from an automobile collision",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/what-standard-auto-insurance-policy",
+    "label": "FSRA: What is in a standard auto insurance policy?",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "ins-011",
+  "topic": "insurance",
+  "group": "After a crash",
+  "q": "How long do I have to tell my insurer about a crash in Ontario?",
+  "a": "Within 7 days, or as soon as you can after that, even if you were not at fault.",
+  "more": "The duty is in the standard Ontario auto policy. Reporting late can give the insurer a reason to question the claim.\n\nIf you were hurt, tell the insurer you plan to apply for accident benefits. It will send you a form called the OCF-1, which you should return within 30 days. If you miss a date, send the form anyway and explain the delay.",
+  "where": "Ontario",
+  "tags": [
+   "deadline",
+   "report",
+   "7 days",
+   "OCF-1"
+  ],
+  "cites": [
+   {
+    "url": "https://www.fsrao.ca/media/28946/download",
+    "label": "Ontario Automobile Policy (OAP 1) owner's policy, 2026",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.fsrao.ca/media/28481/download",
+    "label": "FSRA: Application for Accident Benefits (OCF-1)",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "ins-012",
+  "topic": "insurance",
+  "group": "After a crash",
+  "q": "My insurer cut off my accident benefits in Ontario. What can I do?",
+  "a": "Apply to the Licence Appeal Tribunal. You have two years from the date the insurer refused to pay the benefit.",
+  "more": "- The insurer must tell you in writing why it refused and that you can dispute it.\n- The Tribunal's Automobile Accident Benefits Service handles these cases. Courts no longer hear them first.\n- Late applications can sometimes be accepted, but do not count on it.\n\nKeep the refusal letter. The date on it starts the clock.",
+  "where": "Ontario",
+  "tags": [
+   "LAT",
+   "tribunal",
+   "denied",
+   "accident benefits"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/laws/regulation/100034",
+    "label": "O. Reg. 34/10, Statutory Accident Benefits Schedule (Ontario), s. 56",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/laws/statute/90i08",
+    "label": "Insurance Act (Ontario), s. 280",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://tribunalsontario.ca/lat-aabs/application-and-hearing-process/",
+    "label": "Licence Appeal Tribunal (Ontario): accident benefits application and hearing process",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "ins-013",
+  "topic": "insurance",
+  "group": "After a crash",
+  "q": "Why does Ontario subtract a deductible from pain and suffering awards after a crash?",
+  "a": "Ontario law takes a fixed deductible off smaller court awards for pain and suffering from car accidents. For 2026 it is $47,913.01, and for 2027 it is $49,398.31.",
+  "more": "The deductible does not apply once the award passes a threshold. For 2027 that threshold is $164,659.68. Both amounts are adjusted for inflation every January 1.\n\nYou also need a serious enough injury to sue for pain and suffering at all: a permanent serious disfigurement or a permanent serious impairment of an important physical, mental or psychological function.",
+  "where": "Ontario",
+  "tags": [
+   "suing",
+   "deductible",
+   "pain and suffering",
+   "threshold"
+  ],
+  "cites": [
+   {
+    "url": "https://www.fsrao.ca/industry/auto-insurance/regulatory-framework/guidance-auto-insurance/2026-automobile-insurance-indexation-amounts-guidance",
+    "label": "FSRA: Automobile insurance indexation amounts guidance",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/laws/statute/90i08",
+    "label": "Insurance Act (Ontario), s. 267.5",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "ins-014",
+  "topic": "insurance",
+  "group": "Life, health, disability and travel",
+  "q": "Can an insurance company ask for my genetic test results?",
+  "a": "No. Federal law makes it an offence to require a genetic test, or to require you to share the results of one, as a condition of providing goods or services or of entering into a contract.",
+  "more": "- You also cannot be refused because you decline to take a test or to share results.\n- An insurer can collect or use your results only with your written consent.\n- Penalties go up to a $1,000,000 fine, five years in prison, or both.\n\nThe law covers genetic tests. It does not stop an insurer from asking about a diagnosis, symptoms or family history.",
+  "where": "Canada",
+  "tags": [
+   "genetic test",
+   "DNA",
+   "life insurance",
+   "privacy"
+  ],
+  "cites": [
+   {
+    "doc": "act:G-2.5",
+    "section": "3",
+    "label": "Genetic Non-Discrimination Act, s. 3"
+   },
+   {
+    "doc": "act:G-2.5",
+    "section": "4",
+    "label": "Genetic Non-Discrimination Act, s. 4"
+   },
+   {
+    "doc": "act:G-2.5",
+    "section": "5",
+    "label": "Genetic Non-Discrimination Act, s. 5"
+   },
+   {
+    "doc": "act:G-2.5",
+    "section": "7",
+    "label": "Genetic Non-Discrimination Act, s. 7"
+   }
+  ]
+ },
+ {
+  "id": "ins-015",
+  "topic": "insurance",
+  "group": "Fraud, investigations and privacy",
+  "q": "What happens if I lie on an insurance claim?",
+  "a": "You can lose the whole claim, not just the false part, and you can be charged with fraud. Fraud over $5,000 has a maximum of 14 years in prison.",
+  "more": "Insurance fraud is charged under the ordinary fraud offence in the Criminal Code. For $5,000 or less the maximum is two years when prosecuted by indictment. A judge can also order you to pay the money back.\n\nCommon examples are inflating a loss, claiming for damage that was already there, staging a crash and hiding who was driving.",
+  "where": "Canada",
+  "tags": [
+   "fraud",
+   "false claim",
+   "criminal"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-46",
+    "section": "380(1)(a)",
+    "label": "Criminal Code, s. 380(1)(a)"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "380(1)(b)",
+    "label": "Criminal Code, s. 380(1)(b)"
+   }
+  ]
+ },
+ {
+  "id": "ins-016",
+  "topic": "insurance",
+  "group": "Fraud, investigations and privacy",
+  "q": "Is it a crime to burn my own car or building for the insurance money?",
+  "a": "Yes. Arson for a fraudulent purpose is a crime with a maximum of 10 years in prison, even when the property is your own.",
+  "more": "If you hold a fire policy on the property, or are named in one, the court may take that as evidence that you meant to defraud the insurer.\n\nIf the fire puts someone's life at risk, the maximum goes up to life in prison.",
+  "where": "Canada",
+  "tags": [
+   "arson",
+   "fire",
+   "fraud"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-46",
+    "section": "435",
+    "label": "Criminal Code, s. 435"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "433",
+    "label": "Criminal Code, s. 433"
+   }
+  ]
+ },
+ {
+  "id": "ins-017",
+  "topic": "insurance",
+  "group": "Fraud, investigations and privacy",
+  "q": "Can an insurance company investigate me without telling me?",
+  "a": "Yes, within limits. Privacy law lets an organization collect information without your consent when asking would compromise the investigation of a breach of an agreement or of the law.",
+  "more": "The collection must be reasonable for that purpose. Insurers may review public social media, talk to witnesses and compare claims with other insurers to detect or prevent fraud.\n\nInformation in a witness statement can be used without consent when it is needed to assess, process or settle a claim.\n\nQuebec, Alberta and British Columbia have their own private-sector privacy laws for activity inside those provinces.",
+  "where": "Canada",
+  "tags": [
+   "surveillance",
+   "privacy",
+   "PIPEDA",
+   "investigation"
+  ],
+  "cites": [
+   {
+    "doc": "act:P-8.6",
+    "section": "7(1)(b)",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 7(1)(b)"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "7(1)(b.1)",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 7(1)(b.1)"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "7(3)(d.2)",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 7(3)(d.2)"
+   }
+  ]
+ },
+ {
+  "id": "ins-018",
+  "topic": "insurance",
+  "group": "Fraud, investigations and privacy",
+  "q": "Can I see the file my insurer has on me?",
+  "a": "Usually, yes. Ask in writing for the personal information the insurer holds about you. Under the federal privacy law it must answer within 30 days, and can extend that in some cases.",
+  "more": "Some things can be held back, such as information that would reveal another person's details or that is protected by solicitor-client privilege.\n\nIf the insurer refuses or ignores you, you can complain to the Privacy Commissioner of Canada. In Quebec, Alberta and British Columbia, go to the provincial privacy commissioner for matters inside the province.",
+  "where": "Canada",
+  "tags": [
+   "access request",
+   "privacy",
+   "claim file"
+  ],
+  "cites": [
+   {
+    "doc": "act:P-8.6",
+    "section": "8",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 8"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "9",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 9"
+   }
+  ]
+ },
+ {
+  "id": "ins-019",
+  "topic": "insurance",
+  "group": "Fraud, investigations and privacy",
+  "q": "Is it a crime to report a fake theft or hit and run to police?",
+  "a": "Yes. Reporting an offence that did not happen is public mischief, with a maximum of five years in prison. Using the report to collect insurance adds a fraud charge.",
+  "more": "The offence covers anyone who, meaning to mislead, causes police to start or continue an investigation by reporting an offence that was not committed.",
+  "where": "Canada",
+  "tags": [
+   "false report",
+   "mischief",
+   "police"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-46",
+    "section": "140",
+    "label": "Criminal Code, s. 140"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "380(1)",
+    "label": "Criminal Code, s. 380(1)"
+   }
+  ]
+ },
+ {
+  "id": "ins-020",
+  "topic": "insurance",
+  "group": "Brokers, agents and insurers",
+  "q": "Who makes sure my insurance company has enough money to pay claims?",
+  "a": "For federally regulated insurers it is the Office of the Superintendent of Financial Institutions (OSFI). By law these insurers must keep adequate capital and liquidity.",
+  "more": "OSFI can examine the insurer, order it to raise more capital, issue a direction of compliance and, in a serious case, take control.\n\nSome insurers are licensed only by a province. The provincial regulator watches those.\n\nOSFI does not decide claims. For a claim dispute, use the insurer's complaint process and then an ombudservice.",
+  "where": "Canada",
+  "tags": [
+   "OSFI",
+   "solvency",
+   "capital"
+  ],
+  "cites": [
+   {
+    "doc": "act:O-2.7",
+    "section": "4(2)(a)",
+    "label": "Office of the Superintendent of Financial Institutions Act, s. 4(2)(a)"
+   },
+   {
+    "doc": "act:I-11.8",
+    "section": "515",
+    "label": "Insurance Companies Act, s. 515"
+   },
+   {
+    "doc": "act:I-11.8",
+    "section": "676",
+    "label": "Insurance Companies Act, s. 676"
+   },
+   {
+    "doc": "act:I-11.8",
+    "section": "679",
+    "label": "Insurance Companies Act, s. 679"
+   }
+  ]
+ },
+ {
+  "id": "ins-021",
+  "topic": "insurance",
+  "group": "Brokers, agents and insurers",
+  "q": "Can my bank sell me insurance?",
+  "a": "Only a short list. A bank can offer authorized types such as creditor life and disability, mortgage and travel insurance. It cannot act as an agent for home, auto or ordinary life insurance.",
+  "more": "Banks also cannot lease space in a branch to someone who sells insurance. Many banks own separate insurance companies, but those must be kept apart from the branch.\n\nA bank may still require you to have insurance on a home or vehicle you borrow against. You choose the insurer.",
+  "where": "Canada",
+  "tags": [
+   "bank",
+   "creditor insurance",
+   "Bank Act"
+  ],
+  "cites": [
+   {
+    "doc": "act:B-1.01",
+    "section": "416(1)",
+    "label": "Bank Act, s. 416(1)"
+   },
+   {
+    "doc": "act:B-1.01",
+    "section": "416(2)",
+    "label": "Bank Act, s. 416(2)"
+   },
+   {
+    "doc": "act:B-1.01",
+    "section": "416(4)(a)",
+    "label": "Bank Act, s. 416(4)(a)"
+   },
+   {
+    "doc": "reg:SOR-92-330",
+    "section": "2",
+    "label": "Insurance Business (Banks and Bank Holding Companies) Regulations, s. 2"
+   },
+   {
+    "doc": "reg:SOR-92-330",
+    "section": "4(1)",
+    "label": "Insurance Business (Banks and Bank Holding Companies) Regulations, s. 4(1)"
+   }
+  ]
+ },
+ {
+  "id": "ins-022",
+  "topic": "insurance",
+  "group": "Brokers, agents and insurers",
+  "q": "How do you start an insurance company in Canada?",
+  "a": "You need letters patent from the Minister of Finance and then an order from the Superintendent of Financial Institutions. A new federal company that is not a mutual needs at least $5 million in paid-in capital.",
+  "more": "The Minister looks at the finances, the business plan, the applicants' record, character and integrity, and the interests of the financial system.\n\nThe Superintendent's order says which classes of insurance the company may sell. It must be obtained within one year after the company comes into existence. The company must then join the compensation association for each class.\n\nA company can also be formed under provincial law, with a provincial licence.",
+  "where": "Canada",
+  "tags": [
+   "license",
+   "insurer",
+   "OSFI",
+   "letters patent"
+  ],
+  "cites": [
+   {
+    "doc": "act:I-11.8",
+    "section": "22",
+    "label": "Insurance Companies Act, s. 22"
+   },
+   {
+    "doc": "act:I-11.8",
+    "section": "27",
+    "label": "Insurance Companies Act, s. 27"
+   },
+   {
+    "doc": "act:I-11.8",
+    "section": "52(1)",
+    "label": "Insurance Companies Act, s. 52(1)"
+   },
+   {
+    "doc": "act:I-11.8",
+    "section": "57",
+    "label": "Insurance Companies Act, s. 57"
+   },
+   {
+    "doc": "act:I-11.8",
+    "section": "58",
+    "label": "Insurance Companies Act, s. 58"
+   },
+   {
+    "doc": "act:I-11.8",
+    "section": "449(1)",
+    "label": "Insurance Companies Act, s. 449(1)"
+   }
+  ]
+ },
+ {
+  "id": "ins-023",
+  "topic": "insurance",
+  "group": "Brokers, agents and insurers",
+  "q": "Do I pay GST or HST on insurance premiums?",
+  "a": "No. Issuing an insurance policy is an exempt financial service, so no GST or HST is charged on the premium. Some provinces add their own tax.",
+  "more": "The exemption covers an insurance policy. It does not cover a product warranty on the quality or fitness of goods.\n\nProvincial premium or sales taxes depend on the province and on the type of insurance.",
+  "where": "Canada",
+  "tags": [
+   "GST",
+   "HST",
+   "tax",
+   "premium"
+  ],
+  "cites": [
+   {
+    "doc": "act:E-15",
+    "section": "123(1)",
+    "label": "Excise Tax Act, s. 123(1)"
+   },
+   {
+    "doc": "act:E-15",
+    "section": "SCHEDULE V",
+    "label": "Excise Tax Act, schedule V"
+   }
+  ]
+ },
+ {
+  "id": "ins-024",
+  "topic": "insurance",
+  "group": "Brokers, agents and insurers",
+  "q": "I bought insurance from a company outside Canada. Do I owe a tax?",
+  "a": "You may. A 10% federal tax applies to net premiums for risks in Canada when the insurer is not authorized in Canada or the policy was placed through a broker outside Canada. You must file and pay by April 30 of the next year.",
+  "more": "The tax does not apply to life, personal accident, sickness or marine risks. It also does not apply when the insurance is not available in Canada.\n\nIf you miss the date there is a penalty of 1% of the unpaid tax, plus a quarter of that for each full month up to 12.",
+  "where": "Canada",
+  "tags": [
+   "excise tax",
+   "unauthorized insurer",
+   "10%"
+  ],
+  "cites": [
+   {
+    "doc": "act:E-15",
+    "section": "4(1)",
+    "label": "Excise Tax Act, s. 4(1)"
+   },
+   {
+    "doc": "act:E-15",
+    "section": "4(2)",
+    "label": "Excise Tax Act, s. 4(2)"
+   },
+   {
+    "doc": "act:E-15",
+    "section": "5",
+    "label": "Excise Tax Act, s. 5"
+   },
+   {
+    "doc": "act:E-15",
+    "section": "7",
+    "label": "Excise Tax Act, s. 7"
+   }
+  ]
+ },
+ {
+  "id": "ins-025",
+  "topic": "insurance",
+  "group": "Mortgages, boats, deposits and failed insurers",
+  "q": "Do I need mortgage insurance if my down payment is less than 20%?",
+  "a": "Yes, in almost every case. A bank cannot lend more than 80% of a home's value unless the part above that is insured or guaranteed.",
+  "more": "To qualify, the main federal conditions are:\n\n- The home is worth less than $1.5 million.\n- The loan is no more than 95% of the first $500,000 and 90% of the rest.\n- Amortization is up to 25 years, or 30 years for a first-time buyer or a newly built home.\n- Debt ratios are no more than 39% and 44%.\n- At least one borrower or guarantor has a credit score of 600 or more, with a small exception for lenders.",
+  "where": "Canada",
+  "tags": [
+   "CMHC",
+   "down payment",
+   "mortgage insurance"
+  ],
+  "cites": [
+   {
+    "doc": "act:B-1.01",
+    "section": "418",
+    "label": "Bank Act, s. 418"
+   },
+   {
+    "doc": "reg:SOR-2012-282",
+    "section": "5(1)",
+    "label": "Insurable Housing Loan Regulations, s. 5(1)"
+   },
+   {
+    "doc": "reg:SOR-2012-282",
+    "section": "5(1.1)",
+    "label": "Insurable Housing Loan Regulations, s. 5(1.1)"
+   },
+   {
+    "doc": "reg:SOR-2012-281",
+    "section": "5(1)",
+    "label": "Eligible Mortgage Loan Regulations, s. 5(1)"
+   }
+  ]
+ },
+ {
+  "id": "ins-026",
+  "topic": "insurance",
+  "group": "Mortgages, boats, deposits and failed insurers",
+  "q": "Does mortgage default insurance protect me if I lose my house?",
+  "a": "No. It protects the lender. You still owe the debt, and the insurer can come after you for what it paid.",
+  "more": "The National Housing Act says the insurance does not release the borrower's obligations.\n\nIf you want cover for yourself, look at mortgage life or disability insurance, or a personal life or disability policy that you own.",
+  "where": "Canada",
+  "tags": [
+   "CMHC",
+   "default",
+   "lender"
+  ],
+  "cites": [
+   {
+    "doc": "act:N-11",
+    "section": "8(2)",
+    "label": "National Housing Act, s. 8(2)"
+   }
+  ]
+ },
+ {
+  "id": "ins-027",
+  "topic": "insurance",
+  "group": "Mortgages, boats, deposits and failed insurers",
+  "q": "What happens to my policy if my insurance company goes under?",
+  "a": "In most cases your policy moves to another insurer, or an industry fund pays claims up to a limit. Policyholders are also paid ahead of ordinary creditors.",
+  "more": "- **Life and health:** Assuris protects up to $1,000,000 or 90% of a death benefit, whichever is higher, and up to $5,000 a month or 90% of monthly income.\n- **Home, auto and business:** PACICC covers claims up to $545,000 for each personal property policy, $435,000 for auto and $400,000 for commercial. It refunds 70% of unearned premium, up to $1,750.\n\nYou do not need to file a claim to be counted. The liquidator builds the list from the insurer's records, but check that your name and amount are right.",
+  "where": "Canada",
+  "tags": [
+   "insolvency",
+   "Assuris",
+   "PACICC",
+   "bankrupt"
+  ],
+  "cites": [
+   {
+    "doc": "act:W-11",
+    "section": "161(1)",
+    "label": "Winding-up and Restructuring Act, s. 161(1)"
+   },
+   {
+    "doc": "act:W-11",
+    "section": "162",
+    "label": "Winding-up and Restructuring Act, s. 162"
+   },
+   {
+    "doc": "act:W-11",
+    "section": "166",
+    "label": "Winding-up and Restructuring Act, s. 166"
+   },
+   {
+    "url": "https://assuris.ca/how-am-i-protected/assuris-protection/life-insurance/individual/whole-life/",
+    "label": "Assuris: Whole life protection",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.pacicc.ca/what-we-do/coverage/",
+    "label": "PACICC: Coverage",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "ins-028",
+  "topic": "insurance",
+  "group": "Mortgages, boats, deposits and failed insurers",
+  "q": "How much of my money does CDIC cover?",
+  "a": "Up to $100,000 for each category at each member institution, including interest. A higher limit has been proposed but was not law when this was checked.",
+  "more": "Each of these is a separate category: your own name, joint deposits, RRSP, RRIF, TFSA, FHSA, RESP, RDSP and deposits held in trust.\n\nCDIC does not cover shares, bonds, mutual funds, crypto assets or insurance policies. Provincial credit unions have their own deposit insurers.\n\nIn Budget 2026 the federal government proposed a $250,000 limit for non-registered categories and full cover for registered ones.",
+  "where": "Canada",
+  "tags": [
+   "CDIC",
+   "deposit insurance",
+   "bank failure"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-3",
+    "section": "12",
+    "label": "Canada Deposit Insurance Corporation Act, s. 12"
+   },
+   {
+    "doc": "act:C-3",
+    "section": "SCHEDULE",
+    "label": "Canada Deposit Insurance Corporation Act, schedule"
+   },
+   {
+    "url": "https://www.cdic.ca/cdic-news/proposed-changes-to-strengthen-deposit-protection/",
+    "label": "CDIC welcomes proposed changes to strengthen deposit protection",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://budget.canada.ca/2026/report-rapport/anx3-en.html",
+    "label": "Budget 2026, Annex 3: Legislative measures",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "ins-029",
+  "topic": "insurance",
+  "group": "Mortgages, boats, deposits and failed insurers",
+  "q": "Does marine insurance follow the same rules as my other insurance?",
+  "a": "No. Marine insurance has its own federal law, the Marine Insurance Act. It is stricter about disclosure and warranties.",
+  "more": "You must tell the insurer every circumstance you know that would matter to a careful insurer, even if it does not ask. A warranty must be followed exactly. If you break it, the insurer is off the hook from that date.\n\nA pleasure boat covered under a homeowner policy may be treated differently. Ask your insurer which wording applies.",
+  "where": "Canada",
+  "tags": [
+   "boat",
+   "marine",
+   "warranty",
+   "disclosure"
+  ],
+  "cites": [
+   {
+    "doc": "act:M-0.6",
+    "section": "20",
+    "label": "Marine Insurance Act, s. 20"
+   },
+   {
+    "doc": "act:M-0.6",
+    "section": "21",
+    "label": "Marine Insurance Act, s. 21"
+   },
+   {
+    "doc": "act:M-0.6",
+    "section": "39",
+    "label": "Marine Insurance Act, s. 39"
+   }
+  ]
+ },
+ {
+  "id": "ins-030",
+  "topic": "insurance",
+  "group": "Mortgages, boats, deposits and failed insurers",
+  "q": "Does a tour boat operator need insurance by law?",
+  "a": "Yes, in most cases. An operator carrying passengers by ship between places in Canada must have liability insurance of at least $250,000 for each passenger the ship can carry.",
+  "more": "A 40-passenger boat needs at least $10 million. Proof of insurance must be kept on board, with a few exceptions.\n\nThe rule does not cover pleasure craft or certain adventure tourism trips, such as guided rafting, that meet the conditions in the Marine Liability Act.",
+  "where": "Canada",
+  "tags": [
+   "passenger ship",
+   "liability",
+   "tour boat"
+  ],
+  "cites": [
+   {
+    "doc": "reg:SOR-2018-245",
+    "section": "3",
+    "label": "Regulations Respecting Compulsory Insurance for Ships Carrying Passengers, s. 3"
+   },
+   {
+    "doc": "reg:SOR-2018-245",
+    "section": "4",
+    "label": "Regulations Respecting Compulsory Insurance for Ships Carrying Passengers, s. 4"
+   },
+   {
+    "doc": "reg:SOR-2018-245",
+    "section": "2(2)",
+    "label": "Regulations Respecting Compulsory Insurance for Ships Carrying Passengers, s. 2(2)"
+   },
+   {
+    "doc": "act:M-0.7",
+    "section": "37.1",
+    "label": "Marine Liability Act, s. 37.1"
+   }
+  ]
+ },
+ {
+  "id": "ins-031",
+  "topic": "insurance",
+  "group": "Employment insurance",
+  "q": "How many hours do I need for EI?",
+  "a": "Between 420 and 700 hours for regular benefits, depending on the unemployment rate where you live. Special benefits such as sickness or parental need 600 hours.",
+  "more": "The hours must be in your qualifying period. That is usually the last 52 weeks, or the time since your last claim if that is shorter.",
+  "where": "Canada",
+  "tags": [
+   "EI",
+   "hours",
+   "eligibility"
+  ],
+  "cites": [
+   {
+    "doc": "act:E-5.6",
+    "section": "7(2)",
+    "label": "Employment Insurance Act, s. 7(2)"
+   },
+   {
+    "doc": "act:E-5.6",
+    "section": "6(1)",
+    "label": "Employment Insurance Act, s. 6(1)"
+   },
+   {
+    "doc": "act:E-5.6",
+    "section": "8",
+    "label": "Employment Insurance Act, s. 8"
+   }
+  ]
+ },
+ {
+  "id": "ins-032",
+  "topic": "insurance",
+  "group": "Employment insurance",
+  "q": "How much does EI pay in 2027?",
+  "a": "55% of your average insurable weekly earnings, up to $749 a week for claims starting on or after December 27, 2026.",
+  "more": "If you choose extended parental benefits the rate is 33%, up to $449 a week.\n\nThere is a one-week waiting period with no pay. EI is taxable. If your income for the year is more than 1.25 times the maximum insurable earnings, you may have to repay part of regular benefits.",
+  "where": "Canada",
+  "tags": [
+   "EI",
+   "weekly benefit",
+   "maximum",
+   "2027"
+  ],
+  "cites": [
+   {
+    "doc": "act:E-5.6",
+    "section": "14(1)",
+    "label": "Employment Insurance Act, s. 14(1)"
+   },
+   {
+    "doc": "act:E-5.6",
+    "section": "13",
+    "label": "Employment Insurance Act, s. 13"
+   },
+   {
+    "doc": "act:E-5.6",
+    "section": "145(1)",
+    "label": "Employment Insurance Act, s. 145(1)"
+   },
+   {
+    "url": "https://www.canada.ca/en/employment-social-development/news/2026/09/canada-employment-insurance-commission-confirms-2027-employment-insurance-premium-rate.html",
+    "label": "Canada Employment Insurance Commission confirms 2027 EI premium rate",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "ins-033",
+  "topic": "insurance",
+  "group": "Employment insurance",
+  "q": "Can I get EI if I quit my job?",
+  "a": "Only if you had just cause, meaning quitting was the only reasonable option in all the circumstances.",
+  "more": "The Act lists examples, including:\n\n- harassment or discrimination\n- dangerous working conditions\n- a significant change in your wages or duties\n- having to move with a spouse or dependent child\n- having reasonable assurance of another job right away\n\nTry to fix the problem first and keep proof that you did.",
+  "where": "Canada",
+  "tags": [
+   "EI",
+   "quit",
+   "just cause"
+  ],
+  "cites": [
+   {
+    "doc": "act:E-5.6",
+    "section": "29",
+    "label": "Employment Insurance Act, s. 29"
+   },
+   {
+    "doc": "act:E-5.6",
+    "section": "30(1)",
+    "label": "Employment Insurance Act, s. 30(1)"
+   }
+  ]
+ },
+ {
+  "id": "ins-034",
+  "topic": "insurance",
+  "group": "Employment insurance",
+  "q": "Can I get EI if I was fired?",
+  "a": "Yes, unless you lost the job because of your own misconduct.",
+  "more": "Being let go because you were not a good fit or could not keep up is not normally misconduct. Misconduct means conduct that was wilful, or so careless that you should have known you could be fired for it.\n\nIf Service Canada finds misconduct, you are disqualified from regular benefits. You can ask for a reconsideration within 30 days.",
+  "where": "Canada",
+  "tags": [
+   "EI",
+   "fired",
+   "misconduct"
+  ],
+  "cites": [
+   {
+    "doc": "act:E-5.6",
+    "section": "30(1)",
+    "label": "Employment Insurance Act, s. 30(1)"
+   },
+   {
+    "doc": "act:E-5.6",
+    "section": "112(1)",
+    "label": "Employment Insurance Act, s. 112(1)"
+   }
+  ]
+ },
+ {
+  "id": "ins-035",
+  "topic": "insurance",
+  "group": "Employment insurance",
+  "q": "My EI claim was denied. How do I fight it?",
+  "a": "Ask Service Canada for a reconsideration within 30 days. If you still disagree, appeal to the Employment Insurance Board of Appeal within 30 days of that decision.",
+  "more": "**What changed in 2026.** The Employment Insurance Board of Appeal took over first-level appeals on April 1, 2026. A three-member panel hears them: one member from government, one from employers and one from workers.\n\n**Next step.** You can appeal the Board's decision to the Appeal Division of the Social Security Tribunal within 30 days. The grounds are limited, for example an error of law or an unfair process.\n\nExtensions are possible, but never beyond one year.",
+  "where": "Canada",
+  "tags": [
+   "EI",
+   "appeal",
+   "reconsideration",
+   "Board of Appeal"
+  ],
+  "cites": [
+   {
+    "doc": "act:E-5.6",
+    "section": "112(1)",
+    "label": "Employment Insurance Act, s. 112(1)"
+   },
+   {
+    "doc": "act:H-5.7",
+    "section": "43.11",
+    "label": "Department of Employment and Social Development Act, s. 43.11"
+   },
+   {
+    "doc": "act:H-5.7",
+    "section": "43.05(1)",
+    "label": "Department of Employment and Social Development Act, s. 43.05(1)"
+   },
+   {
+    "doc": "act:H-5.7",
+    "section": "54.2",
+    "label": "Department of Employment and Social Development Act, s. 54.2"
+   },
+   {
+    "doc": "act:H-5.7",
+    "section": "54.3",
+    "label": "Department of Employment and Social Development Act, s. 54.3"
+   }
+  ]
+ },
+ {
+  "id": "ins-036",
+  "topic": "insurance",
+  "group": "Employment insurance",
+  "q": "Can self-employed people get EI?",
+  "a": "Yes, but only for special benefits such as sickness, maternity, parental and caregiving, and only if you sign up. You do not get regular benefits for losing work.",
+  "more": "You must be registered for 12 months before you can claim. You also need to earn a minimum amount of self-employed income in the year before the claim.\n\nYou can cancel without cost within 60 days of signing up. After you have been paid benefits, it is hard to leave the program.",
+  "where": "Canada",
+  "tags": [
+   "EI",
+   "self-employed",
+   "maternity"
+  ],
+  "cites": [
+   {
+    "doc": "act:E-5.6",
+    "section": "152.02",
+    "label": "Employment Insurance Act, s. 152.02"
+   },
+   {
+    "doc": "act:E-5.6",
+    "section": "152.07",
+    "label": "Employment Insurance Act, s. 152.07"
+   }
+  ]
+ },
+ {
+  "id": "ins-037",
+  "topic": "insurance",
+  "group": "Employment insurance",
+  "q": "What does an employer pay for EI?",
+  "a": "1.4 times what each employee pays. For 2027 that is $2.30 for each $100 of insurable earnings, up to $1,625.57 for each employee.",
+  "more": "You must deduct the employee's share, add yours and remit both on time. Late payments bring a penalty of 3% to 10% depending on how late they are, and 20% for a repeat failure that is knowing or grossly negligent.\n\nYou may qualify for a lower rate if you have a wage-loss plan that reduces EI sickness claims.",
+  "where": "Canada",
+  "tags": [
+   "EI",
+   "employer",
+   "premium",
+   "payroll"
+  ],
+  "cites": [
+   {
+    "doc": "act:E-5.6",
+    "section": "68",
+    "label": "Employment Insurance Act, s. 68"
+   },
+   {
+    "doc": "act:E-5.6",
+    "section": "69",
+    "label": "Employment Insurance Act, s. 69"
+   },
+   {
+    "doc": "act:E-5.6",
+    "section": "82",
+    "label": "Employment Insurance Act, s. 82"
+   },
+   {
+    "url": "https://www.canada.ca/en/employment-social-development/news/2026/09/canada-employment-insurance-commission-confirms-2027-employment-insurance-premium-rate.html",
+    "label": "Canada Employment Insurance Commission confirms 2027 EI premium rate",
+    "checked": "2026-12-25"
+   }
+  ]
+ }
+]

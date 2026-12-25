@@ -1,0 +1,3041 @@
+[
+ {
+  "code": "bc",
+  "name": "British Columbia",
+  "lawSite": {
+   "name": "BC Laws",
+   "url": "https://www.bclaws.gov.bc.ca/"
+  },
+  "snapshot": "Every driver must buy Basic insurance from one public insurer, ICBC, which pays for injuries whoever caused the crash. Businesses charge a 7% provincial sales tax on top of the GST, and vehicles have their own higher tax rates.",
+  "auto": {
+   "system": "public",
+   "insurer": "ICBC (Insurance Corporation of British Columbia)",
+   "regulator": {
+    "name": "British Columbia Utilities Commission (Basic rates)",
+    "url": "https://docs.bcuc.com/documents/FactSheets/BCUC-Regulating-ICBC.pdf"
+   },
+   "minimum": {
+    "liability": "$200,000",
+    "benefits": "Enhanced Accident Benefits from ICBC, whoever was at fault, with no overall limit",
+    "other": "Basic also includes up to $200,000 of vehicle damage coverage when you are not at fault, and up to $1 million per person of underinsured motorist protection"
+   },
+   "fault": "For crashes on or after May 1, 2021 you usually cannot sue for your injuries; ICBC pays your benefits whoever was at fault. One exception is a driver convicted of certain Criminal Code offences, such as impaired driving.",
+   "uninsured": "$598 violation ticket (a $520 fine plus a $78 surcharge). If it goes to court, a fine of $300 to $2,000, 7 days to 6 months in jail, or both.",
+   "dealers": {
+    "name": "Vehicle Sales Authority of British Columbia",
+    "url": "https://vsabc.ca/"
+   },
+   "inspection": "Most used vehicles from outside B.C. must pass an inspection at a designated facility before ICBC will register them. A private vehicle from Alberta, Saskatchewan or Manitoba may be exempt if it is four model years old or newer, or passed an inspection in the last 90 days.",
+   "notes": [
+    {
+     "text": "ICBC's Basic rates will stay at current levels through March 31, 2028, the province said on December 4, 2026.",
+     "cites": [
+      {
+       "url": "https://news.gov.bc.ca/releases/2026FIN0034-001168",
+       "label": "B.C. government news release, December 4, 2026",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Only ICBC sells Basic insurance. Collision, comprehensive and extra liability can come from ICBC or a private insurer.",
+     "cites": [
+      {
+       "url": "https://icbc.com/insurance/products-coverage/basic-insurance",
+       "label": "ICBC: Basic insurance and Enhanced Care",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://icbc.com/getting-started-with-icbc",
+       "label": "ICBC: Getting started with ICBC",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Income replacement pays up to 90% of net income, on gross income up to $122,500 a year. A catastrophic permanent impairment pays up to about $313,918. Both are April 2026 rates.",
+     "cites": [
+      {
+       "url": "https://icbc.com/claims/enhanced-care",
+       "label": "ICBC: Enhanced Care benefits",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Disputes about accident benefits go to the Civil Resolution Tribunal, which has exclusive jurisdiction for crashes on or after May 1, 2021.",
+     "cites": [
+      {
+       "url": "https://www2.gov.bc.ca/gov/content/justice/about-bcs-justice-system/legislation-policy/resources/civil-resolution-tribunal-act",
+       "label": "B.C. government: Civil Resolution Tribunal Act",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A dealer must state on the purchase agreement that a used vehicle meets Motor Vehicle Act safety rules, or that it is not suitable for transportation. Past damage that cost more than $2,000 to repair must be disclosed.",
+     "cites": [
+      {
+       "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/447_78",
+       "label": "Motor Dealer Act Regulation, B.C. Reg. 447/78, ss. 21 and 23",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://vsabc.ca/compliance/registrars-decisions/registrars-decision-20-09-004-2/",
+       "label": "Vehicle Sales Authority: Registrar's decision 20-09-004",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "If a licensed dealer causes you an eligible loss, the Motor Dealer Customer Compensation Fund can pay up to $20,000. You must first send the dealer a written demand.",
+     "cites": [
+      {
+       "url": "https://vsabc.ca/consumers/get-information-about-vehicle-purchasing/consumer-protection-facts/claim-process-compensation-fund/",
+       "label": "Vehicle Sales Authority: Compensation Fund claim process",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Anyone who sells more than five vehicles a year is treated as a dealer and needs a licence. The Vehicle Sales Authority has very little power to help people who buy from an unlicensed seller.",
+     "cites": [
+      {
+       "url": "https://vsabc.ca/consumers/get-information-about-vehicle-purchasing/buying-a-vehicle/curbers-and-private-sales/",
+       "label": "Vehicle Sales Authority: Curbers and private sales",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "PST on a passenger vehicle bought privately is 12% below $125,000, 15% from $125,000 to $149,999.99 and 20% from $150,000. It is charged on the higher of the price paid and the average wholesale value.",
+     "cites": [
+      {
+       "url": "https://icbc.com/vehicle-registration/buy-vehicle/pst-vehicles",
+       "label": "ICBC: PST on vehicles",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www2.gov.bc.ca/assets/gov/taxes/sales-taxes/publications/pst-308-vehicles.pdf",
+       "label": "B.C. Bulletin PST 308, PST on Vehicles (August 2026)",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://icbc.com/insurance/products-coverage/basic-insurance",
+     "label": "ICBC: Basic insurance and Enhanced Care",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://icbc.com/insurance/products-coverage/extended-liability",
+     "label": "ICBC: Third party liability",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.icbc.com/autoplan/documents/autoplan-insurance-brochure.pdf",
+     "label": "ICBC: Autoplan insurance guide (March 2026)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://icbc.com/claims/injury/if-you-want-to-take-legal-action",
+     "label": "ICBC: If you want to take legal action",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/89_97_00_multi",
+     "label": "Violation Ticket Administration and Fines Regulation, B.C. Reg. 89/97, Schedule 3",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96318_00_multi",
+     "label": "Motor Vehicle Act (B.C.), s. 24",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://icbc.com/vehicle-registration/buy-vehicle/Importing-a-vehicle-into-B-C",
+     "label": "ICBC: Import a vehicle into B.C.",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "insurance": {
+   "regulator": {
+    "name": "BC Financial Services Authority",
+    "url": "https://www.bcfsa.ca/about-us/what-we-do"
+   },
+   "act": "Insurance Act, R.S.B.C. 2012, c. 1",
+   "limitation": "2 years. For damage to insured property the clock starts when you knew or should have known of the loss; for most other claims, when your right to sue the insurer arose.",
+   "notes": [
+    {
+     "text": "BCFSA checks that insurers are authorized and can pay, and watches how they treat customers. It does not usually step into disputes over one claim; those go to the courts.",
+     "cites": [
+      {
+       "url": "https://www.bcfsa.ca/public-protection/report-concern/file-insurance-complaint",
+       "label": "BCFSA: File an insurance complaint",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Insurance agents, salespersons and adjusters must hold a licence from the Insurance Council of British Columbia.",
+     "cites": [
+      {
+       "url": "https://www.insurancecouncilofbc.com/",
+       "label": "Insurance Council of British Columbia",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96141_06",
+       "label": "Financial Institutions Act (B.C.), Part 6",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "When an insurer denies your claim it must tell you in writing about the time limit to sue. If it does not, the clock stops for as long as it is in default, up to six years.",
+     "cites": [
+      {
+       "url": "https://www.bclaws.gov.bc.ca/civix/document/id/lc/statreg/403_2012",
+       "label": "Insurance Regulation, B.C. Reg. 403/2012, s. 4",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Every authorized insurer has had to follow BCFSA's Insurer Code of Market Conduct since April 1, 2024.",
+     "cites": [
+      {
+       "url": "https://www.bcfsa.ca/industry-resources/insurance-resources/bcs-insurer-code-market-conduct",
+       "label": "BCFSA: B.C.'s Insurer Code of Market Conduct",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The Utilities Commission sets ICBC's Basic rates and must make sure Basic money does not subsidize ICBC's optional products. It does not regulate optional insurance.",
+     "cites": [
+      {
+       "url": "https://docs.bcuc.com/documents/FactSheets/BCUC-Regulating-ICBC.pdf",
+       "label": "BC Utilities Commission: Regulating ICBC (fact sheet)",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96228_01",
+       "label": "Insurance Corporation Act (B.C.), s. 49",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/12001_02",
+     "label": "Insurance Act (B.C.), s. 23",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.bcfsa.ca/about-us/legislation",
+     "label": "BCFSA: Legislation",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "business": {
+   "registry": {
+    "name": "BC Registries and Online Services",
+    "url": "https://www2.gov.bc.ca/gov/content/employment-business/business/managing-a-business/permits-licences/businesses-incorporated-companies/incorporated-companies"
+   },
+   "employmentAct": "Employment Standards Act, R.S.B.C. 1996, c. 113",
+   "minimumWage": {
+    "value": "$18.25 an hour",
+    "effective": "June 1, 2026"
+   },
+   "salesTax": "GST 5% + PST 7%",
+   "consumerAct": "Business Practices and Consumer Protection Act, S.B.C. 2004, c. 2",
+   "workersComp": {
+    "name": "WorkSafeBC",
+    "url": "https://www.worksafebc.com/en/insurance/need-coverage/who-needs-coverage"
+   },
+   "limitation": "2 years from when you discover the claim, with an outer limit of 15 years from the act or omission.",
+   "notes": [
+    {
+     "text": "A sole proprietor who uses a business name needs a name approval ($30) and a registration ($40). You do not need either if you trade under your own name.",
+     "cites": [
+      {
+       "url": "https://www2.gov.bc.ca/gov/content/employment-business/business/managing-a-business/permits-licences/businesses-incorporated-companies/proprietorships-partnerships",
+       "label": "B.C. government: Sole proprietorships and partnerships",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96348_01",
+       "label": "Partnership Act (B.C.), s. 88",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Incorporating a B.C. company online costs $350, plus the $30 name request.",
+     "cites": [
+      {
+       "url": "https://www2.gov.bc.ca/gov/content/employment-business/business/managing-a-business/permits-licences/businesses-incorporated-companies/incorporated-companies",
+       "label": "B.C. government: Incorporated companies",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A company must file an annual report within two months after each anniversary. Private companies must also keep a register of the people who really own or control them. The province plans to make that a public registry but had not given a start date as of April 2026.",
+     "cites": [
+      {
+       "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/02057_00_multi",
+       "label": "Business Corporations Act (B.C.), ss. 51 and 119.3",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www2.gov.bc.ca/gov/content/justice/anti-money-laundering/quick-glance-government-actions/corporate-ownership-transparency",
+       "label": "B.C. government: Corporate ownership transparency",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Most sellers must register to collect PST once retail sales pass $10,000 in 12 months. Vehicle sellers cannot use the small seller exemption.",
+     "cites": [
+      {
+       "url": "https://www2.gov.bc.ca/assets/gov/taxes/sales-taxes/publications/pst-003-small-sellers.pdf",
+       "label": "B.C. Bulletin PST 003, Small Sellers (July 2026)",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The plan to charge PST on accounting, architectural, engineering, security and similar professional services from October 1, 2026 is paused. Those services stay exempt for now.",
+     "cites": [
+      {
+       "url": "https://news.gov.bc.ca/releases/2026PREM0034-001089",
+       "label": "B.C. government news release, September 18, 2026",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "After 90 days on the job, employees covered by the Act get five paid and three unpaid sick days each calendar year.",
+     "cites": [
+      {
+       "url": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/paid-sick-leave",
+       "label": "B.C. government: Paid sick leave",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Since August 1, 2026, businesses must give notice before a subscription renews, and door-to-door sales of items such as furnaces, air conditioners and water heaters are banned.",
+     "cites": [
+      {
+       "url": "https://news.gov.bc.ca/releases/2026AG0057-000915",
+       "label": "B.C. government news release on consumer protection, 2026",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.consumerprotectionbc.ca/2026/08/knock-knock-whos-there-new-rules-for-door-to-door-sales-in-bc/",
+       "label": "Consumer Protection BC: New rules for door-to-door sales",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "If you hire even one part-time, casual or contract worker you must register with WorkSafeBC. If you do not, you can be charged the full cost of a worker's claim.",
+     "cites": [
+      {
+       "url": "https://www.worksafebc.com/en/insurance/need-coverage/who-needs-coverage",
+       "label": "WorkSafeBC: Who does and doesn't need coverage",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/wages/minimum-wage",
+     "label": "B.C. government: Minimum wage",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://news.gov.bc.ca/releases/2026LBR0021-000581",
+     "label": "B.C. government news release on the June 1, 2026 minimum wage",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/12013_01",
+     "label": "Limitation Act (B.C.), ss. 6 and 21",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www2.gov.bc.ca/gov/content/taxes/sales-taxes/pst/publications/small-business-guide",
+     "label": "B.C. government: Small business guide to PST",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "statutes": [
+   {
+    "topic": "automotive",
+    "title": "Motor Vehicle Act",
+    "citation": "R.S.B.C. 1996, c. 318",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96318_00_multi",
+    "what": "Licences, registration, rules of the road and the duty to carry insurance."
+   },
+   {
+    "topic": "automotive",
+    "title": "Motor Vehicle Act Regulations",
+    "citation": "B.C. Reg. 26/58",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/crbc/crbc/26_58_multi",
+    "what": "Equipment standards and vehicle inspection rules."
+   },
+   {
+    "topic": "automotive",
+    "title": "Violation Ticket Administration and Fines Regulation",
+    "citation": "B.C. Reg. 89/97",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/89_97_00_multi",
+    "what": "The dollar amount of each traffic ticket."
+   },
+   {
+    "topic": "automotive",
+    "title": "Motor Dealer Act",
+    "citation": "R.S.B.C. 1996, c. 316",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96316_01",
+    "what": "Licensing of vehicle dealers."
+   },
+   {
+    "topic": "automotive",
+    "title": "Motor Dealer Act Regulation",
+    "citation": "B.C. Reg. 447/78",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/447_78",
+    "what": "What dealers must put in writing and tell buyers."
+   },
+   {
+    "topic": "automotive",
+    "title": "Passenger Transportation Act",
+    "citation": "S.B.C. 2004, c. 39",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/04039_01",
+    "what": "Licences for taxis, ride hailing, buses and limousines."
+   },
+   {
+    "topic": "automotive",
+    "title": "Zero-Emission Vehicles Act",
+    "citation": "S.B.C. 2019, c. 29",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/19029",
+    "what": "Sales targets for zero-emission vehicles. The 2026 and 2030 targets were repealed in 2026."
+   },
+   {
+    "topic": "insurance",
+    "title": "Insurance (Vehicle) Act",
+    "citation": "R.S.B.C. 1996, c. 231",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96231_01",
+    "what": "ICBC's Basic plan, Enhanced Care benefits and the limits on suing."
+   },
+   {
+    "topic": "insurance",
+    "title": "Insurance (Vehicle) Regulation",
+    "citation": "B.C. Reg. 447/83",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/447_83_00_multi",
+    "what": "The detailed terms of Basic insurance."
+   },
+   {
+    "topic": "insurance",
+    "title": "Enhanced Accident Benefits Regulation",
+    "citation": "B.C. Reg. 59/2021",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/59_2021",
+    "what": "What care, income and death benefits cover after a crash."
+   },
+   {
+    "topic": "insurance",
+    "title": "Insurance Corporation Act",
+    "citation": "R.S.B.C. 1996, c. 228",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96228_01",
+    "what": "Sets up ICBC and the rate oversight by the Utilities Commission."
+   },
+   {
+    "topic": "insurance",
+    "title": "Insurance Act",
+    "citation": "R.S.B.C. 2012, c. 1",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/12001_02",
+    "what": "Rules for insurance contracts, including property, life and accident."
+   },
+   {
+    "topic": "insurance",
+    "title": "Insurance Regulation",
+    "citation": "B.C. Reg. 403/2012",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/lc/statreg/403_2012",
+    "what": "Notices insurers must give about time limits, and other contract rules."
+   },
+   {
+    "topic": "insurance",
+    "title": "Financial Institutions Act",
+    "citation": "R.S.B.C. 1996, c. 141",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96141_00",
+    "what": "Licensing of insurers, agents and adjusters."
+   },
+   {
+    "topic": "business",
+    "title": "Business Corporations Act",
+    "citation": "S.B.C. 2002, c. 57",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/02057_00_multi",
+    "what": "Forming, running and closing a B.C. company."
+   },
+   {
+    "topic": "business",
+    "title": "Partnership Act",
+    "citation": "R.S.B.C. 1996, c. 348",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96348_01",
+    "what": "Partnerships, and registering a sole proprietor's business name."
+   },
+   {
+    "topic": "business",
+    "title": "Business Practices and Consumer Protection Act",
+    "citation": "S.B.C. 2004, c. 2",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/04002_00_multi",
+    "what": "Unfair practices, contract cancellation and credit rules."
+   },
+   {
+    "topic": "business",
+    "title": "Employment Standards Act",
+    "citation": "R.S.B.C. 1996, c. 113",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/00_96113_01",
+    "what": "Minimum rules for pay, hours, leave and ending a job."
+   },
+   {
+    "topic": "business",
+    "title": "Employment Standards Regulation",
+    "citation": "B.C. Reg. 396/95",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/396_95",
+    "what": "Minimum wage rates and who is exempt."
+   },
+   {
+    "topic": "business",
+    "title": "Workers Compensation Act",
+    "citation": "R.S.B.C. 2019, c. 1",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/19001_00",
+    "what": "Workplace safety and injury insurance."
+   },
+   {
+    "topic": "business",
+    "title": "Provincial Sales Tax Act",
+    "citation": "S.B.C. 2012, c. 35",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/12035_01",
+    "what": "The 7% PST and the special vehicle rates."
+   },
+   {
+    "topic": "business",
+    "title": "Limitation Act",
+    "citation": "S.B.C. 2012, c. 13",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/12013_01",
+    "what": "How long you have to start a lawsuit."
+   },
+   {
+    "topic": "business",
+    "title": "Sale of Goods Act",
+    "citation": "R.S.B.C. 1996, c. 410",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96410_01",
+    "what": "Goods must be fit, of merchantable quality and reasonably durable."
+   },
+   {
+    "topic": "business",
+    "title": "Personal Information Protection Act",
+    "citation": "S.B.C. 2003, c. 63",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/03063_01",
+    "what": "How private businesses may collect and use personal information."
+   },
+   {
+    "topic": "business",
+    "title": "Franchises Act",
+    "citation": "S.B.C. 2015, c. 35",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/15035",
+    "what": "Disclosure 14 days before signing or paying, and the right to cancel."
+   }
+  ]
+ },
+ {
+  "code": "ab",
+  "name": "Alberta",
+  "lawSite": {
+   "name": "Alberta King's Printer",
+   "url": "https://kings-printer.alberta.ca/570.cfm?search_by=alpha"
+  },
+  "snapshot": "Private companies sell all car insurance, and a new no-fault style system called Care-First is due to start on January 1, 2027. There is no provincial sales tax, so businesses charge only the 5% GST.",
+  "auto": {
+   "system": "private",
+   "insurer": "Private insurers",
+   "regulator": {
+    "name": "Automobile Insurance Rate Board",
+    "url": "https://airb.alberta.ca/"
+   },
+   "minimum": {
+    "liability": "$200,000",
+    "benefits": "Up to $50,000 for medical and treatment costs within two years, whoever was at fault (crashes before January 1, 2027)",
+    "other": "Direct compensation for property damage is part of basic coverage: your own insurer pays for the share of damage that was not your fault"
+   },
+   "fault": "For crashes up to December 31, 2026 you can sue the at-fault driver, but pain and suffering for a minor injury is capped at $6,306 for 2026 crashes. For crashes on or after January 1, 2027, Care-First is set to pay benefits whoever was at fault and to end most lawsuits.",
+   "uninsured": "First offence: a fine of $2,500 to $10,000, or 45 days to 6 months in jail if it is not paid.",
+   "dealers": {
+    "name": "Alberta Motor Vehicle Industry Council (AMVIC)",
+    "url": "https://www.amvic.org/business/licence-responsibilities-information/mechanical-fitness-assessment/"
+   },
+   "inspection": "A licensed dealer must give you a completed mechanical fitness assessment before you sign for a used vehicle; it is valid for 120 days. Private sellers do not have to. Most vehicles from another province must pass an Alberta inspection before they can be registered.",
+   "notes": [
+    {
+     "text": "Care-First status: the Automobile Insurance Act got royal assent on May 15, 2025 and applies to crashes on or after January 1, 2027. It takes effect on proclamation. The government confirms the January 1, 2027 start, but we could not read the proclamation order itself.",
+     "cites": [
+      {
+       "url": "https://kings-printer.alberta.ca/Documents/AnnualVolumes/2025/A47_2025.pdf",
+       "label": "Automobile Insurance Act, S.A. 2025, c. A-47, s. 2",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.alberta.ca/care-first-auto-insurance",
+       "label": "Alberta government: Care-First auto insurance",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.alberta.ca/enabling-better-auto-insurance",
+       "label": "Alberta government: Enabling better auto insurance",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Under Care-First, private insurers pay medical care, rehabilitation and income benefits whoever caused the crash. You can still sue if the at-fault driver is convicted of certain serious offences, such as impaired or dangerous driving.",
+     "cites": [
+      {
+       "url": "https://www.alberta.ca/care-first-auto-insurance",
+       "label": "Alberta government: Care-First auto insurance",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.alberta.ca/care-first-for-drivers",
+       "label": "Alberta government: Care-First for drivers",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Care-First has no overall dollar or time limit on medical and rehabilitation care. Income replacement is 90% of net income, on gross income up to $125,000 (2025 figure, to be indexed).",
+     "cites": [
+      {
+       "url": "https://www.alberta.ca/system/files/tbf-care-first-auto-insurance-comparison-of-accident-benefits.pdf",
+       "label": "Alberta government: Comparison of accident benefits",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://open.alberta.ca/dataset/05d7b6b1-ed14-40f6-8044-87f050b521b1/resource/a89fb33a-e4d2-4118-a982-2ee2cf465ac6/download/tbf-care-first-auto-insurance-2025-08.pdf",
+       "label": "Alberta government: Care-First Auto Insurance (August 2025)",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Rate cap now: in 2026 a good driver's premium can rise by no more than 7.5% a year (5% plus 2.5% for natural disaster losses).",
+     "cites": [
+      {
+       "url": "https://www.alberta.ca/automobile-insurance-reform",
+       "label": "Alberta government: Automobile insurance reform",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://open.alberta.ca/publications/tbf-33-2025",
+       "label": "Ministerial Order 33/2025 (Treasury Board and Finance)",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Rate cap from January 1, 2027: an insurer's approved rate changes are limited to a 5% average increase, and 10% for any one driver. The cap does not apply to the first Care-First rate filings.",
+     "cites": [
+      {
+       "url": "https://www.alberta.ca/care-first-auto-insurance",
+       "label": "Alberta government: Care-First auto insurance",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Direct compensation started on January 1, 2022. You claim from your own insurer for the share of damage that was not your fault. It does not cover damage by an uninsured or unidentified vehicle.",
+     "cites": [
+      {
+       "url": "https://kings-printer.alberta.ca/documents/Regs/2021_132.pdf",
+       "label": "Direct Compensation for Property Damage Regulation, Alta. Reg. 132/2021",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://open.alberta.ca/dataset/80b795f6-c781-4268-9da2-f21e1d3cc338/resource/a7edd525-e530-4286-903b-c1dddd3b7250/download/tbf-superintendent-of-insurance-2021-03-notice.pdf",
+       "label": "Superintendent of Insurance: Notice 03-2021, direct compensation",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "If an uninsured or unknown driver injures you, the Motor Vehicle Accident Claims Program can pay up to $200,000 in total for all victims of one crash. For a hit and run, give notice within 90 days.",
+     "cites": [
+      {
+       "url": "https://www.alberta.ca/injured-by-an-uninsured-or-unknown-driver",
+       "label": "Alberta government: Injured by an uninsured or unknown driver",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Owners of battery electric vehicles pay a $200 tax each year when they register. Hybrids are exempt.",
+     "cites": [
+      {
+       "url": "https://www.alberta.ca/taxes-levies-overview",
+       "label": "Alberta government: Tax overview",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.alberta.ca/automobile-insurance",
+     "label": "Alberta government: Automobile insurance",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://open.alberta.ca/dataset/05d7b6b1-ed14-40f6-8044-87f050b521b1/resource/a89fb33a-e4d2-4118-a982-2ee2cf465ac6/download/tbf-care-first-auto-insurance-2025-08.pdf",
+     "label": "Alberta government: Care-First Auto Insurance (August 2025)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://open.alberta.ca/dataset/9e781ed4-de90-47b5-b57f-4ab96bdc7325/resource/1b98cd45-467a-43b2-a330-2c9e1f14d183/download/tbf-superintendent-of-insurance-2025-05-bulletin.pdf",
+     "label": "Superintendent of Insurance: Interpretation Bulletin 05-2025, minor injury amount",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://kings-printer.alberta.ca/documents/Acts/t06.pdf",
+     "label": "Traffic Safety Act (Alberta), s. 54",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.amvic.org/business/licence-responsibilities-information/mechanical-fitness-assessment/",
+     "label": "AMVIC: Mechanical fitness assessment",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.amvic.org/consumer/buying-a-vehicle/buying-used/",
+     "label": "AMVIC: Buying used",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.alberta.ca/register-vehicle",
+     "label": "Alberta government: Register a vehicle in Alberta",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "insurance": {
+   "regulator": {
+    "name": "Superintendent of Insurance (Treasury Board and Finance)",
+    "url": "https://www.alberta.ca/insurance-in-alberta-overview"
+   },
+   "act": "Insurance Act, R.S.A. 2000, c. I-3",
+   "limitation": "2 years. For property losses the clock starts when you knew or should have known of the loss; for other claims, when your right to sue the insurer arose. Car and hail insurance have their own rules.",
+   "notes": [
+    {
+     "text": "The Superintendent licenses insurance companies. The Alberta Insurance Council licenses agents, brokers and adjusters.",
+     "cites": [
+      {
+       "url": "https://www.alberta.ca/insurance-in-alberta-overview",
+       "label": "Alberta government: Insurance in Alberta",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The standard car insurance policy also gives two years to sue your insurer, counted from when your right to sue arose.",
+     "cites": [
+      {
+       "url": "https://open.alberta.ca/dataset/2df20e09-0659-474b-a97a-058a81fd1b7c/resource/f01cfb6b-2550-4ddc-af8b-56e58bccd5ba/download/tbf-insurance-spf1-standard-automobile-policy-2022-01.pdf",
+       "label": "Alberta standard owner's automobile policy, S.P.F. No. 1 (January 2022)",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The two-year limit is firm unless the insurer agrees to extend it. For the July 2024 Jasper wildfire, the Superintendent issued a guideline on extensions, which should be in writing.",
+     "cites": [
+      {
+       "url": "https://open.alberta.ca/publications/superintendent-of-insurance-guideline-01-2026",
+       "label": "Superintendent of Insurance: Guideline 01-2026",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "For most private passenger vehicles, the premium for basic coverage cannot be more than the lower of the insurer's approved rate and a government grid. There are exceptions, for example after several at-fault claims or serious convictions.",
+     "cites": [
+      {
+       "url": "https://open.alberta.ca/publications/2014_117",
+       "label": "Automobile Insurance Premiums Regulation, Alta. Reg. 117/2014",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The Superintendent approved new standard car insurance forms that take effect on January 1, 2027 for Care-First.",
+     "cites": [
+      {
+       "url": "https://www.alberta.ca/care-first-form-amendments",
+       "label": "Alberta government: Care-First form amendments",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.alberta.ca/insurance-superintendent-bulletins-notices-enforcement",
+       "label": "Superintendent of Insurance: Bulletins and notices",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://kings-printer.alberta.ca/documents/Acts/i03.pdf",
+     "label": "Insurance Act (Alberta), s. 526",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://open.alberta.ca/dataset/80b795f6-c781-4268-9da2-f21e1d3cc338/resource/7ec6c1d8-2388-4f2c-8ef4-0045c7e80218/download/superintendent-of-insurance-2018-02-notice.pdf",
+     "label": "Superintendent of Insurance: Notice 02-2018, time limit on property claims",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "business": {
+   "registry": {
+    "name": "Alberta Corporate Registry",
+    "url": "https://www.alberta.ca/register-business-name"
+   },
+   "employmentAct": "Employment Standards Code, R.S.A. 2000, c. E-9",
+   "minimumWage": {
+    "value": "$15.00 an hour",
+    "effective": "October 1, 2018"
+   },
+   "salesTax": "GST 5% only (no provincial sales tax)",
+   "consumerAct": "Consumer Protection Act, R.S.A. 2000, c. C-26.3",
+   "workersComp": {
+    "name": "Workers' Compensation Board - Alberta",
+    "url": "https://www.wcb.ab.ca/insurance-and-premiums/types-of-coverage/worker-coverage.html"
+   },
+   "limitation": "2 years from when you knew or should have known of the claim, with an outer limit of 10 years from when it arose.",
+   "notes": [
+    {
+     "text": "Students under 18 can be paid $13.00 an hour for the first 28 hours a week while school is in session, and for regular hours during school breaks.",
+     "cites": [
+      {
+       "url": "https://www.alberta.ca/minimum-wage",
+       "label": "Alberta government: Minimum wage",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Overtime is owed for hours over 8 a day or 44 a week, whichever is more, at 1.5 times regular pay unless there is a written agreement to bank the time.",
+     "cites": [
+      {
+       "url": "https://open.alberta.ca/dataset/8b776a10-f427-41ce-b1ff-7cad5b94e962/resource/c72184b1-a1c5-46cc-bada-b0f59a36fce1/download/jeti-es-employment-standards-guide-for-employees-2026-01.pdf",
+       "label": "Alberta government: Employment standards guide for employees (January 2026)",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "You register a business name through an authorized Corporate Registry service provider, with ID and a fee.",
+     "cites": [
+      {
+       "url": "https://www.alberta.ca/register-business-name",
+       "label": "Alberta government: Register a business name",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Corporations must file an annual return through a service provider. Failing to file can get the corporation dissolved.",
+     "cites": [
+      {
+       "url": "https://www.alberta.ca/corporations-cooperatives-organizations-annual-returns",
+       "label": "Alberta government: Annual returns",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "You can cancel a direct sale, such as one made at your door, for any reason within 10 days of getting the written contract. The limit stretches to a year if the seller had no licence or the contract left out required details.",
+     "cites": [
+      {
+       "url": "https://kings-printer.alberta.ca/documents/Acts/c26p3.pdf",
+       "label": "Consumer Protection Act (Alberta), ss. 27 to 31",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "If a business is found to have used an unfair practice, you can cancel the contract without penalty within one year.",
+     "cites": [
+      {
+       "url": "https://www.alberta.ca/consumer-bill-of-rights",
+       "label": "Alberta government: Consumer Bill of Rights",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Most employers must open a workers' compensation account within 15 days of hiring their first worker. Some industries are exempt.",
+     "cites": [
+      {
+       "url": "https://www.wcb.ab.ca/insurance-and-premiums/types-of-coverage/worker-coverage.html",
+       "label": "WCB-Alberta: Worker coverage",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.wcb.ab.ca/assets/pdfs/public/policy/manual/printable_pdfs/0601_1.pdf",
+       "label": "WCB-Alberta: Policy 06-01",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A planned 6% tax on short-term vehicle rentals was due on January 1, 2027 but has been delayed.",
+     "cites": [
+      {
+       "url": "https://www.alberta.ca/taxes-levies-overview",
+       "label": "Alberta government: Tax overview",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://kings-printer.alberta.ca/1266.cfm?display=html&leg_type=Regs&page=1997_014.cfm",
+     "label": "Employment Standards Regulation, Alta. Reg. 14/97, minimum wage",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.alberta.ca/taxes-levies-overview",
+     "label": "Alberta government: Tax overview",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://kings-printer.alberta.ca/documents/Acts/L12.pdf",
+     "label": "Limitations Act (Alberta), s. 3",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "statutes": [
+   {
+    "topic": "automotive",
+    "title": "Traffic Safety Act",
+    "citation": "R.S.A. 2000, c. T-6",
+    "url": "https://kings-printer.alberta.ca/documents/Acts/t06.pdf",
+    "what": "Licences, registration, rules of the road and the duty to carry insurance."
+   },
+   {
+    "topic": "automotive",
+    "title": "Automotive Business Regulation",
+    "citation": "Alta. Reg. 192/1999",
+    "url": "https://kings-printer.alberta.ca/documents/Regs/1999_192.pdf",
+    "what": "Licences for dealers and repair shops, bills of sale and advertising rules."
+   },
+   {
+    "topic": "automotive",
+    "title": "Vehicle Inspection Regulation",
+    "citation": "Alta. Reg. 211/2006",
+    "url": "https://kings-printer.alberta.ca/documents/Regs/2006_211.pdf",
+    "what": "Mechanical fitness assessments and out-of-province inspections."
+   },
+   {
+    "topic": "automotive",
+    "title": "Motor Vehicle Accident Claims Act",
+    "citation": "R.S.A. 2000, c. M-22",
+    "url": "https://open.alberta.ca/publications/m22",
+    "what": "Pays people hurt by uninsured or unknown drivers."
+   },
+   {
+    "topic": "insurance",
+    "title": "Automobile Insurance Act",
+    "citation": "S.A. 2025, c. A-47",
+    "url": "https://kings-printer.alberta.ca/Documents/AnnualVolumes/2025/A47_2025.pdf",
+    "what": "The Care-First system for crashes on or after January 1, 2027."
+   },
+   {
+    "topic": "insurance",
+    "title": "Insurance Act",
+    "citation": "R.S.A. 2000, c. I-3",
+    "url": "https://kings-printer.alberta.ca/documents/Acts/i03.pdf",
+    "what": "Licensing of insurers and agents, and rules for insurance contracts."
+   },
+   {
+    "topic": "insurance",
+    "title": "Direct Compensation for Property Damage Regulation",
+    "citation": "Alta. Reg. 132/2021",
+    "url": "https://kings-printer.alberta.ca/documents/Regs/2021_132.pdf",
+    "what": "How your own insurer pays for damage that was not your fault, and how fault is decided."
+   },
+   {
+    "topic": "insurance",
+    "title": "Automobile Insurance Premiums Regulation",
+    "citation": "Alta. Reg. 117/2014",
+    "url": "https://open.alberta.ca/publications/2014_117",
+    "what": "How car insurance rates are approved, and the grid cap."
+   },
+   {
+    "topic": "insurance",
+    "title": "Automobile Accident Insurance Benefits Regulation",
+    "citation": "Alta. Reg. 352/1972",
+    "url": "https://open.alberta.ca/publications/1972_352",
+    "what": "Medical and income benefits of up to $50,000 for crashes before 2027."
+   },
+   {
+    "topic": "insurance",
+    "title": "Minor Injury Regulation",
+    "citation": "Alta. Reg. 123/2004",
+    "url": "https://kings-printer.alberta.ca/documents/Regs/2004_123.pdf",
+    "what": "The cap on pain and suffering for minor injuries."
+   },
+   {
+    "topic": "insurance",
+    "title": "Insurance Agents and Adjusters Regulation",
+    "citation": "Alta. Reg. 122/2001",
+    "url": "https://kings-printer.alberta.ca/documents/Regs/2001_122.pdf",
+    "what": "Who may sell insurance or adjust claims."
+   },
+   {
+    "topic": "business",
+    "title": "Business Corporations Act",
+    "citation": "R.S.A. 2000, c. B-9",
+    "url": "https://kings-printer.alberta.ca/documents/Acts/B09.pdf",
+    "what": "Forming, running and closing an Alberta corporation."
+   },
+   {
+    "topic": "business",
+    "title": "Partnership Act",
+    "citation": "R.S.A. 2000, c. P-3",
+    "url": "https://kings-printer.alberta.ca/documents/Acts/P03.pdf",
+    "what": "Partnerships, limited partnerships and trade name declarations."
+   },
+   {
+    "topic": "business",
+    "title": "Consumer Protection Act",
+    "citation": "R.S.A. 2000, c. C-26.3",
+    "url": "https://kings-printer.alberta.ca/documents/Acts/c26p3.pdf",
+    "what": "Unfair practices, direct sales and business licensing."
+   },
+   {
+    "topic": "business",
+    "title": "Employment Standards Code",
+    "citation": "R.S.A. 2000, c. E-9",
+    "url": "https://kings-printer.alberta.ca/documents/Acts/E09.pdf",
+    "what": "Minimum rules for pay, hours, leave and ending a job."
+   },
+   {
+    "topic": "business",
+    "title": "Employment Standards Regulation",
+    "citation": "Alta. Reg. 14/97",
+    "url": "https://kings-printer.alberta.ca/documents/Regs/1997_014.pdf",
+    "what": "Minimum wage rates and special rules by industry."
+   },
+   {
+    "topic": "business",
+    "title": "Workers' Compensation Act",
+    "citation": "R.S.A. 2000, c. W-15",
+    "url": "https://kings-printer.alberta.ca/documents/Acts/W15.pdf",
+    "what": "Workplace injury insurance and who must have it."
+   },
+   {
+    "topic": "business",
+    "title": "Limitations Act",
+    "citation": "R.S.A. 2000, c. L-12",
+    "url": "https://kings-printer.alberta.ca/documents/Acts/L12.pdf",
+    "what": "How long you have to start a lawsuit."
+   },
+   {
+    "topic": "business",
+    "title": "Sale of Goods Act",
+    "citation": "R.S.A. 2000, c. S-2",
+    "url": "https://kings-printer.alberta.ca/documents/Acts/S02.pdf",
+    "what": "Built-in promises about title, quality and fitness."
+   },
+   {
+    "topic": "business",
+    "title": "Personal Information Protection Act",
+    "citation": "S.A. 2003, c. P-6.5",
+    "url": "https://kings-printer.alberta.ca/documents/Acts/P06P5.pdf",
+    "what": "How private businesses may collect and use personal information."
+   },
+   {
+    "topic": "business",
+    "title": "Franchises Act",
+    "citation": "R.S.A. 2000, c. F-23",
+    "url": "https://kings-printer.alberta.ca/documents/Acts/F23.pdf",
+    "what": "Disclosure 14 days before signing or paying, and the right to cancel."
+   },
+   {
+    "topic": "business",
+    "title": "Personal Property Security Act",
+    "citation": "R.S.A. 2000, c. P-7",
+    "url": "https://kings-printer.alberta.ca/documents/Acts/P07.pdf",
+    "what": "Liens on vehicles, equipment and other goods."
+   }
+  ]
+ },
+ {
+  "code": "sk",
+  "name": "Saskatchewan",
+  "lawSite": {
+   "name": "Saskatchewan Publications Centre",
+   "url": "https://publications.saskatchewan.ca/#/products/69362"
+  },
+  "snapshot": "Basic car insurance comes with your licence plates from the public insurer, SGI, and you can choose between No Fault coverage and the right to sue. Sales tax is GST 5% plus PST 6%, and PST applies to used vehicles and most insurance.",
+  "auto": {
+   "system": "public",
+   "insurer": "Saskatchewan Government Insurance (SGI), Saskatchewan Auto Fund",
+   "regulator": {
+    "name": "Saskatchewan Rate Review Panel (reviews rates; the provincial government decides)",
+    "url": "https://saskratereview.ca/rate-reviews/sgi-auto-fund/sgi-saskatchewan-auto-fund-2026-and-2027-rate-application"
+   },
+   "minimum": {
+    "liability": "$200,000",
+    "benefits": "No Fault benefits unless you chose Tort: up to $8,524,604 for medical and rehabilitation costs and 90% of net income, on gross pay up to $119,692 a year (2026)",
+    "other": "Damage to your own vehicle is covered too, with a $700 deductible for most vehicles. It rises to $950 on January 1, 2027."
+   },
+   "fault": "Everyone has No Fault coverage unless they file a form choosing Tort. With No Fault you get higher benefits but usually cannot sue for pain and suffering. With Tort you get lower benefits and can sue an at-fault driver, with $5,000 taken off a pain and suffering award.",
+   "uninsured": null,
+   "dealers": {
+    "name": "Financial and Consumer Affairs Authority (FCAA)",
+    "url": "https://fcaa.gov.sk.ca/consumers-investors-pension-plan-members/consumers/consumers-of-goods-and-services/purchasing-and-repairing-a-vehicle/vehicle-dealer-disclosure-rules"
+   },
+   "inspection": "A used vehicle last registered outside Saskatchewan must pass an inspection before you can register it. Some vehicles from Alberta or BC are exempt if they are under four years old or were inspected in the last 90 days.",
+   "notes": [
+    {
+     "text": "You can switch between No Fault and Tort at any time, for free, but not after you are hurt. The coverage you had on the day of the crash is the one that applies.",
+     "cites": [
+      {
+       "url": "https://sgi.sk.ca/documents/37148/138043/guide_to_choosing.pdf/44c2bd6b-10a8-43ab-b55b-72df161e8a33",
+       "label": "SGI: Guide to choosing (No Fault or Tort)",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://sgi.sk.ca/basic-auto-injury-insurance",
+       "label": "SGI: Basic auto injury insurance",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The basic plate deductible goes from $700 to $950 for most vehicles on January 1, 2027. Most other deductibles rise by about 20%.",
+     "cites": [
+      {
+       "url": "https://sgi.sk.ca/deductible-changes-2027",
+       "label": "SGI: Deductible changes 2027",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.saskatchewan.ca/-/media/news-release-backgrounders/2026/mar/backgrounder---summary-of-2026-27-fees-and-charges.pdf",
+       "label": "Saskatchewan government: Summary of 2026-27 changes to fees and charges",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Basic rates went up 3.75% overall on June 1, 2026. A second 3.75% increase is approved for June 1, 2027.",
+     "cites": [
+      {
+       "url": "https://sgi.sk.ca/rates",
+       "label": "SGI: Rates",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Driving an unregistered vehicle means driving without plate insurance. The vehicle can be impounded for 7 days on a second offence within 12 months. We could not confirm the current fine from an official source.",
+     "cites": [
+      {
+       "url": "https://sgi.sk.ca/handbook/-/knowledge_base/drivers/the-traffic-safety-act",
+       "label": "SGI Driver's Handbook: The Traffic Safety Act",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "If the vehicle is not registered, or you are not allowed to drive, injury benefits are not paid except for catastrophic injury or death.",
+     "cites": [
+      {
+       "url": "https://sgi.sk.ca/basic-auto-injury-insurance",
+       "label": "SGI: Basic auto injury insurance",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Dealers must be licensed and must tell you key facts in writing before you sign, including an SGI search of the vehicle's history in Saskatchewan.",
+     "cites": [
+      {
+       "url": "https://fcaa.gov.sk.ca/consumers-investors-pension-plan-members/consumers/consumers-of-goods-and-services/purchasing-and-repairing-a-vehicle/vehicle-dealer-disclosure-rules",
+       "label": "FCAA: Vehicle dealer disclosure rules",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Selling a used vehicle to a consumer \"as is\" does not remove the legal warranties. The regulator has called it an unfair practice.",
+     "cites": [
+      {
+       "url": "https://fcaa.gov.sk.ca/public/CKeditorUpload/Consumer%20Protection/Decision_-_102069557_Saskatchewan_LTD._dba_Big_Q_Auto_FINAL_Redacted_Web_Dec_20_2023.pdf",
+       "label": "FCAA decision, December 2023",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Buying privately: no PST if both the price and the Red Book value are $5,000 or less. Above that, 6% PST applies to the whole price, after any trade-in. Dealer sales never get this exemption.",
+     "cites": [
+      {
+       "url": "https://sgi.sk.ca/new-and-used-vehicles",
+       "label": "SGI: New and used vehicles",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://sets.saskatchewan.ca/rptp/wcm/connect/19e7f5f8-b500-449a-9ca7-61150f6b0de2/PST.078+Private+Vehicle+Sales+&+Other+Vehicle+Transactions.pdf?MOD=AJPERES",
+       "label": "Saskatchewan Finance: Bulletin PST-78",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://sgi.sk.ca/documents/37148/138043/guide_to_choosing.pdf/44c2bd6b-10a8-43ab-b55b-72df161e8a33",
+     "label": "SGI: Guide to choosing (No Fault or Tort)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://sgi.sk.ca/basic-auto-injury-insurance",
+     "label": "SGI: Basic auto injury insurance",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://sgi.sk.ca/documents/37148/138043/guide_nofault.pdf/58fc8fc0-1e37-4be5-948a-1868c8a5d153",
+     "label": "SGI: Your guide to No Fault coverage (2026)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://sgi.sk.ca/documents/37148/138043/guide_tort.pdf/93ba9131-aae6-4397-8635-583e0c928289",
+     "label": "SGI: Your guide to Tort coverage (2026)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://sgi.sk.ca/basic-auto-damage-insurance",
+     "label": "SGI: Basic auto damage insurance",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://sgi.sk.ca/new-and-used-vehicles",
+     "label": "SGI: New and used vehicles",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://sgi.sk.ca/importing-and-exporting-vehicles",
+     "label": "SGI: Importing and exporting vehicles",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "insurance": {
+   "regulator": {
+    "name": "Superintendent of Insurance, Financial and Consumer Affairs Authority",
+    "url": "https://fcaa.gov.sk.ca/consumers-investors-pension-plan-members/consumers/purchasing-insurance/insurance-legislation"
+   },
+   "act": "The Insurance Act, S.S. 2015, c. I-9.11",
+   "limitation": "2 years from when you knew or should have known of the claim. The Insurance Act points to The Limitations Act for this.",
+   "notes": [
+    {
+     "text": "If your claim is not settled, the insurer must tell you the time limit in writing. If it does not, a court can give you more time.",
+     "cites": [
+      {
+       "url": "https://fcaa.gov.sk.ca/public/CKeditorUpload/Insurance/I9-11_(6).pdf",
+       "label": "The Insurance Act (Saskatchewan), ss. 7-23 and 8-5",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The clock stops during settlement talks and starts again when the insurer says in writing that talks are over.",
+     "cites": [
+      {
+       "url": "https://fcaa.gov.sk.ca/public/CKeditorUpload/Insurance/I9-11_(6).pdf",
+       "label": "The Insurance Act (Saskatchewan), ss. 7-23 and 8-5",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The Superintendent regulates insurers. The Insurance Councils of Saskatchewan license and discipline agents, brokers and adjusters.",
+     "cites": [
+      {
+       "url": "https://fcaa.gov.sk.ca/consumers-investors-pension-plan-members/consumers/purchasing-insurance/insurance-legislation",
+       "label": "FCAA: Insurance legislation",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.skcouncil.sk.ca/about-us/",
+       "label": "Insurance Councils of Saskatchewan: About us",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "PST of 6% applies to car, home and other property insurance premiums. Life, health, disability and accident insurance are exempt.",
+     "cites": [
+      {
+       "url": "https://sets.saskatchewan.ca/rptp/wcm/connect/b9fd728b-b4fc-4a9e-a59e-c542fb87d6f1/PST.073+Insurance+Contracts.pdf?MOD=AJPERES&amp=&CACHEID=ROOTWORKSPACE-b9fd728b-b4fc-4a9e-a59e-c542fb87d6f1-oVY6hcZ",
+       "label": "Saskatchewan Finance: Bulletin PST-73",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://fcaa.gov.sk.ca/public/CKeditorUpload/Insurance/I9-11_(6).pdf",
+     "label": "The Insurance Act (Saskatchewan), ss. 7-23 and 8-5",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://publications.saskatchewan.ca/api/v1/products/9667/formats/14685/download",
+     "label": "The Limitations Act (Saskatchewan), ss. 5 and 6",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "business": {
+   "registry": {
+    "name": "ISC Corporate Registry",
+    "url": "https://isc.ca/CorporateRegistry/Fees/Pages/default.aspx"
+   },
+   "employmentAct": "The Saskatchewan Employment Act, S.S. 2013, c. S-15.1",
+   "minimumWage": {
+    "value": "$15.70 an hour",
+    "effective": "October 1, 2026"
+   },
+   "salesTax": "GST 5% + PST 6%",
+   "consumerAct": "The Consumer Protection and Business Practices Act, S.S. 2013, c. C-30.2",
+   "workersComp": {
+    "name": "Saskatchewan Workers' Compensation Board",
+    "url": "https://www.wcbsask.com/new-business-registration"
+   },
+   "limitation": "2 years from when you knew or should have known of the claim. The outer limit in the Act as passed is 15 years.",
+   "notes": [
+    {
+     "text": "Overtime is at least 1.5 times regular pay after 40 hours a week, and after 8 hours a day (or 10 if you work four 10-hour days).",
+     "cites": [
+      {
+       "url": "https://www.saskatchewan.ca/business/employment-standards/overtime/general-overtime-information",
+       "label": "Saskatchewan government: General overtime information",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Workers get at least three weeks of vacation after each year, and four weeks after 10 years with the same employer.",
+     "cites": [
+      {
+       "url": "https://publications.saskatchewan.ca/api/v1/products/88251/formats/104941/download",
+       "label": "Saskatchewan government: Understanding employment standards",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Since January 1, 2026: limits on when employers can ask for a sick note, a ban on employers keeping tips, and group layoff notice only when 25 or more workers are affected.",
+     "cites": [
+      {
+       "url": "https://www.saskatchewan.ca/government/news-and-media/2025/september/03/supporting-businesses-and-workers-through-amendments-to-employment-standards",
+       "label": "Saskatchewan government news release, September 3, 2025",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Franchise sellers must give a disclosure document at least 14 days before you sign or pay. The Franchise Disclosure Act came into force on June 30, 2026.",
+     "cites": [
+      {
+       "url": "https://www.saskatchewan.ca/government/news-and-media/2026/june/30/saskatchewan-introduces-franchise-disclosure-legislation-to-strengthen-transparency-and-fairness",
+       "label": "Saskatchewan government news release, June 30, 2026",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "You can cancel a door-to-door sale within 10 days of getting your copy of the contract, for any reason. If delivery is more than 30 days late, you have up to a year.",
+     "cites": [
+      {
+       "url": "https://fcaa.gov.sk.ca/consumers-investors-pension-plan-members/consumers/purchasing-goods-and-services/purchasing-from-a-door-to-door-salesperson/statement-of-cancellation-rights",
+       "label": "FCAA: Statement of cancellation rights",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Businesses that sell taxable goods or services must register for PST. A home-based seller with sales under $10,000 a year to the public can be exempt.",
+     "cites": [
+      {
+       "url": "https://sets.saskatchewan.ca/rptp/wcm/connect/2f7bed69-f481-4fca-8b2d-f80c2acf7d99/PST.005+Registration+and+Reporting+Requirements.pdf?MOD=AJPERES",
+       "label": "Saskatchewan Finance: Bulletin PST-5",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Employers in covered industries must register with the WCB within 30 days. Some industries, such as farming, are exempt.",
+     "cites": [
+      {
+       "url": "https://www.wcbsask.com/policy-and-procedure/employer-coverage-and-registration-pol-032025",
+       "label": "WCB Saskatchewan: Policy POL 03/2025",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.wcbsask.com/new-business-registration",
+       "label": "WCB Saskatchewan: New business registration",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A sole proprietor or partnership using a business name must register it with the Director of Corporations.",
+     "cites": [
+      {
+       "url": "https://isc.ca/CorporateRegistry/ActsandRegulations/Pages/The-Business-Name-Registration-Act.aspx",
+       "label": "ISC: The Business Names Registration Act",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.saskatchewan.ca/business/employment-standards/payment-of-wages-payroll-administration-benefits-and-time-sheets/minimum-wage-and-reporting-for-duty-pay",
+     "label": "Saskatchewan government: Minimum wage and reporting for duty pay",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.saskatchewan.ca/government/news-and-media/2026/june/29/protecting-jobs-and-increasing-workers-wages",
+     "label": "Saskatchewan government news release, June 29, 2026",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://publications.saskatchewan.ca/api/v1/products/9667/formats/14685/download",
+     "label": "The Limitations Act (Saskatchewan), ss. 5 and 6",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.saskatchewan.ca/business/entrepreneurs-start-or-exit-a-business/start-a-business/online-pst-registry",
+     "label": "Saskatchewan government: PST registry",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "statutes": [
+   {
+    "topic": "automotive",
+    "title": "The Traffic Safety Act",
+    "citation": "S.S. 2004, c. T-18.1",
+    "url": "https://publications.saskatchewan.ca//api/v1/products/64720/formats/72034/download",
+    "what": "Licences, registration and the rules of the road."
+   },
+   {
+    "topic": "automotive",
+    "title": "The Vehicle Inspection Regulations, 2013",
+    "citation": "R.R.S. c. T-18.1 Reg 12",
+    "url": "https://publications.saskatchewan.ca/api/v1/products/68134/formats/75678/download",
+    "what": "Which vehicles need an inspection and who can do it."
+   },
+   {
+    "topic": "automotive",
+    "title": "The Driver Licensing and Suspension Regulations, 2006",
+    "citation": "R.R.S. c. T-18.1 Reg 2",
+    "url": "https://publications.saskatchewan.ca/api/v1/products/82393/formats/94424/download",
+    "what": "Licence classes, demerit points and suspensions."
+   },
+   {
+    "topic": "automotive",
+    "title": "The Consumer Protection and Business Practices Regulations",
+    "citation": "R.R.S. c. C-30.2 Reg 1",
+    "url": "https://publications.saskatchewan.ca//api/v1/products/71437/formats/79510/download",
+    "what": "Includes the licensing and disclosure rules for vehicle dealers."
+   },
+   {
+    "topic": "insurance",
+    "title": "The Automobile Accident Insurance Act",
+    "citation": "R.S.S. 1978, c. A-35",
+    "url": "https://publications.saskatchewan.ca/api/v1/products/75755/formats/84733/download",
+    "what": "SGI's plate insurance: No Fault, Tort, damage and liability."
+   },
+   {
+    "topic": "insurance",
+    "title": "The Insurance Act",
+    "citation": "S.S. 2015, c. I-9.11",
+    "url": "https://fcaa.gov.sk.ca/public/CKeditorUpload/Insurance/I9-11_(6).pdf",
+    "what": "Rules for private insurers, insurance contracts and claims."
+   },
+   {
+    "topic": "insurance",
+    "title": "The Insurance Regulations",
+    "citation": "R.R.S. c. I-9.11 Reg 1",
+    "url": "https://publications.saskatchewan.ca/api/v1/products/103754/formats/115125/download",
+    "what": "Detailed rules under The Insurance Act."
+   },
+   {
+    "topic": "insurance",
+    "title": "The Saskatchewan Government Insurance Act",
+    "citation": "R.S.S. 1978, c. S-19",
+    "url": "https://publications.saskatchewan.ca/api/v1/products/64116/formats/71388/download",
+    "what": "Sets up SGI, the public insurer."
+   },
+   {
+    "topic": "business",
+    "title": "The Business Corporations Act, 2021",
+    "citation": "S.S. 2021, c. 6",
+    "url": "https://publications.saskatchewan.ca/api/v1/products/122776/formats/142689/download",
+    "what": "Forming, running and closing a Saskatchewan corporation."
+   },
+   {
+    "topic": "business",
+    "title": "The Business Names Registration Act",
+    "citation": "R.S.S. 1978, c. B-11",
+    "url": "https://publications.saskatchewan.ca/api/v1/products/399/formats/439/download",
+    "what": "Registering the name of an unincorporated business."
+   },
+   {
+    "topic": "business",
+    "title": "The Consumer Protection and Business Practices Act",
+    "citation": "S.S. 2013, c. C-30.2",
+    "url": "https://publications.saskatchewan.ca/api/v1/products/77807/formats/87211/download",
+    "what": "Unfair practices and legal warranties (this link is the official plain-language overview)."
+   },
+   {
+    "topic": "business",
+    "title": "The Saskatchewan Employment Act",
+    "citation": "S.S. 2013, c. S-15.1",
+    "url": "https://publications.saskatchewan.ca//api/v1/products/70351/formats/78194/download",
+    "what": "Pay, hours, leave, ending a job, unions and workplace safety."
+   },
+   {
+    "topic": "business",
+    "title": "The Workers' Compensation Act, 2013",
+    "citation": "S.S. 2013, c. W-17.11",
+    "url": "https://publications.saskatchewan.ca/api/v1/products/69362/formats/77104/download",
+    "what": "Workplace injury insurance and who must have it."
+   },
+   {
+    "topic": "business",
+    "title": "The Limitations Act",
+    "citation": "S.S. 2004, c. L-16.1",
+    "url": "https://publications.saskatchewan.ca/api/v1/products/9667/formats/14685/download",
+    "what": "How long you have to start a lawsuit."
+   },
+   {
+    "topic": "business",
+    "title": "The Provincial Sales Tax Act",
+    "citation": "R.S.S. 1978, c. P-34.1",
+    "url": "https://publications.saskatchewan.ca/api/v1/products/91102/formats/107978/download",
+    "what": "The 6% PST: what is taxed and who collects it."
+   },
+   {
+    "topic": "business",
+    "title": "The Personal Property Security Act, 1993",
+    "citation": "S.S. 1993, c. P-6.2",
+    "url": "https://publications.saskatchewan.ca/api/v1/products/803/formats/1243/download",
+    "what": "Liens on vehicles, equipment and other goods."
+   },
+   {
+    "topic": "business",
+    "title": "The Sale of Goods Act",
+    "citation": "R.S.S. 1978, c. S-1",
+    "url": "https://publications.saskatchewan.ca/api/v1/products/29896/formats/36839/download",
+    "what": "Built-in promises about title, quality and fitness."
+   },
+   {
+    "topic": "business",
+    "title": "The Franchise Disclosure Regulations",
+    "citation": "Sask. Reg. 29/2025",
+    "url": "https://publications.saskatchewan.ca/api/v1/products/129311/formats/155585/download",
+    "what": "What a franchise seller must disclose, and the limit on deposits."
+   }
+  ]
+ },
+ {
+  "code": "mb",
+  "name": "Manitoba",
+  "lawSite": {
+   "name": "Manitoba Laws",
+   "url": "https://web2.gov.mb.ca/laws/statutes/index_ccsm.php"
+  },
+  "snapshot": "Basic Autopac from the public insurer, MPI, is required, and injuries are covered no matter who was at fault, so you cannot sue for them. Sales tax is GST 5% plus 7% retail sales tax (RST).",
+  "auto": {
+   "system": "public",
+   "insurer": "Manitoba Public Insurance (MPI)",
+   "regulator": {
+    "name": "Public Utilities Board (sets Basic rates)",
+    "url": "https://www.pubmanitoba.ca/v1/contact-us/media/pubs/2021-2025-nr/nr-mpi-2026-rates.pdf"
+   },
+   "minimum": {
+    "liability": "$500,000",
+    "benefits": "Personal Injury Protection Plan (PIPP): no-fault care and income benefits, 90% of net income on gross pay up to $123,000 a year",
+    "other": "Damage to your own vehicle is covered too, with a $1,000 basic deductible for most vehicles"
+   },
+   "fault": "Injury benefits are paid whoever caused the crash. The law says they replace the right to sue for bodily injury. Fault still matters for vehicle damage and driver ratings.",
+   "uninsured": "Driving without liability insurance is an offence under s. 226(1) of The Highway Traffic Act. The ticket total was $672 in the fine schedule we read (first half of 2026). The schedule was amended in September 2026 and we could not confirm the current amount.",
+   "dealers": {
+    "name": "MPI Vehicle Safety, for the Registrar of Motor Vehicles",
+    "url": "https://www.mpi.mb.ca/wp-content/uploads/2022/10/dealers-permit-handbook.pdf"
+   },
+   "inspection": "You need a valid Certificate of Inspection to register most used vehicles bought privately. It lasts one year for most vehicles. The seller must give you one or tell you that you need it.",
+   "notes": [
+    {
+     "text": "Under the MPI Act, no-fault benefits \"stand in lieu of all rights and remedies\" for bodily injury. There are narrow exceptions, such as some crashes outside Manitoba.",
+     "cites": [
+      {
+       "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/p215.php",
+       "label": "The Manitoba Public Insurance Corporation Act, s. 72",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "If MPI turns down part of an injury claim, you have 60 days to ask for an internal review. You then have 90 days to appeal to the independent Automobile Injury Compensation Appeal Commission.",
+     "cites": [
+      {
+       "url": "https://www.mpi.mb.ca/appealing-an-injury-claim/",
+       "label": "MPI: Appealing an injury claim",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.gov.mb.ca/cp/auto/",
+       "label": "Automobile Injury Compensation Appeal Commission",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Income benefits have a seven-day waiting period. A driver convicted of an offence such as impaired driving, and partly at fault, gets less in the first year.",
+     "cites": [
+      {
+       "url": "https://www.mpi.mb.ca/personal-injury-protection-plan/",
+       "label": "MPI: Personal Injury Protection Plan",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Impaired drivers lose their liability coverage. They must pay for the damage they cause to other people's vehicles and property.",
+     "cites": [
+      {
+       "url": "https://www.mpi.mb.ca/wp-content/uploads/guide-to-autopac.pdf",
+       "label": "MPI: 2026 Guide to Autopac",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Basic rates went up 1.77% overall on April 1, 2026. MPI has asked for 2.38% on April 1, 2027. We could not confirm the board's decision on that request.",
+     "cites": [
+      {
+       "url": "https://www.pubmanitoba.ca/v1/contact-us/media/pubs/2021-2025-nr/nr-mpi-2026-rates.pdf",
+       "label": "Public Utilities Board: MPI 2026 rates, notice of decision",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.mpi.mb.ca/public-utilities-board-rate-application-public-hearing/",
+       "label": "MPI: Public Utilities Board rate application",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Licensed dealers must tell you, before you sign, if a used vehicle was written off, declared a lemon elsewhere, damaged by fire or flood, or had more than $3,000 of repairs from one incident. These rules do not cover private sales.",
+     "cites": [
+      {
+       "url": "https://www.gov.mb.ca/cp/cpo/info/vehicle_advertising.html",
+       "label": "Manitoba Consumer Protection Office: Vehicle advertising and disclosure",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Dealers need a permit and must post a $25,000 bond or security. If a dealer acts dishonestly, you may be able to claim against it.",
+     "cites": [
+      {
+       "url": "https://www.mpi.mb.ca/wp-content/uploads/2022/10/dealers-permit-handbook.pdf",
+       "label": "MPI: Dealer's Permit Handbook",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Manitoba accepts inspection certificates from government programs in BC, Alberta, Saskatchewan, Ontario and Quebec, but not from other provinces, territories or the United States.",
+     "cites": [
+      {
+       "url": "https://www.mpi.mb.ca/certificate-of-inspection/",
+       "label": "MPI: Certificate of inspection",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.mpi.mb.ca/protect-yourself-when-buying-and-selling-a-vehicle/",
+       "label": "MPI: Protect yourself when buying and selling a vehicle",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.mpi.mb.ca/wp-content/uploads/guide-to-autopac.pdf",
+     "label": "MPI: 2026 Guide to Autopac",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.mpi.mb.ca/personal-injury-protection-plan/",
+     "label": "MPI: Personal Injury Protection Plan",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/p215.php",
+     "label": "The Manitoba Public Insurance Corporation Act, s. 72",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.gov.mb.ca/justice/tickets/pubs/brownbook.pdf",
+     "label": "Manitoba Justice: Brown Book of ticket offences",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://web2.gov.mb.ca/laws/regs/current/_pdf-regs.php?reg=96%2F2017",
+     "label": "Preset Fines and Offence Descriptions Regulation, M.R. 96/2017, Schedule B",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.mpi.mb.ca/certificate-of-inspection/",
+     "label": "MPI: Certificate of inspection",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.mpi.mb.ca/protect-yourself-when-buying-and-selling-a-vehicle/",
+     "label": "MPI: Protect yourself when buying and selling a vehicle",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.mpi.mb.ca/wp-content/uploads/2022/10/dealers-permit-handbook.pdf",
+     "label": "MPI: Dealer's Permit Handbook",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "insurance": {
+   "regulator": {
+    "name": "Superintendent of Insurance",
+    "url": "https://mbfinancialinstitutions.ca/pubs/reports/superintendent_ar_2023.pdf"
+   },
+   "act": "The Insurance Act, C.C.S.M. c. I40",
+   "limitation": "Usually 2 years. For fire and property losses the clock starts at the loss. For life, accident and sickness claims it starts when you give proof of claim, with other limits in some cases.",
+   "notes": [
+    {
+     "text": "Under the car insurance part of the Act, a claim for damage to your own vehicle must start within two years of the loss. A claim about your liability must start within two years of the court finding you liable.",
+     "cites": [
+      {
+       "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/i040.php",
+       "label": "The Insurance Act (Manitoba)",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The Superintendent licenses insurers. The Insurance Council of Manitoba licenses agents and adjusters.",
+     "cites": [
+      {
+       "url": "https://mbfinancialinstitutions.ca/pubs/reports/superintendent_ar_2023.pdf",
+       "label": "Manitoba Superintendent of Insurance: Annual report on 2023",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "RST does not apply to Basic or Optional Autopac. It does apply to car rental insurance and to some other insurance.",
+     "cites": [
+      {
+       "url": "https://www.gov.mb.ca/finance/taxation/pubs/bulletins/061.pdf",
+       "label": "Manitoba Finance: Bulletin 061, insurance",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.gov.mb.ca/finance/taxation/pubs/bulletins/030.pdf",
+       "label": "Manitoba Finance: Bulletin 030, summary of taxable and exempt goods and services",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "You can buy more than the $500,000 basic liability from MPI, up to $5 million.",
+     "cites": [
+      {
+       "url": "https://www.mpi.mb.ca/wp-content/uploads/guide-to-autopac.pdf",
+       "label": "MPI: 2026 Guide to Autopac",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/i040.php",
+     "label": "The Insurance Act (Manitoba)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://web2.gov.mb.ca/laws/regs/current/389-87r.php",
+     "label": "Insurance Agents and Adjusters Regulation, M.R. 389/87 R",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "business": {
+   "registry": {
+    "name": "Companies Office",
+    "url": "https://companiesoffice.gov.mb.ca/starting_manitoba_corporation.html"
+   },
+   "employmentAct": "The Employment Standards Code, C.C.S.M. c. E110",
+   "minimumWage": {
+    "value": "$16.40 an hour",
+    "effective": "October 1, 2026"
+   },
+   "salesTax": "GST 5% + RST 7%",
+   "consumerAct": "The Consumer Protection Act, C.C.S.M. c. C200, and The Business Practices Act, C.C.S.M. c. B120",
+   "workersComp": {
+    "name": "Workers Compensation Board of Manitoba",
+    "url": "https://www.wcb.mb.ca/employers/"
+   },
+   "limitation": "2 years from when you knew or should have known of the claim, with an outer limit of 15 years from the act or omission.",
+   "notes": [
+    {
+     "text": "Overtime is 1.5 times regular pay after 8 hours a day or 40 hours a week.",
+     "cites": [
+      {
+       "url": "https://www.gov.mb.ca/labour/standards/doc,quick_guide,factsheet.html",
+       "label": "Manitoba Employment Standards: Quick guide",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Vacation is at least two weeks a year, and three weeks after the fifth year in a row with the same employer.",
+     "cites": [
+      {
+       "url": "https://www.gov.mb.ca/labour/standards/doc,vacations,factsheet.html",
+       "label": "Manitoba Employment Standards: Vacations",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "An employer ending a job must give notice or pay instead: one week after 30 days, two weeks after a year, four weeks after three years, six weeks after five years and eight weeks after 10 years.",
+     "cites": [
+      {
+       "url": "https://www.gov.mb.ca/labour/standards/doc,terminate-employment-after-apr-30-07,factsheet.html",
+       "label": "Manitoba Employment Standards: Termination of employment",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A business name costs $60 to register and must be renewed every three years.",
+     "cites": [
+      {
+       "url": "https://companiesoffice.gov.mb.ca/updating_business_name.html",
+       "label": "Companies Office: Business names",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/b110.php?lang=en",
+       "label": "The Business Names Registration Act",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Incorporating costs $45 to reserve a name plus $350 for the articles. An annual return costs $65, and missing two in a row can get the corporation dissolved.",
+     "cites": [
+      {
+       "url": "https://companiesoffice.gov.mb.ca/starting_manitoba_corporation.html",
+       "label": "Companies Office: Starting a corporation",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://companiesoffice.gov.mb.ca/updating_manitoba_corporation.html",
+       "label": "Companies Office: Business corporations",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Small businesses with taxable sales under $30,000 a year do not have to register for RST, unless they sell tobacco or liquor.",
+     "cites": [
+      {
+       "url": "https://gov.mb.ca/finance/taxation/pubs/bulletins/004.pdf",
+       "label": "Manitoba Finance: Bulletin 004, information for vendors",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "You can cancel a door-to-door sale within 10 days of getting the statement of cancellation rights. The limit is one year if the contract lacks required details or the seller is not licensed.",
+     "cites": [
+      {
+       "url": "https://www.gov.mb.ca/cp/cpo/acts/cpa.html",
+       "label": "Manitoba Consumer Protection Office: The Consumer Protection Act",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.gov.mb.ca/consumerinfo/initiatives/shopping/direct-sales.html",
+       "label": "Manitoba government: Direct sales",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Franchise sellers must give a disclosure document at least 14 days before you sign or pay. If it is late or incomplete you can cancel within 60 days of getting it, or within two years if you never got one.",
+     "cites": [
+      {
+       "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/f156.php?lang=en",
+       "label": "The Franchises Act (Manitoba), ss. 5 and 6",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.gov.mb.ca/labour/standards/doc,minimum-wage,factsheet.html",
+     "label": "Manitoba Employment Standards: Minimum wage",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://news.gov.mb.ca/news/index.html?item=73242&posted=2026-04-01",
+     "label": "Manitoba government news release, April 1, 2026",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/l150.php",
+     "label": "The Limitations Act (Manitoba), ss. 6 and 10",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://wcb.mb.ca/uploads/2025/07/0165.pdf?x52810=",
+     "label": "WCB Manitoba: Policy 35.05.10",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "statutes": [
+   {
+    "topic": "automotive",
+    "title": "The Highway Traffic Act",
+    "citation": "C.C.S.M. c. H60",
+    "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/h060.php",
+    "what": "Rules of the road, the duty to carry insurance and penalties."
+   },
+   {
+    "topic": "automotive",
+    "title": "The Drivers and Vehicles Act",
+    "citation": "C.C.S.M. c. D104",
+    "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/d104.php?lang=en",
+    "what": "Licences, registration and permits for dealers and salespeople."
+   },
+   {
+    "topic": "automotive",
+    "title": "Dealers, Salespersons and Recyclers Regulation",
+    "citation": "M.R. 40/2006",
+    "url": "https://web2.gov.mb.ca/laws/regs/current/040-2006.php?lang=en",
+    "what": "Permits, bonds and sale agreements for vehicle dealers."
+   },
+   {
+    "topic": "automotive",
+    "title": "Vehicle Equipment, Safety and Inspection Regulation",
+    "citation": "M.R. 31/2019",
+    "url": "https://web2.gov.mb.ca/laws/regs/current/031-2019.php?lang=en",
+    "what": "Safety standards and the inspection program."
+   },
+   {
+    "topic": "automotive",
+    "title": "Motor Vehicle Advertising and Information Disclosure Regulation",
+    "citation": "M.R. 21/2015",
+    "url": "https://web2.gov.mb.ca/laws/regs/current/_pdf-regs(toc).php?reg=21/2015",
+    "what": "What dealers must tell buyers about a used vehicle."
+   },
+   {
+    "topic": "insurance",
+    "title": "The Manitoba Public Insurance Corporation Act",
+    "citation": "C.C.S.M. c. P215",
+    "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/p215.php",
+    "what": "Sets up MPI, Basic Autopac and no-fault injury benefits."
+   },
+   {
+    "topic": "insurance",
+    "title": "Automobile Insurance Coverage Regulation",
+    "citation": "M.R. 290/88 R",
+    "url": "https://web2.gov.mb.ca/laws/regs/current/_pdf-regs.php?reg=290%2F88+R",
+    "what": "What Autopac covers and does not cover."
+   },
+   {
+    "topic": "insurance",
+    "title": "The Insurance Act",
+    "citation": "C.C.S.M. c. I40",
+    "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/i040.php",
+    "what": "Rules for private insurers, insurance contracts and claims."
+   },
+   {
+    "topic": "insurance",
+    "title": "Insurance Agents and Adjusters Regulation",
+    "citation": "M.R. 389/87 R",
+    "url": "https://web2.gov.mb.ca/laws/regs/current/389-87r.php",
+    "what": "Who may sell insurance or adjust claims."
+   },
+   {
+    "topic": "business",
+    "title": "The Corporations Act",
+    "citation": "C.C.S.M. c. C225",
+    "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/c225.php",
+    "what": "Forming, running and closing a Manitoba corporation."
+   },
+   {
+    "topic": "business",
+    "title": "The Business Names Registration Act",
+    "citation": "C.C.S.M. c. B110",
+    "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/b110.php?lang=en",
+    "what": "Registering the name of a sole proprietorship or partnership."
+   },
+   {
+    "topic": "business",
+    "title": "The Employment Standards Code",
+    "citation": "C.C.S.M. c. E110",
+    "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/e110.php",
+    "what": "Minimum rules for pay, hours, leave and ending a job."
+   },
+   {
+    "topic": "business",
+    "title": "The Consumer Protection Act",
+    "citation": "C.C.S.M. c. C200",
+    "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/c200.php",
+    "what": "Direct sales, credit, repairs and other consumer contracts."
+   },
+   {
+    "topic": "business",
+    "title": "The Business Practices Act",
+    "citation": "C.C.S.M. c. B120",
+    "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/b120.php",
+    "what": "Bans unfair business practices and lets consumers sue."
+   },
+   {
+    "topic": "business",
+    "title": "The Workers Compensation Act",
+    "citation": "C.C.S.M. c. W200",
+    "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/w200.php?lang=en_2",
+    "what": "Workplace injury insurance and who must have it."
+   },
+   {
+    "topic": "business",
+    "title": "The Limitations Act",
+    "citation": "C.C.S.M. c. L150",
+    "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/l150.php",
+    "what": "How long you have to start a lawsuit."
+   },
+   {
+    "topic": "business",
+    "title": "The Retail Sales Tax Act",
+    "citation": "C.C.S.M. c. R130",
+    "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/_pdf.php?cap=r130",
+    "what": "The 7% RST: what is taxed and who collects it."
+   },
+   {
+    "topic": "business",
+    "title": "The Sale of Goods Act",
+    "citation": "C.C.S.M. c. S10",
+    "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/s010.php",
+    "what": "Built-in promises about title, quality and fitness."
+   },
+   {
+    "topic": "business",
+    "title": "The Personal Property Security Act",
+    "citation": "C.C.S.M. c. P35",
+    "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/p035.php",
+    "what": "Liens on vehicles, equipment and other goods."
+   },
+   {
+    "topic": "business",
+    "title": "The Franchises Act",
+    "citation": "C.C.S.M. c. F156",
+    "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/f156.php?lang=en",
+    "what": "Disclosure 14 days before signing or paying, and the right to cancel."
+   }
+  ]
+ },
+ {
+  "code": "yt",
+  "name": "Yukon",
+  "lawSite": {
+   "name": "Yukon Legislation",
+   "url": "https://laws.yukon.ca/cms/table-of-public-statutes.html?view=article&id=261%3Atable-of-public-statutes-t&catid=95"
+  },
+  "snapshot": "Private companies sell car insurance, and an injured person can sue the at-fault driver. There is no territorial sales tax, and the minimum wage goes up with inflation every April.",
+  "auto": {
+   "system": "private",
+   "insurer": "Private insurers",
+   "regulator": {
+    "name": "Superintendent of Insurance, Professional Licensing and Regulatory Affairs",
+    "url": "https://yukon.ca/en/doing-business/professional-licensing/insurance-professionals-and-companies"
+   },
+   "minimum": {
+    "liability": "Not confirmed. The amount is set in the Insurance Act, and we could not read it on an official page.",
+    "benefits": "Not confirmed. Accident benefits are set in the Insurance Act.",
+    "other": "You must carry a proof of insurance card. It can be paper or electronic."
+   },
+   "fault": "Yukon uses an at-fault system. The insurer decides who caused the crash before it pays, and an injured person can take the person who caused the injury to court.",
+   "uninsured": "Fine of $1,000 for a person and $2,000 for a corporation since July 1, 2025. The same fines apply for letting someone else drive your uninsured vehicle.",
+   "dealers": {
+    "name": "No separate dealer regulator confirmed. Contact Yukon Consumer Services.",
+    "url": null
+   },
+   "inspection": "The registration page asks for no safety inspection of an ordinary used vehicle. A salvaged vehicle needs a form from a licensed mechanic showing it is roadworthy.",
+   "notes": [
+    {
+     "text": "A new Traffic Safety Act was passed in 2024 to replace the Motor Vehicles Act. The official table still lists it as not in force, but some of its higher fines have applied since July 1, 2025.",
+     "cites": [
+      {
+       "url": "https://laws.yukon.ca/cms/table-of-public-statutes.html?view=article&id=261%3Atable-of-public-statutes-t&catid=95",
+       "label": "Yukon Legislation: Table of public statutes, T",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://yukon.ca/en/news/government-yukon-introduces-stronger-fines-improve-safety-yukon-highways",
+       "label": "Yukon government news release, 2025",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "To register a vehicle you need a signed bill of sale, the last owner's registration and valid insurance.",
+     "cites": [
+      {
+       "url": "https://yukon.ca/en/driving-and-transportation/vehicle-registration/register-vehicle",
+       "label": "Yukon government: Register a vehicle",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "If you move to Yukon, change your registration within 7 days if you are working there, or within 60 days if you are not.",
+     "cites": [
+      {
+       "url": "https://yukon.ca/en/driving-and-transportation/driver-licensing/transfer-your-drivers-licence-jurisdiction-outside-yukon",
+       "label": "Yukon government: Transfer your licence and registration",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "An electronic proof of insurance card is accepted in Yukon, but keep a paper copy because other places may not accept it.",
+     "cites": [
+      {
+       "url": "https://yukon.ca/sites/default/files/cs/cs-plra-insurance-bulletin-may282020.pdf",
+       "label": "Yukon Superintendent of Insurance: Bulletin, May 28, 2020",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://yukon.ca/en/doing-business/professional-licensing/learn-about-getting-insurance",
+     "label": "Yukon government: Learn about getting insurance",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://yukon.ca/sites/default/files/2025-06/Fact%20sheet%20-%20increased%20dangerous%20driving%20fines.pdf",
+     "label": "Yukon government: Fact sheet, increased dangerous driving fines (2025)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://yukon.ca/en/driving-and-transportation/vehicle-registration/register-vehicle",
+     "label": "Yukon government: Register a vehicle",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "insurance": {
+   "regulator": {
+    "name": "Superintendent of Insurance",
+    "url": "https://yukon.ca/en/doing-business/professional-licensing/insurance-professionals-and-companies"
+   },
+   "act": "Insurance Act, R.S.Y. 2002, c. 119",
+   "limitation": null,
+   "notes": [
+    {
+     "text": "Agents, brokers, salespeople and adjusters must hold a Yukon licence.",
+     "cites": [
+      {
+       "url": "https://yukon.ca/en/doing-business/professional-licensing/insurance-professionals-and-companies",
+       "label": "Yukon government: Insurance professionals and companies",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Businesses that sell insurance for others also need a corporate agency licence and an insurer to sponsor them.",
+     "cites": [
+      {
+       "url": "https://yukon.ca/sites/default/files/cs/cs-bulletin-superintendent-insurance-issued-jan-25-2024_0.pdf",
+       "label": "Yukon Superintendent of Insurance: Bulletin, January 25, 2024",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The Insurance Act has its own section on time limits for car insurance claims (s. 112). We could not read its wording, so check it or ask the regulator before a deadline.",
+     "cites": [
+      {
+       "url": "https://laws.yukon.ca/cms/images/LEGISLATION/acts/insurance.pdf",
+       "label": "Insurance Act (Yukon), table of contents",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://laws.yukon.ca/cms/images/LEGISLATION/acts/insurance.pdf",
+     "label": "Insurance Act (Yukon)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://yukon.ca/en/doing-business/professional-licensing/learn-about-getting-insurance",
+     "label": "Yukon government: Learn about getting insurance",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "business": {
+   "registry": {
+    "name": "Yukon Corporate Online Registry (YCOR)",
+    "url": "https://yukon.ca/en/file-declaration-business-name"
+   },
+   "employmentAct": "Employment Standards Act, R.S.Y. 2002, c. 72",
+   "minimumWage": {
+    "value": "$18.51 an hour",
+    "effective": "April 1, 2026"
+   },
+   "salesTax": "GST 5% only (no territorial sales tax)",
+   "consumerAct": "Consumers Protection Act, R.S.Y. 2002, c. 40",
+   "workersComp": {
+    "name": "Workers' Safety and Compensation Board",
+    "url": "https://www.wcb.yk.ca/web-0021/web-0022"
+   },
+   "limitation": "6 years for claims that have no other time limit. We could not confirm the limit for injury claims.",
+   "notes": [
+    {
+     "text": "A business name declaration lasts three years and must be renewed before it expires.",
+     "cites": [
+      {
+       "url": "https://yukon.ca/en/file-declaration-business-name",
+       "label": "Yukon government: File a declaration of a business name",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Reserving a name costs $40 online or $60 by paper form, and the reservation lasts 90 days.",
+     "cites": [
+      {
+       "url": "https://yukon.ca/en/reserve-business-or-entity-name",
+       "label": "Yukon government: Reserve a business or entity name",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Employers must register with the Workers' Safety and Compensation Board within 10 calendar days of hiring workers in Yukon. Late registration can add a 10% fee.",
+     "cites": [
+      {
+       "url": "https://www.wcb.yk.ca/web-0021/web-0022",
+       "label": "Yukon Workers' Safety and Compensation Board: Registration",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A small Canadian-controlled business pays 0% Yukon income tax on the first $500,000 of income. Above that the rate is 12%.",
+     "cites": [
+      {
+       "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/provincial-territorial-corporation-tax/yukon-territorial-corporation-tax.html",
+       "label": "Canada Revenue Agency: Yukon corporation tax",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://yukon.ca/en/employment/employment-standards/find-out-about-minimum-wage-under-employment-standards-act",
+     "label": "Yukon government: Minimum wage",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html",
+     "label": "Canada Revenue Agency: GST/HST calculator and rates",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0139/2002-0139.pdf",
+     "label": "Limitation of Actions Act (Yukon), s. 2",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "statutes": [
+   {
+    "topic": "automotive",
+    "title": "Motor Vehicles Act",
+    "citation": "R.S.Y. 2002, c. 153",
+    "url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0153/2002-0153.pdf",
+    "what": "Licences, registration, insurance and the rules of the road."
+   },
+   {
+    "topic": "automotive",
+    "title": "Traffic Safety Act",
+    "citation": "S.Y. 2024, c. 10 (not yet in force)",
+    "url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2024/2024-0010/2024-0010_1.pdf",
+    "what": "The new law that will replace the Motor Vehicles Act."
+   },
+   {
+    "topic": "automotive",
+    "title": "Regulation to Modify the Motor Vehicles Act",
+    "citation": "O.I.C. 2025/66",
+    "url": "https://laws.yukon.ca/cms/images/LEGISLATION/SUBORDINATE/2025/2025-0066/2025-0066_1.pdf",
+    "what": "Brings in some of the new law's higher fines early."
+   },
+   {
+    "topic": "insurance",
+    "title": "Insurance Act",
+    "citation": "R.S.Y. 2002, c. 119",
+    "url": "https://laws.yukon.ca/cms/images/LEGISLATION/acts/insurance.pdf",
+    "what": "Insurers, agents and insurance contracts, including car insurance minimums."
+   },
+   {
+    "topic": "insurance",
+    "title": "Insurance Regulations",
+    "citation": "C.O. 1977/235",
+    "url": "https://laws.yukon.ca/cms/images/LEGISLATION/SUBORDINATE/1977/1977-0235/1977-0235_1.pdf",
+    "what": "Detailed rules under the Insurance Act."
+   },
+   {
+    "topic": "business",
+    "title": "Business Corporations Act",
+    "citation": "R.S.Y. 2002, c. 20",
+    "url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0020/2002-0020.pdf",
+    "what": "Forming, running and closing a Yukon corporation."
+   },
+   {
+    "topic": "business",
+    "title": "Naming Regulation",
+    "citation": "O.I.C. 2015/7",
+    "url": "https://laws.yukon.ca/cms/images/LEGISLATION/SUBORDINATE/2015/2015-0007/2015-0007_2.pdf",
+    "what": "Which business and corporate names are allowed."
+   },
+   {
+    "topic": "business",
+    "title": "Employment Standards Act",
+    "citation": "R.S.Y. 2002, c. 72",
+    "url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0072/2002-0072.pdf",
+    "what": "Minimum rules for pay, hours, leave and ending a job."
+   },
+   {
+    "topic": "business",
+    "title": "Consumers Protection Act",
+    "citation": "R.S.Y. 2002, c. 40",
+    "url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0040/2002-0040_1.pdf",
+    "what": "Direct sales, credit and other consumer contracts."
+   },
+   {
+    "topic": "business",
+    "title": "Workers' Safety and Compensation Act",
+    "citation": "S.Y. 2021, c. 11",
+    "url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2021/2021-0011/2021-0011_1.pdf",
+    "what": "Workplace safety and injury insurance."
+   },
+   {
+    "topic": "business",
+    "title": "Limitation of Actions Act",
+    "citation": "R.S.Y. 2002, c. 139",
+    "url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0139/2002-0139.pdf",
+    "what": "How long you have to start a lawsuit."
+   },
+   {
+    "topic": "business",
+    "title": "Personal Property Security Act",
+    "citation": "R.S.Y. 2002, c. 169",
+    "url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0169/2002-0169.pdf",
+    "what": "Liens on vehicles, equipment and other goods."
+   },
+   {
+    "topic": "business",
+    "title": "Sale of Goods Act",
+    "citation": "R.S.Y. 2002, c. 198",
+    "url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0198/2002-0198.pdf",
+    "what": "Built-in promises about title, quality and fitness."
+   }
+  ]
+ },
+ {
+  "code": "nt",
+  "name": "Northwest Territories",
+  "lawSite": {
+   "name": "NWT Department of Justice: Legislation",
+   "url": "https://www.justice.gov.nt.ca/en/legislation/"
+  },
+  "snapshot": "Private companies sell car insurance, and at least $200,000 of liability coverage is required. There is no territorial sales tax, and the minimum wage goes up each September.",
+  "auto": {
+   "system": "private",
+   "insurer": "Private insurers",
+   "regulator": {
+    "name": "Superintendent of Insurance, Department of Finance",
+    "url": "https://www.fin.gov.nt.ca/en/office-superintendent-insurance-0"
+   },
+   "minimum": {
+    "liability": "$200,000",
+    "benefits": "Not confirmed. Accident benefits are set under the Insurance Act.",
+    "other": "The Insurance Act and its regulations also deal with uninsured drivers"
+   },
+   "fault": "Not confirmed from an official page. Insurance is private and the Insurance Act covers liability to people you injure.",
+   "uninsured": null,
+   "dealers": {
+    "name": "No separate dealer regulator confirmed. Contact NWT Consumer Affairs.",
+    "url": "https://www.maca.gov.nt.ca/en/services/consumer-affairs/being-educated-consumer-and-how-protect-your-identity"
+   },
+   "inspection": "We found no general safety inspection for used vehicles. A right-hand-drive vehicle must pass an inspection before it can be registered.",
+   "notes": [
+    {
+     "text": "Driving without insurance is an offence under section 36 of the Motor Vehicles Act. We could not confirm the current fine from an official source.",
+     "cites": [
+      {
+       "url": "https://www.inf.gov.nt.ca/sites/inf/files/resources/2017-2018_annual_report_of_registrar_of_motor_vehicles_0.pdf",
+       "label": "NWT Registrar of Motor Vehicles: Annual report 2017/2018",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.inf.gov.nt.ca/sites/inf/files/resources/basic_manual.pdf",
+       "label": "NWT Driver's Manual",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "If you move to the NWT you must register your vehicle within 90 days.",
+     "cites": [
+      {
+       "url": "https://www.inf.gov.nt.ca/sites/inf/files/resources/basic_manual.pdf",
+       "label": "NWT Driver's Manual",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "To register you need proof of ownership such as a bill of sale, valid NWT insurance and personal ID. For a vehicle from elsewhere, bring the previous registration.",
+     "cites": [
+      {
+       "url": "https://te.idmv.dot.gov.nt.ca/Vehicles/Registration/Register-a-vehicle-for-the-first-time",
+       "label": "NWT Driver and Vehicle Services: Register a vehicle for the first time",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.inf.gov.nt.ca/sites/inf/files/resources/basic_manual.pdf",
+       "label": "NWT Driver's Manual",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.inf.gov.nt.ca/sites/inf/files/resources/basic_manual.pdf",
+     "label": "NWT Driver's Manual",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.idmv.inf.gov.nt.ca/Vehicles/Registration/Right-hand-drive-vehicle-inspection",
+     "label": "NWT Driver and Vehicle Services: Right-hand-drive inspection",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.justice.gov.nt.ca/en/files/legislation/motor-vehicles/motor-vehicles.r6.pdf",
+     "label": "Motor Vehicles Act (NWT), Financial Responsibility Regulations",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "insurance": {
+   "regulator": {
+    "name": "Superintendent of Insurance, Department of Finance",
+    "url": "https://www.fin.gov.nt.ca/en/office-superintendent-insurance-0"
+   },
+   "act": "Insurance Act, R.S.N.W.T. 1988, c. I-4",
+   "limitation": null,
+   "notes": [
+    {
+     "text": "Every insurer doing business in the NWT must be licensed, including life, sickness and accident insurers.",
+     "cites": [
+      {
+       "url": "https://www.fin.gov.nt.ca/en/office-superintendent-insurance-0",
+       "label": "NWT Office of the Superintendent of Insurance",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Agents, salespeople and adjusters must be licensed even if they live outside the NWT.",
+     "cites": [
+      {
+       "url": "https://www.fin.gov.nt.ca/en/office-superintendent-insurance-0",
+       "label": "NWT Office of the Superintendent of Insurance",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The Insurance Act has its own time limits for claims. We could not read their wording, so check the Act before a deadline.",
+     "cites": [
+      {
+       "url": "https://www.justice.gov.nt.ca/en/files/legislation/insurance/insurance.a.pdf",
+       "label": "Insurance Act (NWT), s. 147",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.fin.gov.nt.ca/en/office-superintendent-insurance-0",
+     "label": "NWT Office of the Superintendent of Insurance",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.justice.gov.nt.ca/en/files/legislation/insurance/insurance.a.pdf",
+     "label": "Insurance Act (NWT)",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "business": {
+   "registry": {
+    "name": "Corporate Registries, Department of Justice",
+    "url": "https://www.justice.gov.nt.ca/en/corporate-registries/"
+   },
+   "employmentAct": "Employment Standards Act, S.N.W.T. 2007, c. 13",
+   "minimumWage": {
+    "value": "$17.20 an hour",
+    "effective": "September 1, 2026"
+   },
+   "salesTax": "GST 5% only (no territorial sales tax)",
+   "consumerAct": "Consumer Protection Act, R.S.N.W.T. 1988, c. C-17",
+   "workersComp": {
+    "name": "Workers' Safety and Compensation Commission (WSCC)",
+    "url": "https://wscc.nt.ca/employer-services/register-business"
+   },
+   "limitation": null,
+   "notes": [
+    {
+     "text": "You must register a business name if you use any name other than your exact legal name, or if you form a partnership. The registration must be renewed every four years.",
+     "cites": [
+      {
+       "url": "https://www.justice.gov.nt.ca/en/business-names/",
+       "label": "NWT Justice: Business names and partnerships",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Employers must register with the WSCC within 10 business days of starting operations.",
+     "cites": [
+      {
+       "url": "https://wscc.nt.ca/employer-services/register-business",
+       "label": "WSCC: Register a business",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://wscc.nt.ca/sites/default/files/documents/Policy%20Manual%20-%20Updated%20June%2030%202026.pdf",
+       "label": "WSCC: Policy Manual, June 30, 2026",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "You can cancel a door-to-door sale for any reason until 10 days after you get your copy of the contract. The seller then has 15 days to refund you.",
+     "cites": [
+      {
+       "url": "https://www.justice.gov.nt.ca/en/files/legislation/consumer-protection/consumer-protection.a.pdf",
+       "label": "Consumer Protection Act (NWT), s. 76",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.maca.gov.nt.ca/sites/maca/files/resources/consumer_affairs_guide_1.pdf",
+       "label": "NWT Consumer Affairs: Guide to consumer protection",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Overtime is at least 1.5 times regular pay after 8 hours a day or 40 hours a week. After 90 days of work, an employer must give at least two weeks' notice or pay instead.",
+     "cites": [
+      {
+       "url": "https://www.ece.gov.nt.ca/sites/ece/files/resources/2025-09_-employment_standards_fact_sheet.pdf",
+       "label": "NWT Employment Standards: Fact sheet (September 2025)",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.gov.nt.ca/en/newsroom/nwt-minimum-wage-set-increase-sept-1-2026",
+     "label": "NWT government news release, July 31, 2026",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.ece.gov.nt.ca/en/minimum-wage",
+     "label": "NWT Education, Culture and Employment: Minimum wage",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/settle-canada/prepare-financially.html",
+     "label": "Government of Canada: Prepare financially (sales taxes)",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "statutes": [
+   {
+    "topic": "automotive",
+    "title": "Financial Responsibility Regulations (Motor Vehicles Act)",
+    "citation": "under R.S.N.W.T. 1988, c. M-16",
+    "url": "https://www.justice.gov.nt.ca/en/files/legislation/motor-vehicles/motor-vehicles.r6.pdf",
+    "what": "Proof of insurance and the coverage a vehicle must have."
+   },
+   {
+    "topic": "automotive",
+    "title": "Driver's Licence Regulations (Motor Vehicles Act)",
+    "citation": "under R.S.N.W.T. 1988, c. M-16",
+    "url": "https://www.justice.gov.nt.ca/en/files/legislation/motor-vehicles/motor-vehicles.r4.pdf",
+    "what": "Licence classes and restrictions."
+   },
+   {
+    "topic": "automotive",
+    "title": "Large Vehicle Control Regulations (Motor Vehicles Act)",
+    "citation": "under R.S.N.W.T. 1988, c. M-16",
+    "url": "https://www.justice.gov.nt.ca/en/files/legislation/motor-vehicles/motor-vehicles.r9.pdf",
+    "what": "Size, weight and permits for large vehicles."
+   },
+   {
+    "topic": "insurance",
+    "title": "Insurance Act",
+    "citation": "R.S.N.W.T. 1988, c. I-4",
+    "url": "https://www.justice.gov.nt.ca/en/files/legislation/insurance/insurance.a.pdf",
+    "what": "Insurers, agents and insurance contracts, including car insurance."
+   },
+   {
+    "topic": "insurance",
+    "title": "Uninsured Automobile Coverage Regulations",
+    "citation": "under R.S.N.W.T. 1988, c. I-4",
+    "url": "https://justice.gov.nt.ca/en/files/legislation/insurance/insurance.r3.pdf",
+    "what": "Coverage when an uninsured or unknown driver hurts you."
+   },
+   {
+    "topic": "business",
+    "title": "Business Corporations Act",
+    "citation": "S.N.W.T. 1996, c. 19",
+    "url": "https://www.justice.gov.nt.ca/en/files/legislation/business-corporations/business-corporations.a.pdf",
+    "what": "Forming, running and closing an NWT corporation."
+   },
+   {
+    "topic": "business",
+    "title": "Partnership and Business Names Act",
+    "citation": "R.S.N.W.T. 1988, c. P-1",
+    "url": "https://www.justice.gov.nt.ca/en/files/legislation/partnership-and-business-names/partnership.a.pdf",
+    "what": "Registering partnerships and business names."
+   },
+   {
+    "topic": "business",
+    "title": "Employment Standards Act",
+    "citation": "S.N.W.T. 2007, c. 13",
+    "url": "https://www.justice.gov.nt.ca/en/files/legislation/employment-standards/employment-standards.a.pdf",
+    "what": "Minimum rules for pay, hours, leave and ending a job."
+   },
+   {
+    "topic": "business",
+    "title": "Employment Standards Regulations",
+    "citation": "under S.N.W.T. 2007, c. 13",
+    "url": "https://www.justice.gov.nt.ca/en/files/legislation/employment-standards/employment-standards.r1.pdf",
+    "what": "Minimum wage and other detailed rules."
+   },
+   {
+    "topic": "business",
+    "title": "Consumer Protection Act",
+    "citation": "R.S.N.W.T. 1988, c. C-17",
+    "url": "https://www.justice.gov.nt.ca/en/files/legislation/consumer-protection/consumer-protection.a.pdf",
+    "what": "Direct sales, credit and other consumer contracts."
+   },
+   {
+    "topic": "business",
+    "title": "Limitation of Actions Act",
+    "citation": "R.S.N.W.T. 1988, c. L-8",
+    "url": "https://www.justice.gov.nt.ca/en/files/legislation/limitation-of-actions/limitation-of-actions.a.pdf",
+    "what": "How long you have to start a lawsuit."
+   },
+   {
+    "topic": "business",
+    "title": "Personal Property Security Act",
+    "citation": "S.N.W.T. 1994, c. 8",
+    "url": "https://www.justice.gov.nt.ca/en/files/legislation/personal-property-security/personal-property-security.a.pdf",
+    "what": "Liens on vehicles, equipment and other goods."
+   },
+   {
+    "topic": "business",
+    "title": "Sale of Goods Act",
+    "citation": "R.S.N.W.T. 1988, c. S-2",
+    "url": "https://www.justice.gov.nt.ca/en/files/legislation/sale-of-goods/sale-of-goods.a.pdf",
+    "what": "Built-in promises about title, quality and fitness."
+   },
+   {
+    "topic": "business",
+    "title": "Workers' Compensation Act",
+    "citation": "S.N.W.T. 2007, c. 21",
+    "url": "https://wscc.nt.ca/documents/workers-compensation-act-englishfrench-nt",
+    "what": "Workplace injury insurance and who must have it."
+   }
+  ]
+ },
+ {
+  "code": "nu",
+  "name": "Nunavut",
+  "lawSite": {
+   "name": "Nunavut Legislation",
+   "url": "https://www.nunavutlegislation.ca/en/consolidated-law/current?title=T"
+  },
+  "snapshot": "Private companies sell car insurance, and at least $200,000 of liability coverage is required. There is no territorial sales tax, and the minimum wage of $20.17 an hour is among the highest in Canada.",
+  "auto": {
+   "system": "private",
+   "insurer": "Private insurers",
+   "regulator": {
+    "name": "Superintendent of Insurance, Department of Finance",
+    "url": "https://www.gov.nu.ca/en/taxation-and-insurance/insurance-licences"
+   },
+   "minimum": {
+    "liability": "$200,000",
+    "benefits": "Not confirmed. Accident benefits are set under the Insurance Act.",
+    "other": "A vehicle must have liability insurance for as long as it is registered"
+   },
+   "fault": "Not confirmed from an official page. Insurance is private and the Insurance Act covers liability to people you injure.",
+   "uninsured": null,
+   "dealers": {
+    "name": "No separate dealer regulator confirmed. Contact Nunavut Consumer Affairs.",
+    "url": "https://www.gov.nu.ca/community-and-government-services/information/consumer-affairs"
+   },
+   "inspection": null,
+   "notes": [
+    {
+     "text": "You cannot register a vehicle for highway use without proof of an insurance policy that meets the Insurance Act.",
+     "cites": [
+      {
+       "url": "https://www.nunavutlegislation.ca/en/consolidated-law/traffic-safety-act-consolidation",
+       "label": "Traffic Safety Act (Nunavut)",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.gov.nu.ca/en/service-nunavut/private-vehicle-registration-nunavut",
+       "label": "Nunavut government: Private vehicle registration",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The $200,000 minimum comes from the territory's driver's manual, which is a 2014 edition. The Insurance Act sets the amount.",
+     "cites": [
+      {
+       "url": "https://www.gov.nu.ca/sites/default/files/documents/2022-12/driversmanual_eng.pdf",
+       "label": "Nunavut Driver's Manual (2014 edition)",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "If someone without a licence drives your vehicle, both the driver and the owner are responsible.",
+     "cites": [
+      {
+       "url": "https://www.gov.nu.ca/sites/default/files/documents/2022-12/driversmanual_eng.pdf",
+       "label": "Nunavut Driver's Manual (2014 edition)",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.gov.nu.ca/sites/default/files/documents/2022-12/driversmanual_eng.pdf",
+     "label": "Nunavut Driver's Manual (2014 edition)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.gov.nu.ca/en/service-nunavut/private-vehicle-registration-nunavut",
+     "label": "Nunavut government: Private vehicle registration",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.nunavutlegislation.ca/en/consolidated-law/traffic-safety-act-consolidation",
+     "label": "Traffic Safety Act (Nunavut)",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "insurance": {
+   "regulator": {
+    "name": "Superintendent of Insurance, Department of Finance",
+    "url": "https://www.gov.nu.ca/en/taxation-and-insurance/insurance-licences"
+   },
+   "act": "Insurance Act, R.S.N.W.T. (Nu.) 1988, c. I-4",
+   "limitation": null,
+   "notes": [
+    {
+     "text": "Insurers, agents, adjusters, brokers and salespeople need a licence from the Superintendent. Insurer licences run to June 30 and the others to September 30.",
+     "cites": [
+      {
+       "url": "https://www.gov.nu.ca/en/taxation-and-insurance/insurance-licences",
+       "label": "Nunavut government: Insurance licences",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Nunavut does not license insurance agencies as companies. Each agent needs a personal licence.",
+     "cites": [
+      {
+       "url": "https://www.gov.nu.ca/en/taxation-and-insurance/insurance-licences",
+       "label": "Nunavut government: Insurance licences",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The Insurance Act has its own time limits for claims. We could not read their wording, so check the Act before a deadline.",
+     "cites": [
+      {
+       "url": "https://www.gov.nu.ca/sites/default/files/documents/2022-11/Insurance%20act.pdf",
+       "label": "Insurance Act (Nunavut)",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.gov.nu.ca/en/taxation-and-insurance/insurance-licences",
+     "label": "Nunavut government: Insurance licences",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.gov.nu.ca/sites/default/files/documents/2022-11/Insurance%20act.pdf",
+     "label": "Insurance Act (Nunavut)",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "business": {
+   "registry": {
+    "name": "Legal Registries, Department of Justice",
+    "url": "https://www.gov.nu.ca/justice/information/legal-registries"
+   },
+   "employmentAct": "Labour Standards Act, C.S.Nu., c. L-10",
+   "minimumWage": {
+    "value": "$20.17 an hour",
+    "effective": "September 1, 2026"
+   },
+   "salesTax": "GST 5% only (no territorial sales tax)",
+   "consumerAct": "Consumer Protection Act (Nunavut)",
+   "workersComp": {
+    "name": "Workers' Safety and Compensation Commission (WSCC)",
+    "url": "https://wscc.nt.ca/employer-services/register-business"
+   },
+   "limitation": "6 years for contracts and money owed, counted from when the claim arose. 2 years for injury to a person.",
+   "notes": [
+    {
+     "text": "If you do business under a name other than your own, file a declaration with Legal Registries within 60 days of first using it.",
+     "cites": [
+      {
+       "url": "https://www.gov.nu.ca/sites/default/files/forms/2025-05/Form_1_-_Package_DeclarationOfUseOfABusinessName__1_.pdf",
+       "label": "Nunavut Legal Registries: Declaration of use of a business name",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Employers must register with the WSCC within 10 business days of starting operations.",
+     "cites": [
+      {
+       "url": "https://wscc.nt.ca/employer-services/register-business",
+       "label": "WSCC: Register a business",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://wscc.nt.ca/sites/default/files/documents/Policy%20Manual%20-%20Updated%20June%2030%202026.pdf",
+       "label": "WSCC: Policy Manual, June 30, 2026",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Overtime is 1.5 times regular pay after 8 hours a day or 40 hours a week.",
+     "cites": [
+      {
+       "url": "https://www.nunavutlegislation.ca/en/file-download/download/public/7190",
+       "label": "Labour Standards Act (Nunavut)",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "An employer ending a job after 90 days must give two weeks' notice or pay instead. After three years, add one week for each extra year, up to eight weeks.",
+     "cites": [
+      {
+       "url": "https://www.nunavutlegislation.ca/en/file-download/download/public/7190",
+       "label": "Labour Standards Act (Nunavut)",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://nu-lsco.ca/faq-s",
+       "label": "Nunavut Labour Standards Compliance Office: Fact sheets",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.gov.nu.ca/en/newsroom/nunavuts-minimum-wage-increases-september-1-2017-hour-2026-06-30",
+     "label": "Nunavut government news release, June 30, 2026",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.gov.nu.ca/en/employment-training-and-career-development/labour-and-employment-standards-nunavut",
+     "label": "Nunavut government: Labour and employment standards",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.nunavutlegislation.ca/en/file-download/download/public/8460",
+     "label": "Limitation of Actions Act (Nunavut), s. 2",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/settle-canada/prepare-financially.html",
+     "label": "Government of Canada: Prepare financially (sales taxes)",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "statutes": [
+   {
+    "topic": "automotive",
+    "title": "Traffic Safety Act (formerly Motor Vehicles Act)",
+    "citation": "R.S.N.W.T. (Nu.) 1988, c. M-16",
+    "url": "https://www.nunavutlegislation.ca/en/consolidated-law/traffic-safety-act-consolidation",
+    "what": "Licences, registration, insurance and the rules of the road."
+   },
+   {
+    "topic": "automotive",
+    "title": "Motor Vehicle Registration and Licence Plate Regulations",
+    "citation": "under c. M-16",
+    "url": "https://www.nunavutlegislation.ca/en/consolidated-law/motor-vehicle-registration-and-licence-plate-regulations-consolidation",
+    "what": "How vehicles are registered and plated."
+   },
+   {
+    "topic": "automotive",
+    "title": "Motor Vehicle Equipment Regulations",
+    "citation": "under c. M-16",
+    "url": "https://www.nunavutlegislation.ca/en/consolidated-law/motor-vehicle-equipment-regulations-consolidation",
+    "what": "Lights, brakes and other equipment a vehicle must have."
+   },
+   {
+    "topic": "insurance",
+    "title": "Insurance Act",
+    "citation": "R.S.N.W.T. (Nu.) 1988, c. I-4",
+    "url": "https://www.gov.nu.ca/sites/default/files/documents/2022-11/Insurance%20act.pdf",
+    "what": "Insurers, agents and insurance contracts, including car insurance."
+   },
+   {
+    "topic": "insurance",
+    "title": "Insurance Regulations",
+    "citation": "under c. I-4",
+    "url": "https://www.nunavutlegislation.ca/en/file-download/download/public/4737",
+    "what": "Detailed rules under the Insurance Act."
+   },
+   {
+    "topic": "business",
+    "title": "Business Corporations Act",
+    "citation": "S.N.W.T. (Nu.) 1996, c. 19",
+    "url": "https://www.nunavutlegislation.ca/en/file-download/download/public/617",
+    "what": "Forming, running and closing a Nunavut corporation."
+   },
+   {
+    "topic": "business",
+    "title": "Labour Standards Act",
+    "citation": "C.S.Nu., c. L-10",
+    "url": "https://www.nunavutlegislation.ca/en/file-download/download/public/7190",
+    "what": "Minimum rules for pay, hours, leave and ending a job."
+   },
+   {
+    "topic": "business",
+    "title": "Consumer Protection Act",
+    "citation": "Nunavut",
+    "url": "https://www.nunavutlegislation.ca/en/consolidated-law/consumer-protection-act-official-consolidation",
+    "what": "Direct sales, credit and other consumer contracts."
+   },
+   {
+    "topic": "business",
+    "title": "Workers' Compensation Act",
+    "citation": "S.Nu. 2007, c. 15",
+    "url": "https://www.nunavutlegislation.ca/en/consolidated-law/workers-compensation-act-official-consolidation",
+    "what": "Workplace injury insurance and who must have it."
+   },
+   {
+    "topic": "business",
+    "title": "Limitation of Actions Act",
+    "citation": "C.S.Nu., c. L-100",
+    "url": "https://www.nunavutlegislation.ca/en/file-download/download/public/8460",
+    "what": "How long you have to start a lawsuit."
+   },
+   {
+    "topic": "business",
+    "title": "Personal Property Security Act",
+    "citation": "S.N.W.T. (Nu.) 1994, c. 8",
+    "url": "https://www.nunavutlegislation.ca/en/consolidated-law/personal-property-security-act-consolidation",
+    "what": "Liens on vehicles, equipment and other goods."
+   }
+  ]
+ }
+]

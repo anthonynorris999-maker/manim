@@ -1,0 +1,953 @@
+{
+ "act:A-10.4": {
+  "plain": "Sets rules needed when the federal government hands certain airports over to local airport authorities. It covers official languages, pensions for transferred staff, income tax relief, and how an authority can collect unpaid airport charges. It exists so airports can run smoothly under their new operators.",
+  "who": "Designated airport authorities, transferred employees, and airlines that owe airport fees",
+  "points": [
+   "Official Languages Act duties apply to an authority leasing an airport as if it were a federal institution (s. 4).",
+   "A qualifying airport authority pays no Part I income tax on income from an airport business (s. 8).",
+   "An authority can get a court order to seize and detain aircraft over unpaid airport fees (s. 9).",
+   "Certain aircraft are exempt from seizure (s. 10)."
+  ]
+ },
+ "act:A-11.2": {
+  "plain": "Lets breeders form official animal pedigree associations that register and identify animals and keep pedigree records. It aims to promote breed improvement and to protect people who raise and buy animals. Only animals the Minister considers to have significant value qualify. Associations make their own registration by-laws.",
+  "who": "Livestock and animal breeders, buyers of purebred animals, and pedigree associations",
+  "points": [
+   "Five or more qualified persons may apply to incorporate an association (s. 7).",
+   "Only one association may be incorporated for each distinct or evolving breed (s. 5).",
+   "Breed by-laws may only allow registration of animals that trace back to the breed's foundation stock (s. 28).",
+   "Issuing documents likely to be mistaken for official registration certificates is prohibited (s. 63)."
+  ]
+ },
+ "act:A-11.31": {
+  "plain": "Brings the Anishinabek Nation Governance Agreement, signed in 2022, into legal force. It lets participating First Nations and the Anishinabek Nation make their own laws on government, citizenship, culture and language, and replaces parts of the Indian Act once those laws are in place. The Agreement is not a treaty.",
+  "who": "Participating Anishinabek First Nations, their citizens, and governments dealing with them",
+  "points": [
+   "The Agreement is not a treaty under section 35 of the Constitution Act, 1982 (s. 3).",
+   "The Agreement prevails over conflicting federal Acts and regulations (s. 5).",
+   "Nations may make laws on choosing representatives, citizenship, government operations, and culture and language (s. 6).",
+   "Certain Indian Act provisions stop applying once a First Nation's related laws take effect (s. 7)."
+  ]
+ },
+ "act:A-13.7": {
+  "plain": "Creates the Atlantic Canada Opportunities Agency to support economic development in Nova Scotia, New Brunswick, Prince Edward Island and Newfoundland and Labrador. The goal is to raise incomes and job opportunities in the region, with a particular focus on small and medium-sized businesses. A federal minister is responsible for it.",
+  "who": "Atlantic Canadian businesses, communities and provincial governments",
+  "points": [
+   "The purpose is to increase economic opportunity and grow earned incomes and jobs in Atlantic Canada (s. 4).",
+   "The Minister coordinates federal economic development policies and programs for the region (s. 5).",
+   "The Agency is established to support development, especially through small and medium-sized enterprises (ss. 10, 12).",
+   "The Agency's president must report on operations within four months after each fiscal year ends (s. 21)."
+  ]
+ },
+ "act:B-4": {
+  "plain": "Sets the legal rules for bills of exchange, cheques and promissory notes. It explains what makes each one valid, how they pass from person to person, when payment is due, and who is liable if something goes wrong, such as a forged signature. Special rules apply to cheques.",
+  "who": "Anyone who writes, receives, endorses or deposits cheques or notes, including banks",
+  "points": [
+   "A bill of exchange is a signed, unconditional written order to pay a fixed sum of money (s. 16).",
+   "A forged or unauthorized signature is generally wholly inoperative (s. 48).",
+   "A cheque is a bill drawn on a bank and payable on demand (s. 165).",
+   "A promissory note is a signed, unconditional written promise to pay a sum of money (s. 176)."
+  ]
+ },
+ "act:B-8.05": {
+  "plain": "Clears the way for a bridge across the Detroit River between Windsor, Ontario and Detroit, along with a parkway and related works. It exempts the project from several federal laws and approval requirements and allows a corporation to build and run the bridge. The aim is to strengthen trade.",
+  "who": "Bridge builders and operators, Windsor residents, and cross-border travellers",
+  "points": [
+   "Several laws, including the Fisheries Act and Species at Risk Act, do not apply to construction (s. 3).",
+   "The Impact Assessment Act generally does not apply, except to later expansion, decommissioning or abandonment (s. 4).",
+   "A plan addressing navigation impacts and design must be filed with the Minister before construction begins (s. 7).",
+   "The bridge corporation is not an agent of the Crown (s. 19)."
+  ]
+ },
+ "act:B-9.854": {
+  "plain": "Puts into law parts of the federal budget tabled on February 23, 2005. It changes tax and other laws, creates some new programs and bodies, and authorizes one-time payments to organizations, provinces, territories and trusts. Much of it is now historical. Check current law before relying on any change it made.",
+  "who": "Taxpayers, provinces, territories and organizations named for payments",
+  "points": [
+   "Up to $120 million could be paid to a trust supporting the territories' Northern Strategy (s. 30).",
+   "Up to $40 million was authorized for the Aboriginal Healing Foundation (s. 52).",
+   "Infrastructure payments to a province, territory or First Nation require an agreement first (s. 84).",
+   "A $200 million payment to Quebec supported its parental insurance plan agreement (s. 138)."
+  ]
+ },
+ "act:B-9.9": {
+  "plain": "Continues the Federal Business Development Bank as the Business Development Bank of Canada. The Bank supports Canadian entrepreneurs with financing and management services, giving particular attention to small and medium-sized businesses. It can lend, invest, give guarantees and raise its own funds. A board of directors oversees it.",
+  "who": "Canadian entrepreneurs, especially owners of small and medium-sized businesses",
+  "points": [
+   "The Bank's purpose is to support Canadian entrepreneurship through financial and management services (s. 4).",
+   "It may make loans or investments and give guarantees (s. 14).",
+   "It may borrow money, including by issuing debt obligations (s. 18).",
+   "Dividends cannot be paid if the Bank could not then pay its debts as they come due (s. 25)."
+  ]
+ },
+ "act:C-1.5": {
+  "plain": "Gives the force of law in Canada to the income tax convention between Canada and Brazil, as amended by a protocol. It is a tax treaty, and it takes priority over other laws that conflict with it.",
+  "who": "People and businesses with tax dealings in both Canada and Brazil",
+  "points": [
+   "The convention has the force of law while it remains in force (s. 21).",
+   "The convention and this Part prevail over inconsistent laws (s. 22).",
+   "The Minister of National Revenue may make regulations to carry it out (s. 23)."
+  ]
+ },
+ "act:C-1.6": {
+  "plain": "Implements the free trade agreement between Canada and Chile, signed in 1996, and related agreements. Its goals include removing barriers to trade in goods and services between the two countries and promoting fair competition. It also sets up the administrative pieces needed to run the agreement.",
+  "who": "Businesses trading goods and services between Canada and Chile, and the federal government",
+  "points": [
+   "The Act aims to eliminate trade barriers and increase fair competition between Canada and Chile (s. 4).",
+   "Apart from Article C-02 of the agreement, nothing applies to natural water (s. 7).",
+   "The agreement is approved (s. 9).",
+   "Rosters and committee appointments support dispute panels and related bodies (ss. 14, 15)."
+  ]
+ },
+ "act:C-1.68": {
+  "plain": "Protects the public from dangerous consumer products made in, sold in or imported into Canada. It bans selling hazardous or recalled goods, requires businesses to report serious incidents, and lets the government inspect, order recalls and penalize violations. Some products are excluded. Offences can bring large fines and jail time.",
+  "who": "Manufacturers, importers, sellers and buyers of consumer products",
+  "points": [
+   "Manufacturers and importers must not make, import, advertise or sell products that are a danger to health or safety (s. 7).",
+   "Businesses have reporting duties when a product incident occurs (s. 14).",
+   "The Minister may order a recall of a dangerous product (s. 31).",
+   "Many offences carry fines up to $5,000,000 and up to two years in prison on indictment (s. 41)."
+  ]
+ },
+ "act:C-1.7": {
+  "plain": "Sets out how federally incorporated cooperatives are formed and run. Cooperatives are businesses their members own and manage democratically. The law covers membership, shares, directors, meetings and records, and controls who may call themselves a co-op. It also aims to make cooperative business law more uniform across Canada.",
+  "who": "Members, directors and founders of cooperatives operating in two or more provinces",
+  "points": [
+   "A cooperative can be incorporated only if it will operate in two or more provinces (s. 3).",
+   "At least three people, or one or more cooperative entities, may apply to incorporate (s. 8).",
+   "A cooperative has the capacity and powers of a natural person (s. 26).",
+   "Other businesses commit an offence by holding themselves out as a cooperative using words like co-op (s. 25)."
+  ]
+ },
+ "act:C-10.5": {
+  "plain": "Lets the federal government insure objects lent to travelling exhibitions. When a museum, gallery, archive or library in Canada organizes or hosts a show, the government can agree to compensate owners for loss or damage.",
+  "who": "Public museums, galleries, archives, libraries and owners who lend objects",
+  "points": [
+   "The Minister may agree to fully or partly indemnify owners for loss or damage (s. 3).",
+   "Eligible institutions must be publicly owned, educational or cultural, run for public benefit, and exhibit objects (s. 2).",
+   "The Minister may hire experts for advice (s. 4)."
+  ]
+ },
+ "act:C-10.55": {
+  "plain": "Gives the force of law in Canada to the tax convention between Canada and the United Arab Emirates, as amended by a protocol. It is a tax treaty that overrides conflicting laws, subject to certain exceptions.",
+  "who": "People and businesses with tax dealings in Canada and the United Arab Emirates",
+  "points": [
+   "The convention has the force of law while it is in force (s. 3).",
+   "It generally prevails over inconsistent laws (s. 4).",
+   "The Minister of National Revenue may make regulations to carry it out (s. 5)."
+  ]
+ },
+ "act:C-11.4": {
+  "plain": "Authorizes the federal government to sell Canadian Arsenals Limited, a government-owned company, by selling its shares or assets. It also deals with the company's changed status and employee pensions. This is a narrow, historical law.",
+  "who": "Canadian Arsenals Limited, its employees and buyers",
+  "points": [
+   "The Minister may sell any or all government-held shares on approved terms (s. 3).",
+   "The company ceases to be an agent of the Crown (s. 9).",
+   "Certain employees could keep federal pension coverage under stated conditions (s. 12)."
+  ]
+ },
+ "act:C-13.4": {
+  "plain": "Creates the Canadian Centre on Substance Abuse to raise awareness about alcohol and drug abuse and to encourage Canadians to help reduce the harm. It supports cooperation among governments and others and promotes effective programs. It can review government policies and programs on these issues.",
+  "who": "Canadians affected by alcohol and drug abuse, governments, businesses and program providers",
+  "points": [
+   "The Centre is established as a corporation (s. 2).",
+   "It may review and comment on alcohol and drug policies and programs (s. 4).",
+   "A board of a chairperson and up to 12 other directors manages it (s. 6).",
+   "The Centre is not an agent of the Crown (s. 26)."
+  ]
+ },
+ "act:C-13.7": {
+  "plain": "Allowed the federal government to give financial help to the Canadian Commercial Bank in 1985. This is a narrow, historical measure tied to a memorandum of intent tabled in the House of Commons.",
+  "who": "The Canadian Commercial Bank and the federal government",
+  "points": [
+   "The Minister of State (Finance) may make assistance agreements and acquire certain bank assets, rights and debentures (s. 2).",
+   "Seventy-five million dollars was appropriated from the Consolidated Revenue Fund (s. 3)."
+  ]
+ },
+ "act:C-15.31": {
+  "plain": "Canada's main federal law on preventing pollution and protecting the environment and human health. It covers toxic substances, information gathering, public participation and enforcement, with the aim of sustainable development. It also gives residents ways to ask for investigations of suspected offences. The federal government has duties to apply these protections.",
+  "who": "Businesses that make, use or release substances, federal bodies, and the public",
+  "points": [
+   "The federal government must apply the precautionary principle and protect health, including that of vulnerable populations (s. 2).",
+   "An Environmental Registry gives access to documents under the Act (s. 12).",
+   "A resident aged 18 or older may ask the Minister to investigate an alleged offence (s. 17).",
+   "Regulations may limit how much of a listed toxic substance is released (s. 93)."
+  ]
+ },
+ "act:C-16.5": {
+  "plain": "Creates the Canadian Food Inspection Agency, which brings federal inspection of food, animal health and plant health under one body. It enforces several related laws and can have risky products recalled. The aim includes consumer protection and consistent safety standards. The Minister of Agriculture and Agri-Food is responsible for it.",
+  "who": "Food producers, sellers, farmers and consumers",
+  "points": [
+   "The Agency is a body corporate that acts only as an agent of the Crown (s. 3).",
+   "It enforces laws including the Safe Food for Canadians Act and Health of Animals Act (s. 11).",
+   "The Minister may order a recall of products posing a public, animal or plant health risk (s. 19).",
+   "Breaking a recall order can bring a fine up to $50,000, up to six months in jail, or both (s. 19)."
+  ]
+ },
+ "act:C-21": {
+  "plain": "Establishes the Canadian Payments Association, which runs national systems for clearing and settling payments between financial institutions. The Act also lets the government oversee major payment systems. It sets out membership, governance and the Minister's powers. The aim is safe and efficient movement of money between institutions.",
+  "who": "Banks, other payment institutions, payment system operators and their users",
+  "points": [
+   "The Association is a corporation that is not an agent of the Crown (s. 3).",
+   "Members include the Bank of Canada and every bank (s. 4).",
+   "The Minister may issue written directives to the Association in the public interest (s. 19.3).",
+   "The Minister may designate national or significant payment systems for oversight (s. 37)."
+  ]
+ },
+ "act:C-27.55": {
+  "plain": "Lets the government use security and criminal intelligence to deny or remove charitable registration from groups linked to support for terrorism. Ministers sign a certificate, and a Federal Court judge decides whether it is reasonable. It aims to protect trust in registered charities. Charities can ask for review in some cases.",
+  "who": "Registered charities and organizations applying for charitable status",
+  "points": [
+   "Two ministers may sign a certificate on reasonable grounds of support for listed terrorist entities (s. 4).",
+   "A judge must quash a certificate that is not reasonable (s. 7).",
+   "A judge's ruling is final, with no appeal or judicial review (s. 8).",
+   "A certificate lasts seven years unless cancelled earlier (s. 13)."
+  ]
+ },
+ "act:C-28.5": {
+  "plain": "Provides a monthly special allowance for children under 18 who are maintained by an agency, institution, foster home or similar caregiver. The money is for the child's care and maintenance. It is usually paid to the organization that looks after the child. Applications must be made and approved first.",
+  "who": "Child welfare agencies, institutions, Indigenous governing bodies, foster parents and children in care",
+  "points": [
+   "A monthly allowance is paid for each eligible child from the Consolidated Revenue Fund (s. 3).",
+   "An application and approval are required (s. 4).",
+   "The allowance cannot be assigned or charged (s. 7).",
+   "Money received without entitlement must be returned as soon as possible (s. 9)."
+  ]
+ },
+ "act:C-29.4": {
+  "plain": "Establishes the Department of Citizenship and Immigration and sets out the Minister's responsibilities. It also lets the Minister sign agreements with provinces, foreign governments and international organizations, and governs sharing of personal information within and outside the department. It is a short founding law for the department.",
+  "who": "Immigration and citizenship applicants, provinces and foreign governments",
+  "points": [
+   "The department is headed by the Minister of Citizenship and Immigration (s. 2).",
+   "The Minister handles federal citizenship and immigration matters not assigned elsewhere (s. 4).",
+   "Agreements may support policies and programs, including collecting and sharing information (s. 5).",
+   "Services involving biometric information may be provided for foreign governments (s. 5.1)."
+  ]
+ },
+ "act:C-3.6": {
+  "plain": "Helps families save for a child's education after high school. The government can add grants to registered education savings plans and pay a Canada Learning Bond into eligible children's plans. It also requires the Minister to promote these programs. The money is meant for post-secondary studies.",
+  "who": "Parents, other plan subscribers, children and education savings plan providers",
+  "points": [
+   "The purpose is to encourage saving for children's post-secondary education from early childhood (s. 3).",
+   "Education savings grants may be paid on contributions for beneficiaries under 17 (s. 5).",
+   "A Canada Learning Bond may be paid for beneficiaries born after 2003 and under 21 (s. 6).",
+   "The Minister must publicize the grants and bonds (s. 3.1)."
+  ]
+ },
+ "act:C-31.4": {
+  "plain": "Implements the agreement between Canada and the United States on cooperating on the Civil Lunar Gateway, signed in 2020. It gives the Minister powers to obtain information and protects confidential information and goods received under the agreement. It also sets limits on how such material can be shared.",
+  "who": "People and organizations holding information or goods connected to the Lunar Gateway",
+  "points": [
+   "The Act fulfils Canada's obligations under the agreement (s. 3).",
+   "The Minister may order a person to provide relevant information or documents (s. 7).",
+   "Confidential information generally cannot be disclosed without the provider's written consent (s. 8).",
+   "Certain goods and data must be destroyed or returned after use (s. 9)."
+  ]
+ },
+ "act:C-33.6": {
+  "plain": "Creates a College to regulate immigration and citizenship consultants in the public interest. The College sets qualification and practice standards, issues licences, handles complaints and discipline, and can go to court against unlicensed people posing as consultants. Its board can make by-laws to carry out this work.",
+  "who": "Immigration and citizenship consultants and people who hire them",
+  "points": [
+   "The College's purpose is to regulate consultants and protect the public (s. 4).",
+   "Complaints and Discipline Committees are established (s. 29).",
+   "The Registrar issues licences to applicants who meet the requirements (s. 33).",
+   "Non-licensees must not use titles such as immigration consultant in a misleading way (s. 77)."
+  ]
+ },
+ "act:C-41.01": {
+  "plain": "Governs federal cooperative credit associations: how they are incorporated, owned, managed and supervised, and what business they may carry on. Their work centres on financial services for members and other cooperative bodies. Applications and supervision involve the Superintendent, and the law restricts associations mainly to financial services and related activities.",
+  "who": "Cooperative credit associations, credit societies, their members and directors",
+  "points": [
+   "An association has the capacity and powers of a natural person, subject to the Act (s. 16).",
+   "Applications to incorporate are filed with the Superintendent (s. 25).",
+   "Anyone objecting to a proposed incorporation has 30 days after the last publication to object in writing (s. 26).",
+   "Business is limited largely to financial services and related activities (s. 375)."
+  ]
+ },
+ "act:C-6.15": {
+  "plain": "Gives the force of law in Canada to the tax agreement between Canada and Hong Kong, as amended by a protocol. It is a tax treaty that generally overrides conflicting laws.",
+  "who": "People and businesses with tax dealings in Canada and Hong Kong",
+  "points": [
+   "The agreement has the force of law while it is in force (s. 3).",
+   "It generally prevails over inconsistent laws (s. 4).",
+   "References to a country or state include Hong Kong where needed (s. 4.1)."
+  ]
+ },
+ "act:C-6.16": {
+  "plain": "Implements the Comprehensive Economic Partnership Agreement between Canada and Indonesia, signed in Ottawa in 2025. It aims to set up free trade and expand business between the two countries. It also requires checks on how Canadian companies behave in Indonesia. Some customs, tariff and investment laws are also amended.",
+  "who": "Canadian and Indonesian traders, investors and Canadian companies operating in Indonesia",
+  "points": [
+   "The Act aims to establish a free trade area and expand reciprocal trade (s. 7).",
+   "Nothing in the Act or agreement applies to natural surface or ground water (s. 4).",
+   "The Minister must ensure Canadian companies in Indonesia follow the agreement's principles and guidelines (s. 15.1).",
+   "A process must exist for complaints of non-compliance (s. 15.1)."
+  ]
+ },
+ "act:C-6.3": {
+  "plain": "Gives the force of law in Canada to the tax convention between Canada and Ireland. It is a tax treaty that generally takes priority over conflicting laws.",
+  "who": "People and businesses with tax dealings in Canada and Ireland",
+  "points": [
+   "The convention has the force of law while it is in force (s. 3).",
+   "It generally prevails over inconsistent laws (s. 4).",
+   "The Minister of National Revenue may make regulations to carry it out (s. 5)."
+  ]
+ },
+ "act:C-6.4": {
+  "plain": "Implements the free trade agreement between Canada and Israel, signed in 1996 and amended by a 2018 protocol. It aims to strengthen commercial ties and reduce tariffs and other barriers so Canadian businesses can better access the Israeli market. It also makes related changes to other federal laws.",
+  "who": "Businesses trading between Canada and Israel",
+  "points": [
+   "Federal laws implementing the agreement are read consistently with it (s. 3).",
+   "Lawsuits to enforce rights arising solely under Part I need the Attorney General's consent (s. 6).",
+   "Nothing in the Act or agreement applies to natural water (s. 7).",
+   "The agreement is approved (s. 8)."
+  ]
+ },
+ "act:C-7.8": {
+  "plain": "Implements an agreement between Canada and Nova Scotia for joint management of offshore petroleum resources and revenue sharing, and extends joint management to offshore renewable energy such as power generated at sea. A joint regulator oversees activity in the offshore area. Both governments have a say in major decisions.",
+  "who": "Offshore petroleum and renewable energy companies, Nova Scotia and Canada",
+  "points": [
+   "The Canada-Nova Scotia Offshore Energy Regulator is established jointly with the province (s. 9).",
+   "Some federal energy laws do not apply in the offshore area (s. 8).",
+   "The petroleum Accord does not apply to offshore renewable energy (s. 7.1).",
+   "The Regulator may prohibit petroleum interests in specified areas by order (s. 57)."
+  ]
+ },
+ "act:D-1.5": {
+  "plain": "Brings the Déline Final Self-Government Agreement, signed in 2015, into legal force. The agreement is a modern treaty that sets up self-government for Déline in the Northwest Territories. It overrides conflicting federal law. It also changes related federal laws and addresses how Déline law and other laws interact.",
+  "who": "Déline First Nation citizens, the Déline government, and others dealing with them",
+  "points": [
+   "The agreement is a treaty under sections 25 and 35 of the Constitution Act, 1982 (s. 3).",
+   "The agreement is approved and has the force of law (s. 4).",
+   "It prevails over this Act and other federal law where they are inconsistent (s. 5).",
+   "Parties must be notified when certain issues arise about the agreement or Déline law (s. 18)."
+  ]
+ },
+ "act:D-1.57": {
+  "plain": "Supports the Canadian Dental Care Plan by requiring certain employers and payers to report on tax information slips whether payees or their families had access to dental coverage. The information is used to run the plan, not to collect income tax. Penalties can apply to filers who fail to comply.",
+  "who": "Employers, pension and other payers who file information returns, and their payees",
+  "points": [
+   "Filers of certain information returns must indicate dental coverage details for each payee (s. 4).",
+   "The information is for administering the dental plan, not the Income Tax Act (s. 6).",
+   "Violations can lead to penalties, recoverable as debts to the Crown (ss. 8, 11)."
+  ]
+ },
+ "act:D-2.8": {
+  "plain": "Limits how much promoters may charge people for help claiming the disability tax credit. Promoters who charge more than the maximum face penalties and must report it. The aim is to protect people with disabilities and their families. It applies to promoters' fees for disability tax credit requests.",
+  "who": "Disability tax credit promoters, people claiming the credit and their families",
+  "points": [
+   "Promoters must not charge more than the maximum fee (s. 3).",
+   "The penalty is $1,000 plus an amount based on the excess fee (s. 3).",
+   "Failing to report can bring a fine of $1,000 to $25,000 on summary conviction (s. 6).",
+   "Charging excess fees can bring a fine of 100% to 200% of the excess (s. 7)."
+  ]
+ },
+ "act:E-0.6": {
+  "plain": "Puts into law parts of the March 21, 2013 federal budget and other measures. It amends tax, banking, immigration and other laws, authorizes payments to certain organizations, creates the Department of Foreign Affairs, Trade and Development Act and allows Ridley Terminals Inc. to be sold.",
+  "who": "Taxpayers, financial institutions, funded organizations and others affected by amended laws",
+  "points": [
+   "Up to $18,000,000 was authorized for the Canadian Youth Business Foundation (s. 126).",
+   "The Department of Foreign Affairs, Trade and Development Act was enacted (s. 174).",
+   "The government may reorganize and sell all or part of Ridley Terminals Inc. (ss. 201, 202)."
+  ]
+ },
+ "act:E-0.8": {
+  "plain": "Implements parts of the February 11, 2014 federal budget and other measures. It changes many tax and other laws, enacts an agreement on sharing tax information with the United States, makes certain veterans' payments, and dissolves the Enterprise Cape Breton Corporation. This is an omnibus budget law.",
+  "who": "Taxpayers, veterans, Cape Breton organizations and others affected by the amended laws",
+  "points": [
+   "Enacted the Canada-United States Enhanced Tax Information Exchange Agreement Implementation Act (s. 99).",
+   "Provided amounts to certain people affected by how earnings loss benefits were calculated (s. 102).",
+   "Dissolved the Enterprise Cape Breton Corporation (s. 180).",
+   "Transferred most of its assets and obligations to the Atlantic Canada Opportunities Agency (s. 181)."
+  ]
+ },
+ "act:E-0.9": {
+  "plain": "Implements parts of the April 21, 2015 federal budget and other measures. It amends income tax rules, family benefits and many other laws, and creates new ones, including a balanced budget law and a law on preventing terrorist travel. Much of it works by changing existing statutes.",
+  "who": "Taxpayers, families and people affected by the many amended laws",
+  "points": [
+   "Enacted the Federal Balanced Budget Act (s. 41).",
+   "Enacted the Prevention of Terrorist Travel Act (s. 42).",
+   "Amendments to the Universal Child Care Benefit Act took effect on July 1, 2015 (s. 40)."
+  ]
+ },
+ "act:E-3.1": {
+  "plain": "Temporarily paused parts of the process for redrawing federal electoral district boundaries after the 1991 census. Parliament could make other rules; otherwise the suspended sections would revive in 1995. This is a historical, narrow law.",
+  "who": "Electoral boundaries commissions and voters",
+  "points": [
+   "Parts of the Electoral Boundaries Readjustment Act were suspended until Parliament provided otherwise, or until June 22, 1995 (s. 2).",
+   "Existing commissions were temporarily discharged of duties after filing their reports (s. 3).",
+   "The 1992 suspension Act was repealed (s. 5)."
+  ]
+ },
+ "act:E-6.4": {
+  "plain": "Sets energy efficiency rules for products that use energy and promotes alternative energy sources. Dealers may not ship products between provinces or import them unless they meet the standards and labelling rules. Inspectors can check, seize and detain products. The federal government also promotes efficiency through other programs and statistics.",
+  "who": "Manufacturers, importers, sellers and buyers of energy-using products",
+  "points": [
+   "Products shipped between provinces or imported must meet standards and required labelling (s. 4).",
+   "Dealers must give the Minister prescribed information about their products (s. 5).",
+   "Inspectors may inspect and seize (ss. 10, 11).",
+   "The Governor in Council may make exemptions and other regulations (s. 25)."
+  ]
+ },
+ "act:F-10.6": {
+  "plain": "Requires many government institutions and businesses to report each year on what they do to prevent forced labour and child labour in their supply chains. It also amends the Customs Tariff. The goal is to help fight modern slavery. Reports are made to the Minister and kept in a public registry.",
+  "who": "Federal institutions and businesses that produce, sell or import goods",
+  "points": [
+   "Government institutions must report annually by May 31 (s. 6).",
+   "Covered entities must also report by May 31 each year (s. 11).",
+   "Inspectors may enter places, and the Minister may order corrective measures (ss. 15, 18).",
+   "Failing to report or giving false information can bring a fine up to $250,000 (s. 19)."
+  ]
+ },
+ "act:F-11.64": {
+  "plain": "Lets the federal government make regulations for commercial and industrial projects on reserve lands when a First Nation asks. It fills gaps in federal law so these projects can be properly regulated and support economic development. It also covers a land registration system. Regulations apply only to reserve lands described in them.",
+  "who": "First Nations, developers working on reserve lands and provinces",
+  "points": [
+   "Regulations may govern commercial or industrial undertakings on described reserve lands (s. 3).",
+   "Regulations may set up a registry of interests in reserve lands (s. 4.1).",
+   "A First Nation council resolution requesting regulations is required first (s. 5).",
+   "A provincial official or body can act only under an agreement with the province and First Nation (s. 5)."
+  ]
+ },
+ "act:F-13": {
+  "plain": "Creates the Freshwater Fish Marketing Corporation, which buys, processes and markets freshwater fish, and regulates trade in fish between provinces and abroad. It aims for orderly marketing and better returns for fishers in participating areas. The Corporation acts as an agent of the federal government.",
+  "who": "Commercial freshwater fishers, fish buyers, exporters and participating provinces",
+  "points": [
+   "The Corporation is established with a board including directors for participating provinces (s. 3).",
+   "It may buy, prepare and sell fish and fish products (s. 7).",
+   "Subject to limits, it has the exclusive right to market fish in interprovincial and export trade (s. 22).",
+   "It may set initial and final prices and pool receipts (s. 23)."
+  ]
+ },
+ "act:F-29": {
+  "plain": "Protects Canadian interests against certain actions of foreign states and courts that affect international trade or commerce. The Attorney General can block the handing over of records, limit compliance with foreign measures and stop some foreign judgments from being enforced in Canada. It can also let affected parties recover money.",
+  "who": "Canadian businesses involved in international trade and foreign proceedings",
+  "points": [
+   "The Attorney General may issue orders about producing records and giving information to foreign tribunals (s. 3).",
+   "Breaking certain orders can bring fines up to $1,500,000 for corporations (s. 7).",
+   "Individuals can face up to five years in prison on indictment (s. 7).",
+   "Some affected parties may sue in Canada to recover amounts paid under foreign judgments (s. 9)."
+  ]
+ },
+ "act:F-30": {
+  "plain": "Gives the Minister of Natural Resources duties for forestry research and lets the government set aside Forest Experimental Areas. Regulations protect and manage those lands.",
+  "who": "Forestry researchers, provinces and people using experimental forest lands",
+  "points": [
+   "The Minister must provide for research on forest resources and products (s. 3).",
+   "Federal lands, or lands provided by agreement with a province, may become experimental areas (s. 4).",
+   "Breaking the regulations can bring a fine up to $500, up to six months in jail, or both (s. 7)."
+  ]
+ },
+ "act:F-30.4": {
+  "plain": "Forgave certain development loan debts owed to Canada by some countries in sub-Saharan Africa and removed them from federal accounts. This is a narrow, historical measure.",
+  "who": "Countries listed in the schedule and the federal government",
+  "points": [
+   "The listed official development assistance debts are forgiven (s. 2).",
+   "The amounts are written off and deleted from the accounts of Canada (s. 3)."
+  ]
+ },
+ "act:F-7.3": {
+  "plain": "Requires the federal government to create a national framework for suicide prevention. It recognizes suicide as a public health issue as well as a mental health one, and calls for consultation and regular public reporting.",
+  "who": "Federal departments, provinces, territories, organizations and the public",
+  "points": [
+   "The framework must designate a federal entity with responsibilities for suicide prevention (s. 2).",
+   "Consultations with organizations and governments must begin within 180 days (s. 3).",
+   "The entity reports within four years and every two years after that (s. 4)."
+  ]
+ },
+ "act:F-7.8": {
+  "plain": "An older federal law, from 1970, allowing fiscal payments to provinces and tax collection agreements. It deals with equalization, revenue stabilization, succession duty and post-secondary education adjustment payments, many tied to past fiscal years.",
+  "who": "Provincial governments and the federal Department of Finance",
+  "points": [
+   "Equalization payments could be made for fiscal years from April 1967 to March 1972 (s. 3).",
+   "Stabilization payments may be made to provinces (s. 4).",
+   "Payments may go to provinces that do not levy a succession duty (s. 5).",
+   "The Act provides for tax collection agreements with provinces (s. 20)."
+  ]
+ },
+ "act:F-8.6": {
+  "plain": "Requires the federal government to prepare a Federal Sustainable Development Strategy with goals and targets, and to do so openly and with accountability to Parliament. Designated federal bodies help develop it, and an advisory council provides input. The strategy is renewed on a regular cycle.",
+  "who": "Federal departments and designated bodies, Parliament and the public",
+  "points": [
+   "A committee of the Privy Council oversees the strategy (s. 6).",
+   "An advisory council includes provincial, territorial, Indigenous, environmental, business and labour representatives (s. 8).",
+   "A strategy must be developed at least once every three years (s. 9).",
+   "The strategy is approved by the Governor in Council and tabled in Parliament (s. 10)."
+  ]
+ },
+ "act:G-2.5": {
+  "plain": "Bans genetic discrimination. No one may require you to take a genetic test, or share its results, as a condition of providing goods or services or making a contract. Using your results needs your written consent, with exceptions for health care providers and researchers. Offences can bring large fines or prison.",
+  "who": "Everyone, especially employers, insurers, service providers and people who have genetic tests",
+  "points": [
+   "Requiring a genetic test as a condition of goods, services or contracts is prohibited (s. 3).",
+   "Requiring disclosure of results, or refusing service on that basis, is prohibited (s. 4).",
+   "Collecting, using or disclosing results in these settings needs written consent (s. 5).",
+   "On indictment, the maximum is a $1,000,000 fine, five years in prison, or both (s. 7)."
+  ]
+ },
+ "act:G-3.3": {
+  "plain": "Introduces a global minimum tax. Large multinational groups that meet a revenue threshold may owe a top-up tax when their profits are taxed too lightly. The law sets out how to calculate income, covered taxes and any amount owed, and how it is filed and enforced.",
+  "who": "Large multinational enterprise groups and their entities with Canadian connections",
+  "points": [
+   "A group qualifies if revenue meets the threshold in at least two of the four preceding years (s. 9).",
+   "A top-up tax is calculated and payable for certain groups (s. 15).",
+   "A required information return must be filed by the due date (s. 60).",
+   "Taxpayers have 90 days to object to an assessment (s. 87)."
+  ]
+ },
+ "act:G-6": {
+  "plain": "Allows rules to control traffic on land owned or occupied by the federal government, such as speed, parking and one-way routes. Vehicle owners can be held responsible for violations.",
+  "who": "Drivers and vehicle owners on federal property",
+  "points": [
+   "Regulations may control speed, parking, routes and obstruction (s. 2).",
+   "Owners are liable for violations unless the vehicle was used without their consent (s. 3).",
+   "A signed certificate can serve as evidence of federal ownership or occupancy (s. 4)."
+  ]
+ },
+ "act:H-2.7": {
+  "plain": "Lets suppliers ask to keep certain hazardous product information, such as chemical names, confidential as business information. The Minister reviews each claim and can order changes to safety data sheets or labels, while still allowing disclosure in emergencies and other listed situations. Claims are filed with the Minister.",
+  "who": "Suppliers and users of hazardous products, workers and medical professionals",
+  "points": [
+   "Suppliers may file a claim to exempt confidential business information from disclosure (s. 11).",
+   "The Minister must review each claim and notify the claimant of the decision and reasons (ss. 12, 13).",
+   "Confidential information may be disclosed without consent for serious and imminent danger (s. 27).",
+   "Physicians may receive it to diagnose or treat someone in an emergency (s. 29)."
+  ]
+ },
+ "act:H-3.7": {
+  "plain": "Supports the Hibernia offshore oil project off Newfoundland. It lets the federal government enter agreements offering financial help, including a capital contribution and loan guarantees, and sets which federal and provincial laws apply offshore. This is a project-specific law. It also amends related federal laws.",
+  "who": "Hibernia project participants, the federal government and offshore workers and businesses",
+  "points": [
+   "Agreements may include a capital contribution up to one billion forty million dollars (s. 3).",
+   "The Minister may issue guarantees and take security under those agreements (s. 4).",
+   "Certain federal banking, insolvency and commerce laws apply offshore (s. 7).",
+   "Newfoundland security interest laws apply offshore, with changes if prescribed (s. 8)."
+  ]
+ },
+ "act:H-5.7": {
+  "plain": "Establishes the Department of Employment and Social Development and the Canada Employment Insurance Commission. It covers Social Insurance Numbers, protection of personal information held for programs, and the Social Security Tribunal and Board of Appeal. It is the organizing law for many federal social programs.",
+  "who": "Users of federal employment and social programs, workers and benefit claimants",
+  "points": [
+   "The department deals with human resources, skills and social development matters (ss. 3, 5).",
+   "The Commission is a body corporate and an agent of the Crown (s. 26).",
+   "Misusing a Social Insurance Number is prohibited (s. 28.4).",
+   "Rules govern how program information is protected and shared (s. 31)."
+  ]
+ },
+ "act:I-18.1": {
+  "plain": "Retroactively validates certain actions under the international development financial institutions law relating to two environmental funds, the Global Environment Facility Trust Fund and the Montreal Protocol fund. It fixes the effective date of an order. This is narrow and historical.",
+  "who": "The federal government and the two named international funds",
+  "points": [
+   "Certain actions since November 15, 1994 are deemed validly taken (s. 1).",
+   "The Act stops applying once a later order comes into force or is revoked (s. 2)."
+  ]
+ },
+ "act:I-19.3": {
+  "plain": "Gives ministers tools to deliver international financial assistance, including sovereign loans to foreign states or other recipients, innovative financing such as guarantees, and repayable contributions for climate change programs. Ministers can charge fees and interest. The tools support federal international assistance programs, and regulations set limits on their use.",
+  "who": "Foreign states, organizations receiving aid and the foreign affairs ministers",
+  "points": [
+   "Loans may be made to foreign states or others under a sovereign loans program (s. 3).",
+   "Obligations may be guaranteed under innovative financing programs (s. 4).",
+   "Shares may be acquired and sold under climate change programs (s. 5).",
+   "Fees and interest may be charged under the regulations (s. 6)."
+  ]
+ },
+ "act:I-3.31": {
+  "plain": "Contains transition rules for the major income tax reform of 1971 and the 1985 revision of federal statutes. It explains how older tax provisions apply to later years, so earlier transactions are treated fairly. It is technical and mostly relevant to long-held property. The rules are read together with the Income Tax Act.",
+  "who": "Taxpayers and advisors dealing with pre-1972 transactions or property",
+  "points": [
+   "The 1971 changes apply to the 1972 and later taxation years (s. 9).",
+   "Special rules apply to certain amounts paid to non-residents on obligations issued before 1976 (s. 10).",
+   "Transitional rules cover capital gains valuation day and capital gains (ss. 24, 26)."
+  ]
+ },
+ "act:I-3.53": {
+  "plain": "Gives the force of law to tax treaties Canada made with Vietnam, Croatia and Chile to avoid double taxation and prevent tax evasion. Each treaty generally overrides conflicting laws. The Minister of National Revenue may make regulations to carry them out.",
+  "who": "People and businesses with tax dealings in Canada and Vietnam, Croatia or Chile",
+  "points": [
+   "The Vietnam agreement is approved while in force (s. 4).",
+   "It generally prevails over inconsistent laws (s. 5).",
+   "Separate Parts approve the Croatia agreement and Chile convention (ss. 10, 16)."
+  ]
+ },
+ "act:I-3.54": {
+  "plain": "Implements tax treaties and protocols with Kyrgyzstan, Lebanon, Algeria, Bulgaria, Portugal, Uzbekistan, Jordan, Japan and Luxembourg to avoid double taxation and prevent tax evasion. Some Parts approve new treaties and others amend earlier laws. The Minister of National Revenue may make regulations to carry out the treaties.",
+  "who": "People and businesses with tax dealings between Canada and these countries",
+  "points": [
+   "The Kyrgyzstan agreement is approved while in force (s. 4).",
+   "It generally prevails over inconsistent laws (s. 5).",
+   "Separate Parts deal with each of the other countries (ss. 8, 14, 20)."
+  ]
+ },
+ "act:I-6.7": {
+  "plain": "Carries out a 1986 agreement between Canada and Ontario about Indian lands in Ontario. It allows specific agreements involving bands and confirms that the Indian Act continues to apply to the lands covered.",
+  "who": "First Nations bands in Ontario and the federal and Ontario governments",
+  "points": [
+   "The agreement binds the federal Crown (s. 3).",
+   "The Indian Act continues to apply to reserve and surrendered lands under specific agreements (s. 4).",
+   "A confirmed specific agreement binds present and future band members and councils (s. 6)."
+  ]
+ },
+ "act:I-8": {
+  "plain": "A historical program law allowing grants, contributions, loans and guarantees for industrial development across Canada. Districts were grouped into tiers to guide support. Applications received after June 30, 1988 can no longer be funded.",
+  "who": "Commercial operations and other eligible applicants",
+  "points": [
+   "The Minister arranges districts into four Tier Groups (s. 3).",
+   "Projects may receive help to establish, expand or modernize operations (s. 4).",
+   "No funding may be given for applications received after June 30, 1988 (s. 16)."
+  ]
+ },
+ "act:I-9": {
+  "plain": "Protects the look of manufactured articles through registration of industrial designs. A registered owner gets an exclusive right for a limited period and can take legal action against copying. The Act also covers ownership, transfers and lawsuits over designs. Applications are examined by the Minister before registration.",
+  "who": "Designers, manufacturers, importers and sellers of products",
+  "points": [
+   "A design must be novel and not dictated solely by function to be registered (s. 7).",
+   "The right ends at the later of 10 years after registration or 15 years after filing (s. 10).",
+   "Making, importing or selling a registered design without a licence is prohibited (s. 11).",
+   "Maintenance fees must be paid to keep the right (s. 10)."
+  ]
+ },
+ "act:L-7.3": {
+  "plain": "Names November as Lebanese Heritage Month across Canada, to recognize the contributions of Lebanese Canadians. It highlights their social, cultural, economic and other contributions. It applies every year.",
+  "who": "Lebanese Canadians and the public",
+  "points": [
+   "Every November is to be known as Lebanese Heritage Month (s. 2)."
+  ]
+ },
+ "act:L-7.7": {
+  "plain": "Creates Library and Archives of Canada to preserve the country's documentary heritage and make it accessible. It serves as the permanent home for federal publications and historical government records, and requires publishers to deposit copies of what they publish. It replaces earlier arrangements and updates related laws, including copyright.",
+  "who": "Publishers, federal institutions, researchers and the public",
+  "points": [
+   "The institution is headed by the Librarian and Archivist under the Minister (s. 4).",
+   "Its aims include acquiring, preserving and giving access to documentary heritage (s. 7).",
+   "Publishers must generally provide two copies of publications at their own expense (s. 10).",
+   "Records no longer needed may be disposed of, subject to acquisition terms (s. 9)."
+  ]
+ },
+ "act:M-0.23": {
+  "plain": "Makes Employment and Social Development Canada the main federal point of contact when a Canadian citizen or resident dies, for matters involving the person's Social Insurance Number. This aims to make things easier for grieving families.",
+  "who": "Families and others handling a death, and the department",
+  "points": [
+   "The Minister must set up the department as the main point of contact (s. 2).",
+   "Regulations may be made to carry out the Act (s. 3).",
+   "A report to Parliament on progress is required each year (s. 4)."
+  ]
+ },
+ "act:M-13.4": {
+  "plain": "Sets up Canada's national museums and states their purposes and powers. It includes the National Gallery, Canadian Museum of History, nature and science museums, the Canadian Museum for Human Rights and the Pier 21 immigration museum. It affirms that Canada's heritage must be preserved. Each museum is a corporation with its own board.",
+  "who": "Museum staff, visitors and the public",
+  "points": [
+   "The National Gallery collects historic and contemporary art, with special reference to Canada (ss. 4, 5).",
+   "The Canadian Museum of History includes the Canadian War Museum (s. 7).",
+   "Museums of nature and of science and technology are established (ss. 10, 13).",
+   "Human rights and Pier 21 museums are also established (ss. 15.1, 15.4)."
+  ]
+ },
+ "act:M-2.1": {
+  "plain": "States which relatives cannot marry each other in Canada. Being related by blood, marriage or adoption is not a bar by itself, except for direct-line relatives and siblings, including half-siblings and adoptive siblings.",
+  "who": "People planning to marry a relative or in-law",
+  "points": [
+   "Marriage between lineal relatives, or brothers and sisters including half or adoptive, is prohibited (s. 2).",
+   "Such a marriage is void (s. 3).",
+   "This Act holds all prohibitions in Canadian law against marriage due to relationship (s. 4)."
+  ]
+ },
+ "act:M-5": {
+  "plain": "Provides retirement allowances for people who served as Members of Parliament, funded partly by their own contributions. It covers contributions, pensions, withdrawal allowances, survivor benefits and supplementary benefits. It also includes special provisions for prime ministers and retirement compensation arrangements.",
+  "who": "Current and former senators, members of Parliament, prime ministers and their survivors",
+  "points": [
+   "The Chief Actuary sets contribution rates without distinguishing senators from House members (s. 2.7).",
+   "Members who did not elect to stay under the Act could receive a lump sum withdrawal allowance (s. 2.3).",
+   "Some additional allowances require at least six years of contributions (s. 17)."
+  ]
+ },
+ "act:N-2": {
+  "plain": "Makes O Canada the national anthem and places its words and music in the public domain. The words and music are set out in the Act's schedule.",
+  "who": "Everyone who sings, performs or reproduces the anthem",
+  "points": [
+   "The words and music of O Canada in the schedule are the national anthem (s. 2).",
+   "The words and music are in the public domain (s. 3)."
+  ]
+ },
+ "act:N-23": {
+  "plain": "Provides an annual payment of eight million dollars to Newfoundland and Labrador, under the Terms of Union, until an agreement provides otherwise. It is a narrow financial provision.",
+  "who": "The governments of Canada and Newfoundland and Labrador",
+  "points": [
+   "The Minister of Finance pays eight million dollars each fiscal year from the Consolidated Revenue Fund (s. 2)."
+  ]
+ },
+ "act:N-23.3": {
+  "plain": "Gives legal effect to the Nisga'a Final Agreement, signed in 1999 among the Nisga'a Nation, British Columbia and Canada. The agreement is a treaty and land claims agreement that sets out the Nisga'a Nation's rights and powers. It also sets how federal and provincial laws apply to the Nisga'a.",
+  "who": "Nisga'a citizens, villages, institutions and corporations, and governments dealing with them",
+  "points": [
+   "The agreement is a treaty under sections 25 and 35 of the Constitution Act, 1982 (s. 3).",
+   "It is approved and has the force of law (s. 4).",
+   "British Columbia laws that would not apply on their own apply as set out in the agreement (s. 15).",
+   "Courts take judicial notice of the agreements and Nisga'a laws (ss. 11, 12)."
+  ]
+ },
+ "act:N-5": {
+  "plain": "Governs the Department of National Defence and the Canadian Armed Forces. It covers organization, enrolment, service and release, and sets up the military justice system, including the Code of Service Discipline and courts martial. It also covers military training institutions and organizations that support the defence of Canada.",
+  "who": "Military members, reservists, certain civilians and National Defence employees",
+  "points": [
+   "The Minister has management and direction of the Canadian Forces and national defence (s. 4).",
+   "The Forces include a full-time regular force and a part-time reserve force (ss. 14, 15).",
+   "Enrolment binds a person to serve until lawfully released (s. 23).",
+   "The Act lists who is subject to the Code of Service Discipline (s. 60)."
+  ]
+ },
+ "act:O-1": {
+  "plain": "Sets the wording for the oath of allegiance and allows a solemn affirmation instead. It also allows rules requiring oaths of office for federal positions.",
+  "who": "People taking oaths of allegiance or federal office",
+  "points": [
+   "An oath of allegiance must use the prescribed form (s. 2).",
+   "A solemn affirmation may replace the oath (s. 3).",
+   "Regulations may require federal office holders to take oaths (s. 4)."
+  ]
+ },
+ "act:O-8": {
+  "plain": "An older energy law that offered payments to people who converted heating systems or made conservation improvements, and financial help for projects such as energy transmission facilities. It aimed to replace oil with other energy sources. Rules on who qualifies are set by regulation.",
+  "who": "Property owners, businesses, governments and institutions applying for help",
+  "points": [
+   "Qualified applicants could get payments for converting heating units or conservation work (s. 3).",
+   "The Minister may provide payments, loans or guarantees for related facilities (s. 4).",
+   "The Minister may authorize others to administer the Act (s. 5)."
+  ]
+ },
+ "act:O-9.3": {
+  "plain": "Regulates large online platforms that share news, where they hold much more bargaining power than news businesses. It can require them to negotiate with eligible news organizations, with mediation and arbitration if talks fail. The goal is a fairer, sustainable Canadian news market. Some platforms may be exempted.",
+  "who": "Major digital news platforms and Canadian news businesses",
+  "points": [
+   "It applies where there is a significant bargaining power imbalance (s. 6).",
+   "Bargaining includes negotiation, then mediation, then final offer arbitration (s. 19).",
+   "Parties must bargain in good faith (s. 22).",
+   "Platforms must not unjustly discriminate or give undue preference, including to themselves (s. 51)."
+  ]
+ },
+ "act:P-10": {
+  "plain": "Lets the government compensate farmers when pesticide residue makes their products unfit to sell. Conditions apply, including an inspection under food and drug rules, and farmers may have to reduce losses and pursue legal action first. Inspectors help enforce it. Appeals go to an Assessor.",
+  "who": "Farmers producing agricultural goods for sale",
+  "points": [
+   "The Minister of Health may pay compensation when conditions are met (s. 3).",
+   "Farmers must first take steps the Minister requires to cut losses and pursue legal action (s. 5).",
+   "Contravening the Act can bring up to two years in prison on indictment (s. 10).",
+   "Appeals go to an Assessor (ss. 14, 15)."
+  ]
+ },
+ "act:P-20": {
+  "plain": "Sets rules for provincial prisons and reformatories, meaning places of confinement other than federal penitentiaries. It covers committal, earned time off a sentence for good conduct and program participation, and temporary absences. Rules also cover warrants of committal. The Act also applies in Newfoundland and Labrador.",
+  "who": "Prisoners in provincial institutions and correctional authorities",
+  "points": [
+   "Prisoners generally can earn 15 days of remission for each month served (s. 6).",
+   "Temporary absence programs aim to support rehabilitation and public safety (s. 7).",
+   "Authorities may allow absences for medical, humanitarian or rehabilitation reasons (s. 7.3).",
+   "Decisions should be the least restrictive consistent with public protection (s. 7.1)."
+  ]
+ },
+ "act:P-26": {
+  "plain": "Sets out fixed yearly subsidies and debt allowances the federal government owes certain provinces, many dating from their entry into Confederation. It is mostly historical.",
+  "who": "Provincial governments",
+  "points": [
+   "New Brunswick receives a set annual subsidy in place of export duty on lumber (s. 2).",
+   "Prince Edward Island receives an annual allowance of twenty thousand dollars among other amounts (s. 3).",
+   "Manitoba receives specified annual subsidy amounts (s. 4)."
+  ]
+ },
+ "act:P-31.8": {
+  "plain": "Amends federal public service, military, RCMP and parliamentary pension laws and enacts two new ones, on special retirement arrangements and on dividing pension benefits. It dates from 1992. It works mainly by changing existing statutes, with transition rules. Payments made under earlier rules are dealt with separately.",
+  "who": "Federal public servants, Canadian Forces and RCMP members, parliamentarians and their spouses",
+  "points": [
+   "The Special Retirement Arrangements Act is enacted (s. 106).",
+   "The Pension Benefits Division Act is enacted (s. 107).",
+   "Some earlier payments to the Supplementary Retirement Benefits Account are addressed by transition rules (s. 108)."
+  ]
+ },
+ "act:P-32": {
+  "plain": "Says who owns inventions made by federal public servants. Inventions made as part of their job or with government resources belong to the Crown. Inventors must report them and may receive awards. It also allows the minister to apply for patents in the Crown's name.",
+  "who": "Federal public servants who invent and their departments",
+  "points": [
+   "Work-related and government-supported inventions vest in the Crown (s. 3).",
+   "Inventors must inform the minister and need written consent to file patents outside Canada (s. 4).",
+   "The minister may authorize an award to the inventor (s. 10).",
+   "Breaking certain duties can bring a fine up to $500, up to six months in jail, or both (s. 11)."
+  ]
+ },
+ "act:P-38.8": {
+  "plain": "Names March 26 as Purple Day to raise awareness about epilepsy and encourages people to wear purple. The day is meant to increase public understanding of the condition.",
+  "who": "People with epilepsy and the public",
+  "points": [
+   "March 26 is Purple Day each year (s. 2).",
+   "People are encouraged to wear purple to show support (s. 3).",
+   "It is not a legal holiday (s. 4)."
+  ]
+ },
+ "act:P-4": {
+  "plain": "Governs patents for inventions. It sets how to apply, what can be patented, how long protection lasts and what happens when someone infringes. It also allows some government and public health uses, including making medicines for developing countries. The exclusive rights let owners control who makes, uses or sells an invention.",
+  "who": "Inventors, businesses, patent agents, drug makers and governments",
+  "points": [
+   "The Commissioner grants patents when the application meets the requirements (s. 27).",
+   "For applications filed from October 1, 1989, the term is generally 20 years from filing (s. 44).",
+   "Infringers are liable for damages (s. 55).",
+   "Governments can be authorized to use inventions to respond to public health emergencies (s. 19.4)."
+  ]
+ },
+ "act:P-4.4": {
+  "plain": "Lets the Bank of Canada oversee systems that clear and settle payments where their failure could threaten the financial system. It can give directions, protect settlement rules, and step in to resolve a failing system. The goal is to control risk and keep the financial system stable.",
+  "who": "Payment clearing and settlement system operators and their participants",
+  "points": [
+   "The Governor of the Bank may designate a system posing systemic or payments system risk (s. 4).",
+   "Directives may require corrective measures (s. 6).",
+   "Settlement rules of designated systems are valid and binding, subject to limits (s. 8).",
+   "A non-viable system can be put into resolution by the Bank (s. 11.06)."
+  ]
+ },
+ "act:P-6": {
+  "plain": "Provides disability and death pensions and related benefits to members of the Canadian forces and their families, especially for service in the world wars, Korea and special duty. Newer claims are largely limited where other veterans rules apply. Pension amounts depend on the extent of disability and family situation.",
+  "who": "Veterans, serving members, their spouses, children and dependants",
+  "points": [
+   "Pensions are available for disability connected to specified service (s. 21).",
+   "Most new awards for applications after April 1, 2006 are barred, with listed exceptions (s. 3.1).",
+   "Applications are made to the Minister, who decides entitlement (s. 81).",
+   "Awards cannot be assigned or charged (s. 30)."
+  ]
+ },
+ "act:R-4.5": {
+  "plain": "Controls the paperwork and compliance burden federal regulations put on businesses. When a new regulation adds administrative work, existing burden must be offset. It also lets ministers grant time-limited exemptions to encourage innovation and growth. It aims to lower the cost of doing business. The offset rule is often called one-for-one.",
+  "who": "Federal regulators and businesses",
+  "points": [
+   "New administrative burden must be offset by amending or repealing other regulations (s. 5).",
+   "A yearly public report on the offset rule is required (s. 9).",
+   "Ministers may exempt entities from certain legal provisions for up to three years (s. 12).",
+   "Regulations are not invalid just because this rule was not followed (s. 8)."
+  ]
+ },
+ "act:R-4.9": {
+  "plain": "An older law offering incentives and loan guarantees to build or expand businesses in designated regions that needed help creating jobs. It is historical in character, dating from 1970.",
+  "who": "Businesses seeking to build or expand facilities in designated regions",
+  "points": [
+   "The government may designate regions after consulting provinces (s. 3).",
+   "Applicants may receive incentives for new, expanded or modernized facilities (s. 4).",
+   "No incentive is allowed if the facility would likely proceed without it (s. 7).",
+   "Loan guarantees are provided for (s. 13.1)."
+  ]
+ },
+ "act:R-7": {
+  "plain": "Sets out federal duties for surveys and research on natural resources, including mining, geology and mapping. The Minister can coordinate national energy, mineral and water policy and support Arctic science.",
+  "who": "Mining and resource industries, researchers, provinces and federal departments",
+  "points": [
+   "The Minister must collect and publish mineral and mining statistics and survey Canada's geology (s. 3).",
+   "Surveys may be done to prepare maps (s. 4).",
+   "The Minister coordinates and recommends national energy, mineral and water policy (s. 6).",
+   "Arctic logistics support and grants may be provided (s. 8)."
+  ]
+ },
+ "act:R-8.55": {
+  "plain": "Establishes Rouge National Urban Park to protect natural and cultural heritage, support farming within the park and help Canadians connect with nature. It sets management rules, prohibited activities and penalties. The park lies in the Rouge Valley. It applies to both the federal and provincial Crown.",
+  "who": "Park visitors, farmers, neighbouring property owners and park staff",
+  "points": [
+   "The park is established for protecting heritage and promoting a vibrant farming community (s. 4).",
+   "Ecological integrity is the first management priority, without barring permitted farming (s. 6).",
+   "Park wardens and enforcement officers may cross private property on duty (s. 27).",
+   "Some offences carry minimum fines, such as $15,000 for an individual's first indictable offence (s. 33)."
+  ]
+ },
+ "act:S-1.3": {
+  "plain": "Creates the Saguenay-St. Lawrence Marine Park with Quebec to better protect the ecosystems of part of the Saguenay River and St. Lawrence estuary, while allowing education, recreation and research. The boundaries are set out in the law's schedule. Both governments cooperate on managing it.",
+  "who": "Boaters, tour operators, researchers, visitors and nearby communities",
+  "points": [
+   "The park has four types of zones with different protection levels (s. 5).",
+   "The Minister may issue permits for activities in the park (s. 10).",
+   "A harmonization committee coordinates federal and Quebec activities (s. 15).",
+   "Individuals face fines of $15,000 to $1,000,000 for a first offence on indictment (s. 20)."
+  ]
+ },
+ "act:S-15.4": {
+  "plain": "A historical law that capped federal program spending for certain fiscal years. The finance minister could not table budgets exceeding the limits, with some exceptions.",
+  "who": "The federal finance minister and government departments",
+  "points": [
+   "Budgets must not propose program spending above the spending limit for controlled years (s. 3).",
+   "Justified increases could be certified by the Treasury Board President (s. 4).",
+   "The Auditor General reports on compliance (s. 8)."
+  ]
+ },
+ "act:S-16": {
+  "plain": "Creates the Standards Council of Canada to promote voluntary standards, such as for products and services. It coordinates the national standards system to support the economy, public health, safety and consumers. Its work covers areas where standards are not already set by law. It is a federal corporation.",
+  "who": "Standards developers, businesses, provinces and consumers",
+  "points": [
+   "The Council is established as a corporation (s. 3).",
+   "Its mandate is to promote efficient and effective voluntary standardization (s. 4).",
+   "The Council is not an agent of the Crown (s. 16).",
+   "Provincial-territorial and standards organization advisory committees are set up (ss. 20, 21)."
+  ]
+ },
+ "act:S-27": {
+  "plain": "Governs how the federal government disposes of property it no longer needs, such as equipment. It does not cover real estate. Departments may dispose of items themselves or ask the Minister to do it. The goal is orderly disposal of unneeded assets. Sale proceeds are handled under rules in the Act.",
+  "who": "Federal departments, federal bodies and buyers of surplus goods",
+  "points": [
+   "The Act does not apply to real property (s. 2.1).",
+   "Departments may dispose of surplus assets or ask the Minister to (s. 3).",
+   "The Minister may refuse a request (s. 4).",
+   "With Governor in Council authority, the Minister may sell, lease or lend accepted assets (s. 6)."
+  ]
+ },
+ "act:T-1.7": {
+  "plain": "Enacts new tax treaty laws with Namibia, Serbia, Poland and Hong Kong, and brings into force later changes to the treaties with Luxembourg and Switzerland. The aim is to avoid double taxation and prevent tax evasion. Separate Parts deal with each country. These changes override conflicting laws as the treaties provide.",
+  "who": "People and businesses with tax dealings with these countries",
+  "points": [
+   "New Acts implement the Namibia, Serbia, Poland and Hong Kong treaties (ss. 2, 3, 4, 5).",
+   "A Luxembourg protocol and agreement are approved (s. 9).",
+   "A supplementary convention with Switzerland is approved (s. 12)."
+  ]
+ },
+ "act:T-10.49": {
+  "plain": "Approves a 1930 agreement transferring control of Saskatchewan's natural resources, such as Crown lands and minerals, from Canada to the province. This is a historical, constitutional-era arrangement.",
+  "who": "Saskatchewan and the federal government",
+  "points": [
+   "The agreement in the schedule is approved (s. 2)."
+  ]
+ },
+ "act:T-13": {
+  "plain": "Governs trademarks and unfair competition. It sets what can be registered, gives owners exclusive use across Canada, and bans misleading conduct and counterfeit imports. Registration protects brands, and owners can act against infringement. It also covers certification marks, geographical indications and licences. Some marks and indications are off limits.",
+  "who": "Businesses, brand owners, importers and consumers",
+  "points": [
+   "Businesses must not make false statements to discredit competitors or cause confusion (s. 7).",
+   "Certain marks, such as royal arms, cannot be adopted (s. 9).",
+   "Registration gives the owner exclusive use throughout Canada (s. 19).",
+   "Goods bearing an unauthorized identical registered trademark generally cannot be imported or exported (s. 51.03)."
+  ]
+ },
+ "act:T-18.5": {
+  "plain": "Creates the Transportation Appeal Tribunal of Canada to hear reviews and appeals of certain federal transportation decisions, such as under aviation, marine and rail safety laws. The tribunal replaced an earlier one. It gives people a way to challenge those decisions before an expert tribunal.",
+  "who": "Pilots, operators and others in federally regulated transportation",
+  "points": [
+   "The Tribunal hears matters as provided under laws such as the Aeronautics Act and Railway Safety Act (s. 2).",
+   "Members must collectively have expertise in the transportation sectors (s. 3).",
+   "A review is heard by one member; appeals normally have three (ss. 12, 13).",
+   "An appeal panel's decision is final and binding (s. 21)."
+  ]
+ },
+ "act:Y-0.6": {
+  "plain": "Settles legal matters arising from an agreement with York Factory First Nation about flooded land in Manitoba. It changes how some Indian Act rules apply to payments and land under that agreement.",
+  "who": "York Factory First Nation and its members, Manitoba and Manitoba Hydro",
+  "points": [
+   "Payments under the agreement are not Indian moneys under the Indian Act (s. 3).",
+   "Some Indian Act provisions do not apply to certain payments and lands (ss. 4, 5).",
+   "Listed persons and groups may bring claims covered by both agreements (s. 6)."
+  ]
+ },
+ "act:Y-2.01": {
+  "plain": "Serves as Yukon's basic governing law. It sets up the Commissioner, Executive Council and Legislative Assembly, lists what laws the territory can make, and deals with control of public lands, water and resources. It also implements part of a devolution agreement that transferred northern affairs responsibilities to Yukon.",
+  "who": "Yukon residents, the territorial government and First Nations",
+  "points": [
+   "A Commissioner of Yukon is appointed by the Governor in Council (s. 4).",
+   "The Legislative Assembly members represent electoral districts (s. 10).",
+   "The Legislature may make laws on listed subjects, including direct taxation (s. 18).",
+   "The federal government may take back control of public land in the national interest (s. 49)."
+  ]
+ },
+ "act:Z-041": {
+  "plain": "A 1948 Act connected to the peace treaties with Italy, Romania, Hungary and Finland. Its text is not included in the consolidated federal legislation database, so its contents cannot be described further here. It appears historical.",
+  "who": "Not stated in the available text",
+  "points": [
+   "The consolidated database does not include this Act's text."
+  ]
+ }
+}

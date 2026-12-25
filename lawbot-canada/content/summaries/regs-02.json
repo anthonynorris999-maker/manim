@@ -1,0 +1,1076 @@
+{
+ "reg:C.R.C.,_c._1501": {
+  "plain": "Older rules for government-guaranteed business improvement loans to small businesses, originally under the Small Businesses Loans Act. They cover which businesses qualify, types of loans, security, interest and repayment. They apply only to loans made before April 1, 1993.",
+  "who": "Small businesses and lenders with guaranteed loans made before April 1993",
+  "points": [
+   "Applies only to guaranteed business improvement loans made before April 1, 1993 (s. 4)",
+   "Businesses mainly in mining or oil and gas production are excluded (s. 5)",
+   "Lenders must take security on the equipment, premises or land being financed (s. 13)",
+   "Repayment must be in instalments payable at least once a year (s. 14)"
+  ]
+ },
+ "reg:C.R.C.,_c._1605": {
+  "plain": "These are the main rules under the Weights and Measures Act for devices used to weigh and measure in trade. Among other things, they set out which devices are exempt, how devices are approved and marked, and the limits of error they are tested against.",
+  "who": "Businesses that use, make or import weighing and measuring devices in trade",
+  "points": [
+   "Devices verified under the Electricity and Gas Inspection Act are exempt from the Weights and Measures Act (s. 3)",
+   "Lab devices are exempt if used only in laboratories or scientific study and not approved under the Act (s. 3)",
+   "Water meters, parking meters, taxi meters and vehicle odometers are exempt from section 8 and subsection 15(1) of the Act (s. 4)"
+  ]
+ },
+ "reg:C.R.C.,_c._421": {
+  "plain": "A notice under the Copyright Act listing countries certified as giving Canadians copyright protection on much the same basis as Canada gives. For copyright purposes, the listed countries are treated as if the Act extends to them.",
+  "who": "Authors and copyright owners connected with the listed countries",
+  "points": [
+   "The listed countries are treated as countries to which the Copyright Act extends (s. 2)"
+  ]
+ },
+ "reg:C.R.C.,_c._427": {
+  "plain": "A short order naming the Minister of Consumer and Corporate Affairs as the federal minister responsible for the Canada Business Corporations Act. It is narrow and does nothing else. The order is made under that Act.",
+  "who": "Anyone dealing with the government under the Canada Business Corporations Act",
+  "points": [
+   "Designates the Minister of Consumer and Corporate Affairs as the Minister for that Act (s. 2)"
+  ]
+ },
+ "reg:C.R.C.,_c._879": {
+  "plain": "These rules under the Government Annuities Act deal with federal government annuity contracts. They set the interest rates and mortality tables used to value annuities, and cover payments, changes to contract terms, conversion, surrender of benefits and what happens on death.",
+  "who": "People with federal government annuity contracts and their beneficiaries",
+  "points": [
+   "Annuities are paid monthly unless the purchaser and the Minister agree otherwise (s. 9)",
+   "Before payments start, the purchaser may apply in writing to have certain contract terms changed (s. 11)"
+  ]
+ },
+ "reg:C.R.C.,_c._986": {
+  "plain": "These regulations fill in the details of the federal labour standards in Part III of the Canada Labour Code. Topics include work schedules, rest, young workers, vacations, general holidays, temporary help agencies, pay calculations and employer record-keeping.",
+  "who": "Federally regulated employers and their employees",
+  "points": [
+   "Architects, dentists, engineers, lawyers and doctors are excluded from the hours of work rules in Division I (s. 3)",
+   "An employee may postpone or waive a year's annual vacation by written agreement with the employer (s. 14)",
+   "Employers must keep start and end date records for at least 36 months after employment ends (s. 24)"
+  ]
+ },
+ "reg:C.R.C.,_c._987": {
+  "plain": "Changes the usual Canada Labour Code hours of work rules for employees on ships shipping from East Coast and Great Lakes ports. It covers standard hours, longer schedules, averaging and lay-day plans, which give paid days off.",
+  "who": "Shipboard employees and employers in East Coast and Great Lakes shipping",
+  "points": [
+   "Standard hours are no more than eight a day and 40 a week, unless the regulations provide otherwise (s. 4)",
+   "Authorized changes to standard hours cannot exceed an average of 40 hours a week (s. 6)"
+  ]
+ },
+ "reg:SI-90-155": {
+  "plain": "Technical specifications under the Weights and Measures Act for liquid meters that use electronic temperature compensators. The compensator converts measured volume to what it would be at a reference temperature. The rules cover design, performance, installation and use.",
+  "who": "Makers, installers and users of temperature-compensating liquid meters in trade",
+  "points": [
+   "Applies to electronic compensators that register volumes corrected to a reference temperature (s. 3)",
+   "For petroleum liquids and similar gases, the meter may register volume corrected to 15 degrees Celsius (s. 4)",
+   "The register must record net volume and show gross volume on demand for inspection (s. 5)"
+  ]
+ },
+ "reg:SI-90-156": {
+  "plain": "Technical specifications under the Weights and Measures Act for electronic registers and related equipment on liquid meters. The register is the part that records how much liquid passes through. The rules cover design, printers, controls, performance and installation.",
+  "who": "Makers, installers and users of electronic liquid meter registers",
+  "points": [
+   "Applies to equipment meant for use with positive displacement meters for liquids (s. 3)",
+   "A register needs a dual-channel pulser, or two pulsers, generating dual pulses as liquid flows (s. 5)",
+   "The register must detect false or missing pulses (s. 7)"
+  ]
+ },
+ "reg:SI-91-110": {
+  "plain": "Technical specifications under the Weights and Measures Act for dispensers that pump liquid propane into motor vehicle fuel tanks. They cover how dispensers must be designed, built, installed and used for trade.",
+  "who": "Propane station owners, and dispenser makers and installers",
+  "points": [
+   "Applies to all propane dispensers used in trade (s. 3)",
+   "Each dispenser must have an electronic automatic temperature compensator (s. 4)",
+   "A fitting must be installed so propane can be returned to the supply tank during inspections (s. 7)"
+  ]
+ },
+ "reg:SI-98-81": {
+  "plain": "Specifications under the Weights and Measures Act for scales and other weighing devices that need an operator during weighing. They sort devices into accuracy classes and set limits of error and performance tests.",
+  "who": "Businesses that make, sell, service or use scales in trade",
+  "points": [
+   "Covers non-automatic weighing devices and any attached equipment or accessories (s. 2)",
+   "Devices approved or inspected before June 15, 1998 may keep their earlier design and marking requirements (s. 2)",
+   "Classes are based on accuracy and verification scale intervals (s. 3)"
+  ]
+ },
+ "reg:SOR-2000-324": {
+  "plain": "Under the Competition Act, this lists conduct by a domestic airline operator that counts as anti-competitive. It also describes which facilities and services are essential for running an air service.",
+  "who": "Airlines operating domestic service in Canada and their competitors",
+  "points": [
+   "Operating or adding capacity at fares that do not cover avoidable costs is anti-competitive (s. 1)",
+   "Grabbing airport facilities another airline needs, to keep them out of a market, is anti-competitive (s. 1)",
+   "Essential facilities may include take-off and landing slots and interline arrangements (s. 2)"
+  ]
+ },
+ "reg:SOR-2001-103": {
+  "plain": "Under the Insurance Companies Act, these rules say how foreign insurance companies must calculate and disclose the cost of borrowing on consumer credit. That includes an annual percentage rate and a written disclosure statement.",
+  "who": "Foreign insurance companies that lend, and people borrowing from them",
+  "points": [
+   "Business loans, borrowers who are not individuals and student loans are excluded (s. 2)",
+   "Borrowers must get a written disclosure statement (s. 6)",
+   "For a mortgage, initial disclosure is generally due at least two clear business days before entering the agreement (s. 7)"
+  ]
+ },
+ "reg:SOR-2001-269": {
+  "plain": "Safety rules under the Canada Consumer Product Safety Act for household chemical products and their containers. Products are sorted by hazard, then must carry warnings and, in some cases, child-resistant containers. Some very dangerous products are banned.",
+  "who": "Makers, importers and sellers of consumer chemical products",
+  "points": [
+   "Chemical products classed as very toxic cannot be made, imported, advertised or sold (s. 38)",
+   "Toxic products generally need a child-resistant container (s. 40)",
+   "Non-compliant products may be imported to be fixed or exported (s. 3)"
+  ]
+ },
+ "reg:SOR-2001-296": {
+  "plain": "Under the Copyright Act, educational institutions that copy news programs and other broadcasts must label each copy and keep records. The records cover copying, public performances that earn royalties and destruction, and are sent to copyright collective societies.",
+  "who": "Educational institutions that record broadcasts, and copyright collective societies",
+  "points": [
+   "Each copy gets a reference code and is marked on the copy or its container (s. 5)",
+   "No record is needed for certain news copies destroyed within 72 hours (s. 6)",
+   "Original records are kept until two years after the copy is destroyed, unless sent to a collective society (s. 9)"
+  ]
+ },
+ "reg:SOR-2001-366": {
+  "plain": "Under the Insurance Companies Act, this lists extra activities, related to insurance, that companies owned or invested in by insurers may carry out. Examples include risk management, claims adjustment, rehabilitation centres and repair and appraisal centres.",
+  "who": "Life, property and casualty, and marine insurers, societies and insurance holding companies",
+  "points": [
+   "For life companies, permitted activities include computer systems and support for independent brokers and agents (s. 2)",
+   "For societies, the activities must be reasonably ancillary to their insurance business (s. 4)"
+  ]
+ },
+ "reg:SOR-2001-373": {
+  "plain": "Under the Insurance Companies Act, this says what contact information Canadian insurance companies must give people with complaints: how to reach the federal agency at its Ottawa office or website. It also says how to provide it.",
+  "who": "Canadian insurance companies and their customers",
+  "points": [
+   "Customers must be told they may contact the Agency at its office or website (s. 1)",
+   "The information may go in a required statement or brochure, or in a separate document (s. 2)"
+  ]
+ },
+ "reg:SOR-2001-389": {
+  "plain": "Sets what a financial leasing entity owned or invested in by a bank, insurer, trust company or credit association may do. It allows some related activities and restricts others, especially vehicle leasing and household goods.",
+  "who": "Banks, insurers, trust companies, credit associations and their leasing businesses",
+  "points": [
+   "Related activities include managing lease and conditional sale agreements for others (s. 3)",
+   "No conditional sales of motor vehicles with a gross weight under 21 tonnes (s. 5)",
+   "No conditional sales of personal household property to individuals (s. 5)"
+  ]
+ },
+ "reg:SOR-2001-396": {
+  "plain": "Under the Insurance Companies Act, these rules support the limits on how much insurance companies may invest in real property and shares. They explain how those holdings are valued and which large companies are exempt.",
+  "who": "Federally regulated insurance companies",
+  "points": [
+   "Widely held non-mutual companies with equity of five billion dollars or more are exempt (s. 3)",
+   "Mutual companies with at least five billion dollars in surplus and minority interests are also exempt (s. 3)",
+   "Real property is generally valued at book value (s. 8)"
+  ]
+ },
+ "reg:SOR-2001-403": {
+  "plain": "Under the Cooperative Credit Associations Act, this lets credit associations hold substantial investments in certain entities without controlling them. It caps the total of those investments and related loans against the association's capital.",
+  "who": "Federally regulated cooperative credit associations",
+  "points": [
+   "Associations may acquire or increase substantial investments in designated entities, subject to limits (s. 2)",
+   "Certain investments and loans together cannot exceed 50% of the association's regulatory capital (s. 3)"
+  ]
+ },
+ "reg:SOR-2001-410": {
+  "plain": "Under the Insurance Companies Act, this says when others may use an insurance company's or insurance holding company's name in securities documents, such as a prospectus, takeover bid circular or advertisement.",
+  "who": "Anyone preparing securities documents that name an insurer",
+  "points": [
+   "The name may be used if the law requires it or the company gave written permission (s. 1)"
+  ]
+ },
+ "reg:SOR-2001-424": {
+  "plain": "Under the Insurance Companies Act, this defines how to work out the regulatory capital of an insurance holding company. It starts from shareholders' equity, minority interests and subordinated debt shown in financial statements, then makes deductions.",
+  "who": "Federally regulated insurance holding companies",
+  "points": [
+   "Regulatory capital is calculated using a formula based on amounts in financial statements (s. 2)",
+   "Minority interest means equity held by others in entities the holding company controls (s. 1)"
+  ]
+ },
+ "reg:SOR-2001-426": {
+  "plain": "Caps the fee banks and insurance companies may charge for a new security certificate when a security is transferred. It is made under the Bank Act and the Insurance Companies Act.",
+  "who": "Shareholders and security holders of banks and insurance companies",
+  "points": [
+   "The maximum fee for a certificate issued on a transfer is $5 (s. 1)"
+  ]
+ },
+ "reg:SOR-2001-520": {
+  "plain": "The procedure rules for the Canada Industrial Relations Board, which hears federal labour matters under the Canada Labour Code. They cover how to file applications and responses, what to include, confidentiality, hearings and reconsideration.",
+  "who": "Federally regulated employees, unions and employers with Board cases",
+  "points": [
+   "A Registrar may make binding decisions on certain uncontested applications (s. 3)",
+   "Applications generally need full facts, dates, grounds, supporting documents and the order sought (s. 10)",
+   "A response to a certification application is due within 10 days of receiving notice (s. 12)"
+  ]
+ },
+ "reg:SOR-2001-527": {
+  "plain": "Sets up a pilot project under the Canada Small Business Financing Act for equipment leases. The government shares a lessor's losses when a small business defaults on a registered capital lease.",
+  "who": "Small businesses leasing equipment and the lessors who finance them",
+  "points": [
+   "Equipment cost, lease financing and the lessee's outstanding balance are each capped at $250,000 (s. 3)",
+   "Real property, conditional sales and sale-leasebacks do not qualify (s. 4)",
+   "The Minister covers up to 85% of the lessor's eligible loss on a default (s. 9)"
+  ]
+ },
+ "reg:SOR-2001-65": {
+  "plain": "Under the Excise Tax Act, these rules deal with how point-of-sale provincial rebates of the harmonized sales tax are handled, including the amount a supplier may deduct and how coupons are treated.",
+  "who": "Businesses collecting HST that give provincial point-of-sale rebates",
+  "points": [
+   "The prescribed amount equals tax that may be paid or credited under a participating province's law (s. 2)",
+   "Special rules adjust how coupons are treated under the harmonized tax system (s. 2.1)"
+  ]
+ },
+ "reg:SOR-2002-101": {
+  "plain": "Lists which breaches the Financial Consumer Agency of Canada can pursue as violations under its Act, rather than leaving them to other processes. These violations may be proceeded with under sections 20 to 31 of that Act.",
+  "who": "Financial institutions regulated by the Financial Consumer Agency of Canada",
+  "points": [
+   "Breaking any consumer provision is a designated violation (s. 2)",
+   "Failing to follow a compliance agreement is also designated (s. 2)"
+  ]
+ },
+ "reg:SOR-2002-254": {
+  "plain": "Limits how much sulphur diesel fuel may contain, under the Canadian Environmental Protection Act, 1999. Producers and importers must also keep records and report to the government. It sets different limits for different uses, such as vehicles, ships and locomotives.",
+  "who": "Diesel fuel producers, importers and sellers",
+  "points": [
+   "Diesel for on-road vehicles and off-road engines is limited to 15 mg/kg of sulphur (s. 3)",
+   "Annual reports are due within 45 days after each calendar year (s. 5)",
+   "Batch records must be kept for five years (s. 6)"
+  ]
+ },
+ "reg:SOR-2003-185": {
+  "plain": "A narrow rule under the Insurance Companies Act saying which foreign parent companies of foreign institutions count for the purposes of the Canadian residency requirements. It applies where subsection 167(2) of that Act is concerned.",
+  "who": "Insurance companies owned through certain foreign financial groups",
+  "points": [
+   "The parent must be formed outside federal or provincial law (s. 1)",
+   "The parent and the entities it controls must be mainly in financial services (s. 1)"
+  ]
+ },
+ "reg:SOR-2003-244": {
+  "plain": "Removes the need for approval when a life insurer or insurance holding company invests in certain in-group service companies. It is made under the Insurance Companies Act. The exemption depends on what services those companies provide.",
+  "who": "Life insurance companies and insurance holding companies",
+  "points": [
+   "Applies if risky financial intermediary activities serve only the investor or members of its group (s. 1)",
+   "A matching exemption applies to insurance holding companies (s. 2)"
+  ]
+ },
+ "reg:SOR-2003-301": {
+  "plain": "Under the Cooperative Credit Associations Act, this lifts a restriction on some investments. It covers cases where the entity invested in is controlled by another association or by a group of associations.",
+  "who": "Federally regulated cooperative credit associations",
+  "points": [
+   "The restriction does not apply to certain investments in entities controlled by another association (s. 2)",
+   "It also does not apply to certain entities controlled by a group of associations (s. 3)"
+  ]
+ },
+ "reg:SOR-2003-68": {
+  "plain": "Under the Insurance Companies Act, these rules set when property and casualty and marine insurers may carry on information technology activities and invest in businesses that do so. They are made for insurers and their groups.",
+  "who": "Property and casualty insurers and marine insurance companies",
+  "points": [
+   "The permitted purpose must be materially related to providing financial products or services (s. 2)",
+   "Certain approval rules do not apply to investments in entities limited to the listed activities (s. 5)"
+  ]
+ },
+ "reg:SOR-2005-138": {
+  "plain": "Under the Cooperative Credit Associations Act, this narrows who counts as a related party of a retail association, so that some ordinary members and their families are not caught. It sets out who is left out of that group.",
+  "who": "Retail associations, their members and members' families",
+  "points": [
+   "Being a member alone does not make a person a related party (s. 2)",
+   "The exclusion is lost for members who control it or have more than 10% of votes (s. 2)"
+  ]
+ },
+ "reg:SOR-2005-256": {
+  "plain": "Under the Customs Act, explains how to ask customs for a ruling in advance on how goods will be classified for tariffs, and how long that ruling stays binding. It also covers changing or cancelling rulings.",
+  "who": "Importers, customs accounting agents, and foreign exporters or producers",
+  "points": [
+   "Apply at least 120 days before the planned importation (s. 3)",
+   "Applications may be in English or French (s. 4)",
+   "If more information is requested, the applicant gets at least 30 days to provide it (s. 5)",
+   "A ruling binds the Minister while the facts and law are unchanged, it is followed and not revoked (s. 10)"
+  ]
+ },
+ "reg:SOR-2005-404": {
+  "plain": "Under the Motor Vehicle Transport Act, sets which terms of carriage and liability limits apply to trucking companies that haul across provincial or national borders. Usually it is the law of the province where the shipment starts.",
+  "who": "Interprovincial trucking companies and people shipping goods with them",
+  "points": [
+   "Laws of the originating province apply to the carriage (s. 1)",
+   "If that province has no specific law, the terms agreed to by the trucking company apply (s. 1)"
+  ]
+ },
+ "reg:SOR-2006-230": {
+  "plain": "Sets the interest rates used under the Excise Tax Act each quarter, both for money owed to the government and for money the government pays out. The rates are built from a basic rate plus set amounts.",
+  "who": "People and businesses paying or receiving Excise Tax Act interest",
+  "points": [
+   "Amounts owed to the government carry the basic rate plus 4% (s. 2)",
+   "Refund interest is the basic rate plus 2% for non-corporations and the basic rate for corporations (s. 2)"
+  ]
+ },
+ "reg:SOR-2006-300": {
+  "plain": "Sets technical details for civil lawsuits about insider dealings and related matters under the Cooperative Credit Associations Act. These include a voting-share percentage, the meaning of takeover bid and certain circumstances involving insider trades.",
+  "who": "Cooperative credit associations, their insiders and investors",
+  "points": [
+   "The prescribed voting-rights percentage is 10% (s. 2)",
+   "Certain insider trades are prescribed circumstances, such as unsolicited orders made as an agent or dividend reinvestment plans (s. 4)"
+  ]
+ },
+ "reg:SOR-2006-315": {
+  "plain": "Sets timing and limits for members' meetings and member proposals under the Cooperative Credit Associations Act. They cover record dates, how far ahead notice of a meeting must go out, and the length and timing of proposals.",
+  "who": "Cooperative credit associations and their members",
+  "points": [
+   "Meeting notice must be sent 21 to 60 days before the meeting (s. 3)",
+   "A proposal and its supporting statement cannot exceed 500 words together (s. 4)"
+  ]
+ },
+ "reg:SOR-2006-316": {
+  "plain": "Sets timing and eligibility rules for meetings and proposals of shareholders and policyholders of insurance companies and insurance holding companies, under the Insurance Companies Act. They cover record dates, meeting notices and who may submit a proposal.",
+  "who": "Insurers, insurance holding companies, their shareholders and policyholders",
+  "points": [
+   "Meeting notice must be sent 21 to 60 days before the meeting (s. 3)",
+   "A shareholder proposal needs 1% of voting shares or shares worth at least $2,000 (s. 4)",
+   "Those shares must have been held for the six months before submitting (s. 4)",
+   "Proof of eligibility is due within 21 days after the company asks (s. 5)"
+  ]
+ },
+ "reg:SOR-2006-320": {
+  "plain": "Says that when insurance companies and insurance holding companies distribute securities, the prospectus must follow the contents, form and procedure of listed provincial securities laws. A listed exemption also carries over.",
+  "who": "Insurers and insurance holding companies issuing securities",
+  "points": [
+   "Disclosure is made through a prospectus following the listed legislation (s. 1)",
+   "An exemption from a provincial prospectus requirement also applies under these rules (s. 3)"
+  ]
+ },
+ "reg:SOR-2006-92": {
+  "plain": "Exempts commission-paid salespeople in banking from certain hours of work rules in the Canada Labour Code. The regulation is short. It applies across Canada to this one class of employees in the banking industry.",
+  "who": "Commission-paid salespeople in the banking industry and their employers",
+  "points": [
+   "Sections 169, 171 and 174 of the Code do not apply to them (s. 1)"
+  ]
+ },
+ "reg:SOR-2007-255": {
+  "plain": "Under the Canada Deposit Insurance Corporation Act, lists which financial agreements, such as derivatives, count as eligible financial contracts. The list matters for a specific provision of that Act, subsection 39.15(9).",
+  "who": "Parties to derivatives and other financial contracts with member institutions",
+  "points": [
+   "Includes derivatives agreements that trade on a futures or options exchange or other regulated market (s. 2)"
+  ]
+ },
+ "reg:SOR-2007-256": {
+  "plain": "Under the Bankruptcy and Insolvency Act, defines which financial agreements, such as derivatives, count as eligible financial contracts. The definition is used in that Act. These are called General Rules and are short.",
+  "who": "Parties to derivatives and similar contracts involved in insolvency",
+  "points": [
+   "Includes derivatives agreements that trade on a futures or options exchange or other regulated market (s. 2)"
+  ]
+ },
+ "reg:SOR-2008-141": {
+  "plain": "The procedure rules for the Competition Tribunal, made under the Competition Tribunal Act. They cover filing, service, deadlines, discovery, hearings and contested applications. Other parts of the Rules deal with interim orders and special kinds of applications.",
+  "who": "Parties and lawyers in Competition Tribunal proceedings",
+  "points": [
+   "An application starts by filing a notice of application (s. 36)",
+   "A respondent who opposes has 45 days after being served to serve and file a response (s. 38)",
+   "Discovery evidence may generally be used only for that proceeding (s. 62)"
+  ]
+ },
+ "reg:SOR-2008-167": {
+  "plain": "Under the Insurance Companies Act, defines the group of consumers that certain consumer protection provisions cover: individuals and smaller businesses. The definition applies to sections 489.3 and 607.2 of that Act.",
+  "who": "Individuals and small businesses dealing with insurance companies",
+  "points": [
+   "Includes any individual (s. 1)",
+   "Includes non-financial businesses with fewer than 500 employees and gross annual revenue of $50 million or less (s. 1)"
+  ]
+ },
+ "reg:SOR-2008-45": {
+  "plain": "Exempts certain officials from the Export and Import Permits Act while doing their jobs, so they can carry controlled goods without permits. It applies only while they are acting in the course of their employment.",
+  "who": "Police, corrections officers, fishery officers and some foreign security employees",
+  "points": [
+   "Canadian police officers are exempt while acting in the course of employment (s. 1)",
+   "Foreign state employees qualify when their duties are described in an arrangement with Canada (s. 1)"
+  ]
+ },
+ "reg:SOR-2008-59": {
+  "plain": "Under the Insurance Companies Act, sets conditions for an insurer or insurance holding company to issue shares to its own subsidiary, which then passes them on to shareholders of another company in an acquisition.",
+  "who": "Insurance companies and insurance holding companies making share-based acquisitions",
+  "points": [
+   "The company must receive fair market value for the shares issued (s. 2)",
+   "The subsidiary must not acquire a beneficial interest in those shares (s. 3)"
+  ]
+ },
+ "reg:SOR-2008-69": {
+  "plain": "Lets certain retail associations share business premises with an affiliated deposit-insured institution, as long as their deposit accounts are opened separately. It is made under the Cooperative Credit Associations Act.",
+  "who": "Retail associations sharing premises with affiliated member institutions",
+  "points": [
+   "In-person deposit accounts must be opened at a separate work space from the other institution (s. 1)"
+  ]
+ },
+ "reg:SOR-2010-150": {
+  "plain": "Under the Excise Tax Act, sets which businesses must file GST/HST returns electronically, what extra information they report and the penalties for not filing that way. Certain housing sales have added reporting.",
+  "who": "GST/HST registrants, especially large businesses and home builders",
+  "points": [
+   "The penalty for failing to file as required is $100 the first time and $250 after that (s. 3)",
+   "Provincial input tax credits that must be added back to net tax are specified amounts in certain returns (s. 5)"
+  ]
+ },
+ "reg:SOR-2010-201": {
+  "plain": "Limits greenhouse gas emissions from new passenger cars and light trucks, under the Canadian Environmental Protection Act, 1999. Companies must meet fleet average standards, with a path toward zero-emission vehicles.",
+  "who": "Companies that make or import cars and light trucks for sale in Canada",
+  "points": [
+   "Requirements starting with model year 2026 lead incrementally to all new vehicles being zero-emission (s. 2)",
+   "Each company's fleet average must not exceed the standard for that model year (s. 13)",
+   "Some low-volume companies are exempt from certain CO2 standards (s. 14)"
+  ]
+ },
+ "reg:SOR-2010-233": {
+  "plain": "Lists the financial statements that must be in the annual statement of an insurance company or insurance holding company under the Insurance Companies Act. These are the prescribed statements for the financial year.",
+  "who": "Insurance companies, insurance holding companies and their shareholders and policyholders",
+  "points": [
+   "Includes a balance sheet and statements of income and cash flows (s. 1)",
+   "Also includes statements of changes in shareholders' equity and comprehensive income (s. 1)"
+  ]
+ },
+ "reg:SOR-2010-234": {
+  "plain": "Says what insurance companies must tell holders of participating policies, which may earn dividends, and adjustable life policies, whose premiums or benefits the insurer can change. Made under the Insurance Companies Act.",
+  "who": "Life insurers and people with participating or adjustable policies",
+  "points": [
+   "Dividend policies must state that dividends are declared at the board's discretion (s. 2)",
+   "Participating account changes for the past two financial years are reported for the annual meeting (s. 4)",
+   "Changes to adjustable policies are summarized in a notice after the next policy anniversary, within 30 days (s. 7)"
+  ]
+ },
+ "reg:SOR-2010-241": {
+  "plain": "Sets rules for sending notices and other documents electronically under the Insurance Companies Act, including consent and when a document counts as sent or received. It also sets out how consent can be given.",
+  "who": "Insurers, insurance holding companies and people receiving their documents",
+  "points": [
+   "Documents must be clear, simple and not misleading (s. 3)",
+   "Before written consent, people must be told they can revoke it at any time (s. 5)",
+   "A document is received when it enters the addressee's designated system or appears on the sender's secure website (s. 11)"
+  ]
+ },
+ "reg:SOR-2011-17": {
+  "plain": "Safety rules for toys under the Canada Consumer Product Safety Act. They deal with choking, electrical, noise, heat, fire, chemical and packaging hazards, and specific toys such as rattles and magnetic toys.",
+  "who": "Toy makers, importers, sellers and families buying toys",
+  "points": [
+   "Required statements and warnings must be in English and French (s. 3)",
+   "Toys for children under three must not have small detachable parts, except soft textile parts (s. 7)",
+   "A toy must not make noise over 100 dB at normal use distance (s. 19)",
+   "Plastic in toys for children under three must not contain heavy metals (s. 27)"
+  ]
+ },
+ "reg:SOR-2011-230": {
+  "plain": "Under the Interest Act, names certain business borrowers and mortgages to which a rule in section 10 of that Act applies differently. It is narrow. It names entity types and a class of mortgages.",
+  "who": "Partnerships, business trusts and unlimited liability companies with mortgages",
+  "points": [
+   "Prescribed borrowers include partnerships and trusts set up for business or commercial purposes (s. 1)",
+   "Covers mortgages and hypothecs issued after January 1, 2012 (s. 1)"
+  ]
+ },
+ "reg:SOR-2011-87": {
+  "plain": "Workplace health and safety rules for people who work on aircraft, under Part II of the Canada Labour Code. Topics include noise, electrical safety, records and other hazards on board.",
+  "who": "Airline crew, other on-board employees and their employers",
+  "points": [
+   "Applies to employees on aircraft in operation and others the employer lets on board (s. 1.2)",
+   "Non-employees doing activities mainly to gain knowledge or experience are covered like employees (s. 1.11)",
+   "Possible harmful noise of 84 dBA or more requires a prompt investigation by a qualified person (s. 2.3)"
+  ]
+ },
+ "reg:SOR-2012-23": {
+  "plain": "Stops certain financial institutions from billing people for products they did not agree to. Express consent and disclosure are required for individuals' non-business products, under the Bank Act and other financial laws.",
+  "who": "Individual customers of federally regulated financial institutions",
+  "points": [
+   "Express consent is needed before a new product or service; oral consent must be confirmed in writing (s. 3)",
+   "Disclosure after signing up for an optional product is due within 30 days, unless given earlier (s. 6)",
+   "Ongoing optional products, outside credit agreements, can be cancelled, with refunds for unused charges (s. 7)",
+   "Changes to optional product terms need 30 days' written notice (s. 8)"
+  ]
+ },
+ "reg:SOR-2012-247": {
+  "plain": "Procedure rules for hearings before the Patented Medicine Prices Review Board, made under the Patent Act. They cover filing, service, notices of hearing, interventions, expert witnesses, subpoenas and pre-hearing conferences.",
+  "who": "Patent holders, ministers, interveners and lawyers appearing before the Board",
+  "points": [
+   "The Rules apply to any proceeding before the Board (s. 3)",
+   "The Board may change or waive a rule to keep proceedings fair and quick (s. 5)",
+   "Parties attend a pre-hearing conference to narrow issues and discuss privacy of the hearing (s. 23)"
+  ]
+ },
+ "reg:SOR-2012-90": {
+  "plain": "A general export permit under the Export and Import Permits Act. It lets Canadian residents export many nuclear-related dual-use goods and technology to listed countries without an individual permit, subject to conditions.",
+  "who": "Canadian exporters of nuclear-related dual-use goods and technology",
+  "points": [
+   "Does not cover countries on the Area Control List or goods not for end use in an eligible country (s. 3)",
+   "Exporters must show a Canadian Nuclear Safety Commission licence at or before export (s. 4)",
+   "Export records are kept for six years after the year of export (s. 4)"
+  ]
+ },
+ "reg:SOR-2013-143": {
+  "plain": "Sets deadlines for authors, performers and record makers not represented by a collective society to claim private copying payments under the Copyright Act. Each group has its own claim periods.",
+  "who": "Authors, performers and makers not represented by a collective society",
+  "points": [
+   "For other certified tariffs, authors have until December 31 of the seventh year after the tariff ends (s. 2)",
+   "Past tariffs have fixed claim windows, such as to December 31, 2016 for performers (s. 3)"
+  ]
+ },
+ "reg:SOR-2013-216": {
+  "plain": "Sets how customs checks whether goods really originate where claimed under the Canada-Peru Free Trade Agreement. It is made under the Customs Act. It covers questionnaires, visits and time extensions.",
+  "who": "Peruvian exporters and producers claiming preferential tariffs",
+  "points": [
+   "Checks can use questionnaires, letters or verification visits (s. 2)",
+   "One extension of up to 30 days to answer may be requested (s. 4)"
+  ]
+ },
+ "reg:SOR-2014-181": {
+  "plain": "Under the Copyright Act, limits when performers and makers from certain countries get payment for public use of sound recordings. The limits vary by country. These are countries under the Rome Convention or the WPPT.",
+  "who": "Recording makers and performers, and broadcasters and others playing recordings",
+  "points": [
+   "For Bolivia and Lesotho makers, the right lasts only 20 years (s. 1)",
+   "For Japan and Singapore makers, it applies only to telecommunication, with further conditions (s. 2)",
+   "For Lebanon makers, it applies only to public performance (s. 3)"
+  ]
+ },
+ "reg:SOR-2014-283": {
+  "plain": "Sets how customs checks the origin of goods under the Canada-Jordan Free Trade Agreement, under the Customs Act. It covers verification letters, questionnaires, visits, time extensions and what exporters and producers must provide.",
+  "who": "Exporters and producers in Jordan claiming preferential tariffs",
+  "points": [
+   "Checks can use questionnaires, letters or verification visits (s. 2)",
+   "One request to extend a reply period may get up to 30 more days (s. 4)",
+   "Exporters and producers must give access to required records and reply on time (s. 9)"
+  ]
+ },
+ "reg:SOR-2015-200": {
+  "plain": "A general export permit under the Export and Import Permits Act. It lets Canadian residents send many dual-use goods and technology to listed countries without individual permits, subject to limits and reporting.",
+  "who": "Canadian exporters of dual-use goods and technology",
+  "points": [
+   "Not valid for countries outside the eligible list or on the Area Control List (s. 3)",
+   "Exporters give their details before their first yearly export and report every six months (s. 4)",
+   "Records are kept for six years after the year of export (s. 5)"
+  ]
+ },
+ "reg:SOR-2016-152": {
+  "plain": "Safety rules under the Canada Consumer Product Safety Act for cribs, cradles, bassinets and their accessories and stands. They cover structure, gaps that could trap a child, toxic materials, instructions and advertising.",
+  "who": "Makers, importers, sellers and buyers of cribs, cradles and bassinets",
+  "points": [
+   "Key structural parts must fit only one way or be marked to show assembly (s. 2)",
+   "The mattress support must not tilt more than 7 degrees from level (s. 4)",
+   "A 60 mm by 100 mm by 100 mm block must not pass through any enclosed opening in testing (s. 10)"
+  ]
+ },
+ "reg:SOR-2016-177": {
+  "plain": "Safety standards under the Canada Consumer Product Safety Act for loose-fill cellulose fibre insulation used inside buildings, including fire performance and labelling. It also sets limits for corrosion and material separation.",
+  "who": "Makers, importers and sellers of cellulose insulation",
+  "points": [
+   "Insulation must not flame or lose more than 15% of its mass in the required tests (s. 3)",
+   "Separation of non-cellulose parts must not exceed 1.5% by mass (s. 4)",
+   "Containers sold to consumers show the maker or importer and the manufacturing date (s. 6)"
+  ]
+ },
+ "reg:SOR-2016-188": {
+  "plain": "Limits certain phthalates, chemicals used to soften vinyl, in toys and child care articles. It is made under the Canada Consumer Product Safety Act. The limits apply to the vinyl in these products.",
+  "who": "Makers, importers and sellers of toys and child care products",
+  "points": [
+   "Vinyl must not contain more than 1 000 mg/kg of DEHP, DBP or BBP (s. 2)",
+   "Mouthable parts for children under four have a 1 000 mg/kg limit for DINP, DIDP or DNOP (s. 3)"
+  ]
+ },
+ "reg:SOR-2018-186": {
+  "plain": "Safety rules under the Canada Consumer Product Safety Act for playpens and their accessories, covering toxic materials, structure, entrapment, warnings and advertising. It also sets rules for required information and how it is shown.",
+  "who": "Makers, importers, sellers and buyers of playpens",
+  "points": [
+   "Removable stickers and coatings must not contain more than 90 mg/kg total lead (s. 3)",
+   "All stitching must be lock-stitching (s. 4)",
+   "Posts must not stick up more than 1.5 mm above the higher adjoining side (s. 9)"
+  ]
+ },
+ "reg:SOR-2018-245": {
+  "plain": "Under the Marine Liability Act, requires those who carry passengers by ship within Canada to hold insurance for death and injury claims. It sets a minimum amount and requires proof on board.",
+  "who": "Operators of passenger ships and boats, and their passengers",
+  "points": [
+   "Coverage must be at least $250,000 times the ship's passenger capacity (s. 3)",
+   "Proof of insurance, on paper or electronic, must be carried on board (s. 4)"
+  ]
+ },
+ "reg:SOR-2019-220": {
+  "plain": "Lists the goods and technology for which arranging deals, called brokering, is controlled under the Export and Import Permits Act. The list is tied to the Export Control List and to the likely end use of some goods.",
+  "who": "Brokers dealing in military and other controlled goods",
+  "points": [
+   "Includes goods in Groups 2 and 9 of the Export Control List (s. 1)",
+   "Some other listed goods are covered if likely used for weapons of mass destruction and similar purposes (s. 1)"
+  ]
+ },
+ "reg:SOR-2019-312": {
+  "plain": "A Canada Deposit Insurance Corporation by-law on what banks and other member institutions must record for joint and trust deposits, so that deposit insurance applies properly. It also covers nominee brokers.",
+  "who": "Member institutions, joint account holders, trustees and nominee brokers",
+  "points": [
+   "Joint deposits must be recorded as co-owned with each co-owner's name (s. 2)",
+   "Trust deposits generally must be identified as held in trust in the institution's records (s. 3)",
+   "Depositors may be told that missing information could reduce their insurance protection (s. 5)"
+  ]
+ },
+ "reg:SOR-2020-130": {
+  "plain": "Sets what federally regulated employers must do to prevent and respond to harassment and violence at work, under the Canada Labour Code. It covers assessments, policy, training and a resolution process.",
+  "who": "Federally regulated employers, employees and former employees",
+  "points": [
+   "The work place assessment is reviewed jointly every three years (s. 5)",
+   "Resolution efforts must begin within 45 days after notice of an incident (s. 23)",
+   "The resolution process is generally completed within one year after notice (s. 33)",
+   "Former employees usually have three months after leaving to complain, or longer if resolution continues (s. 4)"
+  ]
+ },
+ "reg:SOR-2020-145": {
+  "plain": "Sets conditions for students doing work-integrated learning, such as placements, to meet school program requirements at federally regulated employers, and which labour standards protect them. Made under the Canada Labour Code. It adapts parts of the Code to them.",
+  "who": "Students on placements and their federally regulated host employers",
+  "points": [
+   "Students must first give the employer documents from their school (s. 3)",
+   "Employers must keep records, including dates of activities and any written agreement (s. 4)",
+   "Selected hours of work, holiday and other protections apply to them (s. 5)"
+  ]
+ },
+ "reg:SOR-2020-258": {
+  "plain": "Emission rules for off-road diesel-type engines and large gasoline-type (spark-ignition) engines, under the Canadian Environmental Protection Act, 1999. Engines must meet standards that draw on United States rules. It also covers import declarations.",
+  "who": "Manufacturers and importers of off-road and large spark-ignition engines",
+  "points": [
+   "Mobile compression-ignition engines must meet listed United States exhaust, smoke and other standards (s. 10)",
+   "Evaporative standards apply to certain engines fuelled with volatile liquid fuels (s. 6)",
+   "Importing companies must make a declaration with company and contact details (s. 44)"
+  ]
+ },
+ "reg:SOR-2021-123": {
+  "plain": "Caps the nicotine strength of vaping products sold in Canada, under the Tobacco and Vaping Products Act and the Canada Consumer Product Safety Act. It applies to products meant for retail sale and their packaging.",
+  "who": "Vaping product makers, retailers and users",
+  "points": [
+   "Nicotine must not exceed 20 mg/mL (s. 4)",
+   "Packages must not show a nicotine concentration above 20 mg/mL (s. 5)",
+   "Products authorized for sale under the Food and Drugs Act are excluded (s. 3)"
+  ]
+ },
+ "reg:SOR-2022-18": {
+  "plain": "Rules for authorizing clinical trials of COVID-19 drugs and medical devices, under the Food and Drugs Act and the Patent Act. They cover applications, labelling, records and incident reports. It covers import and sale too.",
+  "who": "Sponsors, importers and researchers running COVID-19 clinical trials",
+  "points": [
+   "Covers COVID-19 devices other than Class I and drugs other than Schedule C drugs (s. 3)",
+   "Each trial site needs research ethics board approval (s. 6)",
+   "Device incidents must be reported within 10 days of learning of them (s. 14)"
+  ]
+ },
+ "reg:SOR-2023-73": {
+  "plain": "By-laws for the College that regulates patent agents and trademark agents. They cover how the College is run, board elections, licensing classes and exams. They also set eligibility rules for elected directors.",
+  "who": "Patent agents, trademark agents and applicants for licences",
+  "points": [
+   "The fiscal year runs from January 1 to December 31 (s. 3)",
+   "Elected board seats are split evenly between patent and trademark agents (s. 10)",
+   "Missing two board meetings in a row without a valid reason makes an elected director ineligible (s. 21)"
+  ]
+ },
+ "reg:SOR-82-572": {
+  "plain": "Exempts small manufacturers from a federal sales tax provision on production equipment under the Excise Tax Act. It concerns manufacturers whose goods are subject to the consumption or sales tax. The exemption is based on yearly sales volume.",
+  "who": "Small manufacturers with low yearly production",
+  "points": [
+   "Applies where goods made and sold or used do not exceed $50,000 in a calendar year (s. 2)",
+   "Effective as of November 17, 1978 (s. 3)"
+  ]
+ },
+ "reg:SOR-82-710": {
+  "plain": "Refunds customs duty, sales and excise taxes on a new vehicle bought in Canada, used briefly and then exported. Made under the Customs Act and Excise Tax Act. It sets time limits and conditions.",
+  "who": "People and businesses exporting nearly new vehicles from Canada",
+  "points": [
+   "Residents may use the vehicle up to 30 days before export (s. 4)",
+   "Non-residents have up to 12 months (s. 4)",
+   "Duty and taxes must have been paid within four years before the claim (s. 6)"
+  ]
+ },
+ "reg:SOR-85-611": {
+  "plain": "Regulations under the Investment Canada Act for foreign investments in Canadian businesses. They cover notices and applications, how to value assets and businesses, and which acquisitions are exempt from review.",
+  "who": "Non-Canadian investors acquiring Canadian businesses",
+  "points": [
+   "Notices and applications must be signed, stating the information is complete and correct to the signer's knowledge (s. 4)",
+   "Asset values are generally taken from audited financial statements, in Canadian dollars (s. 3.1)"
+  ]
+ },
+ "reg:SOR-86-1062": {
+  "plain": "Rules under the Customs Act for how imported goods are declared, called accounted for, and how duties are paid. It covers commercial and casual goods, release before accounting, courier imports and electronic filing.",
+  "who": "Importers, couriers, customs brokers and people bringing goods into Canada",
+  "points": [
+   "Accounting is generally done electronically (s. 2.2)",
+   "Required permits and licences must be provided with the accounting, before release (s. 4)",
+   "Casual goods need an invoice or similar document describing them and supporting their value (s. 5)"
+  ]
+ },
+ "reg:SOR-86-1065": {
+  "plain": "Licensing and operating rules for sufferance warehouses, where imported goods can be held before customs release. Made under the Customs Act. It covers licences, security, operating standards and time limits.",
+  "who": "Sufferance warehouse operators and importers storing goods there",
+  "points": [
+   "A licence applicant must give security in an amount the Minister sets (s. 4)",
+   "Goods not removed within 40 days of reporting may be moved to safe-keeping (s. 15)",
+   "For perishable goods the period is four days (s. 15)"
+  ]
+ },
+ "reg:SOR-86-1066": {
+  "plain": "Says which customs officials may use the powers and duties of the Minister of National Revenue under the Customs Act. It is an internal delegation. It sets out different powers by position.",
+  "who": "Customs officials, and indirectly people affected by their decisions",
+  "points": [
+   "The deputy minister for Customs and Excise may use most ministerial powers, with listed exceptions (s. 3)",
+   "Assistant deputy ministers have a similar delegation (s. 4)"
+  ]
+ },
+ "reg:SOR-86-1067": {
+  "plain": "Sets who can be licensed as a customs broker, the application, exams, security and records, under the Customs Act. Brokers must also keep records, and licences can be cancelled or suspended.",
+  "who": "Customs brokers and people seeking a broker licence",
+  "points": [
+   "An individual must be a citizen or permanent resident, at least 18 and of good character (s. 3)",
+   "Applicants also need enough money and knowledge of import and export law (s. 3)",
+   "Brokers must keep financial and customs accounting records (s. 17)"
+  ]
+ },
+ "reg:SOR-86-1072": {
+  "plain": "Licensing and operating rules for duty free shops under the Customs Act. They cover who can get a licence, the security required, how long licences last, cancellation, facilities and services, receiving goods and transferring ownership of goods.",
+  "who": "Duty free shop operators and applicants",
+  "points": [
+   "Applications are made electronically in the prescribed form (s. 3)",
+   "Security of at least $10,000 is required (s. 4)",
+   "A licence cannot be valid for more than 10 years (s. 6)"
+  ]
+ },
+ "reg:SOR-86-1078": {
+  "plain": "A narrow general permit letting certain federal bodies import arms, ammunition and military items for the Crown without individual permits. Made under the Export and Import Permits Act. It is limited to those bodies.",
+  "who": "Federal departments and the Canadian Commercial Corporation importing military goods",
+  "points": [
+   "Covers items 70 to 73 of the Import Control List (s. 2)",
+   "Named ministers, or the Canadian Commercial Corporation on their behalf, may import them (s. 2)"
+  ]
+ },
+ "reg:SOR-86-1121": {
+  "plain": "Sets the quarterly interest rates used for customs duties and trade remedy amounts, based on Government of Canada Treasury Bill yields. They also apply to amounts under the Special Import Measures Act.",
+  "who": "Importers and others paying or receiving customs interest",
+  "points": [
+   "Quarters end March 31, June 30, September 30 and December 31 (s. 2)",
+   "Monthly rates use a formula based on average three-month Treasury Bill yields (s. 3)"
+  ]
+ },
+ "reg:SOR-86-792": {
+  "plain": "Rules under the Customs Act for working out the value of imported goods used to calculate duty. They define who counts as a purchaser in Canada and guide how certain values are compared.",
+  "who": "Importers, including non-residents bringing goods into Canada",
+  "points": [
+   "A purchaser in Canada includes residents and non-residents with a permanent establishment here (s. 2.1)",
+   "Listed factors decide whether a transaction value closely matches another value (s. 3)"
+  ]
+ },
+ "reg:SOR-86-873": {
+  "plain": "Rules under the Customs Act for reporting goods arriving in Canada, by sea, air, road and other means, including what carriers and freight forwarders must send. It also sets when reports are due.",
+  "who": "Carriers, freight forwarders, importers and travellers bringing goods",
+  "points": [
+   "Imported goods are generally reported without delay after arrival (s. 3)",
+   "Reports are usually electronic unless written or oral reporting applies (s. 4)",
+   "Goods carried by a traveller or in their baggage may usually be reported orally (s. 5)"
+  ]
+ },
+ "reg:SOR-86-991": {
+  "plain": "Says how long imported or export goods may sit at a customs office before being moved to safe-keeping, and what storage charges apply. Made under the Customs Act. Perishable and hazardous goods have their own rules.",
+  "who": "Importers, exporters and owners of goods held by customs",
+  "points": [
+   "Goods not removed within 40 days of reporting may be moved to safe-keeping (s. 3)",
+   "Perishable goods may be moved after four days (s. 3)",
+   "Storage charges on commercial goods left at customs start on the fourth business day (s. 4)"
+  ]
+ },
+ "reg:SOR-88-503": {
+  "plain": "A federal program insuring loans for certain capital projects in Northern Ontario, under Appropriation Acts. New applications were due by March 31, 1992. It covers insurance fees and claim payments.",
+  "who": "Borrowers and lenders with Northern Ontario insured loans",
+  "points": [
+   "Applications had to be made on or before March 31, 1992 (s. 3)",
+   "Loans ranged from $100,000 to $15,000,000, with terms of up to 15 years (s. 3)",
+   "Working capital loans could be insured if the project would otherwise not be viable (s. 4)"
+  ]
+ },
+ "reg:SOR-89-255": {
+  "plain": "Defines a small retransmission system under the Copyright Act, meaning a small cable or over-the-air system that passes along broadcast signals. It sets a premises limit and counts linked systems together.",
+  "who": "Small cable and wireless retransmission operators",
+  "points": [
+   "Covers systems reaching no more than 2,000 premises in one service area (s. 3)",
+   "Some master antenna systems inside a larger system's service area do not count (s. 4)"
+  ]
+ },
+ "reg:SOR-90-690": {
+  "plain": "Tax Court of Canada procedure rules for appeals under the Employment Insurance Act. They cover starting an appeal, filing documents, time extensions, intervention, combining appeals, replies, consent judgments and how judgments are pronounced and entered.",
+  "who": "People and the Employment Insurance Commission appealing decisions to the Tax Court",
+  "points": [
+   "An appeal is due within 90 days after the decision is communicated, with possible extension (s. 5)",
+   "The appeal is written, gives reasons and facts, and needs no special form (s. 5)",
+   "An affected person has 45 days after service to file a notice of intervention (s. 9)"
+  ]
+ },
+ "reg:SOR-91-33": {
+  "plain": "Under the Excise Tax Act, says for which GST/HST provisions a company formed by merger or winding-up is treated as the same company as its predecessors. The listed provisions are set out in a schedule.",
+  "who": "Corporations that amalgamate or wind up and have GST/HST obligations",
+  "points": [
+   "Continuity applies for the purposes of the provisions listed in the schedule (s. 2)"
+  ]
+ },
+ "reg:SOR-91-36": {
+  "plain": "Lists which activities allow joint venture partners to use a special GST/HST election under the Excise Tax Act, where one operator accounts for the tax. The election is under subsection 273(1) of that Act.",
+  "who": "Businesses taking part in joint ventures",
+  "points": [
+   "Includes construction of real property, with design, feasibility and bidding work (s. 3)",
+   "Includes earning revenue from real property by sale or lease (s. 3)"
+  ]
+ },
+ "reg:SOR-91-38": {
+  "plain": "Says how sellers must let customers know about GST/HST on a sale, under the Excise Tax Act. It includes special methods for coin-operated telephones and coin-operated parking meters. The rule applies to taxable supplies.",
+  "who": "Businesses charging GST/HST and their customers",
+  "points": [
+   "The usual method is a clearly visible notice where the sale happens (s. 2)",
+   "Coin phones and parking meters have other permitted ways to give notice (s. 2)"
+  ]
+ },
+ "reg:SOR-91-49": {
+  "plain": "Lets closely related corporations offset one member's GST/HST owing against another member's refunds or rebates, under the Excise Tax Act. It sets the conditions and rules the group must follow.",
+  "who": "Closely related corporate groups registered for GST/HST",
+  "points": [
+   "Both the payer and the person entitled to the refund must be member corporations (s. 4)",
+   "Members must name a coordinator to file joint applications and other documents (s. 5)"
+  ]
+ },
+ "reg:SOR-91-52": {
+  "plain": "Sets how to calculate a rebate of the old federal sales tax on goods held in inventory. Made under the Excise Tax Act. It sets tax factors and the calculation method.",
+  "who": "Businesses claiming the federal sales tax rebate on their inventory",
+  "points": [
+   "One prescribed tax factor is 5.6% for goods in Schedule IV to the Act (s. 3)",
+   "The rebate multiplies each class's tax factor by an inventory amount (s. 4)"
+  ]
+ },
+ "reg:SOR-92-263": {
+  "plain": "Caps what a cooperative credit association may charge for a new security certificate when a security is transferred. It is made under the Cooperative Credit Associations Act and contains a single fee limit.",
+  "who": "Holders of securities issued by cooperative credit associations",
+  "points": [
+   "The fee cannot exceed five dollars (s. 2)"
+  ]
+ },
+ "reg:SOR-92-307": {
+  "plain": "Procedure for public inquiries into objections to creating a new cooperative credit association, under the Cooperative Credit Associations Act. They cover notice, service of documents, conduct of the hearing and the report.",
+  "who": "Applicants for incorporation and people objecting",
+  "points": [
+   "Notice of an inquiry is published at least 14 days beforehand (s. 4)",
+   "The inquiry is cancelled if the application or all objections are withdrawn (s. 5)",
+   "Parties may make written and oral submissions and may have a lawyer (s. 8)"
+  ]
+ },
+ "reg:SOR-92-331": {
+  "plain": "Sets what insurance-related activities federal trust and loan companies may do, and limits promoting insurers, under the Trust and Loan Companies Act. It also covers advice about insurance. Some promotion is restricted.",
+  "who": "Trust and loan companies and their customers",
+  "points": [
+   "Companies may carry on insurance business outside Canada, except underwriting (s. 3)",
+   "They may administer authorized insurance types and personal accident insurance (s. 4)",
+   "Promotion of insurers is restricted, with exceptions for authorized types and some outside-branch promotion (s. 6)"
+  ]
+ },
+ "reg:SOR-92-528": {
+  "plain": "Defines the regulatory capital of a cooperative credit association under the Cooperative Credit Associations Act. It builds the figure from equity and certain debt, then makes deductions for particular investments.",
+  "who": "Federally regulated cooperative credit associations",
+  "points": [
+   "Capital includes members' and shareholders' equity, minority interests and subordinated debt, less goodwill (s. 3)",
+   "Some investments in insurers and securities dealers are deducted for certain purposes (s. 4)"
+  ]
+ },
+ "reg:SOR-93-133": {
+  "plain": "Links drug approvals to patents. Under the Patent Act, a company copying a marketed drug must address listed patents, and the patent side can sue before approval is granted. It also keeps a register of patents.",
+  "who": "Brand-name and generic drug companies",
+  "points": [
+   "Drug makers may submit patent lists for the federal patent register (s. 4)",
+   "A patent lawsuit may be started within 45 days after being served with a notice of allegation (s. 6)",
+   "Approval can be held back until a 24-month period from the start of an action ends (s. 7)"
+  ]
+ },
+ "reg:SOR-93-169": {
+  "plain": "Rules for guaranteed business improvement loans to small businesses made after March 31, 1993, originally under the Small Business Loans Act. They set loan types, security and repayment. They also cover interest and default.",
+  "who": "Small businesses and lenders under this loan program",
+  "points": [
+   "Loan classes are land, equipment, premises and fee loans (s. 6)",
+   "Equipment loans made after 1995 cover no more than 90% of eligible cost (s. 8)",
+   "Lenders must take security on financed assets, except for fee loans (s. 16)"
+  ]
+ },
+ "reg:SOR-93-516": {
+  "plain": "A Canada Deposit Insurance Corporation by-law that sets out the policy of deposit insurance, contained in its schedule. It is made under subsection 18(3) of the Canada Deposit Insurance Corporation Act. The by-law itself is very short.",
+  "who": "Member institutions of the Canada Deposit Insurance Corporation",
+  "points": [
+   "The schedule provisions are prescribed as the deposit insurance policy (s. 1)"
+  ]
+ },
+ "reg:SOR-93-608": {
+  "plain": "A narrow rule under the Customs Act naming a class of goods: those covered by certain regulations made under the Customs Tariff, for a provision tied to NAFTA. It is made for subsection 35.02(4) of the Customs Act.",
+  "who": "Importers and exporters of the affected goods",
+  "points": [
+   "Goods covered by regulations under paragraph 19(1)(a) of the Customs Tariff form the class (s. 2)"
+  ]
+ },
+ "reg:SOR-94-755": {
+  "plain": "Defines a small cable transmission system under the Copyright Act. A small system is one that reaches a limited number of premises in the same service area. The definition also says how linked systems are counted and which master antenna systems are left out.",
+  "who": "Small cable system operators",
+  "points": [
+   "Covers cable systems serving no more than 2,000 premises in one service area (s. 3)",
+   "Some master antenna systems within a larger system's area do not count (s. 4)"
+  ]
+ },
+ "reg:SOR-95-206": {
+  "plain": "Sets the amounts of air transportation tax on flights under the Excise Tax Act. The amounts relate to travel paid for or beginning around 1997 and 1998. The order is made for section 11 of that Act.",
+  "who": "Air passengers, airlines and charter operators of that period",
+  "points": [
+   "A charter tax of $15 per boarding applies to certain travel beginning after February 28, 1998 (s. 4)",
+   "For travel beginning on or before that date, the charter amount was $27.50 (s. 4)"
+  ]
+ },
+ "reg:SOR-95-245": {
+  "plain": "Sets fees for import and export permits and certificates under the Export and Import Permits Act. The fees are set out by permit type, and some import permit fees depend on the value of the goods covered.",
+  "who": "Importers and exporters needing permits",
+  "points": [
+   "Softwood lumber export permits are not covered (s. 2.1)",
+   "Import permit fees depend on the value of goods and who delivers the permit (s. 3)"
+  ]
+ },
+ "reg:SOR-95-36": {
+  "plain": "Sets how Canadians apply for and transfer import allocations, which are shares of limited import quantities, under the Export and Import Permits Act. It also covers what information follows approval.",
+  "who": "Canadian residents seeking to import goods under quota",
+  "points": [
+   "Applicants give details, including past use of like goods, and confirm they are true (s. 3)",
+   "An approved allocation can only be altered by the Minister (s. 5)",
+   "The Minister considers past compliance and the effect on the Canadian agri-food sector (s. 6)"
+  ]
+ },
+ "reg:SOR-95-396": {
+  "plain": "A general permit letting Canadian residents import wheat and barley products for their own household without an individual permit. Made under the Export and Import Permits Act. Listed goods are set out in a schedule.",
+  "who": "Canadian residents importing wheat or barley products for personal use",
+  "points": [
+   "Goods must be for the importer's and household's personal use (s. 3)",
+   "Required customs reports must say the goods came in under this permit (s. 4)"
+  ]
+ },
+ "reg:SOR-95-40": {
+  "plain": "A general permit letting Canadian residents bring in small amounts of dairy products for household use. Made under the Export and Import Permits Act. The products covered are listed in a schedule.",
+  "who": "Canadian residents importing dairy products for personal use",
+  "points": [
+   "Each import is limited to $20 in value (s. 3)",
+   "The $20 limit does not apply to products in item 5 of the schedule (s. 3)"
+  ]
+ },
+ "reg:SOR-96-186": {
+  "plain": "Sets how the yearly beef and veal import access quantity is split among applicants, under the Export and Import Permits Act. It distinguishes processors, retailer-processors and distributors. Shares are based on past activity.",
+  "who": "Beef and veal processors and distributors seeking import allocations",
+  "points": [
+   "Processors and retailer-processors share 75% based on past processing volumes (s. 3)",
+   "Distributors share 25% based on past imports (s. 3)"
+  ]
+ },
+ "reg:SOR-97-11": {
+  "plain": "Limits how insurance companies may use information about their credit customers to promote other insurers, agents, brokers or policies. Made under the Insurance Companies Act. It covers promotion inside Canada.",
+  "who": "Insurance companies and their credit customers",
+  "points": [
+   "Promoting another insurer or broker is restricted unless it deals only in authorized insurance types or conditions are met (s. 3)",
+   "Similar limits apply to promoting particular policies or services (s. 4)"
+  ]
+ },
+ "reg:SOR-97-204": {
+  "plain": "Sets how to apply for and use export permits under the Export and Import Permits Act, including for military goods and certain forest products. It also covers changes to permits and shipping steps.",
+  "who": "Exporters of controlled goods and technology",
+  "points": [
+   "Certain softwood lumber and other listed goods are excluded (s. 2)",
+   "The exporter must give the permit to a customs officer at export (s. 5)"
+  ]
+ },
+ "reg:SOR-97-332": {
+  "plain": "Sets how a certificate of origin is completed when Canadian goods go to a free trade partner, under the Customs Act. It applies to certificates for preferential tariff treatment abroad.",
+  "who": "Canadian exporters claiming free trade tariff preferences abroad",
+  "points": [
+   "A non-producer exporter may rely on their knowledge or the producer's written statement that origin rules are met (s. 2)",
+   "Certificate languages depend on the destination, such as English or French for the United States (s. 3)"
+  ]
+ },
+ "reg:SOR-97-333": {
+  "plain": "Sets how customs officers check the origin of goods under NAFTA and the Canada-Chile agreement, including visits to foreign premises. It also covers questionnaires, letters and denial of preferential treatment.",
+  "who": "Exporters and producers in NAFTA countries and Chile",
+  "points": [
+   "A visit needs written notice and the consent of the person whose premises are visited (s. 4)",
+   "The other country's customs may postpone a visit, generally for no more than 60 days (s. 5)"
+  ]
+ },
+ "reg:SOR-98-180": {
+  "plain": "Moves workplace health and safety at Ontario Hydro nuclear facilities out of most of Part II of the Canada Labour Code and applies Ontario's law instead. It is a specific exclusion for these facilities.",
+  "who": "Workers and employers at Ontario Hydro nuclear facilities",
+  "points": [
+   "Part II of the Code does not apply, except sections 158 to 160 (s. 2)",
+   "Ontario's Occupational Health and Safety Act applies to the extent relevant (s. 3)"
+  ]
+ },
+ "reg:SOR-98-266": {
+  "plain": "A general import permit letting Canadian residents import certain toxic chemicals and precursors controlled under the Chemical Weapons Convention, with record conditions. It is made under the Export and Import Permits Act.",
+  "who": "Canadian importers of these controlled chemicals",
+  "points": [
+   "Imports are allowed from all sources under the permit's conditions (s. 2)",
+   "Documents must be kept for six years after each import (s. 3)",
+   "Required customs forms must show GIP-108 or LGI-108 (s. 3)"
+  ]
+ },
+ "reg:SOR-98-42": {
+  "plain": "Lists used motor vehicles that are excluded from a Customs Tariff item, affecting how certain used vehicles can be imported. It is made under the Customs Tariff and lists the situations covered.",
+  "who": "People and businesses importing used or second-hand vehicles",
+  "points": [
+   "Covers certain older vehicles, such as some oil well or water drilling rigs unavailable in Canada (s. 1)",
+   "Also covers certain gift vehicles from relatives or friends abroad for personal use (s. 1)",
+   "These vehicles are excluded from tariff item No. 9897.00.00 (s. 2)"
+  ]
+ },
+ "reg:SOR-98-48": {
+  "plain": "Sets when and how import duties can be refunded, for example when goods arrive damaged or short. Made under the Customs Act. It also covers goods that are short in quantity.",
+  "who": "Importers and others claiming duty refunds",
+  "points": [
+   "Notice for damaged perishable goods is due within three days after release (s. 3)",
+   "For non-perishable goods, the notice period is four years (s. 3)",
+   "Claims need written supporting evidence about the damage (s. 4)"
+  ]
+ },
+ "reg:SOR-98-61": {
+  "plain": "Sets how people returning to Canada claim their personal duty-free exemption on goods, under the Customs Act and Customs Tariff. It sets reporting and conditions for using it. It is made for heading No. 98.04.",
+  "who": "Travellers returning to Canada with goods",
+  "points": [
+   "Goods claimed are reported with values in Canadian dollars, orally in some cases (s. 2)",
+   "Alcohol requires the province's legal purchase age (s. 3)",
+   "Tobacco and most vaping products require age 18 (s. 3)"
+  ]
+ },
+ "reg:SOR-99-175": {
+  "plain": "Lists which federal Crown agents count as specified Crown agents for GST/HST purposes under the Excise Tax Act. These are agents of the federal Crown. The list also includes agents in Schedule III of the Financial Administration Act.",
+  "who": "Federal Crown corporations and agencies",
+  "points": [
+   "Includes the Canadian Broadcasting Corporation, Telefilm Canada and the Bank of Canada (s. 1)"
+  ]
+ },
+ "reg:SOR-99-176": {
+  "plain": "Sets the percentages used to work out GST/HST owed on taxable benefits, such as vehicle operating expenses, given to employees or shareholders. Made under the Excise Tax Act. It uses different rates by place and situation.",
+  "who": "GST/HST registrants who provide benefits to employees or shareholders",
+  "points": [
+   "The percentage depends on the province, such as 9% in certain Ontario cases (s. 2)"
+  ]
+ },
+ "reg:SOR-99-182": {
+  "plain": "Says what happens to money the government recovers in insurer wind-ups, in relation to amounts other insurers were assessed. Made under the Insurance Companies Act. It depends on the amount recovered in each year.",
+  "who": "Insurance companies and societies that paid assessments",
+  "points": [
+   "Up to $1,000,000 in a year reduces future assessments proportionally (s. 2)",
+   "Amounts over $1,000,000 are generally repaid proportionally to assessed companies (s. 3)"
+  ]
+ },
+ "reg:SOR-99-256": {
+  "plain": "The detailed rules under the Canada Cooperatives Act, including electronic filing, cooperative names, record-keeping and when a cooperative counts as publicly distributing. They support the Act for federal cooperatives. The regulations also cover keeping and producing documents.",
+  "who": "Federal cooperatives, their members and investors",
+  "points": [
+   "A distributing cooperative includes one that is a reporting issuer under listed securities laws (s. 1.1)",
+   "Names containing terms such as RCMP or Parliament Hill are prohibited (s. 16)"
+  ]
+ },
+ "reg:SOR-99-348": {
+  "plain": "Under the Copyright Act, says which broadcasting groups count as networks for a particular rule about copying. It is tied to subsection 30.8(9) of that Act. Two kinds of networks qualify.",
+  "who": "Broadcasters and programming undertakings",
+  "points": [
+   "Includes networks as defined in the Broadcasting Act (s. 1)",
+   "Also includes commonly owned programming undertakings that share or coordinate programs (s. 1)"
+  ]
+ },
+ "reg:SOR-99-381": {
+  "plain": "A Canada Deposit Insurance Corporation by-law on notices to depositors when a federal institution applies to accept deposits without deposit insurance. It applies to the notice and the depositor's written acknowledgement.",
+  "who": "Institutions opting out of deposit insurance and their depositors",
+  "points": [
+   "Notice to existing depositors is due 15 to 90 days after the application is received (s. 3)",
+   "New depositors get a notice and acknowledgement form before their deposit is accepted (s. 4)"
+  ]
+ }
+}

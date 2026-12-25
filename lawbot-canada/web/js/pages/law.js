@@ -1,0 +1,219 @@
+// Reading one law: contents on the left, the official text, and the summary beside it.
+import { $, $$, html, raw, set, make, num, plural, day, debounce, KINDS, TOPICS, statusWord, url, copy, calm, esc } from '../lib.js';
+import { get, put } from '../api.js';
+import { ic, me, setting, saveSetting, kindOf, statusTag, topicTags, starButton, fileButton, summaryView, noteBox, noteFor, lawHtml, markPart, highlight, clearHighlight, copySection, toast, oops, empty, skeleton, isStarred } from '../ui.js';
+import { quietly } from '../app.js';
+
+const SIZE = 40;
+const measured = new Map(); // document id -> heights of the pieces already seen, so going back lands on the same line
+
+const refList = (list, none) => list?.length ? html`<ul class="refs">${list.map((r) => html`<li><a href="${url.doc(r.id)}">${ic(KINDS[r.kind]?.icon || 'act', 17)}<span><b>${r.title}</b><small>${r.citation}${r.note ? `, ${r.note}` : ''}</small></span></a>${statusTag(r)}</li>`)}</ul>` : html`<p class="legal">${none}</p>`;
+
+/* ---------- Contents ---------- */
+
+function tocTree(toc) {
+  const root = { kids: [], level: 0 }, stack = [root];
+  for (const t of toc) {
+    if (t.kind === 'heading') {
+      const node = { t, kids: [], level: t.level || 1 };
+      while (stack.length > 1 && stack.at(-1).level >= node.level) stack.pop();
+      stack.at(-1).kids.push(node); stack.push(node);
+    } else {
+      if (t.kind === 'schedule') stack.length = 1;
+      if (t.label || t.title) stack.at(-1).kids.push({ t });
+    }
+  }
+  return root.kids;
+}
+const tocLink = (t, id) => html`<a href="${url.doc(id, t.label || t.anchor)}" data-go="${t.ord}" class="${t.flag || ''}">${t.kind === 'section' ? html`<span class="n">${t.label}</span>` : ''}<span>${t.kind === 'heading' ? [t.label, t.title].filter(Boolean).join(' ') : t.title || (t.kind === 'section' ? '' : t.label)}${t.kind === 'schedule' && t.title && t.label ? html`<small>${t.label}</small>` : ''}</span></a>`;
+const tocNode = (n, id, open) => n.kids
+  ? n.kids.length ? html`<details data-ord="${n.t.ord}" ${raw(open ? 'open' : '')}><summary>${ic('chevron', 16)}${tocLink(n.t, id)}</summary><div>${n.kids.map((k) => tocNode(k, id, open))}</div></details>` : html`<div class="lone">${tocLink(n.t, id)}</div>`
+  : tocLink(n.t, id);
+
+/* ---------- Rows of text ---------- */
+
+const place = (r) => r.kind === 'section' ? `Section ${r.label}` : r.label || r.title || 'Text';
+function rowHtml(r, d) {
+  const id = d.doc.id;
+  if (r.kind === 'heading') return html`<h2 class="hd l${r.level || 1}" id="${r.anchor}" data-ord="${r.ord}">${r.label && html`<span>${r.label}</span> `}${r.title}</h2>`;
+  const target = `${id}#${r.label || r.anchor}`, name = r.kind === 'section' ? `s. ${r.label}${r.title ? ': ' + r.title : ''}` : [r.label, r.title].filter(Boolean).join(': ') || 'Preamble';
+  return html`<article class="sec ${r.kind} ${r.flag || ''}" id="${r.anchor}" data-ord="${r.ord}" data-target="${target}" data-title="${name}" data-sub="${d.doc.title}">
+    <header>${r.kind === 'section' ? html`<h3>${r.title || html`<span class="sr">Section ${r.label}</span>`}</h3>` : html`<h3 class="big">${r.label && html`<span>${r.label}</span>`}${r.title || (r.label ? '' : { preamble: 'Preamble' }[r.kind] || '')}</h3>`}
+      ${r.flag === 'not_in_force' && html`<span class="tagline stat-wait">Not yet in force</span>`}
+      <div class="tools">${isStarred(target) || r.kind !== 'enacts' ? html`${starButton(target)}${fileButton()}<button type="button" class="icb" data-act="note" aria-label="Add a note" title="Add a note">${ic('note', 18)}</button><button type="button" class="icb" data-copy="${r.ord}" aria-label="Copy with its source" title="Copy with its source">${ic('copy', 18)}</button>` : ''}</div></header>
+    <div class="law">${r.kind === 'section' && html`<a class="no" href="${url.doc(id, r.label)}" data-go="${r.ord}" title="Link to this section">${r.label}</a>`}<div class="tx">${lawHtml(r.html, id)}</div></div>
+    ${r.history && html`<p class="hist">${r.history}</p>`}${noteBox(noteFor(target))}</article>`;
+}
+
+/* ---------- The page ---------- */
+
+export default async function law(route) {
+  const id = route.parts[0] || '', d = await get('doc', { id }, { fresh: true }), doc = d.doc, toc = d.toc || [];
+  const total = toc.length ? toc.at(-1).ord + 1 : 0, chunks = Math.ceil(total / SIZE), extra = doc.extra || {};
+  const isBill = doc.kind === 'bill', regs = d.regs || [], changed = (d.recent || []).length + (d.amendedBy || []).length;
+  const tabs = [total && ['text', 'Text'], regs.length && ['regs', 'Regulations', regs.length], (changed || doc.kind === 'act' || (d.amends || []).length) && ['changes', doc.kind === 'enacted' ? 'What it changed' : 'Changes'], ['about', 'Details']].filter(Boolean);
+  const wantTab = (r) => tabs.some(([k]) => k === r.params.get('tab')) ? r.params.get('tab') : tabs[0][0];
+  let tab = wantTab(route), sumOpen = setting('reader.summary', innerWidth > 1280);
+
+  const chain = [d.bill && ['bill', d.bill, 'Bill'], ...(d.enactedBy || []).map((x) => ['passed', x, 'As passed']), ...(isBill || doc.kind === 'enacted' ? (d.enacts || []).map((x) => ['act', x, 'Law today']) : [])].filter(Boolean);
+  const stateTag = doc.status === 'in_force' ? html`<span class="live">${ic('check', 16)}In force</span>` : doc.status === 'passed' ? '' : statusTag(doc);
+
+  const top = html`<div class="crumb"><button type="button" class="icb" data-act="back" aria-label="Back" title="Back">${ic('back')}</button>${kindOf(doc.kind)}${doc.citation && html`<span>${doc.citation}</span>`}${stateTag}${topicTags((d.topics || []).filter((t) => t.tier === 'core').map((t) => t.topic))}</div>
+    <h1 class="${doc.title.length > 110 ? 'xlong' : doc.title.length > 60 ? 'long' : ''}">${doc.title}</h1>
+    ${doc.aka?.length > 0 && html`<p class="aka">Also called ${doc.aka.join(', ')}</p>`}
+    ${doc.longTitle && doc.longTitle !== doc.title && doc.longTitle.length < 420 && html`<p class="lead">${doc.longTitle}</p>`}
+    ${chain.length > 0 && html`<p class="chain">${chain.map(([i, x, w]) => html`<a href="${url.doc(x.id)}">${ic(i, 17)}<span>${w}: ${i === 'act' ? x.title : x.citation || x.title}</span></a>`)}</p>`}`;
+
+  const bar = html`<div class="lawbar" data-target="${id}" data-title="${doc.title}" data-sub="${doc.citation}">
+      <div class="tabs" role="tablist" aria-label="Parts of this page">${tabs.map(([k, t, n]) => html`<button type="button" role="tab" id="tab-${k}" data-tab="${k}" aria-selected="${k === tab ? 'true' : 'false'}">${t}${n && html`<span class="n">${num(n)}</span>`}</button>`)}</div>
+      <p class="here" aria-hidden="true"></p>
+      <div class="acts"><button type="button" class="btn small" id="toc-btn">${ic('list', 18)}Contents</button>
+        <button type="button" class="btn small" id="sum-btn" aria-pressed="${sumOpen ? 'true' : 'false'}" aria-controls="sum">${ic('summary', 18)}Summary</button>
+        ${starButton(id)}${fileButton()}<button type="button" class="icb" data-act="note" aria-label="Add a note" title="Add a note">${ic('note')}</button><button type="button" class="icb" id="cite-btn" aria-label="Copy the citation" title="Copy the citation">${ic('copy')}</button><button type="button" class="icb hide-s" data-act="print" aria-label="Print" title="Print">${ic('print')}</button></div></div>`;
+
+  const banner = doc.status === 'repealed' ? html`<p class="banner out">${ic('alert', 20)}<span><b>This law has been repealed.</b> ${doc.statusNote} It is kept here for reference.</span></p>`
+    : doc.status === 'not_in_force' ? html`<p class="banner wait">${ic('clock', 20)}<span><b>Not yet in force.</b> ${doc.statusNote || 'Parliament has passed it, but it does not apply yet.'}</span></p>` : '';
+
+  const facts = [['Full title', doc.longTitle], ['Citation', doc.citation], ['Status', [statusWord(doc.status), doc.statusNote].filter(Boolean).join(': ')], ['First passed', doc.kind === 'act' ? day(doc.enactedOn) || doc.year : ''], ['Passed', doc.kind === 'enacted' ? day(doc.enactedOn) : ''], ['Registered', doc.kind === 'reg' ? day(doc.enactedOn) : ''], ['Introduced', isBill ? day(doc.enactedOn) : ''],
+    ['Last changed', day(doc.lastAmended)], ['Text current to', day(doc.currentTo)], ['Bill', doc.billNumber && !isBill ? doc.billNumber : ''], ['Parliament', doc.parliament ? `${doc.parliament}, session ${doc.session}` : ''], ['Type', doc.billType], ['Sponsor', doc.sponsor], ['Minister responsible', doc.minister], ['Length', doc.words ? `${num(doc.words)} words in ${plural(doc.sections, 'section')}` : '']].filter(([, v]) => v);
+  const stages = extra.stages || extra.Stages || [];
+  const about = html`<div class="about">
+    ${(d.topics || []).length > 0 && html`<ul class="why">${d.topics.map((t) => html`<li><a href="${url.topic(t.topic, 'law')}"><span class="tag ${t.topic}">${TOPICS[t.topic]?.title}</span></a><p>${t.why}</p></li>`)}</ul>`}
+    <dl class="facts">${facts.map(([k, v]) => html`<div><dt>${k}</dt><dd>${v}</dd></div>`)}</dl>
+    ${stages.length > 0 && html`<h3>Steps in Parliament</h3><ol class="stages">${stages.map((s) => html`<li><time>${day(s.date || s.Date) || 'No date'}</time><span>${s.name || s.Name}${s.chamber || s.Chamber ? html`<small>${s.chamber || s.Chamber}</small>` : ''}</span></li>`)}</ol>`}
+    ${doc.officialSummary && html`<h3>Parliament’s own summary</h3><div class="md official">${raw(doc.officialSummary)}</div>`}
+    ${(d.enabling || []).length > 0 && html`<h3>Made under</h3>${refList(d.enabling)}`}
+    ${doc.sourceUrl && html`<p class="src-l"><a class="btn" href="${doc.sourceUrl}" target="_blank" rel="noopener">${ic('external', 18)}Official page</a><small>Opens in your browser. The official version always wins over this copy.</small></p>`}</div>`;
+  const changes = html`<div class="changes">
+    ${(d.amends || []).length > 0 && html`<h3>Laws this Act changed</h3>${refList(d.amends)}`}
+    ${(d.recent || []).length > 0 && html`<h3>Recent changes</h3><ol class="feed">${d.recent.map((r) => html`<li>${r.doc ? raw(`<a href="${esc(url.doc(r.doc.id))}">`) : raw('<div>')}<time datetime="${r.date}">${day(r.date, true)}</time><span><b>${r.doc ? r.doc.title : r.citation}</b>${r.doc && html`<small>${r.citation}</small>`}</span>${raw(r.doc ? '</a>' : '</div>')}</li>`)}</ol>`}
+    ${(d.amendedBy || []).length > 0 && html`<h3>Changed by these Acts</h3>${refList(d.amendedBy)}`}
+    ${doc.kind === 'act' && html`<h3>Every change, section by section</h3><p class="legal">From the official Table of Public Statutes, back to the 1985 revision.</p><div id="hist">${skeleton(3)}</div>`}</div>`;
+
+  const body = html`${bar}${banner}<div class="reader ${sumOpen ? 'with-sum' : ''}" data-tab="${tab}">
+    <nav class="toc" id="toc" aria-label="Contents"><div class="toc-h"><div class="find slim">${ic('search', 18)}<input type="search" placeholder="Find in this law" aria-label="Find in this law"></div><button type="button" class="icb only-s" data-x="toc" aria-label="Close">${ic('close')}</button></div><div class="toc-b" id="toc-b">${tocTree(toc).map((n) => tocNode(n, id, toc.length < 60))}</div><div class="toc-r" id="toc-r" hidden></div></nav>
+    <div class="col"><div class="panel" data-panel="text" role="tabpanel">${total ? html`<div class="text">${Array.from({ length: chunks }, (_, i) => html`<div class="chunk" data-i="${i}"></div>`)}<p class="end-l">${ic('check', 18)}End of the text${doc.currentTo ? `, current to ${day(doc.currentTo)}` : ''}.</p></div>` : ''}</div>
+      ${regs.length > 0 && html`<div class="panel" data-panel="regs" role="tabpanel">${regs.length > 12 && html`<div class="find slim reg-f">${ic('filter', 18)}<input type="search" placeholder="Filter these regulations" aria-label="Filter these regulations"></div>`}${refList(regs)}</div>`}
+      <div class="panel" data-panel="changes" role="tabpanel">${changes}</div><div class="panel" data-panel="about" role="tabpanel">${about}</div></div>
+    <aside class="sum" id="sum" aria-label="Summary"><div class="sum-h only-s"><b>Summary</b><button type="button" class="icb" data-x="sum" aria-label="Close">${ic('close')}</button></div>${summaryView(d)}
+      ${doc.officialSummary && d.summary?.source !== 'official' && html`<details class="off"><summary>${ic('chevron', 16)}Parliament’s own summary</summary><div class="md official">${raw(doc.officialSummary)}</div></details>`}</aside></div>`;
+
+  let api = null;
+  const view = {
+    title: doc.title, nav: 'library', cls: 'p-law', top, body, keepScroll: false,
+    world: (d.topics || []).find((t) => t.tier === 'core')?.topic,
+    change: async (r, how) => { if (r.parts[0] !== id || !api) return false; api.show(wantTab(r), r.parts[1], how, r.params.get('hl')); return true; },
+    mount({ page, signal }) { api = run(page, signal); if (route.parts[1] || route.params.get('hl')) queueMicrotask(() => api.show(tab, route.parts[1], {}, route.params.get('hl'))); },
+  };
+  put('seen', { target: id, title: doc.title, sub: doc.citation }).then(() => { me.recent = [{ target: id, title: doc.title, sub: doc.citation, at: new Date().toISOString() }, ...me.recent.filter((x) => x.target !== id)].slice(0, 60); }).catch(() => {});
+  return view;
+
+  function run(page, signal) {
+    const reader = $('.reader', page), boxes = $$('.chunk', page), done = [], here = $('.here', page), tocB = $('#toc-b', page);
+    const byLabel = new Map(); toc.forEach((t) => { if (t.label && !byLabel.has(t.label)) byLabel.set(t.label, t); byLabel.set('#' + t.anchor, t); });
+    const heights = measured.get(id) || measured.set(id, []).get(id), guess = Math.min(1100, (doc.words / Math.max(total, 1)) / 12 * 29 + 74) * SIZE;
+    boxes.forEach((b, i) => { b.style.minHeight = (heights[i] || guess) + 'px'; });
+    let hl = '', active = -1, jumping = 0;
+
+    const fill = (i) => done[i] ||= get('sections', { doc: id, from: i * SIZE, n: SIZE }).then((r) => {
+      if (signal.aborted) return;
+      const b = boxes[i]; set(b, r.items.map((x) => rowHtml(x, d))); b.classList.add('in'); b.style.minHeight = ''; heights[i] = b.offsetHeight; b.rows = r.items;
+      if (hl) highlight(b, hl);
+    }).catch((e) => { done[i] = null; oops(e); });
+    const near = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { fill(Number(e.target.dataset.i)); near.unobserve(e.target); } }), { rootMargin: '1500px 0px' });
+    boxes.forEach((b) => near.observe(b));
+    const resize = new ResizeObserver((es) => es.forEach((e) => { if (e.target.classList.contains('in')) heights[e.target.dataset.i] = e.target.offsetHeight; }));
+    boxes.forEach((b) => resize.observe(b));
+
+    async function jump(ref, { smooth = true, flash = true } = {}) {
+      let t = typeof ref === 'number' ? toc.find((x) => x.ord === ref) : byLabel.get(ref) || byLabel.get('#' + ref) || byLabel.get(String(ref).split('(')[0]);
+      if (!t) { try { const r = await get('resolve', { doc: id, section: ref }); t = toc.find((x) => x.ord === r.ord) || { ord: r.ord, anchor: r.anchor }; } catch { toast(`Section ${ref} was not found in this law.`); return; } }
+      const i = Math.floor(t.ord / SIZE), turn = ++jumping;
+      await Promise.all([fill(i), t.ord % SIZE < 6 && i ? fill(i - 1) : null, t.ord % SIZE > SIZE - 6 && i + 1 < chunks ? fill(i + 1) : null]);
+      if (turn !== jumping || signal.aborted) return;
+      const el = document.getElementById(t.anchor); if (!el) return;
+      $$('.pv.at', page).forEach((x) => x.classList.remove('at'));
+      const spot = (typeof ref === 'string' && markPart(el, ref)) || el, y = spot.getBoundingClientRect().top + scrollY - (spot === el ? 84 : 150);
+      scrollTo({ top: y, behavior: smooth && !calm() && Math.abs(y - scrollY) < innerHeight * 2.5 ? 'smooth' : 'instant' });
+      if (flash) { el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); }
+      setTimeout(track, 60);
+    }
+
+    // Which section is under the top of the page?
+    const remember = debounce((t) => { quietly(url.doc(id, t.label || t.anchor)); const at = { ...setting('reader.at', {}) }; delete at[id]; at[id] = t.label || t.anchor; saveSetting('reader.at', Object.fromEntries(Object.entries(at).slice(-60))).catch(() => {}); }, 500);
+    let queued = false;
+    function track() {
+      queued = false; if (tab !== 'text' || !total || signal.aborted) return;
+      const col = $('.text', page).getBoundingClientRect(), el = document.elementFromPoint(col.left + 60, 150)?.closest('.sec, .hd'); if (!el) return;
+      const ord = Number(el.dataset.ord); if (ord === active) return; active = ord;
+      const t = toc.find((x) => x.ord === ord); if (!t) return;
+      here.textContent = scrollY > 260 ? `${t.kind === 'section' ? 'Section ' + t.label : t.label}${t.title ? (t.label ? ': ' : '') + t.title : ''}` : '';
+      if (scrollY > 200) remember(t);
+      const a = $(`a[data-go="${ord}"]`, tocB); $('a.now', tocB)?.classList.remove('now');
+      if (a) {
+        a.classList.add('now');
+        for (let x = a.closest('details'); x; x = x.parentElement.closest('details')) x.open = true;
+        const top = a.offsetTop, h = tocB.clientHeight; if (top < tocB.scrollTop + 30 || top > tocB.scrollTop + h - 60) tocB.scrollTo({ top: top - h / 3, behavior: calm() ? 'auto' : 'smooth' });
+      }
+    }
+    addEventListener('scroll', () => { $('.lawbar', page).classList.toggle('stuck', scrollY > 150); if (!queued) { queued = true; requestAnimationFrame(track); } }, { signal, passive: true });
+
+    /* Tabs, contents and summary */
+    async function show(next, ref, how = {}, words) {
+      if (next !== tab) {
+        tab = next; reader.dataset.tab = tab;
+        $$('.tabs [data-tab]', page).forEach((b) => b.setAttribute('aria-selected', b.dataset.tab === tab));
+        const p = $(`[data-panel="${tab}"]`, page); if (!calm()) p.animate([{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }], { duration: 380, easing: 'cubic-bezier(.22,1,.36,1)' });
+        if (!ref && scrollY > 200) scrollTo(0, Math.max(0, $('.lawbar', page).offsetTop + $('.sheet').offsetTop - 0));
+      }
+      if (tab === 'changes') history1();
+      if (words !== undefined && words !== null && words !== hl) { hl = words; clearHighlight(); $$('.chunk.in', page).forEach((b) => highlight(b, hl)); }
+      if (how.back && how.top !== undefined) { scrollTo(0, how.top); return; }
+      if (ref && tab === 'text') await jump(ref, { smooth: !how.first });
+    }
+    let hist = false;
+    async function history1() {
+      if (hist || doc.kind !== 'act') return; hist = true;
+      try { const r = await get('history', { doc: id }); set($('#hist', page), r.items.length ? html`<div class="scroll"><table class="t hist-t"><thead><tr><th>Section</th><th>Changed by</th></tr></thead><tbody>${r.items.map((x) => html`<tr><td>${/^\d/.test(x.label) ? html`<a href="${url.doc(id, x.label)}">${x.label}</a>` : x.label}</td><td>${x.note}</td></tr>`)}</tbody></table></div>` : html`<p class="legal">The table lists no changes to this Act.</p>`); }
+      catch (e) { hist = false; set($('#hist', page), html`<p class="legal">${e.message}</p>`); }
+    }
+    if (tab === 'changes') history1();
+
+    const setSum = (on) => { sumOpen = on; reader.classList.toggle('with-sum', on); $('#sum-btn', page).setAttribute('aria-pressed', on); saveSetting('reader.summary', on).catch(() => {}); };
+    page.addEventListener('click', async (e) => {
+      const t = e.target.closest('[data-tab]'); if (t && t.tagName === 'BUTTON') { quietly(`${url.doc(id)}${t.dataset.tab === tabs[0][0] ? '' : '?tab=' + t.dataset.tab}`); return show(t.dataset.tab); }
+      if (e.target.closest('#sum-btn')) return setSum(!sumOpen);
+      if (e.target.closest('#toc-btn')) return reader.classList.toggle('with-toc');
+      const x = e.target.closest('[data-x]'); if (x) return x.dataset.x === 'toc' ? reader.classList.remove('with-toc') : setSum(false);
+      if (e.target.closest('#cite-btn')) { const ok = await copy([doc.title, doc.citation].filter(Boolean).join(', ')); return toast(ok ? 'Citation copied.' : 'Copying is blocked in this browser.'); }
+      const c = e.target.closest('[data-copy]'); if (c) { const o = Number(c.dataset.copy); return copySection(d, boxes[Math.floor(o / SIZE)].rows.find((r) => r.ord === o)); }
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      const go = e.target.closest('[data-go]');
+      if (go) { e.preventDefault(); if (go.closest('summary')) go.closest('details').open = true; reader.classList.remove('with-toc'); if (tab !== 'text') show('text'); history.pushState(null, '', go.getAttribute('href')); history.replaceState({ k: Date.now() }, ''); return jump(Number(go.dataset.go), { flash: true }); }
+      const j = e.target.closest('[data-jump]'), xi = e.target.closest('a.xi');
+      if (j || xi) { e.preventDefault(); const s = (j || xi).dataset.jump || xi.dataset.sec; if (tab !== 'text') show('text'); history.pushState(null, '', url.doc(id, s)); history.replaceState({ k: Date.now() }, ''); if (innerWidth < 1180) setSum(false); return jump(s); }
+    }, { signal });
+    $('.tabs', page).addEventListener('keydown', (e) => { if (!/^Arrow(Left|Right)$/.test(e.key)) return; const b = $$('.tabs button', page), i = b.indexOf(document.activeElement); const n = b[(i + (e.key === 'ArrowRight' ? 1 : b.length - 1)) % b.length]; n.focus(); n.click(); }, { signal });
+    document.addEventListener('note', (e) => { const el = $(`.sec[data-target="${CSS.escape(e.detail.target)}"]`, page), n = noteFor(e.detail.target); if (el && n) el.append(make(noteBox(n))); }, { signal });
+    $('.reg-f input', page)?.addEventListener('input', (e) => { const w = e.target.value.toLowerCase().trim(); $$('[data-panel="regs"] .refs li', page).forEach((li) => { li.hidden = w && !li.textContent.toLowerCase().includes(w); }); }, { signal });
+
+    /* Find in this law */
+    const find = $('.toc input', page), out = $('#toc-r', page); let stop;
+    find.addEventListener('input', debounce(async () => {
+      const q = find.value.trim(); stop?.abort(); clearHighlight(); hl = q;
+      if (q.length < 2) { out.hidden = true; tocB.hidden = false; return; }
+      stop = new AbortController();
+      const exact = /^\d[\d.]*[a-z]?(\([^)]*\))*$/i.test(q) && byLabel.get(q.split('(')[0]);
+      try {
+        const r = await get('search', { q, doc: id, per: 60 }, { signal: stop.signal });
+        set(out, html`<p class="n-h">${exact ? 'Section ' + q : r.total ? plural(r.total, 'place') : 'Nothing found'}</p>${exact && html`<a href="${url.doc(id, q)}" data-jump="${q}"><b>${exact.title || 'Go to section ' + q}</b></a>`}${r.items.map((h) => html`<a href="${url.doc(id, h.label || h.anchor)}" data-go="${h.ord}"><b>${h.kind === 'section' ? h.label + ' ' : ''}${h.title}</b><span>${raw(h.snippet)}</span></a>`)}`);
+        out.hidden = false; tocB.hidden = true; $$('.chunk.in', page).forEach((b) => highlight(b, q));
+      } catch (e) { oops(e); }
+    }, 180), { signal });
+    find.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); $('a', out)?.click(); } if (e.key === 'Escape') { find.value = ''; find.dispatchEvent(new Event('input')); } }, { signal });
+    signal.addEventListener('abort', () => { near.disconnect(); resize.disconnect(); });
+    requestAnimationFrame(track);
+    return { show, jump };
+  }
+}
+export { empty };

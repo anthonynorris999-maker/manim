@@ -1,0 +1,2673 @@
+[
+ {
+  "id": "biz-001",
+  "topic": "business",
+  "group": "Starting and registering",
+  "q": "Do I have to register my business if I just use my own name?",
+  "a": "In Ontario, no. A sole owner who does business under their own full name does not have to register it. You still have to report the income and may need licences or a GST/HST account.",
+  "more": "- **Ontario:** you must register if you use any name other than your own name.\n- A sole owner's registration costs **$60** and lasts **five years**.\n- **Partnerships in Ontario** that use a firm name must register it.\n- **Other provinces** have their own business name laws. Check the provincial registry.\n- **Tax:** the profit goes on your personal return whether or not you register a name.",
+  "where": "Ontario",
+  "tags": [
+   "business name",
+   "sole proprietor",
+   "register"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/laws/statute/90b17",
+    "label": "Business Names Act (Ontario), ss. 2 and 10",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/page/registering-your-business-name",
+    "label": "Ontario: registering your business name",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/page/cost-time-required-to-register-change-search-for-business-name-corporation-not-for-profit",
+    "label": "Ontario: cost and time to register a name, corporation or not-for-profit",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "biz-002",
+  "topic": "business",
+  "group": "Starting and registering",
+  "q": "Should I incorporate federally or in my province?",
+  "a": "Either works. Federal incorporation gives you the right to carry on business anywhere in Canada and a name checked across the country. Provincial incorporation can be simpler if you will only ever work in one province.",
+  "more": "- A **federal** corporation still has to register in each province where it does business, so there are two sets of filings.\n- Online federal incorporation costs **$200**. In Ontario the government fee is **$300**.\n- Federal corporations file an annual return and their significant control information every year. Ontario corporations file an annual return with Ontario.\n- Tax does not change with the choice. The same federal income tax rules apply.",
+  "where": "Canada",
+  "tags": [
+   "incorporate",
+   "federal",
+   "provincial",
+   "cost"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-44",
+    "section": "15",
+    "label": "Canada Business Corporations Act, s. 15"
+   },
+   {
+    "url": "https://ised-isde.canada.ca/site/corporations-canada/en/business-corporations/provincial-registration-federal-business-corporations",
+    "label": "Corporations Canada: provincial registration of federal business corporations",
+    "checked": "2026-12-25"
+   },
+   {
+    "doc": "reg:SOR-2001-512",
+    "section": "SCHEDULE 5",
+    "label": "Canada Business Corporations Regulations, 2001, Schedule 5"
+   },
+   {
+    "url": "https://www.ontario.ca/page/cost-time-required-to-register-change-search-for-business-name-corporation-not-for-profit",
+    "label": "Ontario: cost and time to register a name, corporation or not-for-profit",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "biz-003",
+  "topic": "business",
+  "group": "Starting and registering",
+  "q": "How much does it cost to incorporate a federal company?",
+  "a": "The federal government fee is $200 online or $250 any other way. Express service costs $100 more.",
+  "more": "- A numbered company needs no name search. A named company needs a name that is not likely to be confused with an existing name or trademark.\n- After that, the annual return costs **$12 online** or $40 on paper.\n- Changing the articles later costs $200 online or $250 any other way.\n- You will also pay any provincial registration fees where you do business.",
+  "where": "Canada",
+  "tags": [
+   "incorporation fee",
+   "cost",
+   "federal"
+  ],
+  "cites": [
+   {
+    "doc": "reg:SOR-2001-512",
+    "section": "SCHEDULE 5",
+    "label": "Canada Business Corporations Regulations, 2001, Schedule 5"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "12(1)",
+    "label": "Canada Business Corporations Act, s. 12(1)"
+   }
+  ]
+ },
+ {
+  "id": "biz-004",
+  "topic": "business",
+  "group": "Starting and registering",
+  "q": "Do I need a business number?",
+  "a": "You need one if you incorporate, or if you need a GST/HST, payroll or other Canada Revenue Agency program account. A small sole owner with none of those does not need one.",
+  "more": "- You get only one business number for each business or legal entity. New accounts are added to it.\n- Federal incorporation gives you a number automatically.\n- Importers register for an import-export account through the border agency's CARM portal, not the tax agency.",
+  "where": "Canada",
+  "tags": [
+   "business number",
+   "BN",
+   "CRA"
+  ],
+  "cites": [
+   {
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/registering-your-business/you-need-a-business-number-a-program-account.html",
+    "label": "Canada Revenue Agency: when you need a business number",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/business-registration/business-number-program-account/need-program-accounts.html",
+    "label": "Canada Revenue Agency: program accounts you may need",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "biz-005",
+  "topic": "business",
+  "group": "Starting and registering",
+  "q": "I signed a contract before my company was incorporated. Am I personally responsible?",
+  "a": "Yes, at first. Under the federal corporations law, a person who signs a written contract for a corporation that does not exist yet is personally bound by it.",
+  "more": "- The new corporation can **adopt** the contract within a reasonable time after it comes into existence. It is then bound by the contract and you are released.\n- A court can still split the responsibility between you and the corporation.\n- You can avoid personal liability if the contract says clearly that you are not bound.",
+  "where": "Canada",
+  "tags": [
+   "pre-incorporation contract",
+   "personal liability"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-44",
+    "section": "14(1)",
+    "label": "Canada Business Corporations Act, s. 14(1)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "14(2)",
+    "label": "Canada Business Corporations Act, s. 14(2)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "14(3)",
+    "label": "Canada Business Corporations Act, s. 14(3)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "14(4)",
+    "label": "Canada Business Corporations Act, s. 14(4)"
+   }
+  ]
+ },
+ {
+  "id": "biz-006",
+  "topic": "business",
+  "group": "Starting and registering",
+  "q": "What name can I use for my corporation?",
+  "a": "A federal corporation's name must include a legal word such as Limited, Incorporated, Corporation, Ltd., Inc. or Corp. It cannot be a prohibited or misleading name, or one reserved for someone else.",
+  "more": "- The full legal name must appear on every contract, invoice, cheque and order for goods or services.\n- You may also trade under another name, but do not use the legal words in it if it is not a corporate name.\n- A name can be reserved for **90 days**.\n- If you get a name that breaks the rules, the Director can order you to change it.\n- A corporate name does not give you trademark rights.",
+  "where": "Canada",
+  "tags": [
+   "corporate name",
+   "Inc.",
+   "Ltd."
+  ],
+  "cites": [
+   {
+    "doc": "act:C-44",
+    "section": "10(1)",
+    "label": "Canada Business Corporations Act, s. 10(1)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "10(5)",
+    "label": "Canada Business Corporations Act, s. 10(5)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "10(6)",
+    "label": "Canada Business Corporations Act, s. 10(6)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "12(1)",
+    "label": "Canada Business Corporations Act, s. 12(1)"
+   },
+   {
+    "doc": "reg:SOR-2001-512",
+    "section": "17.1",
+    "label": "Canada Business Corporations Regulations, 2001, s. 17.1"
+   }
+  ]
+ },
+ {
+  "id": "biz-007",
+  "topic": "business",
+  "group": "Starting and registering",
+  "q": "Does a federal corporation have to register in Ontario too?",
+  "a": "Yes. A federal corporation that carries on business in Ontario must file an initial return with Ontario within 60 days after it begins.",
+  "more": "- There is no fee for the Ontario initial return.\n- File a notice of change with Ontario within **15 days** after the information changes.\n- Other provinces have their own extra-provincial registration, often with a fee.",
+  "where": "Ontario",
+  "tags": [
+   "extra-provincial",
+   "federal corporation",
+   "initial return"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/laws/statute/90c39",
+    "label": "Corporations Information Act (Ontario)",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://ised-isde.canada.ca/site/corporations-canada/en/business-corporations/provincial-registration-federal-business-corporations",
+    "label": "Corporations Canada: provincial registration of federal business corporations",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "biz-008",
+  "topic": "business",
+  "group": "Corporations, directors and shareholders",
+  "q": "What is the ISC register and do I need one?",
+  "a": "Yes, if you have a private federal corporation. It is a list of the individuals with significant control: anyone with 25% or more of the votes or share value, or real control of the company. It applies even if you are the only owner.",
+  "more": "- Record each person's name, date of birth, home address, address for service, citizenship, tax residence, the dates they gained or lost control and how they hold it.\n- Check it at least **once every financial year**.\n- Record anything new within **15 days** of learning it, then file it with Corporations Canada within 15 days.\n- If nobody meets the test, you still keep a register showing that and the steps you took.\n- Public companies and some others are exempt.\n- The fine for the corporation is up to **$100,000**. Directors and officers who knowingly break the rules face much more.",
+  "where": "Canada",
+  "tags": [
+   "ISC",
+   "significant control",
+   "beneficial owner",
+   "register"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-44",
+    "section": "2.1(1)",
+    "label": "Canada Business Corporations Act, s. 2.1(1)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "21.1(1)",
+    "label": "Canada Business Corporations Act, s. 21.1(1)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "21.1(2)",
+    "label": "Canada Business Corporations Act, s. 21.1(2)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "21.1(3)",
+    "label": "Canada Business Corporations Act, s. 21.1(3)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "21.1(6)",
+    "label": "Canada Business Corporations Act, s. 21.1(6)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "21.1(7)",
+    "label": "Canada Business Corporations Act, s. 21.1(7)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "21.21(1)",
+    "label": "Canada Business Corporations Act, s. 21.21(1)"
+   },
+   {
+    "doc": "reg:SOR-2001-512",
+    "section": "34.1",
+    "label": "Canada Business Corporations Regulations, 2001, s. 34.1"
+   }
+  ]
+ },
+ {
+  "id": "biz-009",
+  "topic": "business",
+  "group": "Corporations, directors and shareholders",
+  "q": "Can the public see that I own my company?",
+  "a": "Yes, for most private federal corporations. Your name, your address for service, the dates and how you hold control are public. Your date of birth, citizenship and home address are not, unless you gave no other address for service.",
+  "more": "- Give a separate **address for service** so your home address stays private.\n- Information about anyone under 18 is not made public.\n- You can apply to have your information kept back, for example if publishing it would be a serious threat to your safety.\n- Ontario private corporations must keep a similar register, but it is kept by the corporation and is not in a public database.",
+  "where": "Canada",
+  "tags": [
+   "privacy",
+   "public registry",
+   "owner"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-44",
+    "section": "21.303",
+    "label": "Canada Business Corporations Act, s. 21.303"
+   },
+   {
+    "url": "https://www.ontario.ca/page/beneficial-ownership-information-requirements",
+    "label": "Ontario: beneficial ownership information requirements",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "biz-010",
+  "topic": "business",
+  "group": "Corporations, directors and shareholders",
+  "q": "What do I have to file every year for a federal corporation?",
+  "a": "An annual return with Corporations Canada, your significant control information, and a corporate income tax return with the Canada Revenue Agency. They are three different filings.",
+  "more": "- **Annual return:** within 60 days after the anniversary of incorporation. It costs $12 online.\n- **Significant control information:** at the same time, and within 15 days of any change.\n- **T2 corporate tax return:** within six months after the tax year ends, even if no tax is owed.\n- **GST/HST and payroll returns** if you have those accounts.\n- **Provincial filings** where the corporation is registered.",
+  "where": "Canada",
+  "tags": [
+   "annual return",
+   "yearly filing",
+   "T2"
+  ],
+  "cites": [
+   {
+    "url": "https://ised-isde.canada.ca/site/corporations-canada/en/keep-your-corporation-good-shape/annual-return",
+    "label": "Corporations Canada: annual return",
+    "checked": "2026-12-25"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "263",
+    "label": "Canada Business Corporations Act, s. 263"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "21.21(1)",
+    "label": "Canada Business Corporations Act, s. 21.21(1)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "150(1)(a)",
+    "label": "Income Tax Act, s. 150(1)(a)"
+   },
+   {
+    "doc": "reg:SOR-2001-512",
+    "section": "SCHEDULE 5",
+    "label": "Canada Business Corporations Regulations, 2001, Schedule 5"
+   }
+  ]
+ },
+ {
+  "id": "biz-011",
+  "topic": "business",
+  "group": "Corporations, directors and shareholders",
+  "q": "What happens if I forget the annual return?",
+  "a": "The corporation falls out of good standing and can be dissolved. The government can act once it is one year behind, after giving 120 days' notice.",
+  "more": "- A dissolved corporation cannot carry on business, and its property can go to the Crown.\n- You can file the missing returns late to fix the problem.\n- A dissolved corporation can often be **revived**. The fee is $200 online or $250 any other way.\n- Failing to file on time does not remove any tax debts.",
+  "where": "Canada",
+  "tags": [
+   "annual return",
+   "dissolved",
+   "revival"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-44",
+    "section": "212(1)",
+    "label": "Canada Business Corporations Act, s. 212(1)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "212(2)",
+    "label": "Canada Business Corporations Act, s. 212(2)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "209(1)",
+    "label": "Canada Business Corporations Act, s. 209(1)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "228(1)",
+    "label": "Canada Business Corporations Act, s. 228(1)"
+   },
+   {
+    "doc": "reg:SOR-2001-512",
+    "section": "SCHEDULE 5",
+    "label": "Canada Business Corporations Regulations, 2001, Schedule 5"
+   }
+  ]
+ },
+ {
+  "id": "biz-012",
+  "topic": "business",
+  "group": "Corporations, directors and shareholders",
+  "q": "Can I be the only director and shareholder?",
+  "a": "Yes. A private federal corporation needs only one director, and the same person can own all the shares. If there are fewer than four directors, at least one must be a resident Canadian.",
+  "more": "- A director must be an individual who is at least 18, mentally capable and not bankrupt.\n- With four or more directors, at least **25%** must be resident Canadians.\n- A public corporation needs at least three directors, and at least two of them cannot be officers or employees.\n- Even a one-person company must keep minutes or written resolutions.",
+  "where": "Canada",
+  "tags": [
+   "one person company",
+   "sole director",
+   "resident Canadian"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-44",
+    "section": "102(2)",
+    "label": "Canada Business Corporations Act, s. 102(2)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "105(1)",
+    "label": "Canada Business Corporations Act, s. 105(1)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "105(3)",
+    "label": "Canada Business Corporations Act, s. 105(3)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "142(1)",
+    "label": "Canada Business Corporations Act, s. 142(1)"
+   }
+  ]
+ },
+ {
+  "id": "biz-013",
+  "topic": "business",
+  "group": "Corporations, directors and shareholders",
+  "q": "Do we have to hold a shareholders' meeting every year?",
+  "a": "Not in person. A private federal corporation can use a written resolution signed by every shareholder who could vote. Without one, an annual meeting is required.",
+  "more": "- The first meeting is due within **18 months** of incorporation.\n- After that, no more than **15 months** apart and within **six months** after the financial year ends.\n- Give between **21 and 60 days'** notice.\n- The yearly business is to receive the financial statements, elect directors and deal with the auditor.\n- Shareholders of a private corporation can agree to skip the auditor. All of them must consent, and the consent lasts until the next annual meeting.",
+  "where": "Canada",
+  "tags": [
+   "annual meeting",
+   "AGM",
+   "written resolution",
+   "auditor"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-44",
+    "section": "133(1)",
+    "label": "Canada Business Corporations Act, s. 133(1)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "142(1)",
+    "label": "Canada Business Corporations Act, s. 142(1)"
+   },
+   {
+    "doc": "reg:SOR-2001-512",
+    "section": "44",
+    "label": "Canada Business Corporations Regulations, 2001, s. 44"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "163(1)",
+    "label": "Canada Business Corporations Act, s. 163(1)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "163(2)",
+    "label": "Canada Business Corporations Act, s. 163(2)"
+   }
+  ]
+ },
+ {
+  "id": "biz-014",
+  "topic": "business",
+  "group": "Corporations, directors and shareholders",
+  "q": "How long do I have to keep company records?",
+  "a": "Keep accounting and tax records for six years. For federal income tax, that is six years from the end of the last tax year they relate to.",
+  "more": "- **Corporations law:** accounting records for six years after the financial year ends.\n- **Income tax:** six years from the end of the last tax year the records relate to. If you file late, six years from the day you file.\n- **GST/HST:** six years after the end of the year they relate to.\n- Minute books, share registers and articles should be kept for the life of the corporation.\n- After a federal corporation is dissolved, records must be kept for six years.\n- Destroying records early needs permission from the Canada Revenue Agency.",
+  "where": "Canada",
+  "tags": [
+   "records",
+   "six years",
+   "bookkeeping"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-44",
+    "section": "20(2.1)",
+    "label": "Canada Business Corporations Act, s. 20(2.1)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "230(4)",
+    "label": "Income Tax Act, s. 230(4)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "230(5)",
+    "label": "Income Tax Act, s. 230(5)"
+   },
+   {
+    "doc": "act:E-15",
+    "section": "286(3)",
+    "label": "Excise Tax Act, s. 286(3)"
+   },
+   {
+    "doc": "reg:SOR-2001-512",
+    "section": "14.1",
+    "label": "Canada Business Corporations Regulations, 2001, s. 14.1"
+   }
+  ]
+ },
+ {
+  "id": "biz-015",
+  "topic": "business",
+  "group": "Corporations, directors and shareholders",
+  "q": "Can I be personally sued for my corporation's debts?",
+  "a": "Usually not. Shareholders are not liable for a federal corporation's debts. The exceptions are personal guarantees, and certain debts that the law puts on directors: unpaid wages, payroll deductions and GST/HST.",
+  "more": "- **Guarantees:** banks, landlords and suppliers often ask the owner to sign one. If you sign, you owe the debt personally.\n- **Wages:** directors owe up to **six months'** wages for each employee if the corporation cannot pay.\n- **Source deductions and GST/HST:** directors owe what was not sent in, plus interest and penalties.\n- **Improper dividends:** directors must repay money paid out when the corporation was insolvent.\n- **Your own wrongs:** you are always responsible for fraud or negligence you commit yourself.",
+  "where": "Canada",
+  "tags": [
+   "personal liability",
+   "director",
+   "debts",
+   "guarantee"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-44",
+    "section": "45(1)",
+    "label": "Canada Business Corporations Act, s. 45(1)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "119(1)",
+    "label": "Canada Business Corporations Act, s. 119(1)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "227.1(1)",
+    "label": "Income Tax Act, s. 227.1(1)"
+   },
+   {
+    "doc": "act:E-15",
+    "section": "323(1)",
+    "label": "Excise Tax Act, s. 323(1)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "118(2)",
+    "label": "Canada Business Corporations Act, s. 118(2)"
+   }
+  ]
+ },
+ {
+  "id": "biz-016",
+  "topic": "business",
+  "group": "Corporations, directors and shareholders",
+  "q": "I resigned as a director. Am I still on the hook?",
+  "a": "For up to two years, for what happened while you were a director. After that, claims for unpaid wages and unremitted taxes under the federal rules are out of time.",
+  "more": "- Resign **in writing** and keep a copy. Make sure the corporation files the change within 15 days.\n- You are not responsible for debts that arise after you leave.\n- If you keep running the company, a court can treat you as a director even without the title. If every director has left, the person managing the business is treated as one.\n- The **care and diligence** defence is still open to you.",
+  "where": "Canada",
+  "tags": [
+   "resign",
+   "director liability",
+   "two years"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-44",
+    "section": "119(3)",
+    "label": "Canada Business Corporations Act, s. 119(3)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "227.1(4)",
+    "label": "Income Tax Act, s. 227.1(4)"
+   },
+   {
+    "doc": "act:E-15",
+    "section": "323(5)",
+    "label": "Excise Tax Act, s. 323(5)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "109(4)",
+    "label": "Canada Business Corporations Act, s. 109(4)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "113(1)",
+    "label": "Canada Business Corporations Act, s. 113(1)"
+   }
+  ]
+ },
+ {
+  "id": "biz-017",
+  "topic": "business",
+  "group": "Corporations, directors and shareholders",
+  "q": "My business partner owns 60% and is freezing me out. What can I do?",
+  "a": "If it is a federal corporation, you can ask a court for an oppression remedy. The court can order almost anything that is fair, including making the majority buy your shares.",
+  "more": "- The test is conduct that is oppressive, unfairly prejudicial or that unfairly disregards your interests.\n- You can also look at the corporation's records, demand a meeting if you hold at least **5%** of the voting shares, or ask permission to sue in the corporation's name.\n- Check your shareholder agreement first. It may set a buy-out price or a way to settle disputes.\n- Provincial corporations have similar remedies in their own Act.\n- Get a lawyer early. These cases turn on documents.",
+  "where": "Canada",
+  "tags": [
+   "minority shareholder",
+   "oppression",
+   "buyout"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-44",
+    "section": "241(2)",
+    "label": "Canada Business Corporations Act, s. 241(2)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "241(3)",
+    "label": "Canada Business Corporations Act, s. 241(3)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "143(1)",
+    "label": "Canada Business Corporations Act, s. 143(1)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "239(1)",
+    "label": "Canada Business Corporations Act, s. 239(1)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "21(1)",
+    "label": "Canada Business Corporations Act, s. 21(1)"
+   }
+  ]
+ },
+ {
+  "id": "biz-018",
+  "topic": "business",
+  "group": "Corporations, directors and shareholders",
+  "q": "Do we need a shareholder agreement?",
+  "a": "The law does not require one, but any corporation with more than one owner should have one. Without it, the default rules in the Act apply and there is no built-in way for an owner to leave.",
+  "more": "Cover these points:\n\n- who can sell shares, to whom and at what price\n- what happens on death, illness, divorce or a falling out\n- who the directors are and which decisions need everyone's approval\n- how money gets put in and taken out\n- non-competition and confidentiality\n- how disputes are settled\n\nAn agreement signed by **all** shareholders that limits the directors' powers is called a unanimous shareholder agreement. It moves the matching duties and liabilities to the shareholders and binds anyone who buys the shares later.",
+  "where": "Canada",
+  "tags": [
+   "shareholder agreement",
+   "co-founder",
+   "partners"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-44",
+    "section": "146(1)",
+    "label": "Canada Business Corporations Act, s. 146(1)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "146(3)",
+    "label": "Canada Business Corporations Act, s. 146(3)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "146(5)",
+    "label": "Canada Business Corporations Act, s. 146(5)"
+   }
+  ]
+ },
+ {
+  "id": "biz-019",
+  "topic": "business",
+  "group": "Corporations, directors and shareholders",
+  "q": "Can the company pay me a dividend if it owes money?",
+  "a": "Only if it stays solvent. A federal corporation cannot declare or pay a dividend if it would then be unable to pay its bills as they come due, or if its assets would be worth less than its liabilities plus stated capital.",
+  "more": "- Directors who approve an improper dividend must pay it back personally.\n- The claim against them must start within **two years** of the resolution.\n- Paying dividends while tax or wages are owing is risky. The tax agency can also go after a related person who received property from a tax debtor for less than it was worth.",
+  "where": "Canada",
+  "tags": [
+   "dividend",
+   "insolvent"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-44",
+    "section": "42",
+    "label": "Canada Business Corporations Act, s. 42"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "118(2)",
+    "label": "Canada Business Corporations Act, s. 118(2)"
+   },
+   {
+    "doc": "act:C-44",
+    "section": "118(7)",
+    "label": "Canada Business Corporations Act, s. 118(7)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "160(1)",
+    "label": "Income Tax Act, s. 160(1)"
+   }
+  ]
+ },
+ {
+  "id": "biz-020",
+  "topic": "business",
+  "group": "Taxes",
+  "q": "When do I have to start charging GST or HST?",
+  "a": "Once your taxable sales pass $30,000 over any four calendar quarters in a row, or in a single quarter. Under that you are a small supplier and can choose whether to register.",
+  "more": "- Count **worldwide taxable sales**, including zero-rated ones, for you and any associated businesses. Leave out exempt sales and sales of capital property.\n- If you pass $30,000 **in one quarter**, you stop being a small supplier right away, starting with the sale that put you over.\n- If you pass it **over four quarters**, you stop at the end of the month after that quarter.\n- Apply to register within about **a month**: before the day that is 30 days after your first sale as a non-small supplier.\n- **Taxi and ride-hailing drivers** must register even if they earn less.\n- You can register early by choice. Then you must charge the tax, but you can claim back GST/HST on your costs.",
+  "where": "Canada",
+  "tags": [
+   "GST",
+   "HST",
+   "register",
+   "small supplier",
+   "30000"
+  ],
+  "cites": [
+   {
+    "doc": "act:E-15",
+    "section": "148(1)",
+    "label": "Excise Tax Act, s. 148(1)"
+   },
+   {
+    "doc": "act:E-15",
+    "section": "148(2)",
+    "label": "Excise Tax Act, s. 148(2)"
+   },
+   {
+    "doc": "act:E-15",
+    "section": "240(1)",
+    "label": "Excise Tax Act, s. 240(1)"
+   },
+   {
+    "doc": "act:E-15",
+    "section": "240(1.1)",
+    "label": "Excise Tax Act, s. 240(1.1)"
+   },
+   {
+    "doc": "act:E-15",
+    "section": "240(2.1)",
+    "label": "Excise Tax Act, s. 240(2.1)"
+   },
+   {
+    "doc": "act:E-15",
+    "section": "240(3)",
+    "label": "Excise Tax Act, s. 240(3)"
+   }
+  ]
+ },
+ {
+  "id": "biz-021",
+  "topic": "business",
+  "group": "Taxes",
+  "q": "How much GST or HST do I charge a customer in another province?",
+  "a": "The rate depends on where the customer gets the goods or service, not where you are. It is 5% GST in most places, 13% in Ontario, 14% in Nova Scotia, and 15% in New Brunswick, Newfoundland and Labrador and Prince Edward Island.",
+  "more": "- **Goods you ship:** use the rate for the province you deliver to.\n- **British Columbia, Saskatchewan, Manitoba and Quebec** have their own sales tax on top of the 5% GST. You may have to register with those provinces too.\n- **Exports** outside Canada are usually zero-rated: 0% tax.\n- Show the tax or say that it is included in the price.\n- Nova Scotia's rate was 15% until March 31, 2025.",
+  "where": "Canada",
+  "tags": [
+   "HST rate",
+   "GST",
+   "online sales",
+   "province"
+  ],
+  "cites": [
+   {
+    "doc": "act:E-15",
+    "section": "165(1)",
+    "label": "Excise Tax Act, s. 165(1)"
+   },
+   {
+    "doc": "act:E-15",
+    "section": "165(2)",
+    "label": "Excise Tax Act, s. 165(2)"
+   },
+   {
+    "doc": "act:E-15",
+    "section": "SCHEDULE VIII",
+    "label": "Excise Tax Act, Schedule VIii"
+   },
+   {
+    "doc": "reg:SOR-2010-117",
+    "section": "33.6",
+    "label": "New Harmonized Value-added Tax System Regulations, s. 33.6"
+   },
+   {
+    "doc": "reg:SOR-2010-117",
+    "section": "33.4",
+    "label": "New Harmonized Value-added Tax System Regulations, s. 33.4"
+   },
+   {
+    "doc": "reg:SOR-2010-117",
+    "section": "33.5",
+    "label": "New Harmonized Value-added Tax System Regulations, s. 33.5"
+   },
+   {
+    "doc": "reg:SOR-2010-117",
+    "section": "33.3",
+    "label": "New Harmonized Value-added Tax System Regulations, s. 33.3"
+   },
+   {
+    "doc": "act:E-15",
+    "section": "223(1)",
+    "label": "Excise Tax Act, s. 223(1)"
+   },
+   {
+    "doc": "reg:SOR-2010-117",
+    "section": "58.67",
+    "label": "New Harmonized Value-added Tax System Regulations, s. 58.67"
+   }
+  ]
+ },
+ {
+  "id": "biz-022",
+  "topic": "business",
+  "group": "Taxes",
+  "q": "Can I get back the GST I paid on business expenses?",
+  "a": "Yes, if you are registered. You claim it as an input tax credit on your GST/HST return, which lowers what you owe or gives you a refund.",
+  "more": "- The purchase must be for use in making **taxable** sales. If something is partly personal, claim only the business part.\n- Keep receipts. From **$100** the receipt must show the seller's GST/HST number. From **$500** it must also show your name, the terms of payment and what was sold.\n- If you are a small supplier who has not registered, you cannot claim anything back.\n- Meals and entertainment are limited to half, as they are for income tax.",
+  "where": "Canada",
+  "tags": [
+   "input tax credit",
+   "ITC",
+   "GST refund"
+  ],
+  "cites": [
+   {
+    "doc": "act:E-15",
+    "section": "169(1)",
+    "label": "Excise Tax Act, s. 169(1)"
+   },
+   {
+    "doc": "act:E-15",
+    "section": "169(4)",
+    "label": "Excise Tax Act, s. 169(4)"
+   },
+   {
+    "doc": "act:E-15",
+    "section": "225(1)",
+    "label": "Excise Tax Act, s. 225(1)"
+   },
+   {
+    "doc": "act:E-15",
+    "section": "236(1)",
+    "label": "Excise Tax Act, s. 236(1)"
+   },
+   {
+    "doc": "reg:SOR-91-45",
+    "section": "3",
+    "label": "Input Tax Credit Information (GST/HST) Regulations, s. 3"
+   }
+  ]
+ },
+ {
+  "id": "biz-023",
+  "topic": "business",
+  "group": "Taxes",
+  "q": "What tax rate does my corporation pay?",
+  "a": "Federally, 9% on the first $500,000 of active business income if it is a Canadian-controlled private corporation, and 15% on the rest. Your province adds its own tax. In Ontario it is 2.2% and 11.5%.",
+  "more": "- The $500,000 limit is **shared** by associated corporations. You cannot multiply it by setting up several companies.\n- It shrinks once investment income passes **$50,000**, and is gone at $150,000.\n- It also shrinks once taxable capital passes **$10 million**, and is gone at $50 million.\n- A corporation that is really one person working as an employee of a client may be a **personal services business**. It does not get the small business rate.\n- Ontario's small business rate was 3.2% until June 30, 2026.",
+  "where": "Ontario",
+  "tags": [
+   "corporate tax rate",
+   "small business deduction",
+   "9%"
+  ],
+  "cites": [
+   {
+    "doc": "act:I-3.3",
+    "section": "125(1)",
+    "label": "Income Tax Act, s. 125(1)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "125(1.1)",
+    "label": "Income Tax Act, s. 125(1.1)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "125(2)",
+    "label": "Income Tax Act, s. 125(2)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "125(5.1)",
+    "label": "Income Tax Act, s. 125(5.1)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "125(7)",
+    "label": "Income Tax Act, s. 125(7)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "123.4(2)",
+    "label": "Income Tax Act, s. 123.4(2)"
+   },
+   {
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
+    "label": "Canada Revenue Agency: corporation tax rates",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/document/corporations-tax/corporate-income-tax",
+    "label": "Ontario: corporate income tax",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "biz-024",
+  "topic": "business",
+  "group": "Taxes",
+  "q": "When are my business taxes due?",
+  "a": "Sole owners file by June 15 but pay by April 30. Corporations file within six months after year end and pay within two months, or three for many small Canadian-controlled private corporations.",
+  "more": "- **GST/HST:** one month after each month or quarter. Annual filers have three months.\n- **Payroll:** the 15th of the next month for most small employers.\n- **T4 slips:** the last day of February.\n- **Instalments:** a corporation that owes more than **$3,000** for this year and last year usually pays by instalments, monthly or quarterly.\n- If a date falls on a Saturday, Sunday or public holiday, the tax agency accepts the next business day.",
+  "where": "Canada",
+  "tags": [
+   "due date",
+   "deadline",
+   "T2",
+   "instalments"
+  ],
+  "cites": [
+   {
+    "doc": "act:I-3.3",
+    "section": "150(1)",
+    "label": "Income Tax Act, s. 150(1)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "248(1)",
+    "label": "Income Tax Act, s. 248(1)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "157(1)",
+    "label": "Income Tax Act, s. 157(1)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "157(2.1)",
+    "label": "Income Tax Act, s. 157(2.1)"
+   },
+   {
+    "doc": "act:E-15",
+    "section": "238(1)",
+    "label": "Excise Tax Act, s. 238(1)"
+   },
+   {
+    "doc": "reg:C.R.C.,_c._945",
+    "section": "108(1)",
+    "label": "Income Tax Regulations, s. 108(1)"
+   },
+   {
+    "doc": "reg:C.R.C.,_c._945",
+    "section": "205(1)",
+    "label": "Income Tax Regulations, s. 205(1)"
+   },
+   {
+    "url": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/businesses-have-different-filing-payment-deadlines-quick-reference.html",
+    "label": "Canada Revenue Agency: business filing and payment deadlines",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "biz-025",
+  "topic": "business",
+  "group": "Taxes",
+  "q": "What happens if I file my business taxes late?",
+  "a": "You pay a penalty and interest on any tax owing. For income tax the penalty is 5% of the unpaid tax plus 1% for each full month, up to 12 months.",
+  "more": "- If you were charged a late penalty in one of the last three years and got a demand to file, the penalty can double to **10% plus 2%** a month, up to 20 months.\n- **GST/HST:** 1% plus a quarter of that for each full month, up to 12.\n- **Payroll:** 3% to 10% depending on how late, and 20% for a repeat gross failure in the same year.\n- File even if you cannot pay. That stops the late-filing penalty from growing.\n- You can ask the tax agency to cancel penalties and interest because of events beyond your control.",
+  "where": "Canada",
+  "tags": [
+   "late filing",
+   "penalty",
+   "interest"
+  ],
+  "cites": [
+   {
+    "doc": "act:I-3.3",
+    "section": "162(1)",
+    "label": "Income Tax Act, s. 162(1)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "162(2)",
+    "label": "Income Tax Act, s. 162(2)"
+   },
+   {
+    "doc": "act:E-15",
+    "section": "280.1",
+    "label": "Excise Tax Act, s. 280.1"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "227(9)",
+    "label": "Income Tax Act, s. 227(9)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "220(3.1)",
+    "label": "Income Tax Act, s. 220(3.1)"
+   }
+  ]
+ },
+ {
+  "id": "biz-026",
+  "topic": "business",
+  "group": "Taxes",
+  "q": "Do I have to pay the digital services tax or the luxury tax?",
+  "a": "The digital services tax is gone. It was repealed on March 26, 2026. The luxury tax still applies to vehicles priced over $100,000, but not to aircraft or boats after November 4, 2025.",
+  "more": "- The luxury tax on a vehicle is the **lesser** of 10% of the full price and 20% of the part above $100,000.\n- The seller, usually a registered dealer, pays it to the tax agency and builds it into the price.\n- It covers passenger vehicles made after 2018 that seat up to 10 and weigh up to 3,856 kg loaded.",
+  "where": "Canada",
+  "tags": [
+   "DST",
+   "luxury tax",
+   "digital services"
+  ],
+  "cites": [
+   {
+    "doc": "act:D-1.65",
+    "label": "Digital Services Tax Act",
+    "historical": true
+   },
+   {
+    "doc": "act:S-8.35",
+    "section": "1.1",
+    "label": "Select Luxury Items Tax Act, s. 1.1"
+   },
+   {
+    "doc": "act:S-8.35",
+    "section": "2(1)",
+    "label": "Select Luxury Items Tax Act, s. 2(1)"
+   },
+   {
+    "doc": "act:S-8.35",
+    "section": "9",
+    "label": "Select Luxury Items Tax Act, s. 9"
+   },
+   {
+    "doc": "act:S-8.35",
+    "section": "34",
+    "label": "Select Luxury Items Tax Act, s. 34"
+   },
+   {
+    "doc": "act:S-8.35",
+    "section": "18(1)",
+    "label": "Select Luxury Items Tax Act, s. 18(1)"
+   }
+  ]
+ },
+ {
+  "id": "biz-027",
+  "topic": "business",
+  "group": "Taxes",
+  "q": "Can I deduct meals, my home office and my car?",
+  "a": "Yes, within limits. Only half of meals and entertainment counts. Home office and vehicle costs count only for the business part.",
+  "more": "- **Meals and entertainment:** 50% of a reasonable amount.\n- **Home office:** only if it is your main place of business, or used only for business and regularly to meet clients. It cannot create a loss, but you can carry the unused part forward.\n- **Vehicle:** keep a log of business and total kilometres. There are limits on the cost, lease and interest you can claim for a passenger vehicle.\n- An expense must be made to earn business income and be reasonable.\n- You can never deduct personal costs or fines.",
+  "where": "Canada",
+  "tags": [
+   "deductions",
+   "meals",
+   "home office",
+   "vehicle"
+  ],
+  "cites": [
+   {
+    "doc": "act:I-3.3",
+    "section": "67.1(1)",
+    "label": "Income Tax Act, s. 67.1(1)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "18(12)",
+    "label": "Income Tax Act, s. 18(12)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "18(1)",
+    "label": "Income Tax Act, s. 18(1)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "67",
+    "label": "Income Tax Act, s. 67"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "67.6",
+    "label": "Income Tax Act, s. 67.6"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "67.2",
+    "label": "Income Tax Act, s. 67.2"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "67.3",
+    "label": "Income Tax Act, s. 67.3"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "13(7)",
+    "label": "Income Tax Act, s. 13(7)"
+   }
+  ]
+ },
+ {
+  "id": "biz-028",
+  "topic": "business",
+  "group": "Taxes",
+  "q": "Is there a tax break when I sell my small business?",
+  "a": "Yes, if you sell qualifying shares. An individual can shelter up to $1.25 million of capital gains over a lifetime. It does not apply when a corporation sells its assets.",
+  "more": "- The law states the limit as **$625,000 of taxable gains**, because half of a gain is taxable. It is indexed to inflation for tax years after 2025, so check the current figure.\n- The shares must be of a small business corporation, and no one but you or a related person can have owned them in the **24 months** before the sale.\n- Most of the company's assets must have been used in an active business in Canada during that time.\n- Family members who own shares may each have their own exemption.\n- Plan early with a tax adviser. Fixing the company's assets can take two years.",
+  "where": "Canada",
+  "tags": [
+   "capital gains exemption",
+   "LCGE",
+   "sell business"
+  ],
+  "cites": [
+   {
+    "doc": "act:I-3.3",
+    "section": "110.6(1)",
+    "label": "Income Tax Act, s. 110.6(1)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "110.6(2)",
+    "label": "Income Tax Act, s. 110.6(2)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "110.6(2.1)",
+    "label": "Income Tax Act, s. 110.6(2.1)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "38",
+    "label": "Income Tax Act, s. 38"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "117.1(2)",
+    "label": "Income Tax Act, s. 117.1(2)"
+   }
+  ]
+ },
+ {
+  "id": "biz-029",
+  "topic": "business",
+  "group": "Taxes",
+  "q": "Is there a tax credit for research and development?",
+  "a": "Yes. The federal SR&ED credit is 35% for a Canadian-controlled private corporation on up to $6 million of eligible spending a year, and 15% for others. The 35% credit can be paid out in cash.",
+  "more": "- The work must be a **systematic investigation** in science or technology by experiment or analysis.\n- Routine work, market research, quality control and style changes do not count.\n- The $6 million limit starts to shrink when taxable capital passes **$15 million**.\n- File the claim form within 12 months after your return is due. For a corporation that is 18 months after its year end.\n- Many provinces add their own credit.",
+  "where": "Canada",
+  "tags": [
+   "SR&ED",
+   "R&D",
+   "tax credit"
+  ],
+  "cites": [
+   {
+    "doc": "act:I-3.3",
+    "section": "127(10.2)",
+    "label": "Income Tax Act, s. 127(10.2)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "127(9)",
+    "label": "Income Tax Act, s. 127(9)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "127(10.1)",
+    "label": "Income Tax Act, s. 127(10.1)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "127.1(2)",
+    "label": "Income Tax Act, s. 127.1(2)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "248(1)",
+    "label": "Income Tax Act, s. 248(1)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "37(11)",
+    "label": "Income Tax Act, s. 37(11)"
+   }
+  ]
+ },
+ {
+  "id": "biz-030",
+  "topic": "business",
+  "group": "Employees",
+  "q": "Is my worker an employee or a contractor?",
+  "a": "It depends on how the work is really done, not on what the contract says. The more you control the hours, tools and methods, the more likely the person is an employee.",
+  "more": "- Ask: who controls the work? Who owns the tools? Can the person send a substitute or refuse jobs? Can they make a profit or a loss? Do they work for others?\n- If you get it wrong, you can owe **unpaid CPP and EI, both shares**, plus penalties, overtime, vacation pay and notice.\n- Under the **Canada Labour Code**, the employer has to prove that a person is not an employee.\n- **Ontario** also bans treating an employee as if they were not one.\n- You can ask the Canada Revenue Agency for a CPP and EI ruling.",
+  "where": "Canada",
+  "tags": [
+   "contractor",
+   "misclassification",
+   "self-employed"
+  ],
+  "cites": [
+   {
+    "doc": "act:L-2",
+    "section": "167.1",
+    "label": "Canada Labour Code, s. 167.1"
+   },
+   {
+    "doc": "act:L-2",
+    "section": "167.2",
+    "label": "Canada Labour Code, s. 167.2"
+   },
+   {
+    "url": "https://www.ontario.ca/laws/statute/00e41",
+    "label": "Ontario: Employment Standards Act, 2000",
+    "checked": "2026-12-25"
+   },
+   {
+    "doc": "act:C-8",
+    "section": "21(2)",
+    "label": "Canada Pension Plan, s. 21(2)"
+   },
+   {
+    "doc": "act:C-8",
+    "section": "26.1",
+    "label": "Canada Pension Plan, s. 26.1"
+   },
+   {
+    "doc": "act:E-5.6",
+    "section": "90",
+    "label": "Employment Insurance Act, s. 90"
+   }
+  ]
+ },
+ {
+  "id": "biz-031",
+  "topic": "business",
+  "group": "Employees",
+  "q": "What do I have to do when I hire my first employee?",
+  "a": "Open a payroll account, get the person's social insurance number and tax forms, deduct tax, CPP and EI from every pay, and send it in each month. Then follow your province's rules on pay, hours and safety.",
+  "more": "- In **Ontario**, most businesses must register with the WSIB within **10 calendar days**.\n- Put the terms in writing before the first day.\n- Keep payroll records for **six years**.\n- Give a T4 by the last day of February.\n- See the checklist \"Hiring your first employee\" in the business guide.",
+  "where": "Ontario",
+  "tags": [
+   "first employee",
+   "payroll",
+   "WSIB"
+  ],
+  "cites": [
+   {
+    "doc": "act:I-3.3",
+    "section": "153(1)",
+    "label": "Income Tax Act, s. 153(1)"
+   },
+   {
+    "doc": "act:C-8",
+    "section": "21(1)",
+    "label": "Canada Pension Plan, s. 21(1)"
+   },
+   {
+    "doc": "act:E-5.6",
+    "section": "82(1)",
+    "label": "Employment Insurance Act, s. 82(1)"
+   },
+   {
+    "doc": "act:E-5.6",
+    "section": "87(3)",
+    "label": "Employment Insurance Act, s. 87(3)"
+   },
+   {
+    "url": "https://www.wsib.ca/en/businesses/registration-and-coverage/registration-faqs",
+    "label": "WSIB: registration questions and answers",
+    "checked": "2026-12-25"
+   },
+   {
+    "doc": "reg:C.R.C.,_c._945",
+    "section": "205(1)",
+    "label": "Income Tax Regulations, s. 205(1)"
+   }
+  ]
+ },
+ {
+  "id": "biz-032",
+  "topic": "business",
+  "group": "Employees",
+  "q": "What is the minimum wage?",
+  "a": "In Ontario, $17.95 an hour since October 1, 2026. In federally regulated workplaces, $18.15 since April 1, 2026. If the province's rate is higher than the federal one, the higher rate applies.",
+  "more": "- The **federal** rate goes up with inflation every April 1.\n- **Ontario's** rate changes each October 1. Lower or different rates apply to students under 18 with limited hours, homeworkers and some guides.\n- Every other province and territory sets its own rate. Check its official site.",
+  "where": "Ontario",
+  "tags": [
+   "minimum wage",
+   "pay rate"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/minimum-wage",
+    "label": "Ontario: minimum wage guide",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.canada.ca/en/employment-social-development/news/2026/03/government-of-canada-raises-the-federal-minimum-wage.html",
+    "label": "Government of Canada: federal minimum wage from April 1, 2026",
+    "checked": "2026-12-25"
+   },
+   {
+    "doc": "act:L-2",
+    "section": "178(2)",
+    "label": "Canada Labour Code, s. 178(2)"
+   },
+   {
+    "doc": "act:L-2",
+    "section": "178.1",
+    "label": "Canada Labour Code, s. 178.1"
+   }
+  ]
+ },
+ {
+  "id": "biz-033",
+  "topic": "business",
+  "group": "Employees",
+  "q": "How much does an employee really cost on top of wages?",
+  "a": "In 2026 an employer outside Quebec adds 5.95% for CPP and about 2.28% for EI, up to yearly limits. Vacation pay, workers' compensation and any provincial payroll tax come on top.",
+  "more": "- **CPP:** 5.95% on pay between $3,500 and $74,600, to a maximum of $4,230.45. Then 4% on pay up to $85,000, to a maximum of $416.\n- **EI:** 1.4 times what the employee pays, to a maximum of $1,572.30.\n- In **2027** the CPP rate drops to 5.75%.\n- Vacation pay is at least 4% in the federal sector and in Ontario.",
+  "where": "Canada",
+  "tags": [
+   "payroll cost",
+   "CPP",
+   "EI"
+  ],
+  "cites": [
+   {
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+    "label": "Canada Revenue Agency: CPP contribution rates, maximums and exemptions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+    "label": "Canada Revenue Agency: second additional CPP (CPP2) rates and maximums",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+    "label": "Canada Revenue Agency: EI premium rates and maximums",
+    "checked": "2026-12-25"
+   },
+   {
+    "doc": "act:E-5.6",
+    "section": "68",
+    "label": "Employment Insurance Act, s. 68"
+   },
+   {
+    "doc": "act:L-2",
+    "section": "184.01",
+    "label": "Canada Labour Code, s. 184.01"
+   },
+   {
+    "url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/vacation",
+    "label": "Ontario: vacation guide",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "biz-034",
+  "topic": "business",
+  "group": "Employees",
+  "q": "How much notice do I have to give when I let someone go?",
+  "a": "In Ontario the legal minimum starts at one week after three months of work and rises with service. In the federal sector it starts at two weeks and rises to eight. Courts can award much more if the contract does not validly limit notice.",
+  "more": "- You can give **working notice, pay instead, or a mix**.\n- **Ontario minimum:** one week under one year, two weeks from one to three years, three weeks from three to four years, and so on.\n- **Ontario severance pay** is extra: after five years of work when the payroll is $2.5 million or more.\n- **Federal minimum:** two weeks after three months, three after three years, then one more each year to eight. Severance is two days' pay per year, with at least five days.\n- Laying off **50 or more** people within four weeks brings extra duties.\n- Offering a package? Give the person time to get advice before they sign.",
+  "where": "Ontario",
+  "tags": [
+   "termination",
+   "severance",
+   "fired",
+   "layoff"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+    "label": "Ontario: termination of employment guide",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/severance-pay",
+    "label": "Ontario: severance pay guide",
+    "checked": "2026-12-25"
+   },
+   {
+    "doc": "act:L-2",
+    "section": "230(1)",
+    "label": "Canada Labour Code, s. 230(1)"
+   },
+   {
+    "doc": "act:L-2",
+    "section": "230(1.1)",
+    "label": "Canada Labour Code, s. 230(1.1)"
+   },
+   {
+    "doc": "act:L-2",
+    "section": "235(1)",
+    "label": "Canada Labour Code, s. 235(1)"
+   },
+   {
+    "doc": "act:L-2",
+    "section": "212(1)",
+    "label": "Canada Labour Code, s. 212(1)"
+   }
+  ]
+ },
+ {
+  "id": "biz-035",
+  "topic": "business",
+  "group": "Employees",
+  "q": "Can I fire someone without a reason?",
+  "a": "In Ontario and most provinces, yes, if you give proper notice or pay and the reason is not illegal. In federally regulated workplaces, a non-union employee with a year of service can challenge an unjust dismissal.",
+  "more": "- It is illegal to fire someone for a **protected ground** such as sex, race, age, disability or pregnancy, or for asking about their rights.\n- A federal unjust dismissal complaint must be made within **90 days**. The board can order the job back.\n- This does not cover managers in the federal sector.\n- \"Just cause\" with no notice at all is hard to prove. Keep written records.",
+  "where": "Canada",
+  "tags": [
+   "fire",
+   "dismissal",
+   "just cause"
+  ],
+  "cites": [
+   {
+    "doc": "act:L-2",
+    "section": "240(1)",
+    "label": "Canada Labour Code, s. 240(1)"
+   },
+   {
+    "doc": "act:L-2",
+    "section": "240(2)",
+    "label": "Canada Labour Code, s. 240(2)"
+   },
+   {
+    "doc": "act:L-2",
+    "section": "242(4)",
+    "label": "Canada Labour Code, s. 242(4)"
+   },
+   {
+    "doc": "act:L-2",
+    "section": "167(3)",
+    "label": "Canada Labour Code, s. 167(3)"
+   },
+   {
+    "doc": "act:H-6",
+    "section": "3(1)",
+    "label": "Canadian Human Rights Act, s. 3(1)"
+   },
+   {
+    "doc": "act:H-6",
+    "section": "7",
+    "label": "Canadian Human Rights Act, s. 7"
+   },
+   {
+    "url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+    "label": "Ontario: termination of employment guide",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "biz-036",
+  "topic": "business",
+  "group": "Employees",
+  "q": "Can I make employees sign a non-compete?",
+  "a": "Not in Ontario, for most staff. Non-compete clauses with employees have been banned there since October 25, 2021. Executives and some people who sell a business are the exceptions.",
+  "more": "- You can still use reasonable **confidentiality** and **non-solicitation** clauses.\n- Other provinces have no general ban, but courts refuse clauses that are wider than needed.\n- Do not agree **with other employers** not to hire each other's staff. That is a federal crime.",
+  "where": "Ontario",
+  "tags": [
+   "non-compete",
+   "non-solicit"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/non-compete-agreements",
+    "label": "Ontario: non-compete agreements guide",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/laws/statute/00e41",
+    "label": "Ontario: Employment Standards Act, 2000",
+    "checked": "2026-12-25"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "45(1.1)",
+    "label": "Competition Act, s. 45(1.1)"
+   }
+  ]
+ },
+ {
+  "id": "biz-037",
+  "topic": "business",
+  "group": "Employees",
+  "q": "Do I have to give paid sick days?",
+  "a": "In the federal sector, yes: up to 10 a year. In other workplaces it depends on the province.",
+  "more": "- **Federal sector:** three days after 30 days of work, then one a month, up to 10. Unused days carry over but count toward the next year's 10.\n- An employer can ask for a medical certificate only for an absence of five days or more in a row.\n- For provincial workplaces, check your province's employment standards page.",
+  "where": "Canada",
+  "tags": [
+   "sick days",
+   "sick leave"
+  ],
+  "cites": [
+   {
+    "doc": "act:L-2",
+    "section": "239(1.2)",
+    "label": "Canada Labour Code, s. 239(1.2)"
+   },
+   {
+    "doc": "act:L-2",
+    "section": "239(1.21)",
+    "label": "Canada Labour Code, s. 239(1.21)"
+   },
+   {
+    "doc": "act:L-2",
+    "section": "239(1.4)",
+    "label": "Canada Labour Code, s. 239(1.4)"
+   },
+   {
+    "doc": "act:L-2",
+    "section": "239(2)",
+    "label": "Canada Labour Code, s. 239(2)"
+   }
+  ]
+ },
+ {
+  "id": "biz-038",
+  "topic": "business",
+  "group": "Employees",
+  "q": "What do I have to put in a job ad in Ontario?",
+  "a": "Since January 1, 2026, Ontario employers with 25 or more employees must state the expected pay or pay range in public job ads, say if artificial intelligence is used to screen people, and say whether the job is an existing vacancy.",
+  "more": "- Employers with fewer than 25 employees on the day of the posting are exempt.\n- High-paying jobs can be exempt from the pay rule. The regulation uses $200,000 a year as the line.\n- No ad may show a preference based on a protected ground such as age, sex or religion. In the federal sector that comes from the Canadian Human Rights Act.",
+  "where": "Ontario",
+  "tags": [
+   "job posting",
+   "pay transparency",
+   "AI hiring"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/requirements-related-publicly-advertised-job",
+    "label": "Ontario: rules for publicly advertised job postings",
+    "checked": "2026-12-25"
+   },
+   {
+    "doc": "act:H-6",
+    "section": "8",
+    "label": "Canadian Human Rights Act, s. 8"
+   }
+  ]
+ },
+ {
+  "id": "biz-039",
+  "topic": "business",
+  "group": "Employees",
+  "q": "Can I use replacement workers during a strike?",
+  "a": "Not in a federally regulated workplace, with narrow exceptions. The ban started June 20, 2025. Most private employers are under provincial law, which differs.",
+  "more": "- Banned: people hired after notice to bargain, most contractors, staff from other sites and volunteers.\n- Contractors who already did the same work may continue to the same extent.\n- Exceptions cover threats to life, health, safety, serious property damage or the environment.\n- The fine is up to **$100,000 a day**.",
+  "where": "Canada",
+  "tags": [
+   "strike",
+   "scabs",
+   "replacement workers"
+  ],
+  "cites": [
+   {
+    "doc": "act:L-2",
+    "section": "94(4)",
+    "label": "Canada Labour Code, s. 94(4)"
+   },
+   {
+    "doc": "act:L-2",
+    "section": "94(5)",
+    "label": "Canada Labour Code, s. 94(5)"
+   },
+   {
+    "doc": "act:L-2",
+    "section": "94(7)",
+    "label": "Canada Labour Code, s. 94(7)"
+   },
+   {
+    "doc": "act:L-2",
+    "section": "100.1",
+    "label": "Canada Labour Code, s. 100.1"
+   }
+  ]
+ },
+ {
+  "id": "biz-040",
+  "topic": "business",
+  "group": "Contracts, invoices and getting paid",
+  "q": "Can I charge interest on a late invoice?",
+  "a": "Yes, if the customer agreed to it before the work or sale. If you state a monthly rate, you must also state the yearly rate, or you can collect only 5% a year.",
+  "more": "- Good wording: \"Overdue accounts bear interest at 2% per month (24% per year).\"\n- Printing interest terms on the invoice alone may not be enough. Put them in the quote, contract or credit application the customer accepts.\n- The total cost of credit must stay at or under **35%** a year, including late fees.\n- If interest is owed but no rate was set, it is **5%** a year.",
+  "where": "Canada",
+  "tags": [
+   "late fee",
+   "interest",
+   "overdue"
+  ],
+  "cites": [
+   {
+    "doc": "act:I-15",
+    "section": "2",
+    "label": "Interest Act, s. 2"
+   },
+   {
+    "doc": "act:I-15",
+    "section": "3",
+    "label": "Interest Act, s. 3"
+   },
+   {
+    "doc": "act:I-15",
+    "section": "4",
+    "label": "Interest Act, s. 4"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "347(1)",
+    "label": "Criminal Code, s. 347(1)"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "347(2)",
+    "label": "Criminal Code, s. 347(2)"
+   }
+  ]
+ },
+ {
+  "id": "biz-041",
+  "topic": "business",
+  "group": "Contracts, invoices and getting paid",
+  "q": "A customer won't pay. What can I do?",
+  "a": "Send a written demand with a deadline, then sue if you have to. In Ontario, Small Claims Court takes claims up to $50,000, and you usually have two years to start.",
+  "more": "- Gather the contract, proof of delivery and messages.\n- Offer a payment plan in writing.\n- If you win, the court does not collect for you. You may need to garnish wages or bank accounts, or have goods seized.\n- If the customer is **bankrupt**, you cannot keep chasing them. File a proof of claim with the trustee.\n- You may be able to recover the GST/HST you already sent in.",
+  "where": "Ontario",
+  "tags": [
+   "collections",
+   "unpaid invoice",
+   "small claims"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/page/suing-someone-small-claims-court",
+    "label": "Ontario: suing someone in Small Claims Court",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/laws/regulation/000626",
+    "label": "Ontario: Small Claims Court jurisdiction, O. Reg. 626/00",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/laws/statute/02l24",
+    "label": "Ontario: Limitations Act, 2002",
+    "checked": "2026-12-25"
+   },
+   {
+    "doc": "act:B-3",
+    "section": "69.3(1)",
+    "label": "Bankruptcy and Insolvency Act, s. 69.3(1)"
+   },
+   {
+    "doc": "act:B-3",
+    "section": "124(1)",
+    "label": "Bankruptcy and Insolvency Act, s. 124(1)"
+   },
+   {
+    "doc": "act:E-15",
+    "section": "231(1)",
+    "label": "Excise Tax Act, s. 231(1)"
+   }
+  ]
+ },
+ {
+  "id": "biz-042",
+  "topic": "business",
+  "group": "Contracts, invoices and getting paid",
+  "q": "Is a verbal agreement binding?",
+  "a": "Often, yes. Contract law is provincial, and most deals do not have to be in writing. The problem is proving what was agreed.",
+  "more": "- Some contracts must be in writing. In **Ontario** these include most sales of land and many consumer contracts over $50.\n- Follow up a phone deal with an email that sets out the terms.\n- Messages, invoices and part payment can all help prove a deal.\n- Electronic contracts and signatures are generally valid under provincial law.",
+  "where": "Ontario",
+  "tags": [
+   "oral contract",
+   "handshake deal"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/page/your-rights-when-signing-or-cancelling-contract",
+    "label": "Ontario: rights when signing or cancelling a contract",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "biz-043",
+  "topic": "business",
+  "group": "Contracts, invoices and getting paid",
+  "q": "What can I do about a bounced cheque?",
+  "a": "You can claim the amount of the cheque, plus interest and certain costs, from the person who signed it. Tell them quickly that it was not honoured.",
+  "more": "- Ask the bank why it bounced. Try again only if there is reason to think it will clear.\n- Send **notice of dishonour** to anyone who endorsed the cheque, or you may lose your claim against them.\n- You can also sue on the original sale or service.\n- Writing a cheque to get goods while knowing it will not clear can be a crime, but the police rarely collect business debts.",
+  "where": "Canada",
+  "tags": [
+   "NSF",
+   "bad cheque",
+   "dishonoured"
+  ],
+  "cites": [
+   {
+    "doc": "act:B-4",
+    "section": "133",
+    "label": "Bills of Exchange Act, s. 133"
+   },
+   {
+    "doc": "act:B-4",
+    "section": "134",
+    "label": "Bills of Exchange Act, s. 134"
+   },
+   {
+    "doc": "act:B-4",
+    "section": "95(1)",
+    "label": "Bills of Exchange Act, s. 95(1)"
+   },
+   {
+    "doc": "act:B-4",
+    "section": "165(2)",
+    "label": "Bills of Exchange Act, s. 165(2)"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "362(1)",
+    "label": "Criminal Code, s. 362(1)"
+   }
+  ]
+ },
+ {
+  "id": "biz-044",
+  "topic": "business",
+  "group": "Contracts, invoices and getting paid",
+  "q": "How long do I have to sue someone who owes me money?",
+  "a": "In Ontario, usually two years from when you knew or should have known about the claim, and never more than 15 years after the event. Other provinces have different limits.",
+  "more": "- For an unpaid invoice, the clock usually starts when payment was **due and missed**.\n- Construction liens have far shorter deadlines.\n- Do not let friendly talks run out the clock. Start the claim or get legal advice well before the two years end.",
+  "where": "Ontario",
+  "tags": [
+   "limitation period",
+   "time limit"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/laws/statute/02l24",
+    "label": "Ontario: Limitations Act, 2002",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "biz-045",
+  "topic": "business",
+  "group": "Contracts, invoices and getting paid",
+  "q": "Can I refuse refunds?",
+  "a": "In general, yes, if the goods are not defective and you did not mislead the buyer. But in Ontario you cannot use a store policy to take away a consumer's rights over faulty goods.",
+  "more": "- Ontario's Sale of Goods Act implies that goods are fit for their purpose and of merchantable quality.\n- **Between businesses** you can agree to change those terms. **With consumers** you cannot.\n- Some Ontario consumer contracts, such as those signed at home, can be cancelled within **10 days**.\n- Post your refund policy clearly. If you advertise one, you must honour it.",
+  "where": "Ontario",
+  "tags": [
+   "refund",
+   "returns",
+   "exchange"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/laws/statute/90s01",
+    "label": "Ontario: Sale of Goods Act",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/laws/statute/02c30",
+    "label": "Ontario: Consumer Protection Act, 2002",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/page/your-rights-when-signing-or-cancelling-contract",
+    "label": "Ontario: rights when signing or cancelling a contract",
+    "checked": "2026-12-25"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "74.01(1)",
+    "label": "Competition Act, s. 74.01(1)"
+   }
+  ]
+ },
+ {
+  "id": "biz-046",
+  "topic": "business",
+  "group": "Contracts, invoices and getting paid",
+  "q": "My customer went bankrupt. Can I get my goods back?",
+  "a": "Possibly, if you act fast. An unpaid supplier can demand goods delivered in the 30 days before the bankruptcy or receivership. The demand must be made within 15 days after it.",
+  "more": "- The buyer must have bought the goods **for its business**.\n- The goods must still be there, identifiable, in the same state, and not resold.\n- Send the demand in the required form to the trustee or receiver.\n- Farmers, fishers and aquaculturists have a special charge over inventory for goods delivered in the last **15 days**.\n- Otherwise file a proof of claim as an ordinary creditor.",
+  "where": "Canada",
+  "tags": [
+   "bankrupt customer",
+   "30-day goods",
+   "repossess"
+  ],
+  "cites": [
+   {
+    "doc": "act:B-3",
+    "section": "81.1(1)",
+    "label": "Bankruptcy and Insolvency Act, s. 81.1(1)"
+   },
+   {
+    "doc": "act:B-3",
+    "section": "81.2(1)",
+    "label": "Bankruptcy and Insolvency Act, s. 81.2(1)"
+   },
+   {
+    "doc": "act:B-3",
+    "section": "124(1)",
+    "label": "Bankruptcy and Insolvency Act, s. 124(1)"
+   }
+  ]
+ },
+ {
+  "id": "biz-047",
+  "topic": "business",
+  "group": "Contracts, invoices and getting paid",
+  "q": "When does a construction invoice have to be paid?",
+  "a": "In Ontario the owner must pay within 28 days of getting a proper invoice, unless it gives notice of non-payment within 14 days. The contractor then has seven days to pay its subcontractors.",
+  "more": "- A **proper invoice** needs set details such as names, dates, the contract and the work done.\n- Disputes can go to fast-track **adjudication**.\n- On **federal** construction projects a federal law applies: 28 days for the government, 35 for the contractor and 42 for the next subcontractor, all counted from the day the invoice was received. The federal law does not apply in a province that has been designated because its own law is similar enough.",
+  "where": "Ontario",
+  "tags": [
+   "prompt payment",
+   "contractor",
+   "holdback"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/laws/statute/90c30",
+    "label": "Ontario: Construction Act",
+    "checked": "2026-12-25"
+   },
+   {
+    "doc": "act:F-7.7",
+    "section": "9(2)",
+    "label": "Federal Prompt Payment for Construction Work Act, s. 9(2)"
+   },
+   {
+    "doc": "act:F-7.7",
+    "section": "10(1)",
+    "label": "Federal Prompt Payment for Construction Work Act, s. 10(1)"
+   },
+   {
+    "doc": "act:F-7.7",
+    "section": "11(1)",
+    "label": "Federal Prompt Payment for Construction Work Act, s. 11(1)"
+   },
+   {
+    "doc": "act:F-7.7",
+    "section": "6(1)",
+    "label": "Federal Prompt Payment for Construction Work Act, s. 6(1)"
+   }
+  ]
+ },
+ {
+  "id": "biz-048",
+  "topic": "business",
+  "group": "Borrowing and lending",
+  "q": "Is there a government loan for small businesses?",
+  "a": "Yes. Under the Canada Small Business Financing Program you borrow from a bank or credit union, and the federal government covers part of the lender's loss if you do not pay. You can have up to $1 million in term loans, plus a $150,000 line of credit.",
+  "more": "- Your business must have gross revenue of **$10 million** or less a year.\n- The loan can pay for land and buildings, leasehold improvements, equipment, intangible assets and working capital.\n- Only **$500,000** can be for things other than real property.\n- There is a **2%** registration fee, which is usually added to the loan.\n- It is not a grant. You owe the full amount.",
+  "where": "Canada",
+  "tags": [
+   "CSBFP",
+   "small business loan",
+   "government financing"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-10.2",
+    "section": "2",
+    "label": "Canada Small Business Financing Act, s. 2"
+   },
+   {
+    "doc": "act:C-10.2",
+    "section": "5(1)",
+    "label": "Canada Small Business Financing Act, s. 5(1)"
+   },
+   {
+    "doc": "reg:SOR-99-141",
+    "section": "5(1)",
+    "label": "Canada Small Business Financing Regulations, s. 5(1)"
+   },
+   {
+    "doc": "reg:SOR-99-141",
+    "section": "6.1",
+    "label": "Canada Small Business Financing Regulations, s. 6.1"
+   },
+   {
+    "doc": "reg:SOR-99-141",
+    "section": "4(1)",
+    "label": "Canada Small Business Financing Regulations, s. 4(1)"
+   }
+  ]
+ },
+ {
+  "id": "biz-049",
+  "topic": "business",
+  "group": "Borrowing and lending",
+  "q": "Should I sign a personal guarantee?",
+  "a": "Only if you accept that the lender can come after your own savings and home. It removes the protection a corporation gives you.",
+  "more": "- Try to limit it: a **dollar cap**, an end date, or release when the loan falls below a set level.\n- Under the Canada Small Business Financing Program, unsecured personal guarantees are limited to the original amount of the loan plus interest on a judgment and legal costs.\n- In **Alberta**, special formalities can apply to guarantees. Check before you sign there.\n- Get your own legal advice. Do not rely on the lender's lawyer.",
+  "where": "Canada",
+  "tags": [
+   "guarantee",
+   "personal liability",
+   "bank loan"
+  ],
+  "cites": [
+   {
+    "doc": "reg:SOR-99-141",
+    "section": "19(1)",
+    "label": "Canada Small Business Financing Regulations, s. 19(1)"
+   }
+  ]
+ },
+ {
+  "id": "biz-050",
+  "topic": "business",
+  "group": "Borrowing and lending",
+  "q": "What is the highest interest rate a lender can charge my business?",
+  "a": "For most loans, 35% a year. For a loan to a corporation for business, it is 48% if the loan is over $10,000 and up to $500,000, and there is no cap above $500,000.",
+  "more": "- The rate is the **annual percentage rate**. Fees, commissions and penalties for the credit are counted in.\n- A **sole owner** is an individual, so the 35% limit applies.\n- Merchant cash advances may be caught if they are really loans.\n- Charging more is a crime. A court may refuse to enforce the excess.",
+  "where": "Canada",
+  "tags": [
+   "maximum interest",
+   "criminal rate",
+   "merchant cash advance"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-46",
+    "section": "347(1)",
+    "label": "Criminal Code, s. 347(1)"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "347(2)",
+    "label": "Criminal Code, s. 347(2)"
+   },
+   {
+    "doc": "reg:SOR-2024-114",
+    "section": "1",
+    "label": "Criminal Interest Rate Regulations, s. 1"
+   }
+  ]
+ },
+ {
+  "id": "biz-051",
+  "topic": "business",
+  "group": "Borrowing and lending",
+  "q": "Can I lend money to a friend's business?",
+  "a": "Yes. Put it in writing with the amount, interest, repayment dates and what happens on default, and stay under 35% a year.",
+  "more": "- Use a **promissory note** or loan agreement signed by the borrower.\n- State interest as a **yearly** rate.\n- To rank ahead of other creditors, take security and register it in the provincial personal property registry.\n- Interest you earn is taxable income.\n- Lending as a regular business can need a provincial licence.",
+  "where": "Canada",
+  "tags": [
+   "lend money",
+   "loan agreement",
+   "promissory note"
+  ],
+  "cites": [
+   {
+    "doc": "act:B-4",
+    "section": "176(1)",
+    "label": "Bills of Exchange Act, s. 176(1)"
+   },
+   {
+    "doc": "act:I-15",
+    "section": "4",
+    "label": "Interest Act, s. 4"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "347(2)",
+    "label": "Criminal Code, s. 347(2)"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "12(1)",
+    "label": "Income Tax Act, s. 12(1)"
+   }
+  ]
+ },
+ {
+  "id": "biz-052",
+  "topic": "business",
+  "group": "Borrowing and lending",
+  "q": "What is a security interest in my equipment?",
+  "a": "It is the lender's right to take and sell the equipment if you do not pay. The lender registers it in a public provincial registry, so later buyers and lenders are on notice.",
+  "more": "- You may not be able to sell the equipment free and clear until the loan is paid.\n- Ask for a **discharge** of the registration once you have paid.\n- Before you buy used equipment, search the province's registry under the seller's exact name and the serial number.\n- Banks can also use federal **section 427** security, which is registered separately.\n- A secured creditor that wants to enforce against an insolvent business must normally give **10 days'** notice.",
+  "where": "Canada",
+  "tags": [
+   "PPSA",
+   "lien",
+   "security interest"
+  ],
+  "cites": [
+   {
+    "doc": "act:B-1.01",
+    "section": "427(1)",
+    "label": "Bank Act, s. 427(1)"
+   },
+   {
+    "doc": "act:B-1.01",
+    "section": "427(4)",
+    "label": "Bank Act, s. 427(4)"
+   },
+   {
+    "doc": "act:B-3",
+    "section": "244(1)",
+    "label": "Bankruptcy and Insolvency Act, s. 244(1)"
+   },
+   {
+    "doc": "act:B-3",
+    "section": "244(2)",
+    "label": "Bankruptcy and Insolvency Act, s. 244(2)"
+   }
+  ]
+ },
+ {
+  "id": "biz-053",
+  "topic": "business",
+  "group": "Borrowing and lending",
+  "q": "What happens if my business misses loan payments?",
+  "a": "The lender can demand the whole loan, take the assets it holds as security and call on any personal guarantee. If the business is insolvent, a secured lender normally has to give 10 days' notice first.",
+  "more": "- Call the lender **before** you miss a payment. Many will change the terms.\n- Do not hide or sell assets that are covered by security.\n- Filing a **notice of intention** to make a proposal under federal insolvency law can stop most collection for a time.\n- A licensed insolvency trustee can explain the options.",
+  "where": "Canada",
+  "tags": [
+   "default",
+   "bank calls loan",
+   "receiver"
+  ],
+  "cites": [
+   {
+    "doc": "act:B-3",
+    "section": "244(1)",
+    "label": "Bankruptcy and Insolvency Act, s. 244(1)"
+   },
+   {
+    "doc": "act:B-3",
+    "section": "244(2)",
+    "label": "Bankruptcy and Insolvency Act, s. 244(2)"
+   },
+   {
+    "doc": "act:B-3",
+    "section": "50.4(1)",
+    "label": "Bankruptcy and Insolvency Act, s. 50.4(1)"
+   },
+   {
+    "doc": "act:B-3",
+    "section": "69(1)",
+    "label": "Bankruptcy and Insolvency Act, s. 69(1)"
+   }
+  ]
+ },
+ {
+  "id": "biz-054",
+  "topic": "business",
+  "group": "Advertising, pricing and competition",
+  "q": "Can I add fees at checkout?",
+  "a": "Not if they are mandatory. The first price you advertise must already include every fixed fee the buyer has to pay. Only taxes and charges that the law imposes on the buyer can be added later.",
+  "more": "- Service, booking, cleaning, processing and \"environmental\" fees that everyone must pay belong **in the advertised price**.\n- Saying \"plus fees\" in small print does not fix it. The overall impression counts.\n- Truly **optional** extras can be priced separately.\n- **Delivery** that the buyer can avoid, for example by picking up, is optional.\n- Penalties for a corporation start at up to **$10 million**. A court can also order refunds.\n- Provinces have their own price rules too.",
+  "where": "Canada",
+  "tags": [
+   "drip pricing",
+   "hidden fees",
+   "checkout"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-34",
+    "section": "74.01(1.1)",
+    "label": "Competition Act, s. 74.01(1.1)"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "74.03(5)",
+    "label": "Competition Act, s. 74.03(5)"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "74.1(1)",
+    "label": "Competition Act, s. 74.1(1)"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "52(1.3)",
+    "label": "Competition Act, s. 52(1.3)"
+   }
+  ]
+ },
+ {
+  "id": "biz-055",
+  "topic": "business",
+  "group": "Advertising, pricing and competition",
+  "q": "Can I say something is 50% off if I never sold it at full price?",
+  "a": "No. You must have sold a large volume at the regular price, or offered it at that price in good faith for a substantial time, close to the date of the sale.",
+  "more": "- Meet **one** of the two tests: volume or time.\n- The same rule covers \"compare at\" prices that point to what other stores charge. Then the test looks at suppliers generally.\n- The Competition Bureau treats this as deceptive marketing. A corporation faces up to $10 million or more.\n- Do not run a sale that never ends. The \"sale\" price becomes the regular price.\n- If you advertise a bargain, have a reasonable quantity in stock.",
+  "where": "Canada",
+  "tags": [
+   "sale price",
+   "regular price",
+   "discount"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-34",
+    "section": "74.01(2)",
+    "label": "Competition Act, s. 74.01(2)"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "74.01(3)",
+    "label": "Competition Act, s. 74.01(3)"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "74.04(2)",
+    "label": "Competition Act, s. 74.04(2)"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "74.1(1)",
+    "label": "Competition Act, s. 74.1(1)"
+   }
+  ]
+ },
+ {
+  "id": "biz-056",
+  "topic": "business",
+  "group": "Advertising, pricing and competition",
+  "q": "Can I advertise my product as eco-friendly or green?",
+  "a": "Yes, if you can prove it. Product claims need a proper test done before you make them. Claims about your business as a whole need adequate and proper substantiation.",
+  "more": "- Be specific. \"Made with 80% recycled paper\" is easier to prove than \"green\".\n- **You** have to prove the claim. The Bureau does not have to disprove it.\n- Keep the evidence on file before the ad runs.\n- On **March 26, 2026** Parliament dropped the requirement to follow an internationally recognized methodology for claims about a business.\n- Private parties can still seek leave to sue over **product** claims, but not over claims about a business's own environmental benefits.",
+  "where": "Canada",
+  "tags": [
+   "greenwashing",
+   "eco-friendly",
+   "environmental claims"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-34",
+    "section": "74.01(1)",
+    "label": "Competition Act, s. 74.01(1)"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "74.01(1.01)",
+    "label": "Competition Act, s. 74.01(1.01)"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "103.1(6.2)",
+    "label": "Competition Act, s. 103.1(6.2)"
+   }
+  ]
+ },
+ {
+  "id": "biz-057",
+  "topic": "business",
+  "group": "Advertising, pricing and competition",
+  "q": "Can I talk to competitors about prices?",
+  "a": "No. Agreeing with a competitor on prices, customers, territories or output is a crime, even if the deal is never written down or never works. The maximum is 14 years in prison and a fine with no upper limit.",
+  "more": "- A court can infer an agreement from **circumstantial** evidence such as meetings followed by matching prices.\n- Trade association meetings are fine. Leave if the talk turns to prices, bids or who serves whom, and have your exit noted.\n- Setting your own prices after looking at public ones is legal.\n- A narrow defence covers limits that are reasonably needed for a wider lawful deal, such as a joint venture or the sale of a business.\n- If you have taken part in one, get a lawyer at once. The Bureau has an immunity and leniency program and being first matters.",
+  "where": "Canada",
+  "tags": [
+   "price fixing",
+   "cartel",
+   "competitor"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-34",
+    "section": "45(1)",
+    "label": "Competition Act, s. 45(1)"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "45(2)",
+    "label": "Competition Act, s. 45(2)"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "45(3)",
+    "label": "Competition Act, s. 45(3)"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "45(4)",
+    "label": "Competition Act, s. 45(4)"
+   }
+  ]
+ },
+ {
+  "id": "biz-058",
+  "topic": "business",
+  "group": "Advertising, pricing and competition",
+  "q": "Can I agree with another company not to hire each other's staff?",
+  "a": "No. Since June 23, 2023, it is a crime for unaffiliated employers to agree not to solicit or hire each other's employees, or to fix wages or working conditions.",
+  "more": "- It applies to all employers, not just competitors in the same product.\n- The no-hire rule covers **mutual** promises: \"each other's employees\".\n- A clause may be allowed if it is ancillary to a wider lawful deal, such as buying a business, and is reasonably necessary for it.\n- Checking public salary surveys is fine. Agreeing on a pay cap is not.\n- It carries up to **14 years** in prison.",
+  "where": "Canada",
+  "tags": [
+   "no-poach",
+   "wage fixing",
+   "hiring"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-34",
+    "section": "45(1.1)",
+    "label": "Competition Act, s. 45(1.1)"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "45(2)",
+    "label": "Competition Act, s. 45(2)"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "45(4)",
+    "label": "Competition Act, s. 45(4)"
+   }
+  ]
+ },
+ {
+  "id": "biz-059",
+  "topic": "business",
+  "group": "Advertising, pricing and competition",
+  "q": "Can I pay for or post fake reviews?",
+  "a": "No. A fake review is a false or misleading claim to the public. You also cannot publish a testimonial unless the person already published it or gave written permission, and you must quote it accurately.",
+  "more": "- Reviews by you, your staff or paid writers posing as customers are misleading.\n- If you give free products or pay for a post, the connection should be made clear.\n- The civil penalty for a corporation is up to **$10 million** or more.\n- Doing it knowingly can be prosecuted as a crime.",
+  "where": "Canada",
+  "tags": [
+   "fake reviews",
+   "testimonials",
+   "influencer"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-34",
+    "section": "74.01(1)",
+    "label": "Competition Act, s. 74.01(1)"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "74.02",
+    "label": "Competition Act, s. 74.02"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "52(1)",
+    "label": "Competition Act, s. 52(1)"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "74.1(1)",
+    "label": "Competition Act, s. 74.1(1)"
+   }
+  ]
+ },
+ {
+  "id": "biz-060",
+  "topic": "business",
+  "group": "Advertising, pricing and competition",
+  "q": "What are the rules for running a contest?",
+  "a": "Tell people the number and rough value of the prizes, where they are allocated and anything that affects the odds. Pick winners at random or by skill, and hand out prizes without undue delay.",
+  "more": "- These are the federal **Competition Act** rules.\n- The **Criminal Code** also bans most lotteries and paid games of chance. That is why contests offer a free way to enter and ask winners a skill-testing question.\n- Post full rules, including the closing date and who can enter.\n- Do not tell people they have won if they must pay something to get the prize. That is a separate crime.\n- Emails and texts to promote a contest must follow the anti-spam law.",
+  "where": "Canada",
+  "tags": [
+   "contest",
+   "giveaway",
+   "prizes"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-34",
+    "section": "74.06",
+    "label": "Competition Act, s. 74.06"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "53(1)",
+    "label": "Competition Act, s. 53(1)"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "206(1)",
+    "label": "Criminal Code, s. 206(1)"
+   }
+  ]
+ },
+ {
+  "id": "biz-061",
+  "topic": "business",
+  "group": "Advertising, pricing and competition",
+  "q": "Can my supplier force me to sell at a set price?",
+  "a": "It can suggest a price, but it may not use threats, promises or agreements to push your price up if that hurts competition. You can ask the Competition Tribunal for leave to bring a case.",
+  "more": "- This is called **price maintenance**. The Tribunal can order it to stop and order the supplier to deal with you.\n- A suggested price counts as pressure unless the supplier makes clear that you are free to ignore it.\n- Refusing to supply you because you sell cheaply is covered too.\n- Manufacturers may still set a **maximum** price, and may cut off a dealer who runs misleading ads or gives poor service.\n- Leave must be sought within **one year** after the conduct stops.",
+  "where": "Canada",
+  "tags": [
+   "resale price",
+   "MSRP",
+   "supplier"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-34",
+    "section": "76(1)",
+    "label": "Competition Act, s. 76(1)"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "76(2)",
+    "label": "Competition Act, s. 76(2)"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "76(5)",
+    "label": "Competition Act, s. 76(5)"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "76(9)",
+    "label": "Competition Act, s. 76(9)"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "103.1(7.1)",
+    "label": "Competition Act, s. 103.1(7.1)"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "103.1(8)",
+    "label": "Competition Act, s. 103.1(8)"
+   }
+  ]
+ },
+ {
+  "id": "biz-062",
+  "topic": "business",
+  "group": "Privacy, data and email",
+  "q": "Do I need consent to email my customers?",
+  "a": "Yes. A marketing email or text needs consent, your contact details and an unsubscribe link. If someone bought from you in the last two years, consent is implied.",
+  "more": "- **Express consent** lasts until the person withdraws it. A pre-checked box is risky because you have to prove that the person agreed.\n- **Implied consent:** two years after a purchase, or six months after an inquiry.\n- Receipts, delivery notices, warranty and safety notices do not need consent, but must still identify you.\n- Act on an unsubscribe within **10 business days**.\n- The penalty for a business is up to **$10 million**.",
+  "where": "Canada",
+  "tags": [
+   "CASL",
+   "anti-spam",
+   "newsletter",
+   "marketing email"
+  ],
+  "cites": [
+   {
+    "doc": "act:E-1.6",
+    "section": "6(1)",
+    "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 6(1)"
+   },
+   {
+    "doc": "act:E-1.6",
+    "section": "6(2)",
+    "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 6(2)"
+   },
+   {
+    "doc": "act:E-1.6",
+    "section": "6(6)",
+    "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 6(6)"
+   },
+   {
+    "doc": "act:E-1.6",
+    "section": "10(9)",
+    "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 10(9)"
+   },
+   {
+    "doc": "act:E-1.6",
+    "section": "10(10)",
+    "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 10(10)"
+   },
+   {
+    "doc": "act:E-1.6",
+    "section": "11(3)",
+    "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 11(3)"
+   },
+   {
+    "doc": "act:E-1.6",
+    "section": "13",
+    "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 13"
+   },
+   {
+    "doc": "act:E-1.6",
+    "section": "20(4)",
+    "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 20(4)"
+   }
+  ]
+ },
+ {
+  "id": "biz-063",
+  "topic": "business",
+  "group": "Privacy, data and email",
+  "q": "Can I buy an email list?",
+  "a": "It is risky. You must be able to prove that each person consented to get messages from you. A list seller's promise is not enough.",
+  "more": "- Consent given to unnamed third parties has its own strict rules, including a way to unsubscribe from everyone who got the address.\n- Even one email that asks for consent counts as a commercial message.\n- Collecting addresses with software that scrapes the web is not allowed without consent under the federal privacy law.",
+  "where": "Canada",
+  "tags": [
+   "email list",
+   "leads",
+   "scraping"
+  ],
+  "cites": [
+   {
+    "doc": "act:E-1.6",
+    "section": "1(3)",
+    "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 1(3)"
+   },
+   {
+    "doc": "act:E-1.6",
+    "section": "10(2)",
+    "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 10(2)"
+   },
+   {
+    "doc": "act:E-1.6",
+    "section": "13",
+    "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 13"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "7.1(2)",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 7.1(2)"
+   }
+  ]
+ },
+ {
+  "id": "biz-064",
+  "topic": "business",
+  "group": "Privacy, data and email",
+  "q": "Can I cold email another business?",
+  "a": "Sometimes. Consent is implied if the person published their work address without saying \"no marketing\" and your message is relevant to their job.",
+  "more": "- The address must be **conspicuously published** or given to you directly, such as on a business card.\n- The message must relate to the person's role or business.\n- You still need to identify yourself and include an unsubscribe link.\n- Phone calls follow separate telemarketing rules, including the National Do Not Call List.",
+  "where": "Canada",
+  "tags": [
+   "cold email",
+   "B2B",
+   "prospecting"
+  ],
+  "cites": [
+   {
+    "doc": "act:E-1.6",
+    "section": "10(9)",
+    "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 10(9)"
+   },
+   {
+    "doc": "act:E-1.6",
+    "section": "6(2)",
+    "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 6(2)"
+   },
+   {
+    "doc": "act:T-3.4",
+    "section": "41.2",
+    "label": "Telecommunications Act, s. 41.2"
+   }
+  ]
+ },
+ {
+  "id": "biz-065",
+  "topic": "business",
+  "group": "Privacy, data and email",
+  "q": "I had a data breach. What do I have to do?",
+  "a": "If there is a real risk of significant harm to anyone, report it to the Privacy Commissioner of Canada and tell the people affected as soon as feasible. Keep a record of every breach for 24 months.",
+  "more": "- Look at how **sensitive** the information is and the chance it will be misused.\n- Significant harm includes identity theft, financial loss, humiliation and damage to reputation.\n- Knowingly failing to report can bring a fine of up to **$100,000**.\n- Alberta, British Columbia and Quebec have their own laws for businesses there.\n- See the data breach checklist in the business guide.",
+  "where": "Canada",
+  "tags": [
+   "hacked",
+   "breach",
+   "ransomware"
+  ],
+  "cites": [
+   {
+    "doc": "act:P-8.6",
+    "section": "10.1(1)",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 10.1(1)"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "10.1(3)",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 10.1(3)"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "10.1(7)",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 10.1(7)"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "10.1(8)",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 10.1(8)"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "10.3(1)",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 10.3(1)"
+   },
+   {
+    "doc": "reg:SOR-2018-64",
+    "section": "6(1)",
+    "label": "Breach of Security Safeguards Regulations, s. 6(1)"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "28",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 28"
+   },
+   {
+    "url": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/02_05_d_15/",
+    "label": "Privacy Commissioner of Canada: summary of privacy laws",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "biz-066",
+  "topic": "business",
+  "group": "Privacy, data and email",
+  "q": "Does my small business need a privacy policy?",
+  "a": "If you collect personal information in the course of business, yes. The federal law requires you to have privacy practices and to make information about them easy to get. There is no exemption for small businesses.",
+  "more": "- Say what you collect, why, who gets it, how long you keep it and how to reach you.\n- Name a person responsible for privacy.\n- Use plain words. Consent counts only if people would understand it.\n- In **Quebec**, a separate provincial law applies, with its own duties.",
+  "where": "Canada",
+  "tags": [
+   "privacy policy",
+   "website",
+   "PIPEDA"
+  ],
+  "cites": [
+   {
+    "doc": "act:P-8.6",
+    "section": "4(1)",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 4(1)"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "5(1)",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 5(1)"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "6.1",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 6.1"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "SCHEDULE 1",
+    "label": "Personal Information Protection and Electronic Documents Act, Schedule 1"
+   },
+   {
+    "url": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/02_05_d_15/",
+    "label": "Privacy Commissioner of Canada: summary of privacy laws",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "biz-067",
+  "topic": "business",
+  "group": "Privacy, data and email",
+  "q": "Can I monitor my employees' computers and cameras?",
+  "a": "It depends on who regulates you. Federally regulated employers must follow PIPEDA, so monitoring must have a purpose a reasonable person would accept, and staff must be told. Other employers follow provincial law.",
+  "more": "- PIPEDA does **not** cover employee information in provincially regulated private businesses. Alberta, British Columbia and Quebec laws do.\n- In **Ontario**, employers with 25 or more employees need a written policy on electronic monitoring.\n- Secretly recording private conversations you are not part of can be a crime.\n- Video in washrooms or change rooms is never acceptable.",
+  "where": "Ontario",
+  "tags": [
+   "surveillance",
+   "monitoring",
+   "cameras"
+  ],
+  "cites": [
+   {
+    "doc": "act:P-8.6",
+    "section": "4(1)",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 4(1)"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "5(3)",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 5(3)"
+   },
+   {
+    "url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/written-policy-electronic-monitoring-employees",
+    "label": "Ontario: written policy on electronic monitoring of employees",
+    "checked": "2026-12-25"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "184(1)",
+    "label": "Criminal Code, s. 184(1)"
+   }
+  ]
+ },
+ {
+  "id": "biz-068",
+  "topic": "business",
+  "group": "Privacy, data and email",
+  "q": "Someone asked for all the data I have on them. Do I have to give it?",
+  "a": "Yes, in most cases. Under PIPEDA you must answer a written request within 30 days, at little or no cost, and let the person correct mistakes.",
+  "more": "- Confirm who is asking before you send anything.\n- Remove information about other people.\n- You can refuse in limited cases, such as information covered by legal privilege. Give the reason in writing.\n- You can extend the 30 days in some cases, if you tell the person within the first 30 days.\n- Do not delete the information after you get the request. That is an offence.",
+  "where": "Canada",
+  "tags": [
+   "access request",
+   "data request"
+  ],
+  "cites": [
+   {
+    "doc": "act:P-8.6",
+    "section": "8(1)",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 8(1)"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "8(3)",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 8(3)"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "8(4)",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 8(4)"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "8(6)",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 8(6)"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "8(7)",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 8(7)"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "8(8)",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 8(8)"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "9(1)",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 9(1)"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "9(3)",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 9(3)"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "SCHEDULE 1",
+    "label": "Personal Information Protection and Electronic Documents Act, Schedule 1"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "28",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 28"
+   }
+  ]
+ }
+]

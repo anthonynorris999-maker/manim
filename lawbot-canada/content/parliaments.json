@@ -1,0 +1,1359 @@
+[
+ {
+  "n": 1,
+  "opened": "1867-11-06",
+  "dissolved": "1872-07-08",
+  "sessions": 5,
+  "pm": [
+   "John A. Macdonald"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-4/app13-e.html",
+    "label": "House of Commons Procedure and Practice, 4th ed., Appendix 13",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "opened": "1873-03-05",
+  "dissolved": "1874-01-02",
+  "sessions": 2,
+  "pm": [
+   "John A. Macdonald",
+   "Alexander Mackenzie"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-4/app13-e.html",
+    "label": "House of Commons Procedure and Practice, 4th ed., Appendix 13",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "opened": "1874-03-26",
+  "dissolved": "1878-08-17",
+  "sessions": 5,
+  "pm": [
+   "Alexander Mackenzie"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-4/app13-e.html",
+    "label": "House of Commons Procedure and Practice, 4th ed., Appendix 13",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "opened": "1879-02-13",
+  "dissolved": "1882-05-18",
+  "sessions": 4,
+  "pm": [
+   "John A. Macdonald"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-4/app13-e.html",
+    "label": "House of Commons Procedure and Practice, 4th ed., Appendix 13",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "opened": "1883-02-08",
+  "dissolved": "1887-01-15",
+  "sessions": 4,
+  "pm": [
+   "John A. Macdonald"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-3/App11-e.html",
+    "label": "House of Commons Procedure and Practice, 3rd ed., Appendix 11",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "opened": "1887-04-13",
+  "dissolved": "1891-02-03",
+  "sessions": 4,
+  "pm": [
+   "John A. Macdonald"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-3/App11-e.html",
+    "label": "House of Commons Procedure and Practice, 3rd ed., Appendix 11",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "opened": "1891-04-29",
+  "dissolved": "1896-04-24",
+  "sessions": null,
+  "pm": [
+   "John A. Macdonald",
+   "John Abbott",
+   "John Thompson",
+   "Mackenzie Bowell"
+  ],
+  "note": "Charles Tupper became prime minister on 1 May 1896, after this Parliament was dissolved, so he never faced it as prime minister.",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-4/app13-e.html",
+    "label": "House of Commons Procedure and Practice, 4th ed., Appendix 13",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "opened": "1896-08-19",
+  "dissolved": "1900-10-09",
+  "sessions": 5,
+  "pm": [
+   "Wilfrid Laurier"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-3/App11-e.html",
+    "label": "House of Commons Procedure and Practice, 3rd ed., Appendix 11",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "opened": "1901-02-06",
+  "dissolved": "1904-09-29",
+  "sessions": 4,
+  "pm": [
+   "Wilfrid Laurier"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-3/App11-e.html",
+    "label": "House of Commons Procedure and Practice, 3rd ed., Appendix 11",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "opened": "1905-01-11",
+  "dissolved": "1908-09-17",
+  "sessions": 4,
+  "pm": [
+   "Wilfrid Laurier"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-3/App11-e.html",
+    "label": "House of Commons Procedure and Practice, 3rd ed., Appendix 11",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "opened": "1909-01-20",
+  "dissolved": "1911-07-29",
+  "sessions": 3,
+  "pm": [
+   "Wilfrid Laurier"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-3/App11-e.html",
+    "label": "House of Commons Procedure and Practice, 3rd ed., Appendix 11",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "opened": "1911-11-15",
+  "dissolved": "1917-10-06",
+  "sessions": 7,
+  "pm": [
+   "Robert Borden"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-3/App11-e.html",
+    "label": "House of Commons Procedure and Practice, 3rd ed., Appendix 11",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "opened": "1918-03-18",
+  "dissolved": "1921-10-04",
+  "sessions": 5,
+  "pm": [
+   "Robert Borden",
+   "Arthur Meighen"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 14,
+  "opened": "1922-03-08",
+  "dissolved": "1925-09-05",
+  "sessions": 4,
+  "pm": [
+   "W. L. Mackenzie King"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-3/App11-e.html",
+    "label": "House of Commons Procedure and Practice, 3rd ed., Appendix 11",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 15,
+  "opened": "1926-01-07",
+  "dissolved": "1926-07-02",
+  "sessions": 1,
+  "pm": [
+   "W. L. Mackenzie King",
+   "Arthur Meighen"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-4/app13-e.html",
+    "label": "House of Commons Procedure and Practice, 4th ed., Appendix 13",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 16,
+  "opened": "1926-12-09",
+  "dissolved": "1930-05-30",
+  "sessions": 4,
+  "pm": [
+   "W. L. Mackenzie King"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-3/App11-e.html",
+    "label": "House of Commons Procedure and Practice, 3rd ed., Appendix 11",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 17,
+  "opened": "1930-09-08",
+  "dissolved": "1935-08-14",
+  "sessions": 6,
+  "pm": [
+   "R. B. Bennett"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-3/App11-e.html",
+    "label": "House of Commons Procedure and Practice, 3rd ed., Appendix 11",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 18,
+  "opened": "1936-02-06",
+  "dissolved": "1940-01-25",
+  "sessions": 6,
+  "pm": [
+   "W. L. Mackenzie King"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-3/App11-e.html",
+    "label": "House of Commons Procedure and Practice, 3rd ed., Appendix 11",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 19,
+  "opened": "1940-05-16",
+  "dissolved": "1945-04-16",
+  "sessions": null,
+  "pm": [
+   "W. L. Mackenzie King"
+  ],
+  "note": "Number of sessions not confirmed from an official page.",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 20,
+  "opened": "1945-09-06",
+  "dissolved": "1949-04-30",
+  "sessions": 5,
+  "pm": [
+   "W. L. Mackenzie King",
+   "Louis St. Laurent"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-3/App11-e.html",
+    "label": "House of Commons Procedure and Practice, 3rd ed., Appendix 11",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 21,
+  "opened": "1949-09-15",
+  "dissolved": "1953-06-13",
+  "sessions": 7,
+  "pm": [
+   "Louis St. Laurent"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-3/App11-e.html",
+    "label": "House of Commons Procedure and Practice, 3rd ed., Appendix 11",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 22,
+  "opened": "1953-11-12",
+  "dissolved": "1957-04-12",
+  "sessions": 5,
+  "pm": [
+   "Louis St. Laurent"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 23,
+  "opened": "1957-10-14",
+  "dissolved": "1958-02-01",
+  "sessions": 1,
+  "pm": [
+   "John Diefenbaker"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-4/app13-e.html",
+    "label": "House of Commons Procedure and Practice, 4th ed., Appendix 13",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 24,
+  "opened": "1958-05-12",
+  "dissolved": "1962-04-19",
+  "sessions": 5,
+  "pm": [
+   "John Diefenbaker"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-4/app13-e.html",
+    "label": "House of Commons Procedure and Practice, 4th ed., Appendix 13",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 25,
+  "opened": "1962-09-27",
+  "dissolved": "1963-02-06",
+  "sessions": 1,
+  "pm": [
+   "John Diefenbaker"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-4/app13-e.html",
+    "label": "House of Commons Procedure and Practice, 4th ed., Appendix 13",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 26,
+  "opened": "1963-05-16",
+  "dissolved": "1965-09-08",
+  "sessions": 3,
+  "pm": [
+   "Lester B. Pearson"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 27,
+  "opened": "1966-01-18",
+  "dissolved": "1968-04-23",
+  "sessions": 2,
+  "pm": [
+   "Lester B. Pearson",
+   "Pierre Trudeau"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-4/app13-e.html",
+    "label": "House of Commons Procedure and Practice, 4th ed., Appendix 13",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 28,
+  "opened": "1968-09-12",
+  "dissolved": "1972-09-01",
+  "sessions": 4,
+  "pm": [
+   "Pierre Trudeau"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 29,
+  "opened": "1973-01-04",
+  "dissolved": "1974-05-09",
+  "sessions": 2,
+  "pm": [
+   "Pierre Trudeau"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-4/app13-e.html",
+    "label": "House of Commons Procedure and Practice, 4th ed., Appendix 13",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 30,
+  "opened": "1974-09-30",
+  "dissolved": "1979-03-26",
+  "sessions": 4,
+  "pm": [
+   "Pierre Trudeau"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 31,
+  "opened": "1979-10-09",
+  "dissolved": "1979-12-14",
+  "sessions": 1,
+  "pm": [
+   "Joe Clark"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-4/app13-e.html",
+    "label": "House of Commons Procedure and Practice, 4th ed., Appendix 13",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 32,
+  "opened": "1980-04-14",
+  "dissolved": "1984-07-09",
+  "sessions": 2,
+  "pm": [
+   "Pierre Trudeau",
+   "John Turner"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-4/app13-e.html",
+    "label": "House of Commons Procedure and Practice, 4th ed., Appendix 13",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 33,
+  "opened": "1984-11-05",
+  "dissolved": "1988-10-01",
+  "sessions": 2,
+  "pm": [
+   "Brian Mulroney"
+  ],
+  "note": "John Turner had already left office when this Parliament opened.",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-4/app13-e.html",
+    "label": "House of Commons Procedure and Practice, 4th ed., Appendix 13",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 34,
+  "opened": "1988-12-12",
+  "dissolved": "1993-09-08",
+  "sessions": 3,
+  "pm": [
+   "Brian Mulroney",
+   "Kim Campbell"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-4/app13-e.html",
+    "label": "House of Commons Procedure and Practice, 4th ed., Appendix 13",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 35,
+  "opened": "1994-01-17",
+  "dissolved": "1997-04-27",
+  "sessions": 2,
+  "pm": [
+   "Jean Chrétien"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-4/app13-e.html",
+    "label": "House of Commons Procedure and Practice, 4th ed., Appendix 13",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 36,
+  "opened": "1997-09-22",
+  "dissolved": "2000-10-22",
+  "sessions": 2,
+  "pm": [
+   "Jean Chrétien"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-4/app13-e.html",
+    "label": "House of Commons Procedure and Practice, 4th ed., Appendix 13",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 37,
+  "opened": "2001-01-29",
+  "dissolved": "2004-05-23",
+  "sessions": 3,
+  "pm": [
+   "Jean Chrétien",
+   "Paul Martin"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-4/app13-e.html",
+    "label": "House of Commons Procedure and Practice, 4th ed., Appendix 13",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliamentssessions",
+    "label": "Library of Parliament, ParlInfo: Parliaments and sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 38,
+  "opened": "2004-10-04",
+  "dissolved": "2005-11-29",
+  "sessions": null,
+  "pm": [
+   "Paul Martin"
+  ],
+  "note": "Number of sessions not confirmed from an official page.",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.parl.ca/legisinfo/en/bills?parlsession=all",
+    "label": "Parliament of Canada, LEGISinfo: sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 39,
+  "opened": "2006-04-03",
+  "dissolved": "2008-09-07",
+  "sessions": 2,
+  "pm": [
+   "Stephen Harper"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.parl.ca/legisinfo/en/bills?parlsession=all",
+    "label": "Parliament of Canada, LEGISinfo: sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 40,
+  "opened": "2008-11-18",
+  "dissolved": "2011-03-26",
+  "sessions": 3,
+  "pm": [
+   "Stephen Harper"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.parl.ca/legisinfo/en/bills?parlsession=all",
+    "label": "Parliament of Canada, LEGISinfo: sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 41,
+  "opened": "2011-06-02",
+  "dissolved": "2015-08-02",
+  "sessions": 2,
+  "pm": [
+   "Stephen Harper"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.parl.ca/legisinfo/en/bills?parlsession=all",
+    "label": "Parliament of Canada, LEGISinfo: sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 42,
+  "opened": "2015-12-03",
+  "dissolved": "2019-09-11",
+  "sessions": 1,
+  "pm": [
+   "Justin Trudeau"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.parl.ca/legisinfo/en/bills?parlsession=all",
+    "label": "Parliament of Canada, LEGISinfo: sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 43,
+  "opened": "2019-12-05",
+  "dissolved": "2021-08-15",
+  "sessions": null,
+  "pm": [
+   "Justin Trudeau"
+  ],
+  "note": "Number of sessions not confirmed from an official page.",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.parl.ca/legisinfo/en/bills?parlsession=all",
+    "label": "Parliament of Canada, LEGISinfo: sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 44,
+  "opened": "2021-11-22",
+  "dissolved": "2025-03-23",
+  "sessions": 1,
+  "pm": [
+   "Justin Trudeau",
+   "Mark Carney"
+  ],
+  "note": "",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.parl.ca/legisinfo/en/bills?parlsession=all",
+    "label": "Parliament of Canada, LEGISinfo: sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "n": 45,
+  "opened": "2025-05-26",
+  "dissolved": null,
+  "sessions": 1,
+  "pm": [
+   "Mark Carney"
+  ],
+  "note": "This Parliament is still sitting. Its first session was adjourned in December 2026 until 25 January 2027.",
+  "cites": [
+   {
+    "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
+    "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.parl.ca/legisinfo/en/bills?parlsession=all",
+    "label": "Parliament of Canada, LEGISinfo: sessions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-182/journals",
+    "label": "House of Commons Journals No. 182 (45-1), 9 December 2026",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://lop.parl.ca/About/Parliament/senatoreugeneforsey/book/prime_ministers-e.html",
+    "label": "Library of Parliament, Prime Ministers of Canada since 1867",
+    "checked": "2026-12-25"
+   }
+  ]
+ }
+]

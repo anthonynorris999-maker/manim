@@ -1,0 +1,3527 @@
+{
+ "topic": "business",
+ "title": "Business",
+ "tagline": "Starting, running, growing and closing a business in Canada, with the exact section of law behind every rule.",
+ "reviewed": "2026-12-25",
+ "overview": "Two levels of government make business law in Canada. **Federal law** covers federal corporations, income tax, GST/HST, competition, trademarks and patents, imports and exports, spam, bankruptcy and the workplaces of banks, airlines, telecoms and other federally regulated businesses. **Provincial law** covers most employment rules, business names, leases, sale of goods, franchises, most consumer contracts and small claims.\n\nThis section works through a business from its first day to its last. Each chapter says whether a rule is federal or belongs to a named province. Federal rules link to the exact section held in this library, current to December 2026. Provincial rules link to the official page that was read on December 25, 2026. Ontario is covered in the most depth.\n\nA lot changed recently. The digital services tax was repealed in March 2026. Private parties can now ask the Competition Tribunal to hear misleading advertising cases. The criminal rate of interest dropped to 35% a year in January 2025. Federally regulated employers cannot use replacement workers in most strikes. The changes list gives dates and says what is passed but not yet in force.\n\nThis is legal information, not legal advice.",
+ "keyFacts": [
+  {
+   "value": "15 days",
+   "label": "To report a change in who controls a federal corporation",
+   "detail": "The clock starts when the new information is recorded in the register. The same limit applies to a new registered office or a change of directors.",
+   "cites": [
+    {
+     "doc": "act:C-44",
+     "section": "21.21(1)",
+     "label": "Canada Business Corporations Act, s. 21.21(1)"
+    },
+    {
+     "doc": "act:C-44",
+     "section": "19(4)",
+     "label": "Canada Business Corporations Act, s. 19(4)"
+    },
+    {
+     "doc": "act:C-44",
+     "section": "113(1)",
+     "label": "Canada Business Corporations Act, s. 113(1)"
+    }
+   ]
+  },
+  {
+   "value": "6 months",
+   "label": "Wages a director can owe each employee personally",
+   "detail": "Directors of a federal corporation are liable for up to six months' unpaid wages per employee if the corporation cannot pay.",
+   "cites": [
+    {
+     "doc": "act:C-44",
+     "section": "119(1)",
+     "label": "Canada Business Corporations Act, s. 119(1)"
+    }
+   ]
+  },
+  {
+   "value": "$30,000",
+   "label": "Sales in a year before you must charge GST/HST",
+   "detail": "Once your taxable sales pass $30,000 over four calendar quarters, or in a single quarter, you must register.",
+   "cites": [
+    {
+     "doc": "act:E-15",
+     "section": "148(1)",
+     "label": "Excise Tax Act, s. 148(1)"
+    },
+    {
+     "doc": "act:E-15",
+     "section": "148(2)",
+     "label": "Excise Tax Act, s. 148(2)"
+    },
+    {
+     "doc": "act:E-15",
+     "section": "240(1)",
+     "label": "Excise Tax Act, s. 240(1)"
+    }
+   ]
+  },
+  {
+   "value": "9%",
+   "label": "Federal tax on small business income of a corporation",
+   "detail": "Applies to the first $500,000 of active business income of a Canadian-controlled private corporation. The general federal rate is 15%.",
+   "cites": [
+    {
+     "doc": "act:I-3.3",
+     "section": "125(1.1)",
+     "label": "Income Tax Act, s. 125(1.1)"
+    },
+    {
+     "doc": "act:I-3.3",
+     "section": "125(2)",
+     "label": "Income Tax Act, s. 125(2)"
+    },
+    {
+     "doc": "act:I-3.3",
+     "section": "123(1)",
+     "label": "Income Tax Act, s. 123(1)"
+    },
+    {
+     "doc": "act:I-3.3",
+     "section": "124(1)",
+     "label": "Income Tax Act, s. 124(1)"
+    },
+    {
+     "doc": "act:I-3.3",
+     "section": "123.4(2)",
+     "label": "Income Tax Act, s. 123.4(2)"
+    }
+   ]
+  },
+  {
+   "value": "6 years",
+   "label": "How long to keep tax records",
+   "detail": "Counted from the end of the last tax year the records relate to.",
+   "cites": [
+    {
+     "doc": "act:I-3.3",
+     "section": "230(4)",
+     "label": "Income Tax Act, s. 230(4)"
+    },
+    {
+     "doc": "act:E-15",
+     "section": "286(3)",
+     "label": "Excise Tax Act, s. 286(3)"
+    }
+   ]
+  },
+  {
+   "value": "14 years",
+   "label": "Maximum prison term for price fixing, wage fixing or bid-rigging",
+   "detail": "There is no cap on the fine. The same term applies to false advertising done knowingly or recklessly.",
+   "cites": [
+    {
+     "doc": "act:C-34",
+     "section": "45(2)",
+     "label": "Competition Act, s. 45(2)"
+    },
+    {
+     "doc": "act:C-34",
+     "section": "47(2)",
+     "label": "Competition Act, s. 47(2)"
+    },
+    {
+     "doc": "act:C-34",
+     "section": "52(5)",
+     "label": "Competition Act, s. 52(5)"
+    }
+   ]
+  },
+  {
+   "value": "$10 million",
+   "label": "First penalty a corporation can face for misleading advertising",
+   "detail": "The court can go higher: up to three times the benefit gained or, if that cannot be worked out, 3% of worldwide revenue.",
+   "cites": [
+    {
+     "doc": "act:C-34",
+     "section": "74.1(1)",
+     "label": "Competition Act, s. 74.1(1)"
+    }
+   ]
+  },
+  {
+   "value": "$18.15",
+   "label": "Federal minimum wage per hour",
+   "detail": "In force since April 1, 2026, for federally regulated workplaces. It is adjusted to inflation every April 1. Ontario's general rate is $17.95.",
+   "cites": [
+    {
+     "url": "https://www.canada.ca/en/employment-social-development/news/2026/03/government-of-canada-raises-the-federal-minimum-wage.html",
+     "label": "Government of Canada: federal minimum wage from April 1, 2026",
+     "checked": "2026-12-25"
+    },
+    {
+     "doc": "act:L-2",
+     "section": "178.1",
+     "label": "Canada Labour Code, s. 178.1"
+    },
+    {
+     "url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/minimum-wage",
+     "label": "Ontario: minimum wage guide",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "value": "35%",
+   "label": "Highest yearly interest rate allowed on most loans",
+   "detail": "A higher annual percentage rate is a crime. The limit has applied since January 1, 2025. Larger business loans to companies have looser rules.",
+   "cites": [
+    {
+     "doc": "act:C-46",
+     "section": "347(2)",
+     "label": "Criminal Code, s. 347(2)"
+    },
+    {
+     "doc": "reg:SOR-2024-114",
+     "section": "1",
+     "label": "Criminal Interest Rate Regulations, s. 1"
+    }
+   ]
+  },
+  {
+   "value": "2 years",
+   "label": "Usual time limit to sue over an unpaid bill in Ontario",
+   "detail": "Counted from the day you knew, or should have known, about the claim. Other provinces have their own limits.",
+   "cites": [
+    {
+     "url": "https://www.ontario.ca/laws/statute/02l24",
+     "label": "Ontario: Limitations Act, 2002",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "value": "24 months",
+   "label": "How long to keep a record of every data breach",
+   "detail": "This applies even if the breach was too small to report.",
+   "cites": [
+    {
+     "doc": "act:P-8.6",
+     "section": "10.3(1)",
+     "label": "Personal Information Protection and Electronic Documents Act, s. 10.3(1)"
+    },
+    {
+     "doc": "reg:SOR-2018-64",
+     "section": "6(1)",
+     "label": "Breach of Security Safeguards Regulations, s. 6(1)"
+    }
+   ]
+  },
+  {
+   "value": "$10 million",
+   "label": "Top penalty for a business that breaks the anti-spam law",
+   "detail": "For an individual the maximum is $1 million for each violation.",
+   "cites": [
+    {
+     "doc": "act:E-1.6",
+     "section": "20(4)",
+     "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 20(4)"
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "id": "structure",
+   "title": "Choosing a structure and registering",
+   "summary": "The four main ways to set up, who is on the hook for debts in each, and what you must register before you open.",
+   "body": "You can run a business in your own name, with partners, through a corporation, or as a co-operative or not-for-profit.\n\n**Sole owner.** You and the business are the same person. Profit goes on your personal tax return and you owe the debts yourself. No incorporation is needed.\n\n**Partnership.** Two or more people carry on business together. Partnership rules come from provincial law. Each partner reports a share of the profit. Have a written agreement.\n\n**Corporation.** A corporation is a separate legal person. Shareholders are generally not liable for its debts. You can incorporate **federally** under the Canada Business Corporations Act or in a **province**. A federal corporation may carry on business anywhere in Canada, but it still has to register in each province where it operates.\n\n**Co-operative or not-for-profit.** Members own a co-operative and each has one vote. A not-for-profit has members, not shareholders, and cannot hand its profits to them.\n\n**Names.** In Ontario, a sole owner who uses any name other than their own full name must register it. So must a partnership that uses a firm name. Registering a business name does not give you a trademark.\n\n**Tax accounts.** A federal **business number** identifies you to the Canada Revenue Agency. You need one if you incorporate, charge GST/HST or have employees. An unincorporated business with none of those does not need one.\n\n**Licences.** Cities and provinces license many trades, such as restaurants, contractors and vehicle sales. Check both before you open.",
+   "points": [
+    {
+     "text": "A federal corporation has the capacity and rights of a natural person and may carry on business throughout Canada.",
+     "cites": [
+      {
+       "doc": "act:C-44",
+       "section": "15",
+       "label": "Canada Business Corporations Act, s. 15"
+      }
+     ]
+    },
+    {
+     "text": "Shareholders of a federal corporation are not liable for its debts just because they are shareholders, apart from a short list of exceptions in the Act.",
+     "cites": [
+      {
+       "doc": "act:C-44",
+       "section": "45(1)",
+       "label": "Canada Business Corporations Act, s. 45(1)"
+      }
+     ]
+    },
+    {
+     "text": "A federal corporation must also register in the provinces where it carries on business.",
+     "cites": [
+      {
+       "url": "https://ised-isde.canada.ca/site/corporations-canada/en/business-corporations/provincial-registration-federal-business-corporations",
+       "label": "Corporations Canada: provincial registration of federal business corporations",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "In Ontario, a sole owner using a name other than their own full name, and a partnership using a firm name, must register the name under the Business Names Act.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/statute/90b17",
+       "label": "Business Names Act (Ontario), ss. 2 and 10",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "In Ontario, breaking the registration rule is an offence. The fine is up to $2,000, or up to $25,000 for a corporation. You also cannot sue in an Ontario court in connection with that business unless the court allows it.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/statute/90b17",
+       "label": "Business Names Act (Ontario), ss. 2 and 10",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "You need a federal business number if you incorporate or need a GST/HST, payroll or other Canada Revenue Agency program account.",
+     "cites": [
+      {
+       "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/registering-your-business/you-need-a-business-number-a-program-account.html",
+       "label": "Canada Revenue Agency: when you need a business number",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A federal co-operative must carry on its business on a co-operative basis: one vote for each member, no voting by proxy and limits on returns paid on members' money.",
+     "cites": [
+      {
+       "doc": "act:C-1.7",
+       "section": "7(1)",
+       "label": "Canada Cooperatives Act, s. 7(1)"
+      }
+     ]
+    },
+    {
+     "text": "A federal not-for-profit cannot distribute profits or property to members, directors or officers except in furtherance of its activities or as the Act allows.",
+     "cites": [
+      {
+       "doc": "act:C-7.75",
+       "section": "34(1)",
+       "label": "Canada Not-for-profit Corporations Act, s. 34(1)"
+      }
+     ]
+    },
+    {
+     "text": "A person who signs a written contract for a federal corporation before it exists is personally bound by it until the corporation adopts the contract.",
+     "cites": [
+      {
+       "doc": "act:C-44",
+       "section": "14(1)",
+       "label": "Canada Business Corporations Act, s. 14(1)"
+      },
+      {
+       "doc": "act:C-44",
+       "section": "14(2)",
+       "label": "Canada Business Corporations Act, s. 14(2)"
+      }
+     ]
+    }
+   ],
+   "cites": []
+  },
+  {
+   "id": "corporations",
+   "title": "Running a federal corporation",
+   "summary": "Incorporating, keeping records, filing every year and reporting who really controls the company.",
+   "body": "This chapter covers corporations under the federal **Canada Business Corporations Act (CBCA)**. Provincial corporations follow their own province's Act.\n\n**Setting up.** One person aged 18 or older can incorporate by filing articles, a registered office address and a list of directors. The corporation exists from the date on its certificate. The directors then hold a first meeting to issue shares, appoint officers, make by-laws and open a bank account.\n\n**Records.** Keep the articles, by-laws, minutes, resolutions, share register and director notices at the registered office or another place in Canada the directors choose. Keep accounting records for **six years** after the end of the financial year.\n\n**Who controls the company.** A private federal corporation must keep a register of **individuals with significant control**. That means anyone who holds or controls 25% or more of the votes or of the shares by value, or who controls the company in fact. Update the register at least once a year and within 15 days of learning something new.\n\nThe same information goes to Corporations Canada when you incorporate, every year, and within 15 days of a change. Since January 22, 2024 part of it is **public**: the person's name, the address for service, the dates and how they hold control.\n\n**Annual return.** File one every year, even if nothing changed. It is not your tax return. If you skip it, the government can dissolve the corporation.\n\n**Changes.** Report a new registered office or a change of directors within 15 days. Changing the name, shares or restrictions means filing articles of amendment after shareholders approve it by special resolution.",
+   "points": [
+    {
+     "text": "One or more individuals, or bodies corporate, may incorporate. An individual must be at least 18, capable and not bankrupt.",
+     "cites": [
+      {
+       "doc": "act:C-44",
+       "section": "5(1)",
+       "label": "Canada Business Corporations Act, s. 5(1)"
+      }
+     ]
+    },
+    {
+     "text": "Accounting records must be kept for six years after the end of the financial year they relate to.",
+     "cites": [
+      {
+       "doc": "act:C-44",
+       "section": "20(2.1)",
+       "label": "Canada Business Corporations Act, s. 20(2.1)"
+      }
+     ]
+    },
+    {
+     "text": "The register of individuals with significant control must hold each person's name, date of birth, last known residential address, address for service, citizenship, tax residence, the dates they gained and lost control, and how they hold it.",
+     "cites": [
+      {
+       "doc": "act:C-44",
+       "section": "21.1(1)",
+       "label": "Canada Business Corporations Act, s. 21.1(1)"
+      }
+     ]
+    },
+    {
+     "text": "The corporation must take reasonable steps at least once in each financial year to confirm the register, and record new information within 15 days of learning it.",
+     "cites": [
+      {
+       "doc": "act:C-44",
+       "section": "21.1(2)",
+       "label": "Canada Business Corporations Act, s. 21.1(2)"
+      },
+      {
+       "doc": "act:C-44",
+       "section": "21.1(3)",
+       "label": "Canada Business Corporations Act, s. 21.1(3)"
+      }
+     ]
+    },
+    {
+     "text": "The significant control information must also go to the Director every year, and within 15 days after a change is recorded.",
+     "cites": [
+      {
+       "doc": "act:C-44",
+       "section": "21.21(1)",
+       "label": "Canada Business Corporations Act, s. 21.21(1)"
+      }
+     ]
+    },
+    {
+     "text": "The public can see the person's name, address for service, the dates of control and a description of how they hold it. Information about anyone under 18 stays private.",
+     "cites": [
+      {
+       "doc": "act:C-44",
+       "section": "21.303",
+       "label": "Canada Business Corporations Act, s. 21.303"
+      }
+     ]
+    },
+    {
+     "text": "A corporation must report a change in its registered office address, or in its directors, within 15 days.",
+     "cites": [
+      {
+       "doc": "act:C-44",
+       "section": "19(4)",
+       "label": "Canada Business Corporations Act, s. 19(4)"
+      },
+      {
+       "doc": "act:C-44",
+       "section": "113(1)",
+       "label": "Canada Business Corporations Act, s. 113(1)"
+      }
+     ]
+    },
+    {
+     "text": "The annual return is filed each year in the form and period the Director fixes. Online filing costs $12.",
+     "cites": [
+      {
+       "doc": "act:C-44",
+       "section": "263",
+       "label": "Canada Business Corporations Act, s. 263"
+      },
+      {
+       "doc": "reg:SOR-2001-512",
+       "section": "SCHEDULE 5",
+       "label": "Canada Business Corporations Regulations, 2001, Schedule 5"
+      }
+     ]
+    },
+    {
+     "text": "The Director can dissolve a corporation that is one year behind on required fees, notices or documents, after giving 120 days' notice.",
+     "cites": [
+      {
+       "doc": "act:C-44",
+       "section": "212(1)",
+       "label": "Canada Business Corporations Act, s. 212(1)"
+      },
+      {
+       "doc": "act:C-44",
+       "section": "212(2)",
+       "label": "Canada Business Corporations Act, s. 212(2)"
+      }
+     ]
+    },
+    {
+     "text": "Shareholders and creditors may look at the corporation's records during usual business hours.",
+     "cites": [
+      {
+       "doc": "act:C-44",
+       "section": "21(1)",
+       "label": "Canada Business Corporations Act, s. 21(1)"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "doc": "act:C-44",
+     "section": "6(1)",
+     "label": "Canada Business Corporations Act, s. 6(1)"
+    },
+    {
+     "doc": "act:C-44",
+     "section": "8",
+     "label": "Canada Business Corporations Act, s. 8"
+    },
+    {
+     "doc": "act:C-44",
+     "section": "104(1)",
+     "label": "Canada Business Corporations Act, s. 104(1)"
+    },
+    {
+     "doc": "act:C-44",
+     "section": "173(1)",
+     "label": "Canada Business Corporations Act, s. 173(1)"
+    },
+    {
+     "doc": "enacted:2023-c29",
+     "label": "An Act to amend the Canada Business Corporations Act and to make consequential and related amendments to other Acts"
+    }
+   ]
+  },
+  {
+   "id": "directors",
+   "title": "Directors and shareholders",
+   "summary": "What directors must do, when they pay out of their own pocket, and what shareholders can demand.",
+   "body": "These rules come from the federal **Canada Business Corporations Act** and federal tax law. Ontario, British Columbia, Alberta and other provinces have similar rules in their own Acts.\n\n**Two basic duties.** Directors and officers must act honestly and in good faith for the corporation. They must also use the care and skill that a reasonably careful person would use. They may look past the shareholders and consider employees, creditors, consumers, governments, the environment and the long term.\n\n**When directors pay personally.** The corporation's debts are not yours, but some are by law:\n\n- unpaid **wages**, up to six months for each employee\n- unremitted **payroll deductions**: income tax, Canada Pension Plan and Employment Insurance\n- unremitted **GST/HST**\n- dividends or share buybacks paid when the corporation could not afford them\n\nYou have a defence if you took reasonable care to **prevent** the failure. Waiting until the tax is late is usually not enough. Claims for wages and taxes generally end two years after you stop being a director, so resign in writing and make sure the change is filed.\n\n**Conflicts.** A director with an interest in a contract must disclose it and usually cannot vote on it.\n\n**Shareholders.** They elect and remove directors, approve major changes and receive the financial statements. Minority owners have strong tools: they can demand a meeting, dissent and be paid fair value on certain changes, sue in the corporation's name with court permission, or ask a court for a remedy when they are treated unfairly.\n\n**Shareholder agreements.** If there is more than one owner, sign one early. A **unanimous shareholder agreement** can move the directors' powers, and their liability, to the shareholders.",
+   "points": [
+    {
+     "text": "Directors and officers must act honestly and in good faith for the corporation, and use the care, diligence and skill of a reasonably prudent person.",
+     "cites": [
+      {
+       "doc": "act:C-44",
+       "section": "122(1)",
+       "label": "Canada Business Corporations Act, s. 122(1)"
+      }
+     ]
+    },
+    {
+     "text": "They may consider the interests of shareholders, employees, retirees, creditors, consumers and governments, the environment and the long term.",
+     "cites": [
+      {
+       "doc": "act:C-44",
+       "section": "122(1.1)",
+       "label": "Canada Business Corporations Act, s. 122(1.1)"
+      }
+     ]
+    },
+    {
+     "text": "Directors are personally liable to employees for up to six months' wages each for work done while they were directors. The corporation must first have been sued, dissolved or gone bankrupt.",
+     "cites": [
+      {
+       "doc": "act:C-44",
+       "section": "119(1)",
+       "label": "Canada Business Corporations Act, s. 119(1)"
+      },
+      {
+       "doc": "act:C-44",
+       "section": "119(2)",
+       "label": "Canada Business Corporations Act, s. 119(2)"
+      }
+     ]
+    },
+    {
+     "text": "Directors are liable, with the corporation, for income tax withheld from pay but not remitted, plus interest and penalties. They have a defence if they took reasonable care to prevent it.",
+     "cites": [
+      {
+       "doc": "act:I-3.3",
+       "section": "227.1(1)",
+       "label": "Income Tax Act, s. 227.1(1)"
+      },
+      {
+       "doc": "act:I-3.3",
+       "section": "227.1(3)",
+       "label": "Income Tax Act, s. 227.1(3)"
+      }
+     ]
+    },
+    {
+     "text": "The same personal liability applies to unremitted GST/HST, Canada Pension Plan and Employment Insurance amounts.",
+     "cites": [
+      {
+       "doc": "act:E-15",
+       "section": "323(1)",
+       "label": "Excise Tax Act, s. 323(1)"
+      },
+      {
+       "doc": "act:C-8",
+       "section": "21.1(1)",
+       "label": "Canada Pension Plan, s. 21.1(1)"
+      },
+      {
+       "doc": "act:E-5.6",
+       "section": "83(1)",
+       "label": "Employment Insurance Act, s. 83(1)"
+      }
+     ]
+    },
+    {
+     "text": "The tax agency cannot start against a former director more than two years after they last stopped being a director.",
+     "cites": [
+      {
+       "doc": "act:I-3.3",
+       "section": "227.1(4)",
+       "label": "Income Tax Act, s. 227.1(4)"
+      },
+      {
+       "doc": "act:E-15",
+       "section": "323(5)",
+       "label": "Excise Tax Act, s. 323(5)"
+      }
+     ]
+    },
+    {
+     "text": "Shareholders can remove a director by ordinary resolution at a special meeting.",
+     "cites": [
+      {
+       "doc": "act:C-44",
+       "section": "109(1)",
+       "label": "Canada Business Corporations Act, s. 109(1)"
+      }
+     ]
+    },
+    {
+     "text": "Holders of at least 5% of the voting shares can require the directors to call a meeting. If the directors do not do so within 21 days, a shareholder who signed can call it.",
+     "cites": [
+      {
+       "doc": "act:C-44",
+       "section": "143(1)",
+       "label": "Canada Business Corporations Act, s. 143(1)"
+      },
+      {
+       "doc": "act:C-44",
+       "section": "143(4)",
+       "label": "Canada Business Corporations Act, s. 143(4)"
+      }
+     ]
+    },
+    {
+     "text": "A court can fix conduct that is oppressive, unfairly prejudicial or unfairly disregards the interests of a shareholder, creditor, director or officer.",
+     "cites": [
+      {
+       "doc": "act:C-44",
+       "section": "241(2)",
+       "label": "Canada Business Corporations Act, s. 241(2)"
+      }
+     ]
+    },
+    {
+     "text": "A corporation cannot declare a dividend if that would leave it unable to pay its bills, or worth less than its debts and stated capital.",
+     "cites": [
+      {
+       "doc": "act:C-44",
+       "section": "42",
+       "label": "Canada Business Corporations Act, s. 42"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "doc": "act:C-44",
+     "section": "120",
+     "label": "Canada Business Corporations Act, s. 120"
+    },
+    {
+     "doc": "act:C-44",
+     "section": "123",
+     "label": "Canada Business Corporations Act, s. 123"
+    },
+    {
+     "doc": "act:C-44",
+     "section": "146",
+     "label": "Canada Business Corporations Act, s. 146"
+    },
+    {
+     "doc": "act:C-44",
+     "section": "190",
+     "label": "Canada Business Corporations Act, s. 190"
+    },
+    {
+     "doc": "act:C-44",
+     "section": "239",
+     "label": "Canada Business Corporations Act, s. 239"
+    }
+   ]
+  },
+  {
+   "id": "taxes",
+   "title": "Taxes and payroll remittances",
+   "summary": "Income tax, GST/HST, payroll deductions and the special federal taxes, with the rates and due dates in force now.",
+   "body": "Federal tax is collected by the Canada Revenue Agency. Provinces add their own income tax, and some have their own sales tax.\n\n**Income tax.** A sole owner or partner reports business profit on a personal return. It is due **June 15**, but any tax owing is due **April 30**. A corporation files its own return within six months after its year ends. It usually pays within two months, or three for many small Canadian-controlled private corporations.\n\n**Corporate rates.** The basic federal rate on a corporation's general income works out to **15%**. A Canadian-controlled private corporation pays **9%** on its first $500,000 of active business income. That limit shrinks for large corporations and for those with a lot of investment income. Ontario adds 11.5%, or 2.2% on small business income since July 1, 2026.\n\n**GST/HST.** The federal rate is **5%**. In provinces with HST the total is **13%** in Ontario, **14%** in Nova Scotia and **15%** in New Brunswick, Newfoundland and Labrador, and Prince Edward Island. You must register once your taxable sales pass **$30,000** in four calendar quarters or fewer. After that you charge the tax, claim back the GST/HST you paid on business costs, and send in the difference.\n\n**Payroll.** Deduct income tax, Canada Pension Plan (CPP) and Employment Insurance (EI) from pay. Add your own share. Most small employers send it in by the **15th** of the next month.\n\n**Special federal taxes.** The luxury tax applies to vehicles priced over $100,000. The digital services tax has been **repealed**. The underused housing tax no longer applies for 2025 and later years.\n\nKeep your tax records for **six years**.",
+   "points": [
+    {
+     "text": "A corporation must file its return within six months after its tax year ends. An individual who carried on a business has until June 15.",
+     "cites": [
+      {
+       "doc": "act:I-3.3",
+       "section": "150(1)",
+       "label": "Income Tax Act, s. 150(1)"
+      }
+     ]
+    },
+    {
+     "text": "The federal rate is 38%, less a 10% abatement for income earned in a province and a 13% general reduction. That leaves 15%.",
+     "cites": [
+      {
+       "doc": "act:I-3.3",
+       "section": "123(1)",
+       "label": "Income Tax Act, s. 123(1)"
+      },
+      {
+       "doc": "act:I-3.3",
+       "section": "124(1)",
+       "label": "Income Tax Act, s. 124(1)"
+      },
+      {
+       "doc": "act:I-3.3",
+       "section": "123.4(2)",
+       "label": "Income Tax Act, s. 123.4(2)"
+      }
+     ]
+    },
+    {
+     "text": "The small business deduction is 19% of up to $500,000 of active business income of a Canadian-controlled private corporation. That leaves 9%.",
+     "cites": [
+      {
+       "doc": "act:I-3.3",
+       "section": "125(1.1)",
+       "label": "Income Tax Act, s. 125(1.1)"
+      },
+      {
+       "doc": "act:I-3.3",
+       "section": "125(2)",
+       "label": "Income Tax Act, s. 125(2)"
+      }
+     ]
+    },
+    {
+     "text": "The $500,000 limit starts to shrink when investment income passes $50,000 or taxable capital passes $10 million.",
+     "cites": [
+      {
+       "doc": "act:I-3.3",
+       "section": "125(5.1)",
+       "label": "Income Tax Act, s. 125(5.1)"
+      }
+     ]
+    },
+    {
+     "text": "You are a small supplier, and do not have to register for GST/HST, while your taxable sales are $30,000 or less over four calendar quarters.",
+     "cites": [
+      {
+       "doc": "act:E-15",
+       "section": "148(1)",
+       "label": "Excise Tax Act, s. 148(1)"
+      },
+      {
+       "doc": "act:E-15",
+       "section": "240(1)",
+       "label": "Excise Tax Act, s. 240(1)"
+      }
+     ]
+    },
+    {
+     "text": "GST is 5%. Participating provinces add 8% in Ontario, 9% in Nova Scotia and 10% in New Brunswick, Newfoundland and Labrador and Prince Edward Island.",
+     "cites": [
+      {
+       "doc": "act:E-15",
+       "section": "165(1)",
+       "label": "Excise Tax Act, s. 165(1)"
+      },
+      {
+       "doc": "act:E-15",
+       "section": "165(2)",
+       "label": "Excise Tax Act, s. 165(2)"
+      },
+      {
+       "doc": "act:E-15",
+       "section": "SCHEDULE VIII",
+       "label": "Excise Tax Act, Schedule VIii"
+      },
+      {
+       "doc": "reg:SOR-2010-117",
+       "section": "33.6",
+       "label": "New Harmonized Value-added Tax System Regulations, s. 33.6"
+      },
+      {
+       "doc": "reg:SOR-2010-117",
+       "section": "33.4",
+       "label": "New Harmonized Value-added Tax System Regulations, s. 33.4"
+      },
+      {
+       "doc": "reg:SOR-2010-117",
+       "section": "33.5",
+       "label": "New Harmonized Value-added Tax System Regulations, s. 33.5"
+      },
+      {
+       "doc": "reg:SOR-2010-117",
+       "section": "33.3",
+       "label": "New Harmonized Value-added Tax System Regulations, s. 33.3"
+      }
+     ]
+    },
+    {
+     "text": "Payroll deductions are due by the 15th of the following month. New and very small employers with a clean record can send them quarterly.",
+     "cites": [
+      {
+       "doc": "reg:C.R.C.,_c._945",
+       "section": "108(1)",
+       "label": "Income Tax Regulations, s. 108(1)"
+      },
+      {
+       "doc": "reg:C.R.C.,_c._945",
+       "section": "108(1.12)",
+       "label": "Income Tax Regulations, s. 108(1.12)"
+      },
+      {
+       "doc": "reg:C.R.C.,_c._945",
+       "section": "108(1.13)",
+       "label": "Income Tax Regulations, s. 108(1.13)"
+      }
+     ]
+    },
+    {
+     "text": "Books and records must be kept in Canada for six years after the end of the last tax year they relate to.",
+     "cites": [
+      {
+       "doc": "act:I-3.3",
+       "section": "230(1)",
+       "label": "Income Tax Act, s. 230(1)"
+      },
+      {
+       "doc": "act:I-3.3",
+       "section": "230(4)",
+       "label": "Income Tax Act, s. 230(4)"
+      }
+     ]
+    },
+    {
+     "text": "The luxury tax on a vehicle over $100,000 is the lesser of 10% of the full price and 20% of the part above $100,000.",
+     "cites": [
+      {
+       "doc": "act:S-8.35",
+       "section": "9",
+       "label": "Select Luxury Items Tax Act, s. 9"
+      },
+      {
+       "doc": "act:S-8.35",
+       "section": "34",
+       "label": "Select Luxury Items Tax Act, s. 34"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
+     "label": "Canada Revenue Agency: corporation tax rates",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.ontario.ca/document/corporations-tax/corporate-income-tax",
+     "label": "Ontario: corporate income tax",
+     "checked": "2026-12-25"
+    },
+    {
+     "doc": "act:I-3.3",
+     "section": "248(1)",
+     "label": "Income Tax Act, s. 248(1)"
+    },
+    {
+     "doc": "act:D-1.65",
+     "label": "Digital Services Tax Act",
+     "historical": true
+    },
+    {
+     "doc": "act:U-0.5",
+     "section": "1.1",
+     "label": "Underused Housing Tax Act, s. 1.1"
+    }
+   ]
+  },
+  {
+   "id": "employees",
+   "title": "Hiring, paying and letting staff go",
+   "summary": "Which law covers your staff, the basic rules on pay and leave, contractors, and how to end a job fairly.",
+   "body": "**Most workplaces follow provincial law.** Shops, restaurants, builders, factories and offices follow the employment law of the province where the work is done. Only **federally regulated** businesses follow the Canada Labour Code. These include banks, airlines, telecom, radio, and trucking or rail that crosses provincial borders.\n\n**Rules every employer shares.** Income tax deductions, Employment Insurance and, outside Quebec, the Canada Pension Plan apply to nearly all employers.\n\n**Federal rules.** The standard work week is 40 hours, with overtime at one and a half times regular pay. Vacation starts at two weeks. Staff can earn up to 10 paid sick days a year. The federal minimum wage has been **$18.15** an hour since April 1, 2026. If the provincial minimum is higher, pay that.\n\n**Ontario rules.** The general minimum wage has been **$17.95** an hour since October 1, 2026. Overtime starts after 44 hours in a week. Most businesses must register with the workers' compensation board (WSIB) within 10 days of hiring their first worker.\n\n**Contractor or employee?** A contract that says \"contractor\" does not settle it. What counts is how the work is really done. Both federal and Ontario law forbid treating an employee as if they were not one. Under the federal code, the employer has to prove that the person is not an employee.\n\n**Letting someone go.** The statutes set only minimum notice or pay. Without a valid contract limit, courts can award more.\n\n**Strikes.** Since June 20, 2025, most replacement workers are banned in federally regulated workplaces.",
+   "points": [
+    {
+     "text": "The Canada Labour Code covers employment in a federal work, undertaking or business, such as banking, air transport, radio and transport between provinces.",
+     "cites": [
+      {
+       "doc": "act:L-2",
+       "section": "2",
+       "label": "Canada Labour Code, s. 2"
+      },
+      {
+       "doc": "act:L-2",
+       "section": "167(1)",
+       "label": "Canada Labour Code, s. 167(1)"
+      }
+     ]
+    },
+    {
+     "text": "Federal standard hours are eight a day and 40 a week. Overtime is paid at one and a half times the regular rate, or taken as time off if the employee asks.",
+     "cites": [
+      {
+       "doc": "act:L-2",
+       "section": "169(1)",
+       "label": "Canada Labour Code, s. 169(1)"
+      },
+      {
+       "doc": "act:L-2",
+       "section": "174(1)",
+       "label": "Canada Labour Code, s. 174(1)"
+      }
+     ]
+    },
+    {
+     "text": "Federal vacation is two weeks after one year, three weeks after five years and four weeks after 10 years, with vacation pay of 4%, 6% and 8%.",
+     "cites": [
+      {
+       "doc": "act:L-2",
+       "section": "184",
+       "label": "Canada Labour Code, s. 184"
+      },
+      {
+       "doc": "act:L-2",
+       "section": "184.01",
+       "label": "Canada Labour Code, s. 184.01"
+      }
+     ]
+    },
+    {
+     "text": "Federally regulated employees earn three paid medical leave days after 30 days of work, then one a month, up to 10 a year.",
+     "cites": [
+      {
+       "doc": "act:L-2",
+       "section": "239(1.2)",
+       "label": "Canada Labour Code, s. 239(1.2)"
+      },
+      {
+       "doc": "act:L-2",
+       "section": "239(1.21)",
+       "label": "Canada Labour Code, s. 239(1.21)"
+      }
+     ]
+    },
+    {
+     "text": "An employer may not treat an employee as if they were not one. If the employer says a person is not an employee, it must prove it.",
+     "cites": [
+      {
+       "doc": "act:L-2",
+       "section": "167.1",
+       "label": "Canada Labour Code, s. 167.1"
+      },
+      {
+       "doc": "act:L-2",
+       "section": "167.2",
+       "label": "Canada Labour Code, s. 167.2"
+      }
+     ]
+    },
+    {
+     "text": "Federal notice of termination runs from two weeks after three months of work to eight weeks after eight years. Severance pay is added after 12 months.",
+     "cites": [
+      {
+       "doc": "act:L-2",
+       "section": "230(1.1)",
+       "label": "Canada Labour Code, s. 230(1.1)"
+      },
+      {
+       "doc": "act:L-2",
+       "section": "235(1)",
+       "label": "Canada Labour Code, s. 235(1)"
+      }
+     ]
+    },
+    {
+     "text": "A federally regulated non-union employee with 12 months of service can challenge an unjust dismissal within 90 days.",
+     "cites": [
+      {
+       "doc": "act:L-2",
+       "section": "240(1)",
+       "label": "Canada Labour Code, s. 240(1)"
+      },
+      {
+       "doc": "act:L-2",
+       "section": "240(2)",
+       "label": "Canada Labour Code, s. 240(2)"
+      }
+     ]
+    },
+    {
+     "text": "During a legal strike or lockout, a federally regulated employer may not use new hires, most contractors, volunteers or staff from other sites to do the work of the bargaining unit.",
+     "cites": [
+      {
+       "doc": "act:L-2",
+       "section": "94(4)",
+       "label": "Canada Labour Code, s. 94(4)"
+      }
+     ]
+    },
+    {
+     "text": "Private employers with 10 or more staff in the federal sector fall under the Pay Equity Act, and those with 100 or more under the Employment Equity Act.",
+     "cites": [
+      {
+       "doc": "act:P-4.2",
+       "section": "6",
+       "label": "Pay Equity Act, s. 6"
+      },
+      {
+       "doc": "act:E-5.401",
+       "section": "3",
+       "label": "Employment Equity Act, s. 3"
+      },
+      {
+       "doc": "act:E-5.401",
+       "section": "4(1)",
+       "label": "Employment Equity Act, s. 4(1)"
+      }
+     ]
+    },
+    {
+     "text": "In Ontario, notice of termination applies after three months of work. Severance pay applies after five years if the employer's payroll is $2.5 million or more.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
+       "label": "Ontario: termination of employment guide",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/severance-pay",
+       "label": "Ontario: severance pay guide",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.canada.ca/en/employment-social-development/news/2026/03/government-of-canada-raises-the-federal-minimum-wage.html",
+     "label": "Government of Canada: federal minimum wage from April 1, 2026",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/minimum-wage",
+     "label": "Ontario: minimum wage guide",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/overtime-pay",
+     "label": "Ontario: overtime pay guide",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.wsib.ca/en/businesses/registration-and-coverage/registration-faqs",
+     "label": "WSIB: registration questions and answers",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "contracts",
+   "title": "Contracts, invoices and getting paid",
+   "summary": "How to write terms that hold up, charge interest legally, use cheques and notes, and collect what you are owed.",
+   "body": "**Contract law is mostly provincial.** A deal can be binding even if it is only spoken, but a written one is far easier to prove. Say who the parties are, what is being sold, the price, when it is due, what happens if someone is late, and how either side can end it.\n\n**Interest on late invoices.** You can charge interest only if the customer agreed to it. Under the federal **Interest Act**, a monthly rate must also be shown as a **yearly** rate. If you write only \"2% a month\", you may collect just **5% a year**. Write \"2% a month (24% a year)\". If interest is owed but no rate was set, the rate is 5% a year.\n\n**There is a ceiling.** Since January 1, 2025, it is a crime to charge more than **35%** a year (annual percentage rate). There are exceptions for business loans to a company of more than $10,000.\n\n**Cheques and notes.** The federal **Bills of Exchange Act** covers cheques and promissory notes. A signed note is strong proof of a debt. If a cheque bounces, you can claim the amount, interest and costs.\n\n**When you are not paid.** Send a statement, then a dated demand letter, then sue. In Ontario you usually have **two years** to start a claim. Ontario's Small Claims Court handles claims up to **$50,000**.\n\n**Construction.** Ontario owners must pay a proper invoice within **28 days**. On federal construction projects a similar federal law sets the same 28 days for the government.",
+   "points": [
+    {
+     "text": "If a written contract sets interest per day, week or month and does not show the yearly rate, no more than 5% a year can be collected. Mortgages on land follow other rules.",
+     "cites": [
+      {
+       "doc": "act:I-15",
+       "section": "4",
+       "label": "Interest Act, s. 4"
+      }
+     ]
+    },
+    {
+     "text": "If interest is owed but no rate was fixed, the rate is 5% a year.",
+     "cites": [
+      {
+       "doc": "act:I-15",
+       "section": "3",
+       "label": "Interest Act, s. 3"
+      }
+     ]
+    },
+    {
+     "text": "A yearly rate over 35% is a criminal rate. Fees and penalties for the credit count as interest.",
+     "cites": [
+      {
+       "doc": "act:C-46",
+       "section": "347(1)",
+       "label": "Criminal Code, s. 347(1)"
+      },
+      {
+       "doc": "act:C-46",
+       "section": "347(2)",
+       "label": "Criminal Code, s. 347(2)"
+      }
+     ]
+    },
+    {
+     "text": "For business loans to a borrower that is not an individual, the limit is 48% on more than $10,000 and up to $500,000. Above $500,000 there is no limit.",
+     "cites": [
+      {
+       "doc": "reg:SOR-2024-114",
+       "section": "1",
+       "label": "Criminal Interest Rate Regulations, s. 1"
+      }
+     ]
+    },
+    {
+     "text": "A promissory note is an unconditional written promise to pay a set sum, signed by the maker, on demand or at a fixed time.",
+     "cites": [
+      {
+       "doc": "act:B-4",
+       "section": "176(1)",
+       "label": "Bills of Exchange Act, s. 176(1)"
+      }
+     ]
+    },
+    {
+     "text": "If a cheque or note is not honoured, the holder can claim the amount, interest and the costs of noting and protest.",
+     "cites": [
+      {
+       "doc": "act:B-4",
+       "section": "133",
+       "label": "Bills of Exchange Act, s. 133"
+      },
+      {
+       "doc": "act:B-4",
+       "section": "134",
+       "label": "Bills of Exchange Act, s. 134"
+      }
+     ]
+    },
+    {
+     "text": "In Ontario most claims must start within two years after the claim was discovered, and never later than 15 years after the event.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/statute/02l24",
+       "label": "Ontario: Limitations Act, 2002",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Ontario's Small Claims Court has taken claims up to $50,000, not counting interest and costs, since October 1, 2025.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/regulation/000626",
+       "label": "Ontario: Small Claims Court jurisdiction, O. Reg. 626/00",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Ontario owners must pay a proper construction invoice within 28 days unless they give notice of non-payment. Contractors then have seven days to pay subcontractors.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/statute/90c30",
+       "label": "Ontario: Construction Act",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "doc": "act:I-15",
+     "section": "2",
+     "label": "Interest Act, s. 2"
+    },
+    {
+     "doc": "act:F-7.7",
+     "section": "9(2)",
+     "label": "Federal Prompt Payment for Construction Work Act, s. 9(2)"
+    },
+    {
+     "url": "https://www.ontario.ca/page/suing-someone-small-claims-court",
+     "label": "Ontario: suing someone in Small Claims Court",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "borrowing",
+   "title": "Borrowing, security and government financing",
+   "summary": "Loans, personal guarantees, security over your assets, and the federal programs that help small businesses borrow.",
+   "body": "**Security.** Lenders usually want a claim on your equipment, stock or unpaid invoices. In every province but Quebec this falls under a **Personal Property Security Act**, and the lender registers its claim in a provincial registry. Quebec uses hypothecs. Before you buy used equipment, search the registry.\n\n**Bank security.** Banks can also use a federal tool, **section 427 of the Bank Act**. It lets them take security over stock, crops and some equipment of farmers, manufacturers, wholesalers, retailers and others.\n\n**Personal guarantees.** A corporation normally protects you from its debts. A personal guarantee gives that up. Ask for a cap, an end date and release once the loan is paid down. Get your own advice first.\n\n**The Canada Small Business Financing Program.** This is a federal program run through banks and credit unions. The government covers part of the lender's loss, which makes a loan easier to get. It is for businesses with gross revenue of **$10 million** or less. You apply at the bank, not to the government. You still have to repay the loan in full.\n\n**Federal lenders.** The **Business Development Bank of Canada** focuses on small and medium-sized firms. **Export Development Canada** supports exporters. **Farm Credit Canada** lends to farms and businesses tied to farming.\n\n**Interest.** The loan contract sets the rate, but the criminal rate of interest is a hard ceiling. See the chapter on contracts.",
+   "points": [
+    {
+     "text": "A bank can lend on the security of goods to wholesalers, retailers, manufacturers, farmers and others under section 427 of the Bank Act.",
+     "cites": [
+      {
+       "doc": "act:B-1.01",
+       "section": "427(1)",
+       "label": "Bank Act, s. 427(1)"
+      }
+     ]
+    },
+    {
+     "text": "The small business financing program covers businesses with estimated gross yearly revenue of $10 million or less.",
+     "cites": [
+      {
+       "doc": "act:C-10.2",
+       "section": "2",
+       "label": "Canada Small Business Financing Act, s. 2"
+      }
+     ]
+    },
+    {
+     "text": "A borrower can have up to $1 million in term loans. No more than $500,000 of that can be for things other than real property, and no more than $150,000 for intangible assets and working capital.",
+     "cites": [
+      {
+       "doc": "reg:SOR-99-141",
+       "section": "6.1",
+       "label": "Canada Small Business Financing Regulations, s. 6.1"
+      }
+     ]
+    },
+    {
+     "text": "A separate line of credit of up to $150,000 can cover working capital.",
+     "cites": [
+      {
+       "doc": "reg:SOR-99-141",
+       "section": "6.1",
+       "label": "Canada Small Business Financing Regulations, s. 6.1"
+      },
+      {
+       "doc": "reg:SOR-99-141",
+       "section": "5(1)",
+       "label": "Canada Small Business Financing Regulations, s. 5(1)"
+      }
+     ]
+    },
+    {
+     "text": "The government charges a 2% registration fee, which the lender can pass on to you.",
+     "cites": [
+      {
+       "doc": "reg:SOR-99-141",
+       "section": "4(1)",
+       "label": "Canada Small Business Financing Regulations, s. 4(1)"
+      },
+      {
+       "doc": "act:C-10.2",
+       "section": "11",
+       "label": "Canada Small Business Financing Act, s. 11"
+      }
+     ]
+    },
+    {
+     "text": "Interest on a floating rate term loan is capped at the lender's prime rate plus 3%. On a line of credit it is prime plus 5%.",
+     "cites": [
+      {
+       "doc": "reg:SOR-99-141",
+       "section": "12(1)",
+       "label": "Canada Small Business Financing Regulations, s. 12(1)"
+      },
+      {
+       "doc": "reg:SOR-99-141",
+       "section": "12(2)",
+       "label": "Canada Small Business Financing Regulations, s. 12(2)"
+      }
+     ]
+    },
+    {
+     "text": "The Business Development Bank of Canada must give particular consideration to small and medium-sized enterprises.",
+     "cites": [
+      {
+       "doc": "act:B-9.9",
+       "section": "4(2)",
+       "label": "Business Development Bank of Canada Act, s. 4(2)"
+      }
+     ]
+    },
+    {
+     "text": "Export Development Canada supports export trade, and Farm Credit Canada serves farms and businesses related to farming.",
+     "cites": [
+      {
+       "doc": "act:E-20",
+       "section": "10(1)",
+       "label": "Export Development Act, s. 10(1)"
+      },
+      {
+       "doc": "act:F-2.2",
+       "section": "4(1)",
+       "label": "Farm Credit Canada Act, s. 4(1)"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "doc": "act:C-10.2",
+     "section": "4(2)",
+     "label": "Canada Small Business Financing Act, s. 4(2)"
+    },
+    {
+     "doc": "act:C-10.2",
+     "section": "5(1)",
+     "label": "Canada Small Business Financing Act, s. 5(1)"
+    },
+    {
+     "doc": "act:C-46",
+     "section": "347(2)",
+     "label": "Criminal Code, s. 347(2)"
+    }
+   ]
+  },
+  {
+   "id": "competition",
+   "title": "Advertising, pricing and competition",
+   "summary": "What you can say in an ad, how to show prices, and the deals with competitors that are crimes.",
+   "body": "The federal **Competition Act** applies to every business in Canada, large or small. The Competition Bureau enforces it. Provinces also have consumer protection laws.\n\n**Ads must be true.** You break the law if an ad is false or misleading in a way that matters to a buyer. The general impression counts as well as the exact words. No one has to have been fooled. Doing it knowingly or recklessly is a crime.\n\n**Show the full price.** Advertising a price the buyer cannot actually get because of fixed mandatory fees is called **drip pricing** and it is illegal. Only government charges imposed on the buyer, such as sales tax, can be added later.\n\n**Sales must be real.** To claim \"50% off\", you must have sold a large volume at the regular price, or offered it at that price in good faith for a good stretch of time.\n\n**Green claims need proof.** Test product claims before you make them. Claims about your whole business need solid backing. In March 2026 Parliament removed the need to follow an \"internationally recognized methodology\".\n\n**Never agree with competitors** on prices, customers, territories, output or bids. Since June 2023 it is also a crime for employers to agree to **fix wages** or not to hire each other's staff. Prison terms go up to 14 years.\n\n**Dominant firms** may not abuse their position to hurt competitors or competition.\n\n**Private cases.** Since June 20, 2025, customers, competitors and public interest groups can ask the Competition Tribunal for permission to bring their own misleading advertising or dominance case.",
+   "points": [
+    {
+     "text": "A representation to the public that is false or misleading in a material respect is not allowed, by any means and for any business interest.",
+     "cites": [
+      {
+       "doc": "act:C-34",
+       "section": "74.01(1)",
+       "label": "Competition Act, s. 74.01(1)"
+      },
+      {
+       "doc": "act:C-34",
+       "section": "52(1)",
+       "label": "Competition Act, s. 52(1)"
+      }
+     ]
+    },
+    {
+     "text": "An advertised price that buyers cannot get because of fixed obligatory charges is misleading. The only exception is a charge imposed on the buyer by federal or provincial law.",
+     "cites": [
+      {
+       "doc": "act:C-34",
+       "section": "74.01(1.1)",
+       "label": "Competition Act, s. 74.01(1.1)"
+      },
+      {
+       "doc": "act:C-34",
+       "section": "52(1.3)",
+       "label": "Competition Act, s. 52(1.3)"
+      }
+     ]
+    },
+    {
+     "text": "Claims about how well a product works or lasts must rest on an adequate and proper test done before the claim is made. The advertiser has to prove it.",
+     "cites": [
+      {
+       "doc": "act:C-34",
+       "section": "74.01(1)",
+       "label": "Competition Act, s. 74.01(1)"
+      }
+     ]
+    },
+    {
+     "text": "Claims about the environmental benefits of a business must rest on adequate and proper substantiation. Private parties cannot bring a case on this ground.",
+     "cites": [
+      {
+       "doc": "act:C-34",
+       "section": "74.01(1)",
+       "label": "Competition Act, s. 74.01(1)"
+      },
+      {
+       "doc": "act:C-34",
+       "section": "74.01(1.01)",
+       "label": "Competition Act, s. 74.01(1.01)"
+      }
+     ]
+    },
+    {
+     "text": "A regular price claim must be true by volume of sales or by time offered in good faith.",
+     "cites": [
+      {
+       "doc": "act:C-34",
+       "section": "74.01(3)",
+       "label": "Competition Act, s. 74.01(3)"
+      }
+     ]
+    },
+    {
+     "text": "If two prices are shown on an item, the store must charge the lower one.",
+     "cites": [
+      {
+       "doc": "act:C-34",
+       "section": "54(1)",
+       "label": "Competition Act, s. 54(1)"
+      }
+     ]
+    },
+    {
+     "text": "Agreeing with a competitor to fix prices, divide customers or territories, or limit supply is a crime.",
+     "cites": [
+      {
+       "doc": "act:C-34",
+       "section": "45(1)",
+       "label": "Competition Act, s. 45(1)"
+      }
+     ]
+    },
+    {
+     "text": "Agreeing with another employer to fix wages or not to hire each other's employees is a crime, unless the employers are affiliated.",
+     "cites": [
+      {
+       "doc": "act:C-34",
+       "section": "45(1.1)",
+       "label": "Competition Act, s. 45(1.1)"
+      }
+     ]
+    },
+    {
+     "text": "Bid-rigging is a crime when bidders secretly agree on who will bid, withdraw or at what price.",
+     "cites": [
+      {
+       "doc": "act:C-34",
+       "section": "47(1)",
+       "label": "Competition Act, s. 47(1)"
+      }
+     ]
+    },
+    {
+     "text": "Any person can ask the Competition Tribunal for leave to bring a case about deceptive marketing, refusal to deal, price maintenance, exclusive dealing, abuse of dominance or an agreement between competitors.",
+     "cites": [
+      {
+       "doc": "act:C-34",
+       "section": "103.1(1)",
+       "label": "Competition Act, s. 103.1(1)"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "doc": "act:C-34",
+     "section": "74.03(5)",
+     "label": "Competition Act, s. 74.03(5)"
+    },
+    {
+     "doc": "act:C-34",
+     "section": "78",
+     "label": "Competition Act, s. 78"
+    },
+    {
+     "doc": "act:C-34",
+     "section": "79(1)",
+     "label": "Competition Act, s. 79(1)"
+    },
+    {
+     "doc": "act:C-34",
+     "section": "36(1)",
+     "label": "Competition Act, s. 36(1)"
+    }
+   ]
+  },
+  {
+   "id": "privacy",
+   "title": "Customer data, breaches and marketing email",
+   "summary": "What you may collect, how to keep it safe, when to report a breach, and the rules for commercial email and texts.",
+   "body": "**Which privacy law?** The federal **Personal Information Protection and Electronic Documents Act (PIPEDA)** covers businesses that collect, use or share personal information in the course of commercial activity. Alberta, British Columbia and Quebec have their own private sector laws for activity inside the province. PIPEDA still applies when data crosses a border, and to federally regulated businesses.\n\n**The main duties.** Name someone responsible. Say why you collect information. Get meaningful consent. Collect only what you need. Keep it safe, keep it accurate, and destroy it when you no longer need it. Give people access to their own information within **30 days** of a written request.\n\n**Breaches.** If a breach creates a real risk of significant harm, report it to the Privacy Commissioner **and** tell the people affected as soon as feasible. Keep a record of **every** breach for **24 months**, even small ones.\n\n**Email and texts.** Canada's anti-spam law (CASL) covers commercial email, texts and some direct messages. You need **consent**, your contact details and a working **unsubscribe** link. Act on an unsubscribe within **10 business days**. The law also covers installing software on other people's devices.\n\n**Changes ahead.** The federal government introduced **Bill C-36** in June 2026. It would replace PIPEDA's privacy rules with a new law and stronger enforcement. It is **not law yet**. A data mobility right was also passed in March 2026 but is not in force.",
+   "points": [
+    {
+     "text": "PIPEDA applies to personal information that an organization collects, uses or discloses in the course of commercial activities.",
+     "cites": [
+      {
+       "doc": "act:P-8.6",
+       "section": "4(1)",
+       "label": "Personal Information Protection and Electronic Documents Act, s. 4(1)"
+      }
+     ]
+    },
+    {
+     "text": "Consent is valid only if people would understand what they are agreeing to and what could follow.",
+     "cites": [
+      {
+       "doc": "act:P-8.6",
+       "section": "6.1",
+       "label": "Personal Information Protection and Electronic Documents Act, s. 6.1"
+      }
+     ]
+    },
+    {
+     "text": "You may use personal information only for purposes a reasonable person would consider appropriate.",
+     "cites": [
+      {
+       "doc": "act:P-8.6",
+       "section": "5(3)",
+       "label": "Personal Information Protection and Electronic Documents Act, s. 5(3)"
+      }
+     ]
+    },
+    {
+     "text": "A person's written request for their own information must be answered within 30 days. In some cases you can extend that.",
+     "cites": [
+      {
+       "doc": "act:P-8.6",
+       "section": "8(3)",
+       "label": "Personal Information Protection and Electronic Documents Act, s. 8(3)"
+      },
+      {
+       "doc": "act:P-8.6",
+       "section": "8(4)",
+       "label": "Personal Information Protection and Electronic Documents Act, s. 8(4)"
+      }
+     ]
+    },
+    {
+     "text": "A breach that creates a real risk of significant harm must be reported to the Privacy Commissioner and to the people affected as soon as feasible.",
+     "cites": [
+      {
+       "doc": "act:P-8.6",
+       "section": "10.1(1)",
+       "label": "Personal Information Protection and Electronic Documents Act, s. 10.1(1)"
+      },
+      {
+       "doc": "act:P-8.6",
+       "section": "10.1(2)",
+       "label": "Personal Information Protection and Electronic Documents Act, s. 10.1(2)"
+      },
+      {
+       "doc": "act:P-8.6",
+       "section": "10.1(3)",
+       "label": "Personal Information Protection and Electronic Documents Act, s. 10.1(3)"
+      }
+     ]
+    },
+    {
+     "text": "Keep a record of every breach for 24 months.",
+     "cites": [
+      {
+       "doc": "act:P-8.6",
+       "section": "10.3(1)",
+       "label": "Personal Information Protection and Electronic Documents Act, s. 10.3(1)"
+      },
+      {
+       "doc": "reg:SOR-2018-64",
+       "section": "6(1)",
+       "label": "Breach of Security Safeguards Regulations, s. 6(1)"
+      }
+     ]
+    },
+    {
+     "text": "A commercial electronic message needs consent, identification, contact information and an unsubscribe mechanism.",
+     "cites": [
+      {
+       "doc": "act:E-1.6",
+       "section": "6(1)",
+       "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 6(1)"
+      },
+      {
+       "doc": "act:E-1.6",
+       "section": "6(2)",
+       "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 6(2)"
+      }
+     ]
+    },
+    {
+     "text": "An unsubscribe must be free and must take effect within 10 business days.",
+     "cites": [
+      {
+       "doc": "act:E-1.6",
+       "section": "11(1)",
+       "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 11(1)"
+      },
+      {
+       "doc": "act:E-1.6",
+       "section": "11(3)",
+       "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 11(3)"
+      }
+     ]
+    },
+    {
+     "text": "Consent is implied for two years after a customer buys from you, and for six months after they make an inquiry.",
+     "cites": [
+      {
+       "doc": "act:E-1.6",
+       "section": "10(9)",
+       "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 10(9)"
+      },
+      {
+       "doc": "act:E-1.6",
+       "section": "10(10)",
+       "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 10(10)"
+      }
+     ]
+    },
+    {
+     "text": "You have to prove you had consent, so keep records of when and how people signed up.",
+     "cites": [
+      {
+       "doc": "act:E-1.6",
+       "section": "13",
+       "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 13"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "doc": "act:P-8.6",
+     "section": "SCHEDULE 1",
+     "label": "Personal Information Protection and Electronic Documents Act, Schedule 1"
+    },
+    {
+     "url": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/02_05_d_15/",
+     "label": "Privacy Commissioner of Canada: summary of privacy laws",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://justice.canada.ca/eng/csj-sjc/pl/charter-charte/c36_1.html",
+     "label": "Department of Justice: Charter statement on Bill C-36",
+     "checked": "2026-12-25"
+    }
+   ]
+  }
+ ],
+ "regulators": [
+  {
+   "name": "Corporations Canada",
+   "role": "Runs the federal registry for business corporations, not-for-profits and co-operatives. Takes incorporations, annual returns, director changes and significant control filings.",
+   "url": "https://ised-isde.canada.ca/site/corporations-canada/en"
+  },
+  {
+   "name": "Canada Revenue Agency",
+   "role": "Collects income tax, GST/HST and payroll deductions, gives out business numbers and audits businesses.",
+   "url": "https://www.canada.ca/en/revenue-agency.html"
+  },
+  {
+   "name": "Competition Bureau",
+   "role": "Investigates misleading advertising, price fixing, wage fixing, bid-rigging and abuse of dominance, and reviews mergers.",
+   "url": "https://competition-bureau.canada.ca/en"
+  },
+  {
+   "name": "Office of the Privacy Commissioner of Canada",
+   "role": "Handles complaints and breach reports under the federal private sector privacy law.",
+   "url": "https://www.priv.gc.ca/en/"
+  },
+  {
+   "name": "Canadian Radio-television and Telecommunications Commission (CRTC)",
+   "role": "Enforces most of Canada's anti-spam law and the telemarketing rules.",
+   "url": "https://crtc.gc.ca/eng/internet/anti.htm"
+  },
+  {
+   "name": "Canadian Intellectual Property Office",
+   "role": "Registers trademarks, patents, copyright and industrial designs.",
+   "url": "https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en"
+  },
+  {
+   "name": "Canada Border Services Agency",
+   "role": "Clears imports, collects duty and GST at the border and enforces import bans.",
+   "url": "https://www.cbsa-asfc.gc.ca/menu-eng.html"
+  },
+  {
+   "name": "Health Canada",
+   "role": "Enforces consumer product safety rules, product recalls and workplace hazardous product labels.",
+   "url": "https://www.canada.ca/en/health-canada.html"
+  },
+  {
+   "name": "Office of the Superintendent of Bankruptcy",
+   "role": "Licenses insolvency trustees and supervises bankruptcies, proposals and creditor protection filings.",
+   "url": "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en"
+  },
+  {
+   "name": "FINTRAC",
+   "role": "Supervises businesses that must follow the money laundering rules and receives their reports.",
+   "url": "https://fintrac-canafe.canada.ca/intro-eng"
+  },
+  {
+   "name": "Employment and Social Development Canada (Labour Program)",
+   "role": "Enforces the Canada Labour Code in federally regulated workplaces.",
+   "url": "https://www.canada.ca/en/employment-social-development/corporate/portfolio/labour.html"
+  },
+  {
+   "name": "Office of the Commissioner of Lobbying of Canada",
+   "role": "Runs the federal registry of lobbyists and enforces the lobbyists' code.",
+   "url": "https://lobbycanada.gc.ca/en/"
+  }
+ ],
+ "checklists": [
+  {
+   "id": "hire-first",
+   "title": "Hiring your first employee",
+   "intro": "Federal steps for every employer, with Ontario steps marked.",
+   "items": [
+    {
+     "text": "Check whether you are federally regulated. Most small businesses are not and follow provincial employment law.",
+     "cites": [
+      {
+       "doc": "act:L-2",
+       "section": "2",
+       "label": "Canada Labour Code, s. 2"
+      },
+      {
+       "doc": "act:L-2",
+       "section": "167(1)",
+       "label": "Canada Labour Code, s. 167(1)"
+      }
+     ]
+    },
+    {
+     "text": "Open a payroll account with the Canada Revenue Agency.",
+     "cites": [
+      {
+       "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/business-registration/business-number-program-account/need-program-accounts.html",
+       "label": "Canada Revenue Agency: program accounts you may need",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Confirm the person may work in Canada and get their social insurance number. Not checking is no defence.",
+     "cites": [
+      {
+       "doc": "act:I-2.5",
+       "section": "124(1)",
+       "label": "Immigration and Refugee Protection Act, s. 124(1)"
+      },
+      {
+       "doc": "act:I-2.5",
+       "section": "124(2)",
+       "label": "Immigration and Refugee Protection Act, s. 124(2)"
+      },
+      {
+       "doc": "act:E-5.6",
+       "section": "138",
+       "label": "Employment Insurance Act, s. 138"
+      }
+     ]
+    },
+    {
+     "text": "Put the job terms in writing before the first day: pay, hours, vacation and how the job can end.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/statute/00e41",
+       "label": "Ontario: Employment Standards Act, 2000",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Have the employee fill in the federal and provincial TD1 tax forms.",
+     "cites": [
+      {
+       "doc": "reg:C.R.C.,_c._945",
+       "section": "107(1)",
+       "label": "Income Tax Regulations, s. 107(1)"
+      }
+     ]
+    },
+    {
+     "text": "In Ontario, register with the WSIB within 10 calendar days of hiring your first worker.",
+     "cites": [
+      {
+       "url": "https://www.wsib.ca/en/businesses/registration-and-coverage/registration-faqs",
+       "label": "WSIB: registration questions and answers",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Pay at least the minimum wage and give a pay statement each pay day.",
+     "cites": [
+      {
+       "doc": "act:L-2",
+       "section": "178(1)",
+       "label": "Canada Labour Code, s. 178(1)"
+      },
+      {
+       "doc": "act:L-2",
+       "section": "254(1)",
+       "label": "Canada Labour Code, s. 254(1)"
+      },
+      {
+       "url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/minimum-wage",
+       "label": "Ontario: minimum wage guide",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Deduct income tax, CPP and EI, add your share, and send it in by the 15th of the next month.",
+     "cites": [
+      {
+       "doc": "act:I-3.3",
+       "section": "153(1)",
+       "label": "Income Tax Act, s. 153(1)"
+      },
+      {
+       "doc": "act:C-8",
+       "section": "21(1)",
+       "label": "Canada Pension Plan, s. 21(1)"
+      },
+      {
+       "doc": "act:E-5.6",
+       "section": "82(1)",
+       "label": "Employment Insurance Act, s. 82(1)"
+      },
+      {
+       "doc": "reg:C.R.C.,_c._945",
+       "section": "108(1)",
+       "label": "Income Tax Regulations, s. 108(1)"
+      }
+     ]
+    },
+    {
+     "text": "Keep payroll records for six years.",
+     "cites": [
+      {
+       "doc": "act:I-3.3",
+       "section": "230(4)",
+       "label": "Income Tax Act, s. 230(4)"
+      },
+      {
+       "doc": "act:E-5.6",
+       "section": "87(3)",
+       "label": "Employment Insurance Act, s. 87(3)"
+      }
+     ]
+    },
+    {
+     "text": "Issue a T4 slip by the last day of February and a record of employment when pay stops.",
+     "cites": [
+      {
+       "doc": "reg:C.R.C.,_c._945",
+       "section": "205(1)",
+       "label": "Income Tax Regulations, s. 205(1)"
+      },
+      {
+       "doc": "reg:SOR-96-332",
+       "section": "19",
+       "label": "Employment Insurance Regulations, s. 19"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "unpaid-invoice",
+   "title": "Collecting an unpaid invoice",
+   "intro": "Steps for a business in Ontario. The federal interest rules apply everywhere in Canada.",
+   "items": [
+    {
+     "text": "Check your paperwork: the contract or purchase order, proof of delivery and the invoice.",
+     "cites": []
+    },
+    {
+     "text": "Check the due date and the time limit. In Ontario you usually have two years to sue.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/statute/02l24",
+       "label": "Ontario: Limitations Act, 2002",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Work out interest only if the customer agreed to it and the yearly rate is written down.",
+     "cites": [
+      {
+       "doc": "act:I-15",
+       "section": "4",
+       "label": "Interest Act, s. 4"
+      },
+      {
+       "doc": "act:I-15",
+       "section": "3",
+       "label": "Interest Act, s. 3"
+      }
+     ]
+    },
+    {
+     "text": "Send a polite reminder, then a dated demand letter with the amount, a deadline and how to pay.",
+     "cites": []
+    },
+    {
+     "text": "Offer a payment plan in writing. A signed promissory note is strong proof of the debt.",
+     "cites": [
+      {
+       "doc": "act:B-4",
+       "section": "176(1)",
+       "label": "Bills of Exchange Act, s. 176(1)"
+      }
+     ]
+    },
+    {
+     "text": "Construction job? Check lien and prompt payment deadlines right away. They are short.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/statute/90c30",
+       "label": "Ontario: Construction Act",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Did the customer go bankrupt? File a proof of claim. You may be able to take back goods delivered in the last 30 days.",
+     "cites": [
+      {
+       "doc": "act:B-3",
+       "section": "81.1(1)",
+       "label": "Bankruptcy and Insolvency Act, s. 81.1(1)"
+      },
+      {
+       "doc": "act:B-3",
+       "section": "124(1)",
+       "label": "Bankruptcy and Insolvency Act, s. 124(1)"
+      }
+     ]
+    },
+    {
+     "text": "File in Small Claims Court if the claim is $50,000 or less. You can give up the extra to stay under the limit.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/page/suing-someone-small-claims-court",
+       "label": "Ontario: suing someone in Small Claims Court",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.ontario.ca/laws/regulation/000626",
+       "label": "Ontario: Small Claims Court jurisdiction, O. Reg. 626/00",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Claim back the GST/HST you sent in on a bad debt.",
+     "cites": [
+      {
+       "doc": "act:E-15",
+       "section": "231(1)",
+       "label": "Excise Tax Act, s. 231(1)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "data-breach",
+   "title": "After a data breach",
+   "intro": "Steps under the federal privacy law. Alberta, British Columbia and Quebec have their own rules.",
+   "items": [
+    {
+     "text": "Stop the leak. Change passwords, take systems offline and keep the evidence.",
+     "cites": []
+    },
+    {
+     "text": "Work out what information was involved, how many people are affected and when it happened.",
+     "cites": [
+      {
+       "doc": "reg:SOR-2018-64",
+       "section": "2(1)",
+       "label": "Breach of Security Safeguards Regulations, s. 2(1)"
+      }
+     ]
+    },
+    {
+     "text": "Decide if there is a real risk of significant harm. Look at how sensitive the information is and how likely it is to be misused.",
+     "cites": [
+      {
+       "doc": "act:P-8.6",
+       "section": "10.1(8)",
+       "label": "Personal Information Protection and Electronic Documents Act, s. 10.1(8)"
+      }
+     ]
+    },
+    {
+     "text": "If there is, report it in writing to the Privacy Commissioner of Canada as soon as feasible.",
+     "cites": [
+      {
+       "doc": "act:P-8.6",
+       "section": "10.1(1)",
+       "label": "Personal Information Protection and Electronic Documents Act, s. 10.1(1)"
+      },
+      {
+       "doc": "act:P-8.6",
+       "section": "10.1(2)",
+       "label": "Personal Information Protection and Electronic Documents Act, s. 10.1(2)"
+      }
+     ]
+    },
+    {
+     "text": "Tell the people affected directly, with what happened and what they can do to protect themselves.",
+     "cites": [
+      {
+       "doc": "act:P-8.6",
+       "section": "10.1(3)",
+       "label": "Personal Information Protection and Electronic Documents Act, s. 10.1(3)"
+      },
+      {
+       "doc": "reg:SOR-2018-64",
+       "section": "3",
+       "label": "Breach of Security Safeguards Regulations, s. 3"
+      },
+      {
+       "doc": "reg:SOR-2018-64",
+       "section": "4",
+       "label": "Breach of Security Safeguards Regulations, s. 4"
+      }
+     ]
+    },
+    {
+     "text": "Tell any other organization that could reduce the harm, such as a bank or the police.",
+     "cites": [
+      {
+       "doc": "act:P-8.6",
+       "section": "10.2(1)",
+       "label": "Personal Information Protection and Electronic Documents Act, s. 10.2(1)"
+      }
+     ]
+    },
+    {
+     "text": "Record the breach and keep the record for 24 months.",
+     "cites": [
+      {
+       "doc": "act:P-8.6",
+       "section": "10.3(1)",
+       "label": "Personal Information Protection and Electronic Documents Act, s. 10.3(1)"
+      },
+      {
+       "doc": "reg:SOR-2018-64",
+       "section": "6(1)",
+       "label": "Breach of Security Safeguards Regulations, s. 6(1)"
+      }
+     ]
+    },
+    {
+     "text": "Tell your insurer, and check your contracts for notice duties.",
+     "cites": []
+    },
+    {
+     "text": "Fix the cause and update staff training.",
+     "cites": [
+      {
+       "doc": "act:P-8.6",
+       "section": "SCHEDULE 1",
+       "label": "Personal Information Protection and Electronic Documents Act, Schedule 1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "selling-online",
+   "title": "Selling online",
+   "intro": "Federal rules apply across Canada. Provincial consumer rules depend on where your customer lives.",
+   "items": [
+    {
+     "text": "Register for GST/HST once you pass $30,000 in taxable sales, and charge the rate for the place of delivery.",
+     "cites": [
+      {
+       "doc": "act:E-15",
+       "section": "148(1)",
+       "label": "Excise Tax Act, s. 148(1)"
+      },
+      {
+       "doc": "act:E-15",
+       "section": "240(1)",
+       "label": "Excise Tax Act, s. 240(1)"
+      },
+      {
+       "doc": "act:E-15",
+       "section": "165(2)",
+       "label": "Excise Tax Act, s. 165(2)"
+      }
+     ]
+    },
+    {
+     "text": "Show the full price from the start, with every mandatory fee.",
+     "cites": [
+      {
+       "doc": "act:C-34",
+       "section": "74.01(1.1)",
+       "label": "Competition Act, s. 74.01(1.1)"
+      }
+     ]
+    },
+    {
+     "text": "Show who you are, what you sell, the total price, delivery terms and the return policy before the customer pays.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/statute/02c30",
+       "label": "Ontario: Consumer Protection Act, 2002",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Post a privacy policy, and collect only what you need.",
+     "cites": [
+      {
+       "doc": "act:P-8.6",
+       "section": "SCHEDULE 1",
+       "label": "Personal Information Protection and Electronic Documents Act, Schedule 1"
+      },
+      {
+       "doc": "act:P-8.6",
+       "section": "6.1",
+       "label": "Personal Information Protection and Electronic Documents Act, s. 6.1"
+      }
+     ]
+    },
+    {
+     "text": "Get consent before you send marketing email or texts, and include an unsubscribe link.",
+     "cites": [
+      {
+       "doc": "act:E-1.6",
+       "section": "6(1)",
+       "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 6(1)"
+      },
+      {
+       "doc": "act:E-1.6",
+       "section": "6(2)",
+       "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 6(2)"
+      },
+      {
+       "doc": "act:E-1.6",
+       "section": "11(1)",
+       "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 11(1)"
+      }
+     ]
+    },
+    {
+     "text": "Use only photos and text that you made or have a licence for.",
+     "cites": [
+      {
+       "doc": "act:C-42",
+       "section": "27(1)",
+       "label": "Copyright Act, s. 27(1)"
+      }
+     ]
+    },
+    {
+     "text": "Do not post fake reviews or testimonials.",
+     "cites": [
+      {
+       "doc": "act:C-34",
+       "section": "74.01(1)",
+       "label": "Competition Act, s. 74.01(1)"
+      },
+      {
+       "doc": "act:C-34",
+       "section": "74.02",
+       "label": "Competition Act, s. 74.02"
+      }
+     ]
+    },
+    {
+     "text": "Check safety and labelling rules for each product before you import or sell it.",
+     "cites": [
+      {
+       "doc": "act:C-1.68",
+       "section": "7",
+       "label": "Canada Consumer Product Safety Act, s. 7"
+      },
+      {
+       "doc": "act:C-38",
+       "section": "4(1)",
+       "label": "Consumer Packaging and Labelling Act, s. 4(1)"
+      }
+     ]
+    },
+    {
+     "text": "Shipping abroad? Check export controls and the customer's import rules.",
+     "cites": [
+      {
+       "doc": "act:E-19",
+       "section": "13",
+       "label": "Export and Import Permits Act, s. 13"
+      },
+      {
+       "doc": "act:C-52.6",
+       "section": "95(1)",
+       "label": "Customs Act, s. 95(1)"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "penalties": [
+  {
+   "what": "Federal corporation that fails, without reasonable cause, to keep its register of individuals with significant control or to send the information to Corporations Canada",
+   "max": "Fine of up to $100,000 for the corporation",
+   "cites": [
+    {
+     "doc": "act:C-44",
+     "section": "21.1(6)",
+     "label": "Canada Business Corporations Act, s. 21.1(6)"
+    },
+    {
+     "doc": "act:C-44",
+     "section": "21.21(4)",
+     "label": "Canada Business Corporations Act, s. 21.21(4)"
+    }
+   ]
+  },
+  {
+   "what": "Director, officer or shareholder who knowingly records or gives false significant control information, or allows it",
+   "max": "On indictment, a fine of up to $1,000,000 or five years in prison, or both. On summary conviction, up to $200,000 or two years, or both",
+   "cites": [
+    {
+     "doc": "act:C-44",
+     "section": "21.4(5)",
+     "label": "Canada Business Corporations Act, s. 21.4(5)"
+    }
+   ]
+  },
+  {
+   "what": "Knowingly filing a false or misleading report, return or notice under the federal corporations law",
+   "max": "Fine of up to $5,000 or six months in jail, or both",
+   "cites": [
+    {
+     "doc": "act:C-44",
+     "section": "250(1)",
+     "label": "Canada Business Corporations Act, s. 250(1)"
+    }
+   ]
+  },
+  {
+   "what": "Late income tax return with tax owing",
+   "max": "5% of the unpaid tax, plus 1% for each full month late, up to 12 months. A repeat within three years after a demand costs 10% plus 2% a month, up to 20 months",
+   "cites": [
+    {
+     "doc": "act:I-3.3",
+     "section": "162(1)",
+     "label": "Income Tax Act, s. 162(1)"
+    },
+    {
+     "doc": "act:I-3.3",
+     "section": "162(2)",
+     "label": "Income Tax Act, s. 162(2)"
+    }
+   ]
+  },
+  {
+   "what": "Payroll deductions sent in late",
+   "max": "3% if up to three days late, 5% if four or five days, 7% if six or seven days, then 10%. A second gross failure in the same year costs 20%",
+   "cites": [
+    {
+     "doc": "act:I-3.3",
+     "section": "227(9)",
+     "label": "Income Tax Act, s. 227(9)"
+    }
+   ]
+  },
+  {
+   "what": "False statement on a tax return made knowingly or through gross negligence",
+   "max": "The greater of $100 and 50% of the tax understated",
+   "cites": [
+    {
+     "doc": "act:I-3.3",
+     "section": "163(2)",
+     "label": "Income Tax Act, s. 163(2)"
+    }
+   ]
+  },
+  {
+   "what": "Income tax evasion",
+   "max": "On summary conviction, a fine of 50% to 200% of the tax evaded and up to two years in jail. On indictment, 100% to 200% and up to five years",
+   "cites": [
+    {
+     "doc": "act:I-3.3",
+     "section": "239(1)",
+     "label": "Income Tax Act, s. 239(1)"
+    },
+    {
+     "doc": "act:I-3.3",
+     "section": "239(2)",
+     "label": "Income Tax Act, s. 239(2)"
+    }
+   ]
+  },
+  {
+   "what": "Failing to file a tax return or keep records when required",
+   "max": "Fine of $1,000 to $25,000, and up to 12 months in jail",
+   "cites": [
+    {
+     "doc": "act:I-3.3",
+     "section": "238(1)",
+     "label": "Income Tax Act, s. 238(1)"
+    }
+   ]
+  },
+  {
+   "what": "Late GST/HST return with tax owing",
+   "max": "1% of the amount owing, plus a quarter of that for each full month late, up to 12 months",
+   "cites": [
+    {
+     "doc": "act:E-15",
+     "section": "280.1",
+     "label": "Excise Tax Act, s. 280.1"
+    }
+   ]
+  },
+  {
+   "what": "Price fixing, market sharing, wage fixing or no-poach deals between competitors or employers",
+   "max": "Up to 14 years in prison, a fine with no upper limit, or both",
+   "cites": [
+    {
+     "doc": "act:C-34",
+     "section": "45(2)",
+     "label": "Competition Act, s. 45(2)"
+    }
+   ]
+  },
+  {
+   "what": "Bid-rigging",
+   "max": "Up to 14 years in prison, a fine with no upper limit, or both",
+   "cites": [
+    {
+     "doc": "act:C-34",
+     "section": "47(2)",
+     "label": "Competition Act, s. 47(2)"
+    }
+   ]
+  },
+  {
+   "what": "False or misleading advertising done knowingly or recklessly (crime)",
+   "max": "On indictment, up to 14 years in prison and a fine with no upper limit. On summary conviction, up to $200,000 and one year",
+   "cites": [
+    {
+     "doc": "act:C-34",
+     "section": "52(5)",
+     "label": "Competition Act, s. 52(5)"
+    }
+   ]
+  },
+  {
+   "what": "Misleading advertising, drip pricing or unproven claims (civil case)",
+   "max": "Corporation: the greater of $10 million ($15 million for repeats) and three times the benefit, or 3% of worldwide revenue. Individual: the greater of $750,000 ($1 million for repeats) and three times the benefit",
+   "cites": [
+    {
+     "doc": "act:C-34",
+     "section": "74.1(1)",
+     "label": "Competition Act, s. 74.1(1)"
+    }
+   ]
+  },
+  {
+   "what": "Abuse of a dominant position",
+   "max": "The greater of $25 million ($35 million for repeats) and three times the benefit, or 3% of worldwide revenue",
+   "cites": [
+    {
+     "doc": "act:C-34",
+     "section": "79(3.1)",
+     "label": "Competition Act, s. 79(3.1)"
+    }
+   ]
+  },
+  {
+   "what": "Charging more than the lowest price shown on an item",
+   "max": "Fine of up to $10,000 or one year in jail, or both",
+   "cites": [
+    {
+     "doc": "act:C-34",
+     "section": "54(2)",
+     "label": "Competition Act, s. 54(2)"
+    }
+   ]
+  },
+  {
+   "what": "Running or promoting a pyramid scheme",
+   "max": "On indictment, a fine with no upper limit or five years in prison, or both. On summary conviction, up to $200,000 or one year, or both",
+   "cites": [
+    {
+     "doc": "act:C-34",
+     "section": "55.1(3)",
+     "label": "Competition Act, s. 55.1(3)"
+    }
+   ]
+  },
+  {
+   "what": "Using banned replacement workers in a federally regulated strike or lockout",
+   "max": "Fine of up to $100,000 for each day",
+   "cites": [
+    {
+     "doc": "act:L-2",
+     "section": "100.1",
+     "label": "Canada Labour Code, s. 100.1"
+    }
+   ]
+  },
+  {
+   "what": "Breaking federal labour standards (pay, hours, leave)",
+   "max": "Corporation: up to $50,000 for a first offence, $100,000 for a second and $250,000 for later ones",
+   "cites": [
+    {
+     "doc": "act:L-2",
+     "section": "256(1.1)",
+     "label": "Canada Labour Code, s. 256(1.1)"
+    }
+   ]
+  },
+  {
+   "what": "Breaking federal workplace health and safety rules",
+   "max": "On indictment, up to $1 million and two years in jail. On summary conviction, up to $100,000, or $1 million if someone is killed or seriously hurt",
+   "cites": [
+    {
+     "doc": "act:L-2",
+     "section": "148(1)",
+     "label": "Canada Labour Code, s. 148(1)"
+    },
+    {
+     "doc": "act:L-2",
+     "section": "148(2)",
+     "label": "Canada Labour Code, s. 148(2)"
+    }
+   ]
+  },
+  {
+   "what": "Charging a criminal rate of interest (over 35% a year)",
+   "max": "On indictment, up to five years in prison. On summary conviction, a fine of up to $25,000, up to two years less a day in jail, or both",
+   "cites": [
+    {
+     "doc": "act:C-46",
+     "section": "347(1)",
+     "label": "Criminal Code, s. 347(1)"
+    }
+   ]
+  },
+  {
+   "what": "Sending spam or otherwise breaking the anti-spam law",
+   "max": "Up to $1 million for an individual and $10 million for a business, for each violation",
+   "cites": [
+    {
+     "doc": "act:E-1.6",
+     "section": "20(4)",
+     "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 20(4)"
+    }
+   ]
+  },
+  {
+   "what": "Knowingly failing to report a data breach or keep breach records",
+   "max": "Fine of up to $10,000 on summary conviction, or $100,000 on indictment",
+   "cites": [
+    {
+     "doc": "act:P-8.6",
+     "section": "28",
+     "label": "Personal Information Protection and Electronic Documents Act, s. 28"
+    }
+   ]
+  }
+ ],
+ "deadlines": [
+  {
+   "what": "Federal corporation: annual return and significant control information",
+   "when": "Every year, within 60 days after the anniversary of incorporation",
+   "cites": [
+    {
+     "url": "https://ised-isde.canada.ca/site/corporations-canada/en/keep-your-corporation-good-shape/annual-return",
+     "label": "Corporations Canada: annual return",
+     "checked": "2026-12-25"
+    },
+    {
+     "doc": "act:C-44",
+     "section": "263",
+     "label": "Canada Business Corporations Act, s. 263"
+    },
+    {
+     "doc": "act:C-44",
+     "section": "21.21(1)",
+     "label": "Canada Business Corporations Act, s. 21.21(1)"
+    }
+   ]
+  },
+  {
+   "what": "Federal corporation: change of directors, registered office or significant control information",
+   "when": "Within 15 days of the change, or of recording new control information",
+   "cites": [
+    {
+     "doc": "act:C-44",
+     "section": "113(1)",
+     "label": "Canada Business Corporations Act, s. 113(1)"
+    },
+    {
+     "doc": "act:C-44",
+     "section": "19(4)",
+     "label": "Canada Business Corporations Act, s. 19(4)"
+    },
+    {
+     "doc": "act:C-44",
+     "section": "21.21(1)",
+     "label": "Canada Business Corporations Act, s. 21.21(1)"
+    }
+   ]
+  },
+  {
+   "what": "Ontario corporation: annual return",
+   "when": "Within six months after the financial year ends. There is no fee",
+   "cites": [
+    {
+     "url": "https://www.ontario.ca/page/corporations-information-act-annual-return-questions-and-answers",
+     "label": "Ontario: annual return questions and answers (Corporations Information Act)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.ontario.ca/page/cost-time-required-to-register-change-search-for-business-name-corporation-not-for-profit",
+     "label": "Ontario: cost and time to register a name, corporation or not-for-profit",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "what": "Federal corporation: first annual meeting, then later ones",
+   "when": "First within 18 months of incorporation. Then within 15 months of the last meeting and no later than six months after the financial year ends",
+   "cites": [
+    {
+     "doc": "act:C-44",
+     "section": "133(1)",
+     "label": "Canada Business Corporations Act, s. 133(1)"
+    }
+   ]
+  },
+  {
+   "what": "Corporate income tax return (T2)",
+   "when": "Within six months after the tax year ends",
+   "cites": [
+    {
+     "doc": "act:I-3.3",
+     "section": "150(1)",
+     "label": "Income Tax Act, s. 150(1)"
+    }
+   ]
+  },
+  {
+   "what": "Corporate income tax payment",
+   "when": "Two months after the tax year ends. Three months for many small Canadian-controlled private corporations",
+   "cites": [
+    {
+     "doc": "act:I-3.3",
+     "section": "248(1)",
+     "label": "Income Tax Act, s. 248(1)"
+    },
+    {
+     "doc": "act:I-3.3",
+     "section": "157(1)",
+     "label": "Income Tax Act, s. 157(1)"
+    }
+   ]
+  },
+  {
+   "what": "Personal return of a sole owner or partner",
+   "when": "File by June 15. Pay by April 30",
+   "cites": [
+    {
+     "doc": "act:I-3.3",
+     "section": "150(1)",
+     "label": "Income Tax Act, s. 150(1)"
+    },
+    {
+     "doc": "act:I-3.3",
+     "section": "248(1)",
+     "label": "Income Tax Act, s. 248(1)"
+    }
+   ]
+  },
+  {
+   "what": "GST/HST return",
+   "when": "Monthly and quarterly filers: one month after the period ends. Annual filers: three months after the year ends. Sole owners with a December year end: file by June 15, pay by April 30",
+   "cites": [
+    {
+     "doc": "act:E-15",
+     "section": "238(1)",
+     "label": "Excise Tax Act, s. 238(1)"
+    },
+    {
+     "doc": "act:E-15",
+     "section": "228(2)",
+     "label": "Excise Tax Act, s. 228(2)"
+    }
+   ]
+  },
+  {
+   "what": "GST/HST registration",
+   "when": "Before the 30th day after your first taxable sale as a business that is no longer a small supplier",
+   "cites": [
+    {
+     "doc": "act:E-15",
+     "section": "240(2.1)",
+     "label": "Excise Tax Act, s. 240(2.1)"
+    }
+   ]
+  },
+  {
+   "what": "Payroll deductions",
+   "when": "By the 15th of the next month for most small employers. Faster for employers that average $25,000 or more a month",
+   "cites": [
+    {
+     "doc": "reg:C.R.C.,_c._945",
+     "section": "108(1)",
+     "label": "Income Tax Regulations, s. 108(1)"
+    },
+    {
+     "doc": "reg:C.R.C.,_c._945",
+     "section": "108(1.1)",
+     "label": "Income Tax Regulations, s. 108(1.1)"
+    }
+   ]
+  },
+  {
+   "what": "T4 slips and T4 summary",
+   "when": "By the last day of February for the previous calendar year",
+   "cites": [
+    {
+     "doc": "reg:C.R.C.,_c._945",
+     "section": "205(1)",
+     "label": "Income Tax Regulations, s. 205(1)"
+    },
+    {
+     "doc": "reg:C.R.C.,_c._945",
+     "section": "200(1)",
+     "label": "Income Tax Regulations, s. 200(1)"
+    }
+   ]
+  },
+  {
+   "what": "Tax and GST/HST records",
+   "when": "Keep for six years",
+   "cites": [
+    {
+     "doc": "act:I-3.3",
+     "section": "230(4)",
+     "label": "Income Tax Act, s. 230(4)"
+    },
+    {
+     "doc": "act:E-15",
+     "section": "286(3)",
+     "label": "Excise Tax Act, s. 286(3)"
+    }
+   ]
+  },
+  {
+   "what": "Record of employment",
+   "when": "On paper: within five days after the interruption of earnings or after you learn of it. Electronic: within five days after the pay period ends, with longer for some pay cycles",
+   "cites": [
+    {
+     "doc": "reg:SOR-96-332",
+     "section": "19",
+     "label": "Employment Insurance Regulations, s. 19"
+    }
+   ]
+  },
+  {
+   "what": "Employment equity report",
+   "when": "June 1 each year, for federally regulated private employers with 100 or more employees",
+   "cites": [
+    {
+     "doc": "act:E-5.401",
+     "section": "18(1)",
+     "label": "Employment Equity Act, s. 18(1)"
+    },
+    {
+     "doc": "act:E-5.401",
+     "section": "3",
+     "label": "Employment Equity Act, s. 3"
+    }
+   ]
+  },
+  {
+   "what": "Unjust dismissal complaint (federal sector)",
+   "when": "Within 90 days after the dismissal",
+   "cites": [
+    {
+     "doc": "act:L-2",
+     "section": "240(2)",
+     "label": "Canada Labour Code, s. 240(2)"
+    }
+   ]
+  },
+  {
+   "what": "Report a serious data breach",
+   "when": "As soon as feasible after you determine it happened",
+   "cites": [
+    {
+     "doc": "act:P-8.6",
+     "section": "10.1(2)",
+     "label": "Personal Information Protection and Electronic Documents Act, s. 10.1(2)"
+    },
+    {
+     "doc": "act:P-8.6",
+     "section": "10.1(6)",
+     "label": "Personal Information Protection and Electronic Documents Act, s. 10.1(6)"
+    }
+   ]
+  },
+  {
+   "what": "Answer a request for personal information",
+   "when": "Within 30 days, with an extension in some cases",
+   "cites": [
+    {
+     "doc": "act:P-8.6",
+     "section": "8(3)",
+     "label": "Personal Information Protection and Electronic Documents Act, s. 8(3)"
+    },
+    {
+     "doc": "act:P-8.6",
+     "section": "8(4)",
+     "label": "Personal Information Protection and Electronic Documents Act, s. 8(4)"
+    }
+   ]
+  },
+  {
+   "what": "Act on an unsubscribe request",
+   "when": "Without delay, and within 10 business days",
+   "cites": [
+    {
+     "doc": "act:E-1.6",
+     "section": "11(3)",
+     "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 11(3)"
+    }
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Abuse of dominance",
+   "meaning": "When a firm that controls a market engages in acts meant to hurt a competitor or competition, or conduct that substantially lessens competition.",
+   "cites": [
+    {
+     "doc": "act:C-34",
+     "section": "78(1)",
+     "label": "Competition Act, s. 78(1)"
+    },
+    {
+     "doc": "act:C-34",
+     "section": "79(1)",
+     "label": "Competition Act, s. 79(1)"
+    }
+   ]
+  },
+  {
+   "term": "Annual percentage rate (APR)",
+   "meaning": "The yearly cost of credit with fees and charges counted in. It is used to test for a criminal interest rate.",
+   "cites": [
+    {
+     "doc": "act:C-46",
+     "section": "347(2)",
+     "label": "Criminal Code, s. 347(2)"
+    }
+   ]
+  },
+  {
+   "term": "Articles",
+   "meaning": "The founding document of a corporation. It sets out the name, the province of the registered office, the shares, the number of directors and any limits on the business.",
+   "cites": [
+    {
+     "doc": "act:C-44",
+     "section": "2(1)",
+     "label": "Canada Business Corporations Act, s. 2(1)"
+    },
+    {
+     "doc": "act:C-44",
+     "section": "6(1)",
+     "label": "Canada Business Corporations Act, s. 6(1)"
+    }
+   ]
+  },
+  {
+   "term": "Bid-rigging",
+   "meaning": "A secret agreement between bidders about who will bid, who will hold back or withdraw, or what the bids will be.",
+   "cites": [
+    {
+     "doc": "act:C-34",
+     "section": "47(1)",
+     "label": "Competition Act, s. 47(1)"
+    }
+   ]
+  },
+  {
+   "term": "Breach of security safeguards",
+   "meaning": "Loss of personal information, or access to it or disclosure of it without authority, because safeguards failed or were never set up.",
+   "cites": [
+    {
+     "doc": "act:P-8.6",
+     "section": "2(1)",
+     "label": "Personal Information Protection and Electronic Documents Act, s. 2(1)"
+    }
+   ]
+  },
+  {
+   "term": "Business number (BN)",
+   "meaning": "The number the Canada Revenue Agency uses to identify a business. GST/HST, payroll and corporate tax accounts are attached to it.",
+   "cites": [
+    {
+     "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/registering-your-business/you-need-a-business-number-a-program-account.html",
+     "label": "Canada Revenue Agency: when you need a business number",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "term": "Canadian-controlled private corporation (CCPC)",
+   "meaning": "A private corporation that is a Canadian corporation and is not controlled by non-residents or public corporations. It gets the lower small business tax rate.",
+   "cites": [
+    {
+     "doc": "act:I-3.3",
+     "section": "125(7)",
+     "label": "Income Tax Act, s. 125(7)"
+    }
+   ]
+  },
+  {
+   "term": "Cheque",
+   "meaning": "A bill drawn on a bank and payable on demand.",
+   "cites": [
+    {
+     "doc": "act:B-4",
+     "section": "165(1)",
+     "label": "Bills of Exchange Act, s. 165(1)"
+    }
+   ]
+  },
+  {
+   "term": "Commercial electronic message",
+   "meaning": "An email, text or similar message that has encouraging someone to take part in a commercial activity as one of its purposes.",
+   "cites": [
+    {
+     "doc": "act:E-1.6",
+     "section": "1(2)",
+     "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 1(2)"
+    }
+   ]
+  },
+  {
+   "term": "Corporation",
+   "meaning": "Under the federal Act, a body corporate that was incorporated or continued under that Act and not discontinued under it. In everyday terms, a company with a legal life separate from its owners.",
+   "cites": [
+    {
+     "doc": "act:C-44",
+     "section": "2(1)",
+     "label": "Canada Business Corporations Act, s. 2(1)"
+    }
+   ]
+  },
+  {
+   "term": "Derivative action",
+   "meaning": "A lawsuit brought in the corporation's name by a shareholder or other complainant, with the court's permission.",
+   "cites": [
+    {
+     "doc": "act:C-44",
+     "section": "239(1)",
+     "label": "Canada Business Corporations Act, s. 239(1)"
+    }
+   ]
+  },
+  {
+   "term": "Director",
+   "meaning": "A person who manages, or supervises the management of, a corporation. Directors are elected by the shareholders.",
+   "cites": [
+    {
+     "doc": "act:C-44",
+     "section": "102(1)",
+     "label": "Canada Business Corporations Act, s. 102(1)"
+    }
+   ]
+  },
+  {
+   "term": "Drip pricing",
+   "meaning": "Showing a price the buyer cannot get because fixed mandatory fees are added later. It is treated as a false or misleading claim.",
+   "cites": [
+    {
+     "doc": "act:C-34",
+     "section": "74.01(1.1)",
+     "label": "Competition Act, s. 74.01(1.1)"
+    }
+   ]
+  },
+  {
+   "term": "Federally regulated business",
+   "meaning": "A work or business under Parliament's authority, such as a bank, airline, telecom company or carrier that crosses provincial borders.",
+   "cites": [
+    {
+     "doc": "act:L-2",
+     "section": "2",
+     "label": "Canada Labour Code, s. 2"
+    }
+   ]
+  },
+  {
+   "term": "Greenwashing",
+   "meaning": "An environmental claim that is not backed by a proper test or solid substantiation.",
+   "cites": [
+    {
+     "doc": "act:C-34",
+     "section": "74.01(1)",
+     "label": "Competition Act, s. 74.01(1)"
+    }
+   ]
+  },
+  {
+   "term": "Implied consent",
+   "meaning": "Consent to marketing messages that the law assumes for a limited time, such as two years after a purchase.",
+   "cites": [
+    {
+     "doc": "act:E-1.6",
+     "section": "10(9)",
+     "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 10(9)"
+    },
+    {
+     "doc": "act:E-1.6",
+     "section": "10(10)",
+     "label": "An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Act, s. 10(10)"
+    }
+   ]
+  },
+  {
+   "term": "Individual with significant control",
+   "meaning": "Someone who holds or controls 25% or more of a federal corporation's votes, or of its shares by fair market value, or who has control in fact. People acting together count as a group.",
+   "cites": [
+    {
+     "doc": "act:C-44",
+     "section": "2.1(1)",
+     "label": "Canada Business Corporations Act, s. 2.1(1)"
+    },
+    {
+     "doc": "act:C-44",
+     "section": "2.1(3)",
+     "label": "Canada Business Corporations Act, s. 2.1(3)"
+    }
+   ]
+  },
+  {
+   "term": "Input tax credit",
+   "meaning": "The GST/HST you paid on business purchases, which you subtract from the GST/HST you collected.",
+   "cites": [
+    {
+     "doc": "act:E-15",
+     "section": "169(1)",
+     "label": "Excise Tax Act, s. 169(1)"
+    },
+    {
+     "doc": "act:E-15",
+     "section": "225(1)",
+     "label": "Excise Tax Act, s. 225(1)"
+    }
+   ]
+  },
+  {
+   "term": "Limitation period",
+   "meaning": "The time you have to start a court case. In Ontario it is usually two years from when you discovered the claim.",
+   "cites": [
+    {
+     "url": "https://www.ontario.ca/laws/statute/02l24",
+     "label": "Ontario: Limitations Act, 2002",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "term": "Misclassification",
+   "meaning": "Treating a person as a contractor when they are really an employee.",
+   "cites": [
+    {
+     "doc": "act:L-2",
+     "section": "167.1",
+     "label": "Canada Labour Code, s. 167.1"
+    },
+    {
+     "doc": "act:L-2",
+     "section": "125.4",
+     "label": "Canada Labour Code, s. 125.4"
+    },
+    {
+     "url": "https://www.ontario.ca/laws/statute/00e41",
+     "label": "Ontario: Employment Standards Act, 2000",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "term": "No-poach agreement",
+   "meaning": "A deal between employers not to try to hire each other's staff. It is a crime unless it falls within the narrow defence for a legitimate wider deal.",
+   "cites": [
+    {
+     "doc": "act:C-34",
+     "section": "45(1.1)",
+     "label": "Competition Act, s. 45(1.1)"
+    },
+    {
+     "doc": "act:C-34",
+     "section": "45(4)",
+     "label": "Competition Act, s. 45(4)"
+    }
+   ]
+  },
+  {
+   "term": "Oppression remedy",
+   "meaning": "A court order that fixes conduct by a corporation or its directors that is oppressive, unfairly prejudicial or unfairly disregards someone's interests.",
+   "cites": [
+    {
+     "doc": "act:C-44",
+     "section": "241(2)",
+     "label": "Canada Business Corporations Act, s. 241(2)"
+    }
+   ]
+  },
+  {
+   "term": "Ordinary resolution",
+   "meaning": "A decision passed by a majority of the votes cast by the shareholders who voted.",
+   "cites": [
+    {
+     "doc": "act:C-44",
+     "section": "2(1)",
+     "label": "Canada Business Corporations Act, s. 2(1)"
+    }
+   ]
+  },
+  {
+   "term": "Personal guarantee",
+   "meaning": "A promise by an owner or director to pay the business's debt if the business does not. It puts personal assets at risk.",
+   "cites": [
+    {
+     "doc": "reg:SOR-99-141",
+     "section": "19(1)",
+     "label": "Canada Small Business Financing Regulations, s. 19(1)"
+    }
+   ]
+  },
+  {
+   "term": "Personal information",
+   "meaning": "Information about an identifiable individual.",
+   "cites": [
+    {
+     "doc": "act:P-8.6",
+     "section": "2(1)",
+     "label": "Personal Information Protection and Electronic Documents Act, s. 2(1)"
+    }
+   ]
+  },
+  {
+   "term": "Promissory note",
+   "meaning": "A signed written promise to pay a set amount on demand or on a fixed or determinable date.",
+   "cites": [
+    {
+     "doc": "act:B-4",
+     "section": "176(1)",
+     "label": "Bills of Exchange Act, s. 176(1)"
+    }
+   ]
+  },
+  {
+   "term": "Record of employment",
+   "meaning": "The form an employer gives when an employee's earnings stop. It is used to decide Employment Insurance claims.",
+   "cites": [
+    {
+     "doc": "reg:SOR-96-332",
+     "section": "19",
+     "label": "Employment Insurance Regulations, s. 19"
+    }
+   ]
+  },
+  {
+   "term": "Registered office",
+   "meaning": "The official address of a corporation, in the province named in its articles. Legal papers can be delivered there.",
+   "cites": [
+    {
+     "doc": "act:C-44",
+     "section": "19(1)",
+     "label": "Canada Business Corporations Act, s. 19(1)"
+    }
+   ]
+  },
+  {
+   "term": "Section 427 security",
+   "meaning": "A federal kind of security that lets a bank lend against the goods of businesses such as retailers, manufacturers and farmers.",
+   "cites": [
+    {
+     "doc": "act:B-1.01",
+     "section": "427(1)",
+     "label": "Bank Act, s. 427(1)"
+    }
+   ]
+  },
+  {
+   "term": "Secured creditor",
+   "meaning": "A person holding a mortgage, charge or lien on a debtor's property as security for a debt. Secured creditors are usually paid first from that property.",
+   "cites": [
+    {
+     "doc": "act:B-3",
+     "section": "2",
+     "label": "Bankruptcy and Insolvency Act, s. 2"
+    }
+   ]
+  },
+  {
+   "term": "Severance pay",
+   "meaning": "A payment on top of notice for a longer-serving employee whose job ends. Under the Canada Labour Code it starts after 12 months of continuous work.",
+   "cites": [
+    {
+     "doc": "act:L-2",
+     "section": "235(1)",
+     "label": "Canada Labour Code, s. 235(1)"
+    }
+   ]
+  },
+  {
+   "term": "Small supplier",
+   "meaning": "A business with taxable sales of $30,000 or less over four calendar quarters. It does not have to charge GST/HST. The limit is $50,000 for public service bodies.",
+   "cites": [
+    {
+     "doc": "act:E-15",
+     "section": "148(1)",
+     "label": "Excise Tax Act, s. 148(1)"
+    }
+   ]
+  },
+  {
+   "term": "Source deductions",
+   "meaning": "Income tax, CPP and EI that an employer holds back from pay and sends to the government.",
+   "cites": [
+    {
+     "doc": "act:I-3.3",
+     "section": "153(1)",
+     "label": "Income Tax Act, s. 153(1)"
+    },
+    {
+     "doc": "act:C-8",
+     "section": "21(1)",
+     "label": "Canada Pension Plan, s. 21(1)"
+    },
+    {
+     "doc": "act:E-5.6",
+     "section": "82(1)",
+     "label": "Employment Insurance Act, s. 82(1)"
+    }
+   ]
+  },
+  {
+   "term": "Special resolution",
+   "meaning": "A decision of shareholders passed by at least two-thirds of the votes cast, or signed by every shareholder entitled to vote.",
+   "cites": [
+    {
+     "doc": "act:C-44",
+     "section": "2(1)",
+     "label": "Canada Business Corporations Act, s. 2(1)"
+    }
+   ]
+  },
+  {
+   "term": "Unanimous shareholder agreement",
+   "meaning": "A written agreement among all shareholders that takes some or all powers away from the directors.",
+   "cites": [
+    {
+     "doc": "act:C-44",
+     "section": "146(1)",
+     "label": "Canada Business Corporations Act, s. 146(1)"
+    }
+   ]
+  },
+  {
+   "term": "Zero-rated supply",
+   "meaning": "A sale taxed at 0%, such as most basic groceries and exports. You charge no GST/HST but can still claim back what you paid.",
+   "cites": [
+    {
+     "doc": "act:E-15",
+     "section": "165(3)",
+     "label": "Excise Tax Act, s. 165(3)"
+    },
+    {
+     "doc": "act:E-15",
+     "section": "123(1)",
+     "label": "Excise Tax Act, s. 123(1)"
+    },
+    {
+     "doc": "act:E-15",
+     "section": "169(1)",
+     "label": "Excise Tax Act, s. 169(1)"
+    }
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "date": "Date not set",
+   "title": "Right to disconnect policy",
+   "status": "passed, not in force",
+   "detail": "Federally regulated employers will need a written policy on contact outside working hours. Parliament passed it in 2024, but it had not started at the date of this guide.",
+   "cites": [
+    {
+     "doc": "enacted:2024-c17",
+     "section": "248",
+     "label": "Budget Implementation Act, 2024, No. 1, s. 248"
+    },
+    {
+     "url": "https://www.canada.ca/en/employment-social-development/programs/laws-regulations/labour/forward-regulatory/plan.html",
+     "label": "Government of Canada: Labour Program forward regulatory plan 2026 to 2028",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "Date not set",
+   "title": "Right to move your personal information",
+   "status": "passed, not in force",
+   "detail": "Passed on March 26, 2026. It would let people ask an organization to send their information to another one, once data mobility frameworks are set up.",
+   "cites": [
+    {
+     "doc": "act:P-8.6",
+     "section": "10.3",
+     "label": "Personal Information Protection and Electronic Documents Act, s. 10.3"
+    },
+    {
+     "doc": "act:B-9.8598",
+     "label": "Budget 2025 Implementation Act, No. 1"
+    }
+   ]
+  },
+  {
+   "date": "Before Parliament",
+   "title": "Bill C-36, a new federal private sector privacy law",
+   "status": "proposed",
+   "detail": "The Protecting Privacy and Consumer Data Act would replace the privacy part of PIPEDA and bring stronger enforcement. It was introduced on June 15, 2026. The last step we found was second reading in the House of Commons.",
+   "cites": [
+    {
+     "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-36",
+     "label": "Parliament of Canada: Bill C-36 (45-1) progress",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://justice.canada.ca/eng/csj-sjc/pl/charter-charte/c36_1.html",
+     "label": "Department of Justice: Charter statement on Bill C-36",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Canada Pension Plan base rate drops",
+   "status": "passed, not in force",
+   "detail": "The base contribution rate falls from 4.95% to 4.75% each for employees and employers starting in 2027. With the 1% first additional contribution, each side pays 5.75%.",
+   "cites": [
+    {
+     "doc": "act:C-8",
+     "section": "SCHEDULE 1",
+     "label": "Canada Pension Plan, Schedule 1"
+    },
+    {
+     "doc": "act:C-8",
+     "section": "SCHEDULE 2",
+     "label": "Canada Pension Plan, Schedule 2"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-20",
+   "title": "Equal pay for part-time, casual and temporary staff",
+   "status": "in force",
+   "detail": "Federally regulated employers can no longer pay someone less only because of employment status when the work is substantially the same. New rules for temporary help agencies started the same day.",
+   "cites": [
+    {
+     "doc": "act:L-2",
+     "section": "182.1",
+     "label": "Canada Labour Code, s. 182.1"
+    },
+    {
+     "doc": "act:L-2",
+     "section": "203.1",
+     "label": "Canada Labour Code, s. 203.1"
+    },
+    {
+     "doc": "act:L-2",
+     "section": "203.2",
+     "label": "Canada Labour Code, s. 203.2"
+    },
+    {
+     "url": "https://www.canada.ca/en/employment-social-development/corporate/portfolio/labour/bulletin/december-2026.html",
+     "label": "Government of Canada: Labour Bulletin, December 2026",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-01",
+   "title": "Ontario small business tax rate cut to 2.2%",
+   "status": "in force",
+   "detail": "Ontario lowered its small business corporate income tax rate from 3.2% to 2.2% on July 1, 2026. The rate is prorated for tax years that straddle that date.",
+   "cites": [
+    {
+     "url": "https://www.ontario.ca/document/corporations-tax/corporate-income-tax",
+     "label": "Ontario: corporate income tax",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
+     "label": "Canada Revenue Agency: corporation tax rates",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-26",
+   "title": "Government can dissolve a corporation tied to a listed terrorist entity",
+   "status": "in force",
+   "detail": "The Director may now dissolve a federal corporation after being told by the Minister of Public Safety that it is a listed entity. The same rule was added for federal co-operatives and not-for-profits.",
+   "cites": [
+    {
+     "doc": "act:C-44",
+     "section": "212(1)",
+     "label": "Canada Business Corporations Act, s. 212(1)"
+    },
+    {
+     "doc": "act:C-7.75",
+     "section": "222(1)",
+     "label": "Canada Not-for-profit Corporations Act, s. 222(1)"
+    },
+    {
+     "doc": "act:C-1.7",
+     "section": "311(1)",
+     "label": "Canada Cooperatives Act, s. 311(1)"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-26",
+   "title": "Digital services tax repealed",
+   "status": "in force",
+   "detail": "The federal tax on the digital revenue of very large companies was repealed by the Budget 2025 Implementation Act, No. 1. The regulations were repealed the same day.",
+   "cites": [
+    {
+     "doc": "act:D-1.65",
+     "label": "Digital Services Tax Act",
+     "historical": true
+    },
+    {
+     "doc": "reg:SOR-2024-1597",
+     "label": "Digital Services Tax Regulations",
+     "historical": true
+    },
+    {
+     "doc": "act:B-9.8598",
+     "label": "Budget 2025 Implementation Act, No. 1"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-26",
+   "title": "Greenwashing rule changed",
+   "status": "in force",
+   "detail": "Claims about the environmental benefits of a business now need \"adequate and proper substantiation\". The earlier words about an internationally recognized methodology were removed, and private parties can no longer bring a case on that ground.",
+   "cites": [
+    {
+     "doc": "act:C-34",
+     "section": "74.01(1)",
+     "label": "Competition Act, s. 74.01(1)"
+    },
+    {
+     "doc": "act:C-34",
+     "section": "74.01(1.01)",
+     "label": "Competition Act, s. 74.01(1.01)"
+    },
+    {
+     "doc": "act:C-34",
+     "section": "103.1(6.2)",
+     "label": "Competition Act, s. 103.1(6.2)"
+    },
+    {
+     "doc": "enacted:2024-c15",
+     "section": "236",
+     "label": "Fall Economic Statement Implementation Act, 2023, s. 236"
+    }
+   ]
+  },
+  {
+   "date": "2025-12-12",
+   "title": "New federal leaves for pregnancy loss and the death of a child",
+   "status": "in force",
+   "detail": "Federally regulated employees can take up to eight weeks after a stillbirth, three days after another pregnancy loss, and up to eight weeks after the death of a child.",
+   "cites": [
+    {
+     "doc": "act:L-2",
+     "section": "206.51",
+     "label": "Canada Labour Code, s. 206.51"
+    },
+    {
+     "doc": "act:L-2",
+     "section": "210(1.01)",
+     "label": "Canada Labour Code, s. 210(1.01)"
+    }
+   ]
+  },
+  {
+   "date": "2025-11-04",
+   "title": "Luxury tax ended for aircraft and boats",
+   "status": "in force",
+   "detail": "No luxury tax is payable on aircraft and vessels that would have become payable after November 4, 2025. The tax on vehicles over $100,000 continues.",
+   "cites": [
+    {
+     "doc": "act:S-8.35",
+     "section": "1.1",
+     "label": "Select Luxury Items Tax Act, s. 1.1"
+    },
+    {
+     "doc": "act:S-8.35",
+     "section": "9",
+     "label": "Select Luxury Items Tax Act, s. 9"
+    }
+   ]
+  },
+  {
+   "date": "2025-10-01",
+   "title": "Ontario Small Claims Court limit raised to $50,000",
+   "status": "in force",
+   "detail": "The limit rose from $35,000.",
+   "cites": [
+    {
+     "url": "https://www.ontario.ca/laws/regulation/000626",
+     "label": "Ontario: Small Claims Court jurisdiction, O. Reg. 626/00",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2025-06-20",
+   "title": "Replacement worker ban",
+   "status": "in force",
+   "detail": "Most replacement workers are banned during a legal strike or lockout in federally regulated workplaces.",
+   "cites": [
+    {
+     "doc": "act:L-2",
+     "section": "94(4)",
+     "label": "Canada Labour Code, s. 94(4)"
+    },
+    {
+     "doc": "act:L-2",
+     "section": "100.1",
+     "label": "Canada Labour Code, s. 100.1"
+    },
+    {
+     "doc": "enacted:2024-c12",
+     "label": "An Act to amend the Canada Labour Code and the Canada Industrial Relations Board Regulations, 2012"
+    }
+   ]
+  },
+  {
+   "date": "2025-06-20",
+   "title": "Private cases at the Competition Tribunal",
+   "status": "in force",
+   "detail": "Any person can ask the Tribunal for leave to bring deceptive marketing, dominance and other cases. The Tribunal can order payments to people who were affected.",
+   "cites": [
+    {
+     "doc": "act:C-34",
+     "section": "103.1(1)",
+     "label": "Competition Act, s. 103.1(1)"
+    },
+    {
+     "doc": "act:C-34",
+     "section": "103.1(6.1)",
+     "label": "Competition Act, s. 103.1(6.1)"
+    },
+    {
+     "doc": "act:C-34",
+     "section": "79(4.1)",
+     "label": "Competition Act, s. 79(4.1)"
+    },
+    {
+     "doc": "enacted:2024-c15",
+     "label": "Fall Economic Statement Implementation Act, 2023"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-01",
+   "title": "Underused housing tax stops",
+   "status": "in force",
+   "detail": "No underused housing tax is payable, and no return is required, for the 2025 and later calendar years.",
+   "cites": [
+    {
+     "doc": "act:U-0.5",
+     "section": "1.1",
+     "label": "Underused Housing Tax Act, s. 1.1"
+    },
+    {
+     "doc": "act:U-0.5",
+     "section": "6.1",
+     "label": "Underused Housing Tax Act, s. 6.1"
+    }
+   ]
+  },
+  {
+   "date": "2025-01-01",
+   "title": "Criminal interest rate lowered to 35%",
+   "status": "in force",
+   "detail": "The ceiling became an annual percentage rate of 35%. Exceptions cover larger loans to businesses that are not individuals.",
+   "cites": [
+    {
+     "doc": "act:C-46",
+     "section": "347(2)",
+     "label": "Criminal Code, s. 347(2)"
+    },
+    {
+     "doc": "reg:SOR-2024-114",
+     "section": "1",
+     "label": "Criminal Interest Rate Regulations, s. 1"
+    }
+   ]
+  },
+  {
+   "date": "2024-06-25",
+   "title": "Bigger lifetime capital gains exemption",
+   "status": "in force",
+   "detail": "An individual can now shelter up to $1.25 million of gains on qualified small business shares and farm or fishing property. The Act states it as $625,000 of taxable gains, and it is indexed to inflation for tax years after 2025.",
+   "cites": [
+    {
+     "doc": "act:I-3.3",
+     "section": "110.6(2)",
+     "label": "Income Tax Act, s. 110.6(2)"
+    },
+    {
+     "doc": "act:I-3.3",
+     "section": "110.6(2.1)",
+     "label": "Income Tax Act, s. 110.6(2.1)"
+    },
+    {
+     "doc": "act:I-3.3",
+     "section": "38",
+     "label": "Income Tax Act, s. 38"
+    },
+    {
+     "doc": "act:I-3.3",
+     "section": "117.1(2)",
+     "label": "Income Tax Act, s. 117.1(2)"
+    }
+   ]
+  },
+  {
+   "date": "2024-01-22",
+   "title": "Public registry of who controls federal corporations",
+   "status": "in force",
+   "detail": "Private federal corporations must file information on individuals with significant control with Corporations Canada, and part of it can be searched by the public. It was set up by an Act passed in 2023.",
+   "cites": [
+    {
+     "doc": "act:C-44",
+     "section": "21.21(1)",
+     "label": "Canada Business Corporations Act, s. 21.21(1)"
+    },
+    {
+     "doc": "act:C-44",
+     "section": "21.303",
+     "label": "Canada Business Corporations Act, s. 21.303"
+    },
+    {
+     "doc": "enacted:2023-c29",
+     "label": "An Act to amend the Canada Business Corporations Act and to make consequential and related amendments to other Acts"
+    }
+   ]
+  },
+  {
+   "date": "2023-06-23",
+   "title": "Wage fixing and no-poach deals became crimes",
+   "status": "in force",
+   "detail": "Unaffiliated employers can no longer agree to fix wages or terms of employment, or agree not to hire each other's employees.",
+   "cites": [
+    {
+     "doc": "act:C-34",
+     "section": "45(1.1)",
+     "label": "Competition Act, s. 45(1.1)"
+    }
+   ]
+  }
+ ]
+}
