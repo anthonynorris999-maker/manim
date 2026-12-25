@@ -23,7 +23,9 @@ func shortcutFile(exe string) []byte {
 	if ascii {
 		return []byte(text)
 	}
-	text = strings.Replace(text, (&url.URL{Path: path}).EscapedPath(), strings.ReplaceAll(path, "%", "%25"), 1)
+	// Accents stay as they are: Windows would read their escapes as ANSI.
+	text = strings.Replace(text, (&url.URL{Path: path}).EscapedPath(),
+		strings.NewReplacer("%", "%25", "#", "%23", "?", "%3F", " ", "%20").Replace(path), 1)
 	var b bytes.Buffer
 	b.Write([]byte{0xff, 0xfe})
 	binary.Write(&b, binary.LittleEndian, utf16.Encode([]rune(text)))

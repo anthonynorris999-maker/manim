@@ -83,7 +83,7 @@ func Find(app, userData string, newer func(a, b string) bool) (Places, error) {
 	hasLaw := isFile(beside)
 	appWritable := false
 	if hasLaw || isFile(filepath.Join(app, portableFile)) {
-		appWritable = Writable(app)
+		appWritable = writable(app)
 	}
 	if appWritable {
 		p.Data, p.Special = app, true
@@ -102,10 +102,31 @@ func Find(app, userData string, newer func(a, b string) bool) (Places, error) {
 	return p, nil
 }
 
+// InsideZip reports whether the program was started from inside a zip file.
+// Windows then unpacks the program alone into its folder for temporary files,
+// without the library beside it.
+func InsideZip(app string) bool {
+	in := func(dir string) bool {
+		if real, err := filepath.EvalSymlinks(dir); err == nil {
+			dir = real
+		}
+		rel, err := filepath.Rel(dir, app)
+		return dir != "" && err == nil && rel != ".." && !strings.HasPrefix(rel, ".."+string(filepath.Separator))
+	}
+	return !isFile(filepath.Join(app, lawFile)) && (in(os.TempDir()) || strings.Contains(strings.ToLower(filepath.ToSlash(app)), ".zip/"))
+}
+
+// UnzipFirst is what to tell the person then.
+const UnzipFirst = "LawBot was started from inside the zip file, where it cannot find the law.\n\n" +
+	"1. Close this message.\n2. Right-click the zip file and choose \"Extract All\".\n" +
+	"3. Open the new \"LawBot Canada\" folder and start LawBot Canada from there."
+
 func isFile(p string) bool {
 	st, err := os.Stat(p)
 	return err == nil && st.Mode().IsRegular() && (filepath.Base(p) != lawFile || st.Size() > 0)
 }
+
+var writable = Writable // replaced in tests
 
 // Writable reports whether files can be made in a folder, by making one.
 func Writable(dir string) bool {

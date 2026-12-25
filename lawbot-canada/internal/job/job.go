@@ -29,6 +29,9 @@ type Job struct {
 	NewVersion string  `json:"newVersion"`
 }
 
+// ErrClosed means that the app is closing.
+var ErrClosed = errors.New("LawBot is closing.")
+
 // ErrBusy means that another job is still running.
 var ErrBusy = errors.New("An update is already running.")
 
@@ -49,6 +52,7 @@ type Runner struct {
 	watch  map[chan Job]bool
 	cancel context.CancelFunc
 	ended  chan struct{}
+	closed bool
 }
 
 // NewRunner returns an idle runner.
@@ -107,6 +111,10 @@ func (r *Runner) Start(first string, work Work) error {
 		r.mu.Unlock()
 		return ErrBusy
 	}
+	if r.closed {
+		r.mu.Unlock()
+		return ErrClosed
+	}
 	ctx, cancel := context.WithCancel(context.Background())
 	ended := make(chan struct{})
 	r.cancel, r.ended = cancel, ended
@@ -151,9 +159,10 @@ func (r *Runner) logf(format string, args ...any) {
 	}
 }
 
-// Stop asks a running job to end and waits for it.
+// Stop asks a running job to end and waits for it. No job can start after it.
 func (r *Runner) Stop() {
 	r.mu.Lock()
+	r.closed = true
 	cancel, ended := r.cancel, r.ended
 	r.mu.Unlock()
 	if cancel != nil {

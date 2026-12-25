@@ -702,6 +702,11 @@ func (c *collector) loosen(all []*unit, found int) error {
 			parts[i] = strings.Join(c.q.units[i].words, " ")
 		}
 		c.q.fixed = strings.Join(parts, " ")
+		if c.q.section == "" {
+			if err := c.everyday(); err != nil {
+				return err
+			}
+		}
 		n, err := c.match(ftsJoin(all, " AND ", false), tierAll, 0, 0)
 		if err != nil {
 			return err

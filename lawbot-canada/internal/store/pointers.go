@@ -91,8 +91,10 @@ var pointers = func() (out []pointer) {
 // The phrase that explains the most words wins.
 func (q *query) pointed() [][2]string {
 	have := map[string]bool{}
-	for _, t := range q.toks {
-		have[t.Stem] = true
+	for i := range q.units { // not the tokens: a unit may hold a corrected spelling
+		for _, s := range q.units[i].stems {
+			have[s] = true
+		}
 	}
 	var best pointer
 next:

@@ -4,6 +4,7 @@
 package server
 
 import (
+	"bytes"
 	"context"
 	"encoding/json"
 	"errors"
@@ -223,13 +224,15 @@ func sendError(w http.ResponseWriter, status int, text string) {
 }
 
 func send(w http.ResponseWriter, status int, v any) error {
-	js, err := json.Marshal(v)
-	if err != nil {
+	var js bytes.Buffer
+	enc := json.NewEncoder(&js)
+	enc.SetEscapeHTML(false) // always sent as JSON, never as a page
+	if err := enc.Encode(v); err != nil {
 		return err
 	}
 	w.Header().Set("Content-Type", "application/json; charset=utf-8")
 	w.WriteHeader(status)
-	w.Write(js)
+	w.Write(js.Bytes())
 	return nil
 }
 

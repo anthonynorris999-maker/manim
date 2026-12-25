@@ -47,7 +47,11 @@ func main() {
 	}
 	if cmd == "" {
 		if err := runApp(); err != nil {
-			desktop.Alert("LawBot could not start.\n\n" + err.Error())
+			text := err.Error()
+			if text != desktop.UnzipFirst {
+				text = "LawBot could not start.\n\n" + text
+			}
+			desktop.Alert(text)
 			os.Exit(1)
 		}
 		return
@@ -169,6 +173,9 @@ func runApp() error {
 	places, err := desktop.Find(appDir, userDir, newerLibrary)
 	if err != nil {
 		return err
+	}
+	if _, err := os.Stat(places.Law); err != nil && desktop.InsideZip(appDir) {
+		return errors.New(desktop.UnzipFirst)
 	}
 	logger, closeLog := desktop.NewLog(places.Data)
 	defer closeLog()

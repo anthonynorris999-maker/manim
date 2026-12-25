@@ -55,6 +55,8 @@ type Updater struct {
 	RefreshBills       func(ctx context.Context, c *http.Client, have []ingest.Bill, p func(done, total int, detail string)) ([]ingest.Bill, error)
 	MinActs            int
 	StallAfter, Settle time.Duration
+
+	billsNext bool // fetch the bills as a job of their own when this one is done
 }
 
 func (u *Updater) defaults() {
@@ -87,9 +89,14 @@ func (u *Updater) defaults() {
 }
 
 // Start begins an update of "laws", "bills" or "all" and returns at once.
+//
+// Fetching every bill for the first time takes a long while, because Parliament
+// is asked about each of them. So without saved bills the laws come first, and
+// the bills follow as a second job while the person can already read.
 func (u *Updater) Start(what string) error {
 	return u.Jobs.Start("Getting ready", func(ctx context.Context, report job.Report) (string, string, error) {
 		u.defaults()
+		u.billsNext = false
 		u.Logf("update of %s started", what)
 		detail, version, err := u.run(ctx, what, report)
 		if err != nil {
@@ -97,6 +104,13 @@ func (u *Updater) Start(what string) error {
 			return "", "", errors.New(Plain(err))
 		}
 		u.Logf("update of %s finished: %s", what, detail)
+		if u.billsNext {
+			time.AfterFunc(u.Settle, func() { // long enough for the window to notice the first job
+				if err := u.Start("bills"); err != nil {
+					u.Logf("bills after the laws: %v", err)
+				}
+			})
+		}
 		return detail, version, nil
 	})
 }
@@ -145,6 +159,12 @@ func (u *Updater) run(ctx context.Context, what string, report job.Report) (deta
 	var list []ingest.Bill
 	var said []string
 	doLaws, doBills := what != "bills", what != "laws"
+	if doLaws && doBills && now.counts[store.KindBill] == 0 {
+		if saved, _ := u.savedBills(); len(saved) == 0 {
+			doBills, u.billsNext = false, true
+			said = append(said, "The list of bills is on its way and will follow by itself.")
+		}
+	}
 	lawsFrom := 0.0
 
 	if doBills {
@@ -245,7 +265,7 @@ func (u *Updater) addBills(ctx context.Context, work string, now current, list [
 	if err := copyFile(ctx, now.path, next); err != nil {
 		return err
 	}
-	if err := mergeBills(ctx, next, list, job.Within(report, 20, 80)); err != nil {
+	if err := ingest.MergeBills(ctx, next, list, job.Within(report, 20, 80)); err != nil {
 		return fmt.Errorf("add bills: %w", err)
 	}
 	return u.putInPlace(ctx, next, now, job.Within(report, 80, 100))
