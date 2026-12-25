@@ -127,14 +127,15 @@ func file(t *testing.T, name string) string {
 // usual is a Parliament whose every known session holds something.
 func usual(t *testing.T) *parliament {
 	p := &parliament{current: "45-1", lists: map[string]string{}, bills: map[string]string{
-		"44-1/c-18": file(t, "bill-44-1-c-18.json"),
-		"44-1/c-10": file(t, "bill-44-1-c-10.json"),
-		"45-1/c-34": file(t, "bill-45-1-c-34.json"),
+		"44-1/c-18":  file(t, "bill-44-1-c-18.json"),
+		"44-1/c-10":  file(t, "bill-44-1-c-10.json"),
+		"45-1/c-34":  file(t, "bill-45-1-c-34.json"),
+		"40-3/c-265": file(t, "bill-40-3-c-265.json"),
 	}}
 	for _, s := range knownSessions {
 		p.lists[s.String()] = list(s, "C-2")
 	}
-	for _, s := range []string{"45-1", "44-1", "37-1", "36-1"} {
+	for _, s := range []string{"45-1", "44-1", "40-3", "37-1", "36-1"} {
 		p.lists[s] = file(t, "list-"+s+".json")
 	}
 	return p
@@ -165,7 +166,7 @@ func TestEverySession(t *testing.T) {
 		t.Fatal(err)
 	}
 	m := byID(got)
-	if len(got) != 16+6+7+1+1 || len(m) != len(got) {
+	if len(got) != 15+6+7+1+1+1 || len(m) != len(got) {
 		t.Errorf("%d bills, %d ids", len(got), len(m))
 	}
 	for _, want := range []struct{ id, status, stage, assent, chapter, sponsor, text string }{
@@ -176,7 +177,7 @@ func TestEverySession(t *testing.T) {
 		{"bill:36-1-C-2", "law", "Royal assent received", "1997-12-18", "", "", "https://www.parl.ca/DocumentViewer/en/36-1/bill/C-2/royal-assent"},
 		{"bill:37-1-C-15A", "law", "Royal assent received", "2002-06-04", "", "", "https://www.parl.ca/DocumentViewer/en/37-1/bill/C-15A/royal-assent"},
 		{"bill:45-1-C-34", "active", "At consideration in committee in the House of Commons", "", "", "Marc Miller", "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-34/first-reading"},
-		{"bill:44-1-C-999", "died", "At second reading in the House of Commons when the session ended", "", "", "", "https://www.parl.ca/DocumentViewer/en/44-1/bill/C-999/first-reading"},
+		{"bill:44-1-C-7", "died", "At second reading in the House of Commons when the session ended", "", "", "", "https://www.parl.ca/DocumentViewer/en/44-1/bill/C-7/first-reading"},
 		{"bill:44-1-C-223", "defeated", "Bill defeated", "", "", "", "https://www.parl.ca/DocumentViewer/en/44-1/bill/C-223/first-reading"},
 		{"bill:44-1-C-243", "died", "Bill not proceeded with", "", "", "", "https://www.parl.ca/DocumentViewer/en/44-1/bill/C-243/first-reading"},
 		{"bill:44-1-C-1", "died", proFormaText, "", "", "", ""},
@@ -188,8 +189,11 @@ func TestEverySession(t *testing.T) {
 			t.Errorf("%s:\n got %+v\nwant %+v", want.id, b, want)
 		}
 	}
-	if b := m["bill:45-1-C-15"]; b.Title != "Bill C-15" {
-		t.Errorf("a bill without a title is called %q", b.Title)
+	if b := m["bill:45-1-C-15"]; b.Title != "Budget 2025 Implementation Act, No. 1" {
+		t.Errorf("the short title comes first, got %q", b.Title)
+	}
+	if b := m["bill:40-3-C-265"]; b.IntroducedOn != "2010-03-03" || b.Status != "died" {
+		t.Errorf("a bill brought back from the session before: %+v", b)
 	}
 	if b := m["bill:45-1-S-243"]; b.Origin != "senate" || b.Type != "Senate public" || b.Stages[0].Chamber != "Senate" || b.IntroducedOn != "2025-12-09" {
 		t.Errorf("Senate bill: %+v", b)
@@ -197,7 +201,7 @@ func TestEverySession(t *testing.T) {
 	want := ingest.Bill{
 		ID: "bill:45-1-C-34", Number: "C-34", Parliament: 45, Session: 1,
 		Title: "Safe Social Media Act", ShortTitle: "Safe Social Media Act",
-		LongTitle: "An Act to enact the Digital Safety Act and the Digital Safety Commission of Canada Act",
+		LongTitle: "An Act to enact the Digital Safety Act and the Digital Safety Commission of Canada Act and to make consequential amendments to other Acts",
 		Status:    "active", StageText: "At consideration in committee in the House of Commons",
 		Origin: "commons", Type: "Government", Sponsor: "Marc Miller",
 		IntroducedOn: "2026-06-10", LatestOn: "2026-10-29",
@@ -206,6 +210,7 @@ func TestEverySession(t *testing.T) {
 		Stages: []ingest.BillStage{ // the steps not reached are left out
 			{Name: "First reading", Chamber: "House of Commons", Date: "2026-06-10", State: "Completed"},
 			{Name: "Second reading", Chamber: "House of Commons", Date: "2026-10-29", State: "Completed"},
+			{Name: "Consideration in committee", Chamber: "House of Commons", State: "In progress"},
 		},
 	}
 	if !reflect.DeepEqual(m[want.ID], want) {
@@ -489,7 +494,7 @@ func TestRefresh(t *testing.T) {
 		if !reflect.DeepEqual(m["bill:36-1-C-2"], was["bill:36-1-C-2"]) || !reflect.DeepEqual(m["bill:44-1-C-18"], was["bill:44-1-C-18"]) {
 			t.Error("saved bills changed")
 		}
-		if b := m["bill:45-1-C-34"]; b.StageText != "At report stage in the House of Commons" || b.Sponsor != "Marc Miller" || len(b.Stages) != 2 {
+		if b := m["bill:45-1-C-34"]; b.StageText != "At report stage in the House of Commons" || b.Sponsor != "Marc Miller" || len(b.Stages) != 3 {
 			t.Errorf("new status with the old details expected: %+v", b)
 		}
 		if b := m["bill:44-1-C-777"]; b.Status != "died" || b.StageText != "At third reading in the Senate when the session ended" {

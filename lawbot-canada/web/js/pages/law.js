@@ -55,35 +55,35 @@ export default async function law(route) {
   const wantTab = (r) => tabs.some(([k]) => k === r.params.get('tab')) ? r.params.get('tab') : tabs[0][0];
   let tab = wantTab(route), sumOpen = setting('reader.summary', innerWidth > 1280);
 
-  const chain = [d.bill && ['bill', d.bill, 'Bill'], ...(d.enactedBy || []).map((x) => ['passed', x, 'As passed']), ...(isBill || doc.kind === 'enacted' ? (d.enacts || []).map((x) => ['act', x, 'Law today']) : [])].filter(Boolean);
+  const chain = [d.bill && ['bill', d.bill, 'Bill'], ...(d.enactedBy || []).map((x) => ['passed', x, 'As passed']), ...(isBill || doc.kind === 'enacted' ? (d.enacts || []).map((x) => ['act', x, x.kind === 'enacted' ? 'As passed' : 'Law today']) : [])].filter(Boolean);
   const stateTag = doc.status === 'in_force' ? html`<span class="live">${ic('check', 16)}In force</span>` : doc.status === 'passed' ? '' : statusTag(doc);
 
   const top = html`<div class="crumb"><button type="button" class="icb" data-act="back" aria-label="Back" title="Back">${ic('back')}</button>${kindOf(doc.kind)}${doc.citation && html`<span>${doc.citation}</span>`}${stateTag}${topicTags((d.topics || []).filter((t) => t.tier === 'core').map((t) => t.topic))}</div>
     <h1 class="${doc.title.length > 110 ? 'xlong' : doc.title.length > 60 ? 'long' : ''}">${doc.title}</h1>
     ${((a) => a.length > 0 && html`<p class="aka">Also called ${a.join(', ')}</p>`)((doc.aka || []).filter((x) => x.toLowerCase() !== doc.title.toLowerCase()))}
     ${doc.longTitle && doc.longTitle !== doc.title && doc.longTitle.length < 420 && html`<p class="lead">${doc.longTitle}</p>`}
-    ${chain.length > 0 && html`<p class="chain">${chain.map(([i, x, w]) => html`<a href="${url.doc(x.id)}">${ic(i, 17)}<span>${w}: ${i === 'act' ? x.title : x.citation || x.title}</span></a>`)}</p>`}`;
+    ${chain.length > 0 && html`<p class="chain">${chain.map(([i, x, w]) => html`<a href="${url.doc(x.id)}">${ic(i, 17)}<span>${i === 'bill' ? '' : `${w}: `}${i === 'act' ? x.title : x.citation || x.title}</span></a>`)}</p>`}`;
 
   const bar = html`<div class="lawbar" data-target="${id}" data-title="${doc.title}" data-sub="${doc.citation}">
       <div class="tabs" role="tablist" aria-label="Parts of this page">${tabs.map(([k, t, n]) => html`<button type="button" role="tab" id="tab-${k}" data-tab="${k}" aria-selected="${k === tab ? 'true' : 'false'}">${t}${n && html`<span class="n">${num(n)}</span>`}</button>`)}</div>
       <p class="here" aria-hidden="true"></p>
-      <div class="acts"><button type="button" class="btn small" id="toc-btn">${ic('list', 18)}Contents</button>
+      <div class="acts"><button type="button" class="btn small" id="toc-btn" ${total ? '' : raw('hidden')}>${ic('list', 18)}Contents</button>
         <button type="button" class="btn small" id="sum-btn" aria-pressed="${sumOpen ? 'true' : 'false'}" aria-controls="sum">${ic('summary', 18)}Summary</button>
         ${starButton(id)}${fileButton()}<button type="button" class="icb" data-act="note" aria-label="Add a note" title="Add a note">${ic('note')}</button><button type="button" class="icb" id="cite-btn" aria-label="Copy the citation" title="Copy the citation">${ic('copy')}</button><button type="button" class="icb hide-s" data-act="print" aria-label="Print" title="Print">${ic('print')}</button></div></div>`;
 
   const banner = doc.status === 'repealed' ? html`<p class="banner out">${ic('alert', 20)}<span><b>This law has been repealed.</b> ${doc.statusNote} It is kept here for reference.</span></p>`
     : doc.status === 'not_in_force' ? html`<p class="banner wait">${ic('clock', 20)}<span><b>Not yet in force.</b> ${doc.statusNote || 'Parliament has passed it, but it does not apply yet.'}</span></p>` : '';
 
-  const facts = [['Full title', doc.longTitle], ['Citation', doc.citation], ['Status', [statusWord(doc.status), doc.statusNote].filter(Boolean).join(': ')], ['First passed', doc.kind === 'act' ? day(doc.enactedOn) || doc.year : ''], ['Passed', doc.kind === 'enacted' ? day(doc.enactedOn) : ''], ['Registered', doc.kind === 'reg' ? day(doc.enactedOn) : ''], ['Introduced', isBill ? day(doc.enactedOn) : ''],
+  const facts = [['Full title', doc.longTitle], ['Citation', doc.citation], ['Status', [statusWord(doc.status), doc.statusNote].filter(Boolean).join(': ')], ['First passed', doc.kind === 'act' ? day(doc.enactedOn) || doc.year : ''], ['Passed', doc.kind === 'enacted' ? day(doc.enactedOn) : ''], ['Registered', doc.kind === 'reg' ? day(doc.enactedOn) : ''], ['Introduced', isBill ? day(extra.introducedOn) : ''], ['Became law', isBill ? [day(doc.enactedOn), extra.chapter].filter(Boolean).join(', ') : ''],
     ['Last changed', day(doc.lastAmended)], ['Text current to', day(doc.currentTo)], ['Bill', doc.billNumber && !isBill ? doc.billNumber : ''], ['Parliament', doc.parliament ? `${doc.parliament}, session ${doc.session}` : ''], ['Type', doc.billType], ['Sponsor', doc.sponsor], ['Minister responsible', doc.minister], ['Length', doc.words ? `${num(doc.words)} words in ${plural(doc.sections, 'section')}` : '']].filter(([, v]) => v);
   const stages = extra.stages || extra.Stages || [];
   const about = html`<div class="about">
     ${(d.topics || []).length > 0 && html`<ul class="why">${d.topics.map((t) => html`<li><a href="${url.topic(t.topic, 'law')}"><span class="tag ${t.topic}">${TOPICS[t.topic]?.title}</span></a><p>${t.why}</p></li>`)}</ul>`}
     <dl class="facts">${facts.map(([k, v]) => html`<div><dt>${k}</dt><dd>${v}</dd></div>`)}</dl>
-    ${stages.length > 0 && html`<h3>Steps in Parliament</h3><ol class="stages">${stages.map((s) => html`<li><time>${day(s.date || s.Date) || 'No date'}</time><span>${s.name || s.Name}${s.chamber || s.Chamber ? html`<small>${s.chamber || s.Chamber}</small>` : ''}</span></li>`)}</ol>`}
+    ${stages.length > 0 && html`<h3>Steps in Parliament</h3><ol class="stages">${stages.map((s) => html`<li class="${s.state && s.state !== 'Completed' ? 'open' : ''}"><time>${day(s.date || s.Date) || (s.state && s.state !== 'Completed' && doc.status !== 'law' ? s.state : 'No date recorded')}</time><span>${s.name || s.Name}${s.chamber || s.Chamber ? html`<small>${s.chamber || s.Chamber}</small>` : ''}</span></li>`)}</ol>`}
     ${doc.officialSummary && html`<h3>Parliament’s own summary</h3><div class="md official">${raw(doc.officialSummary)}</div>`}
     ${(d.enabling || []).length > 0 && html`<h3>Made under</h3>${refList(d.enabling)}`}
-    ${doc.sourceUrl && html`<p class="src-l"><a class="btn" href="${doc.sourceUrl}" target="_blank" rel="noopener">${ic('external', 18)}Official page</a><small>Opens in your browser. The official version always wins over this copy.</small></p>`}</div>`;
+    ${doc.sourceUrl && html`<p class="src-l"><a class="btn" href="${doc.sourceUrl}" target="_blank" rel="noopener">${ic('external', 18)}Official page</a>${isBill && extra.textUrl && html`<a class="btn" href="${extra.textUrl}" target="_blank" rel="noopener">${ic('external', 18)}Read the bill</a>`}<small>${isBill ? 'These open Parliament’s site in your browser, so they need the internet.' : 'Opens in your browser. The official version always wins over this copy.'}</small></p>`}</div>`;
   const changes = html`<div class="changes">
     ${(d.amends || []).length > 0 && html`<h3>Laws this Act changed</h3>${refList(d.amends)}`}
     ${(d.recent || []).length > 0 && html`<h3>Recent changes</h3><ol class="feed">${d.recent.map((r) => html`<li>${r.doc ? raw(`<a href="${esc(url.doc(r.doc.id))}">`) : raw('<div>')}<time datetime="${r.date}">${day(r.date, true)}</time><span><b>${r.doc ? r.doc.title : r.citation}</b>${r.doc && html`<small>${r.citation}</small>`}</span>${raw(r.doc ? '</a>' : '</div>')}</li>`)}</ol>`}

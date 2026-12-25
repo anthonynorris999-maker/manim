@@ -15,10 +15,9 @@ import (
 
 // How sure we are of the format
 //
-// The machine this was written on could not open www.parl.ca. What follows was
-// learned on 25 December 2026 from a search engine's copies of the real JSON
-// pages (seen), and from the public notes of other open source programs that
-// read the same pages (reported). Everything else is assumed and has a fallback.
+// All of it was seen on the real website on 25 December 2026, when every list and
+// all 7,168 bills were downloaded, unless it says otherwise. testdata holds real
+// answers, the lists cut down to a few rows.
 //
 // Seen in the session list and in a bill's own record:
 //
@@ -39,7 +38,12 @@ import (
 //	BillStageNameEn, ChamberOrganizationId, State, StateNameEn "Completed", StateAsOfDate
 //	Publications[] {PublicationTypeNameEn "As passed by the House of Commons"}
 //
-// Reported:
+// Also seen: a session that does not exist gives an empty list. A bill's own
+// record is a list holding one object. The answers are not compressed. In the
+// RoyalAssent stage State is 0 and there is no date, the date is on the bill.
+// Bills of the 35th Parliament mostly name no sponsor.
+//
+// Reported by others, not seen:
 //
 //	The list took this shape around 13 August 2026. Before, it used names such as
 //	BillNumberFormatted and CurrentStatusEn, and it carried the sponsor
@@ -48,8 +52,7 @@ import (
 //	(github.com/cyanheads/canada-parliament-mcp-server, issues 15 and 28).
 //	DidReinstateInNextSession, ReinstatedAsBillNumberCode (same project, issue 37).
 //
-// Assumed: the other older names tried below, and that a bill's own record is
-// either one object or a list holding one object. Both are accepted.
+// Assumed: the other older names tried below.
 
 // record is one JSON object with its keys in lower case and its nulls left out.
 type record map[string]any

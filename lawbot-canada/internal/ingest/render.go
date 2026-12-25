@@ -130,6 +130,9 @@ func (r *renderer) inline(kids []*node) {
 			}
 			r.tag("<sup>", k, "</sup>")
 		case "Repealed":
+			if r.w.joined && !r.w.space {
+				r.w.b = append(r.w.b, ' ')
+			}
 			r.tag(`<span class="rp">`, k, "</span>")
 		case "Leader", "LeaderRightJustified":
 			r.leader(k)

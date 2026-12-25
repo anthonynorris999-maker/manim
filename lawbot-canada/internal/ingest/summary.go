@@ -257,7 +257,7 @@ var jumpKinds = []struct {
 	{"Duties", regexp.MustCompile(`(?i)^(?:dut(?:y|ies)|obligations?|general dut(?:y|ies)|requirements?)$`), regexp.MustCompile(`(?i)^(?:dut(?:y|ies)|obligations?)\b`), regexp.MustCompile(`(?i)\b(?:dut(?:y|ies)|obligations?) (?:of|to|on)\b`)},
 	{"Offences and penalties", regexp.MustCompile(`(?i)^(?:offences?(?: and (?:punishments?|penalt(?:y|ies)))?|penalt(?:y|ies)|punishments?|contraventions?)$`), regexp.MustCompile(`(?i)^(?:offences?|penalt(?:y|ies)|punishments?|contravention)\b`), regexp.MustCompile(`(?i)\b(?:offences?|penalt(?:y|ies)|punishment)\b`)},
 	{"Regulations", regexp.MustCompile(`(?i)^(?:regulations?|power to make regulations|regulations .*governor in council.*)$`), regexp.MustCompile(`(?i)^regulations?\b`), nil},
-	{"Coming into force", regexp.MustCompile(`(?i)^(?:coming into force|commencement|order in council)$`), regexp.MustCompile(`(?i)^coming into force\b`), nil},
+	{"Coming into force", regexp.MustCompile(`(?i)^(?:coming into force|commencement|order in council)$`), regexp.MustCompile(`(?i)^coming into force (?:[—–-]|.*\b(?:act|regulations?|sections?|part|provisions?|amendments?)\b)`), nil},
 }
 
 // jumps finds the sections behind the shortcuts.
@@ -265,7 +265,7 @@ func (d *doc) jumps() []store.Jump {
 	var out []store.Jump
 	for _, k := range jumpKinds {
 		best, bestRow := 0, -1
-		head := ""
+		head, nth := "", 0
 		for i := range d.rows {
 			rw := &d.rows[i]
 			if rw.kind == "heading" {
@@ -274,6 +274,10 @@ func (d *doc) jumps() []store.Jump {
 			}
 			if rw.kind != "section" || !rw.main || rw.label == "" {
 				continue
+			}
+			// Far into a long law, "Purpose" or "Application" is about one Part.
+			if nth++; nth > 12 && (k.label == "Purpose" || k.label == "Who it applies to") {
+				break
 			}
 			names := [2]string{oneLine(rw.title), head}
 			head = "" // a heading speaks only for the section right after it

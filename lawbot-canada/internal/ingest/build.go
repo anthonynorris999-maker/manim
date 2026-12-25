@@ -72,7 +72,11 @@ func Build(ctx context.Context, src Source, opt Options) (*Report, error) {
 	}()
 
 	total := len(jobs) + len(opt.Bills) + len(opt.Prov)
+	became := byChapter(opt.Bills)
 	err = each(ctx, cat, con, jobs, func(i int, d *doc) error {
+		if b, ok := became[d.citation]; ok && d.kind == "enacted" {
+			d.parl, d.sess, d.bill = b.Parliament, b.Session, b.Number
+		}
 		p.at("Reading the laws", 6+78*float64(i)/float64(total), d.title)
 		return w.write(d)
 	})

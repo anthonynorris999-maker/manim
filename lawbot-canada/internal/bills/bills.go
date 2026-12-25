@@ -325,9 +325,9 @@ func of(s session, list []record) []record {
 // exists. current is the session sitting now, if known. What it returns is an
 // error that kept it from being sure.
 //
-// Not known: what LEGISinfo answers for a session that does not exist. An error,
-// an empty list, a page that is not JSON and the bills of another session are
-// all taken to mean that there is none.
+// For a session that does not exist LEGISinfo answered with an empty list in
+// December 2026. An error, a page that is not JSON and the bills of another
+// session are taken the same way.
 func (r *run) newer(ctx context.Context, current session, found map[session][]record) (trouble error) {
 	exists := func(s session) bool {
 		if len(found[s]) == 0 {

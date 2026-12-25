@@ -26,7 +26,7 @@ export default async function library(route) {
 
   return {
     title: 'All laws', cls: 'p-lib',
-    top: html`<h1>All laws</h1><p class="lead">Every federal Act and regulation, every Act as Parliament passed it since 2001, and the bills behind them.</p>`,
+    top: html`<h1>All laws</h1><p class="lead">Every federal Act and regulation, every Act as passed since 2001, and every bill since 1994.</p>`,
     body: html`<div class="lib-f"><div class="find slim">${ic('filter', 18)}<input type="search" id="lib-q" placeholder="Filter by title, number or common name" aria-label="Filter by title, number or common name" value="${f.q}"></div>
         <select class="in" id="lib-t" aria-label="Section"><option value="">All subjects</option>${Object.entries(TOPICS).map(([k, t]) => html`<option value="${k}" ${raw(f.topic === k ? 'selected' : '')}>${t.title}</option>`)}</select>
         <select class="in" id="lib-s" aria-label="Status">${STATUS.map(([k, t]) => html`<option value="${k}" ${raw(f.status === k ? 'selected' : '')}>${t}</option>`)}</select>

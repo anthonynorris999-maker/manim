@@ -151,6 +151,32 @@ func TestBuildCancelled(t *testing.T) {
 var tinyBill = Bill{ID: "bill:43-1-C-5", Number: "C-5", LongTitle: "An Act to amend the Widget Act", Status: "law", StageText: "Royal assent received", Type: "Government",
 	Origin: "commons", Sponsor: "A. Member", IntroducedOn: "2020-01-05", AssentOn: "2020-04-01", LatestOn: "2020-04-01", Parliament: 43, Session: 1}
 
+// The record of a bill decides which Act it became, whatever the Act's own file says.
+func TestBillsByChapter(t *testing.T) {
+	t.Parallel()
+	ctx := context.Background()
+	out, _ := buildTiny(t, nil)
+	db := open(t, out)
+	var chapter string
+	if err := db.QueryRow("SELECT citation FROM docs WHERE id='enacted:2020-c3'").Scan(&chapter); err != nil {
+		t.Fatal(err)
+	}
+	b := tinyBill
+	b.ID, b.Session, b.Number, b.Chapter = "bill:43-2-C-77", 2, "C-77", chapter
+	stray := tinyBill // the number in the Act's file, but no chapter
+	stray.Chapter, stray.Status = "", "died"
+	if err := MergeBills(ctx, out, []Bill{b, stray}, nil); err != nil {
+		t.Fatal(err)
+	}
+	whole, _ := buildTiny(t, []Bill{b, stray})
+	for _, file := range []string{out, whole} {
+		db := open(t, file)
+		expect(t, db, "2 C-77", "SELECT session||' '||bill_number FROM docs WHERE id='enacted:2020-c3'")
+		expect(t, db, "1", "SELECT count(*) FROM relations WHERE type='same_bill'")
+		expect(t, db, "1", "SELECT count(*) FROM relations r JOIN docs a ON a.rid=r.src JOIN docs b ON b.rid=r.dst WHERE r.type='same_bill' AND 'bill:43-2-C-77' IN (a.id,b.id)")
+	}
+}
+
 func TestMergeBills(t *testing.T) {
 	t.Parallel()
 	ctx := context.Background()

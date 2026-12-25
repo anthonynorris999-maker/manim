@@ -12,6 +12,7 @@ import (
 	"strings"
 	"time"
 
+	"lawbot/internal/bills"
 	"lawbot/internal/ingest"
 )
 
@@ -19,6 +20,7 @@ func main() {
 	src := flag.String("src", "/workspace/justicecanada/laws-lois-xml", "official files: folder or zip")
 	out := flag.String("out", "lawbot.db", "database to write")
 	content := flag.String("content", "content", "folder with the researched content")
+	billFile := flag.String("bills", "", "bills file saved by the app's updater")
 	commit := flag.String("commit", "", "commit of the official files")
 	log := flag.String("log", "", "write the problems here")
 	prof := flag.String("prof", "", "write a CPU profile here")
@@ -42,9 +44,16 @@ func main() {
 		defer done()
 		s = z
 	}
+	var list []ingest.Bill
+	if *billFile != "" {
+		var err error
+		if list, err = bills.Load(*billFile); err != nil {
+			fail(err)
+		}
+	}
 	start, last := time.Now(), ""
 	rep, err := ingest.Build(ctx, s, ingest.Options{
-		Out: *out, Content: os.DirFS(*content), SourceCommit: *commit,
+		Out: *out, Content: os.DirFS(*content), SourceCommit: *commit, Bills: list,
 		Progress: func(step string, pct float64, detail string) {
 			if step != last {
 				fmt.Printf("%6.1fs %3.0f%% %s\n", time.Since(start).Seconds(), pct, step)

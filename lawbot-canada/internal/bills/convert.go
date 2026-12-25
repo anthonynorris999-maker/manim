@@ -70,6 +70,13 @@ func convert(k key, r record, ended, read bool) ingest.Bill {
 	if b.IntroducedOn == "" && len(b.Stages) > 0 && strings.Contains(strings.ToLower(b.Stages[0].Name), "first reading") {
 		b.IntroducedOn = b.Stages[0].Date
 	}
+	if b.IntroducedOn == "" { // seen in 1,098 bills: then it has no first reading of its own
+		for _, st := range b.Stages {
+			if strings.Contains(strings.ToLower(st.Name), "reinstated") {
+				b.IntroducedOn = st.Date // the day it came back into this session
+			}
+		}
+	}
 	b.LatestOn = max(r.date("LatestBillEvent", "LatestActivity"), b.IntroducedOn, b.AssentOn)
 	for _, s := range b.Stages {
 		b.LatestOn = max(b.LatestOn, s.Date)
@@ -275,7 +282,7 @@ func textURL(k key, r record, status string, proForma, read bool) string {
 // further. Seen: status "Introduced as pro forma bill" for C-1 and S-1. The
 // titles cover records without that status.
 func proForma(n number, r record) bool {
-	if strings.Contains(strings.ReplaceAll(strings.ToLower(r.text("StatusName", "CurrentStatus")), "-", " "), "pro forma") {
+	if yes, _ := r.flag("IsProForma"); yes || strings.Contains(strings.ReplaceAll(strings.ToLower(r.text("StatusName", "CurrentStatus")), "-", " "), "pro forma") {
 		return true
 	}
 	if n.n != 1 || n.letter != "" {

@@ -20,6 +20,69 @@ func (d *doc) adopt(official string) {
 	d.summary = nil
 }
 
+// byChapter finds the bill behind each chapter of the annual statutes. The
+// files of a few Acts name the wrong session, so Parliament's record of which
+// bill became which chapter decides.
+func byChapter(bills []Bill) map[string]Bill {
+	out := map[string]Bill{}
+	for _, b := range bills {
+		if b.Chapter != "" {
+			out[b.Chapter] = b
+		}
+	}
+	return out
+}
+
+// correctActs gives each Act as passed the bill that Parliament's record names.
+func correctActs(ctx context.Context, tx *sql.Tx, bills []Bill) error {
+	became := byChapter(bills)
+	rows, err := tx.QueryContext(ctx, "SELECT rid,title,long_title,citation,bill_number,coalesce(parliament,0),coalesce(session,0),extra FROM docs WHERE kind='enacted'")
+	if err != nil {
+		return err
+	}
+	type act struct {
+		rid, parl, sess                      int
+		title, long, citation, number, extra string
+	}
+	var wrong []act
+	for rows.Next() {
+		var a act
+		if err := rows.Scan(&a.rid, &a.title, &a.long, &a.citation, &a.number, &a.parl, &a.sess, &a.extra); err != nil {
+			rows.Close()
+			return err
+		}
+		if b, ok := became[a.citation]; ok && (a.parl != b.Parliament || a.sess != b.Session || a.number != b.Number) {
+			wrong = append(wrong, a)
+		}
+	}
+	if err := rows.Err(); err != nil {
+		return err
+	}
+	for _, a := range wrong {
+		b := became[a.citation]
+		var x struct {
+			Aka []string `json:"aka"`
+		}
+		json.Unmarshal([]byte(a.extra), &x)
+		t, l, was := titleIndex(a.title, a.long, a.citation, a.number, x.Aka)
+		_, _, now := titleIndex(a.title, a.long, a.citation, b.Number, x.Aka)
+		for _, q := range []struct {
+			sql  string
+			args []any
+		}{
+			{"UPDATE docs SET parliament=?, session=?, bill_number=? WHERE rid=?", []any{b.Parliament, b.Session, b.Number, a.rid}},
+			{"DELETE FROM relations WHERE dst=? AND type='same_bill'", []any{a.rid}},
+			{"INSERT INTO docs_fts(docs_fts,rowid,title,long_title,citation) VALUES('delete',?,?,?,?)", []any{a.rid, t, l, was}},
+			{"INSERT INTO docs_fts(rowid,title,long_title,citation) VALUES(?,?,?,?)", []any{a.rid, t, l, now}},
+		} {
+			if _, err := tx.ExecContext(ctx, q.sql, q.args...); err != nil {
+				return fmt.Errorf("correct %s: %w", a.citation, err)
+			}
+		}
+	}
+	return nil
+}
+
 // MergeBills adds bills to a finished law database, or refreshes them, and
 // leaves everything else as it is. A bill already in the file that is not in
 // the list stays. All of it happens in one transaction: if it fails or is
@@ -48,6 +111,9 @@ func MergeBills(ctx context.Context, dbPath string, bills []Bill, progressFn fun
 	}
 	defer tx.Rollback()
 
+	if err := correctActs(ctx, tx, bills); err != nil {
+		return err
+	}
 	type passed struct {
 		rid      int
 		official string

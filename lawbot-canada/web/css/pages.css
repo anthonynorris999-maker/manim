@@ -165,7 +165,7 @@ a:hover > .art .rain path, .t-hero .art .rain path { animation-play-state: runni
 .about > h3, .changes > h3 { margin: 34px 0 10px; font-size: 1.25rem; }
 .facts > div { display: grid; grid-template-columns: minmax(130px, 210px) minmax(0, 1fr); gap: 4px 20px; padding: 10px 0; border-bottom: 1px solid var(--line); } .facts dt { color: var(--ink-3); } .facts dd { overflow-wrap: anywhere; }
 .why { display: grid; gap: 14px; margin-bottom: 20px; } .why a { text-decoration: none; } .why p { color: var(--ink-2); }
-.stages li { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 14px; padding: 9px 0; border-bottom: 1px solid var(--line); } .stages time, .stages small { color: var(--ink-3); display: block; }
+.stages li.open { color: var(--ink-3); } .stages li { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 14px; padding: 9px 0; border-bottom: 1px solid var(--line); } .stages time, .stages small { color: var(--ink-3); display: block; }
 .src-l { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; color: var(--ink-3); } .hist-t td:first-child { white-space: nowrap; }
 
 /* Side panel, extra */

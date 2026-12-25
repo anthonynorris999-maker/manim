@@ -104,7 +104,7 @@ func atoi(s string) int { n, _ := strconv.Atoi(strings.TrimSpace(s)); return n }
 
 // parliament fills in the bill an Act came from.
 func (d *doc) parliament(root, ident *node) {
-	d.bill = textOf(ident.child("BillNumber"))
+	d.bill = strings.ReplaceAll(textOf(ident.child("BillNumber")), "\u2013", "-") // some Acts write C–5
 	if p := ident.child("Parliament"); p != nil {
 		d.parl, d.sess = atoi(textOf(p.child("Number"))), atoi(textOf(p.child("Session")))
 	}
