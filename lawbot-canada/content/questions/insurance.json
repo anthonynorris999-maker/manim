@@ -30,8 +30,8 @@
   "topic": "insurance",
   "group": "Buying and changing a policy",
   "q": "Can my insurer cancel my policy in the middle of the term?",
-  "a": "Yes, with notice. In Ontario auto insurance it is at least 15 days by registered mail, or 5 days if the notice is delivered.",
-  "more": "- **Non-payment** in Ontario auto insurance has its own timeline.\n- After an Ontario auto policy has been in force for more than 60 days, the insurer can end it only for listed reasons, such as non-payment or a knowing misrepresentation.\n- **Quebec:** a property policy ends 15 days after you receive the notice.\n- **British Columbia:** 15 days' notice by registered mail for property insurance.\n\nStart shopping the day you get the letter. Driving without cover is an offence.",
+  "a": "Yes, with notice. In Ontario auto insurance it is at least 15 days by registered mail, or 5 days if it comes by hand, by courier, or by email if you agreed to that. Non-payment has longer notice.",
+  "more": "- **Non-payment** in Ontario auto insurance: at least 30 days by registered mail, or 10 days if the notice comes by hand, courier or email. The notice says how much to pay. You can keep the policy by paying it, plus any fee, by noon on the business day before the end date.\n- After an Ontario auto policy has been in force for more than 60 days, the insurer can end it only for listed reasons, such as non-payment or a knowing misrepresentation.\n- **Quebec:** a property policy ends 15 days after you receive the notice.\n- **British Columbia:** 15 days' notice by registered mail for property insurance.\n\nStart shopping the day you get the letter. Driving without cover is an offence.",
   "where": "Canada",
   "tags": [
    "cancel",
@@ -41,7 +41,7 @@
   "cites": [
    {
     "url": "https://www.ontario.ca/laws/regulation/930777",
-    "label": "O. Reg. 777/93, Statutory Conditions, Automobile Insurance (Ontario)",
+    "label": "O. Reg. 777/93 (Ontario), statutory condition 11",
     "checked": "2026-12-25"
    },
    {
@@ -150,7 +150,7 @@
   "group": "Car insurance: what you must have",
   "q": "What changed with Ontario accident benefits on July 1, 2026?",
   "a": "Only medical, rehabilitation and attendant care benefits are still mandatory. Income replacement, non-earner, caregiver, death, funeral and the other accident benefits became optional.",
-  "more": "The insurer must still offer the optional benefits, but you decide whether to buy them.\n\n- If you do not buy **income replacement**, your auto insurer pays nothing for lost wages after a crash.\n- Optional benefits cover only you, your spouse, your dependants and the drivers listed on your policy.\n- The auto insurer now pays medical and rehabilitation costs (other than medication) before a supplementary health plan does.\n\nBefore you turn a benefit down, check what your workplace plan pays and whether it covers car accidents.",
+  "more": "The insurer must still offer the optional benefits, but you decide whether to buy them. If you already had a policy, it renews with your old benefits unless you agree in writing to drop or change them.\n\n- If you do not buy **income replacement**, your auto insurer pays nothing for lost wages after a crash.\n- Optional benefits cover only you, your spouse, your dependants and the drivers listed on your policy.\n- The auto insurer now pays medical and rehabilitation costs (other than medication) before a supplementary health plan does.\n\nBefore you turn a benefit down, check what your workplace plan pays and whether it covers car accidents.",
   "where": "Ontario",
   "tags": [
    "accident benefits",
@@ -615,7 +615,7 @@
   "group": "After a crash",
   "q": "What should I do right after a car accident?",
   "a": "Check for injuries, call police if anyone is hurt, take photos and names, and call your insurer as soon as you can.",
-  "more": "Collect the other driver's name, licence plate, insurer and policy number, and any witness names. Do not agree to settle in cash at the roadside.\n\nIn Ontario you must tell your insurer within 7 days or as soon as you can after that.",
+  "more": "Collect the other driver's name, licence plate, insurer and policy number, and any witness names. Do not agree to settle in cash at the roadside.\n\nIn Ontario you must give your insurer written notice within 7 days. You can be later only if you were unable to do it in time, for example because of your injuries. Then do it as soon as possible.",
   "where": "Canada",
   "tags": [
    "accident",
@@ -952,7 +952,7 @@
   "group": "Dealers, garages, fleets and rideshare",
   "q": "How are fleets and commercial trucks insured in Ontario?",
   "a": "Each vehicle needs a commercial auto liability policy with the minimum for its use. Loads such as dangerous goods can need more.",
-  "more": "The province can rate an operator Unsatisfactory if it does not carry the required cover. The $200,000 general minimum is rarely enough for a truck. Ask the shipper and your broker which amount applies.",
+  "more": "The province can rate an operator Unsatisfactory if it does not carry the required cover. The general minimum is $200,000. It is $2,000,000 for a vehicle carrying dangerous goods that need an approved emergency response plan. We did not confirm whether other loads have a higher minimum. Ask the shipper and your broker which amount applies.",
   "where": "Ontario",
   "tags": [
    "fleet",
@@ -968,6 +968,11 @@
    {
     "url": "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/what-standard-auto-insurance-policy",
     "label": "FSRA: What is in a standard auto insurance policy?",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/laws/statute/90d01",
+    "label": "Dangerous Goods Transportation Act (Ontario), s. 3.2",
     "checked": "2026-12-25"
    }
   ]
@@ -1043,8 +1048,8 @@
   "topic": "insurance",
   "group": "Home, tenant and condo",
   "q": "Who pays when water from my condo damages the unit below in Ontario?",
-  "a": "The corporation's insurance covers the standard units. You can be charged the repair cost or the corporation's deductible, whichever is less, if you caused the damage.",
-  "more": "By-laws can make owners responsible in more cases. Your own condo policy can cover that deductible, so check the limit against the corporation's current one.\n\nYour upgrades and belongings are not covered by the corporation.",
+  "a": "The corporation's insurance covers the standard units. Under the Condominium Act you can be charged for damage you cause to your own unit. For damage to the unit below, check whether a by-law makes you pay.",
+  "more": "For your own unit, the charge is the repair cost or the corporation's deductible, whichever is less. A by-law can go further and cover damage to other units. Your own condo policy can cover that deductible, so check the limit against the corporation's current one.\n\nYour upgrades and belongings are not covered by the corporation.",
   "where": "Ontario",
   "tags": [
    "condo",

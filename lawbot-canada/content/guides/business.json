@@ -1103,7 +1103,7 @@
      ]
     },
     {
-     "text": "In Ontario, notice of termination applies after three months of work. Severance pay applies after five years if the employer's payroll is $2.5 million or more.",
+     "text": "In Ontario, notice of termination applies after three months of work. Severance pay applies after five years if the employer's worldwide payroll is $2.5 million or more, or if it cut 50 or more jobs within six months because all or part of the business closed.",
      "cites": [
       {
        "url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/termination-employment",
@@ -1233,6 +1233,11 @@
       {
        "url": "https://www.ontario.ca/laws/regulation/000626",
        "label": "Ontario: Small Claims Court jurisdiction, O. Reg. 626/00",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.ontario.ca/laws/statute/90c43",
+       "label": "Courts of Justice Act (Ontario), s. 23",
        "checked": "2026-12-25"
       }
      ]
@@ -2600,10 +2605,10 @@
    "id": "provincial",
    "title": "Leases, franchises and trade between provinces",
    "summary": "Provincial rules every owner meets, with Ontario in depth, and the new rules that make it easier to sell and work across Canada.",
-   "body": "**Commercial leases (Ontario).** There is no rent control for business space, and the lease decides almost everything. If rent is late, the landlord can act from the **16th day** after it was due. The landlord may change the locks **or** seize and sell your goods, but not both, and need not warn you about the locks. Read the lease closely before you sign.\n\n**Franchises.** Seven provinces have franchise laws: Alberta, Ontario, Prince Edward Island, New Brunswick, Manitoba, British Columbia and, since June 30, 2026, **Saskatchewan**. In Ontario, the seller must give you a **disclosure document** at least **14 days** before you sign or pay.\n\n**Sale of goods (Ontario).** The law adds basic promises to most sales, for example that goods are fit for their purpose and of reasonable quality. Businesses can agree to remove them. They cannot remove them for consumers.\n\n**Other local rules.** Provinces and cities also control business licences, zoning, health inspections, liquor and building permits. Check both before you sign a lease.\n\n**Selling across Canada.** A 2025 **federal** law says that goods and services that meet a province's rules are treated as meeting comparable federal rules when they cross provincial borders. It also makes federal regulators accept provincial licences to practise an occupation. It has exceptions, for example for food safety. Governments also signed an agreement to accept each other's rules for most non-food goods.\n\n**Working across Canada.** Since January 1, 2026, many certified workers from other provinces can start work in **Ontario** within 10 business days, while they finish registering.",
+   "body": "**Commercial leases (Ontario).** There is no rent control for business space, and the lease decides almost everything. If rent is late, the landlord may change the locks from the **16th day** after it was due. The landlord may **instead** seize your goods, often without notice, and sell them after five days. The landlord cannot do both. Read the lease closely before you sign.\n\n**Franchises.** Seven provinces have franchise laws: Alberta, Ontario, Prince Edward Island, New Brunswick, Manitoba, British Columbia and, since June 30, 2026, **Saskatchewan**. In Ontario, the seller must give you a **disclosure document** at least **14 days** before you sign or pay.\n\n**Sale of goods (Ontario).** The law adds basic promises to most sales, for example that goods are fit for their purpose and of reasonable quality. Businesses can agree to remove them. They cannot remove them for consumers.\n\n**Other local rules.** Provinces and cities also control business licences, zoning, health inspections, liquor and building permits. Check both before you sign a lease.\n\n**Selling across Canada.** A 2025 **federal** law says that goods and services that meet a province's rules are treated as meeting comparable federal rules when they cross provincial borders. It also makes federal regulators accept provincial licences to practise an occupation. It has exceptions, for example for food safety. Governments also signed an agreement to accept each other's rules for most non-food goods.\n\n**Working across Canada.** Since January 1, 2026, many certified workers from other provinces can start work in **Ontario** within 10 business days, while they finish registering.",
    "points": [
     {
-     "text": "Ontario: from the 16th day after rent was due, a commercial landlord may change the locks, or seize and sell the tenant's goods, but not both.",
+     "text": "Ontario: from the 16th day after rent was due, a commercial landlord may change the locks. The landlord may instead seize the tenant's goods without notice and sell them after holding them for five days, but cannot do both.",
      "cites": [
       {
        "url": "https://www.ontario.ca/page/renting-commercial-property-ontario",
@@ -2835,11 +2840,6 @@
       {
        "url": "https://www.ontario.ca/laws/statute/90b17",
        "label": "Business Names Act (Ontario), ss. 2 and 10",
-       "checked": "2026-12-25"
-      },
-      {
-       "url": "https://www.ontario.ca/page/registering-your-business-name",
-       "label": "Ontario: registering your business name",
        "checked": "2026-12-25"
       }
      ]
@@ -3271,8 +3271,8 @@
      "text": "In Ontario, file the provincial annual return too, within six months after the financial year ends.",
      "cites": [
       {
-       "url": "https://www.ontario.ca/page/corporations-information-act-annual-return-questions-and-answers",
-       "label": "Ontario: annual return questions and answers (Corporations Information Act)",
+       "url": "https://www.ontario.ca/laws/regulation/900182",
+       "label": "R.R.O. 1990, Reg. 182 (Ontario), s. 2.3",
        "checked": "2026-12-25"
       }
      ]
@@ -4407,8 +4407,8 @@
    "when": "Within six months after the financial year ends. There is no fee",
    "cites": [
     {
-     "url": "https://www.ontario.ca/page/corporations-information-act-annual-return-questions-and-answers",
-     "label": "Ontario: annual return questions and answers (Corporations Information Act)",
+     "url": "https://www.ontario.ca/laws/regulation/900182",
+     "label": "R.R.O. 1990, Reg. 182 (Ontario), s. 2.3",
      "checked": "2026-12-25"
     },
     {
@@ -5637,7 +5637,7 @@
    "date": "Before Parliament",
    "title": "Bill S-8, limits on large cash payments",
    "status": "proposed",
-   "detail": "Introduced in the Senate on November 3, 2026. It would stop certain businesses from accepting cash of $10,000 or more and would limit cash deposits by third parties. We found no later stage.",
+   "detail": "Introduced in the Senate on November 3, 2026. It would stop almost all businesses, except some such as banks, from accepting cash of $10,000 or more and would limit cash deposits by third parties. We found no later stage.",
    "cites": [
     {
      "url": "https://www.parl.ca/documentviewer/en/45-1/bill/S-8/first-reading",

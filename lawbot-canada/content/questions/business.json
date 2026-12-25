@@ -19,11 +19,6 @@
     "checked": "2026-12-25"
    },
    {
-    "url": "https://www.ontario.ca/page/registering-your-business-name",
-    "label": "Ontario: registering your business name",
-    "checked": "2026-12-25"
-   },
-   {
     "url": "https://www.ontario.ca/page/cost-time-required-to-register-change-search-for-business-name-corporation-not-for-profit",
     "label": "Ontario: cost and time to register a name, corporation or not-for-profit",
     "checked": "2026-12-25"
@@ -1047,7 +1042,7 @@
   "group": "Taxes",
   "q": "What tax rate does my corporation pay?",
   "a": "Federally, 9% on the first $500,000 of active business income if it is a Canadian-controlled private corporation, and 15% on the rest. Your province adds its own tax. In Ontario it is 2.2% and 11.5%.",
-  "more": "- The $500,000 limit is **shared** by associated corporations. You cannot multiply it by setting up several companies.\n- It shrinks once investment income passes **$50,000**, and is gone at $150,000.\n- It also shrinks once taxable capital passes **$10 million**, and is gone at $50 million.\n- A corporation that is really one person working as an employee of a client may be a **personal services business**. It does not get the small business rate.\n- Ontario's small business rate was 3.2% until June 30, 2026.",
+  "more": "- The $500,000 limit is **shared** by associated corporations. You cannot multiply it by setting up several companies.\n- The **federal** limit shrinks once investment income passes **$50,000**, and is gone at $150,000. Ontario does not follow this rule.\n- It also shrinks once taxable capital passes **$10 million**, and is gone at $50 million.\n- A corporation that is really one person working as an employee of a client may be a **personal services business**. It does not get the small business rate.\n- Ontario's small business rate was 3.2% until June 30, 2026.",
   "where": "Ontario",
   "tags": [
    "corporate tax rate",
@@ -1564,7 +1559,7 @@
   "group": "Employees",
   "q": "How much notice do I have to give when I let someone go?",
   "a": "In Ontario the legal minimum starts at one week after three months of work and rises with service. In the federal sector it starts at two weeks and rises to eight. Courts can award much more if the contract does not validly limit notice.",
-  "more": "- You can give **working notice, pay instead, or a mix**.\n- **Ontario minimum:** one week under one year, two weeks from one to three years, three weeks from three to four years, and so on.\n- **Ontario severance pay** is extra: after five years of work when the payroll is $2.5 million or more.\n- **Federal minimum:** two weeks after three months, three after three years, then one more each year to eight. Severance is two days' pay per year, with at least five days.\n- Laying off **50 or more** people within four weeks brings extra duties.\n- Offering a package? Give the person time to get advice before they sign.",
+  "more": "- You can give **working notice, pay instead, or a mix**.\n- **Ontario minimum:** one week under one year, two weeks from one to three years, three weeks from three to four years, and so on.\n- **Ontario severance pay** is extra: after five years of work when the worldwide payroll is $2.5 million or more, or when 50 or more jobs are cut within six months because all or part of the business closed.\n- **Federal minimum:** two weeks after three months, three after three years, then one more each year to eight. Severance is two days' pay per year, with at least five days.\n- Laying off **50 or more** people within four weeks brings extra duties.\n- Offering a package? Give the person time to get advice before they sign.",
   "where": "Ontario",
   "tags": [
    "termination",
@@ -1993,7 +1988,7 @@
   "group": "Contracts, invoices and getting paid",
   "q": "When does a construction invoice have to be paid?",
   "a": "In Ontario the owner must pay within 28 days of getting a proper invoice, unless it gives notice of non-payment within 14 days. The contractor then has seven days to pay its subcontractors.",
-  "more": "- A **proper invoice** needs set details such as names, dates, the contract and the work done.\n- Disputes can go to fast-track **adjudication**.\n- On **federal** construction projects a federal law applies: 28 days for the government, 35 for the contractor and 42 for the next subcontractor, all counted from the day the invoice was received. In Ontario, Saskatchewan and Alberta the provincial rules mostly apply to contractors instead, because their laws are similar enough.",
+  "more": "- A **proper invoice** needs set details such as names, dates, the contract and the work done. Since January 1, 2026, an invoice with missing details still counts unless the owner says in writing within seven days what is wrong.\n- Disputes can go to fast-track **adjudication**.\n- On **federal** construction projects a federal law applies: 28 days for the government, 35 for the contractor and 42 for the next subcontractor, all counted from the day the invoice was received. In Ontario, Saskatchewan and Alberta the provincial rules mostly apply to contractors instead, because their laws are similar enough.",
   "where": "Ontario",
   "tags": [
    "prompt payment",
@@ -2039,7 +2034,7 @@
   "group": "Contracts, invoices and getting paid",
   "q": "Can my landlord lock me out of my store?",
   "a": "In Ontario, yes. From the 16th day after rent was due, a commercial landlord can change the locks without warning you, unless the lease says otherwise.",
-  "more": "- The landlord can instead seize and sell your goods, but cannot do both for the same missed rent.\n- The rules for homes, with notices and a tribunal, do not apply to business space.\n- If the lockout was wrong, you go to the **Superior Court of Justice**, and quickly.\n- Try to agree on a payment plan in writing before day 16.\n- Other provinces have their own commercial tenancy laws.",
+  "more": "- The landlord can instead seize your goods, often without notice, and sell them after holding them for five days. Do not count on 16 days for this. The landlord cannot do both for the same missed rent.\n- The rules for homes, with notices and a tribunal, do not apply to business space.\n- If the lockout was wrong, you go to the **Superior Court of Justice**, and quickly.\n- Try to agree on a payment plan in writing before day 16.\n- Other provinces have their own commercial tenancy laws.",
   "where": "Ontario",
   "tags": [
    "commercial lease",
@@ -2059,7 +2054,7 @@
   "topic": "business",
   "group": "Contracts, invoices and getting paid",
   "q": "I am buying a franchise. What must the seller tell me?",
-  "a": "In Ontario, the seller must give you a disclosure document at least 14 days before you sign anything or pay. It has to cover all facts that matter, including costs and financial statements.",
+  "a": "In Ontario, the seller must give you a disclosure document at least 14 days before you sign the franchise agreement or pay. A confidentiality agreement or a small refundable deposit can come first. It has to cover all facts that matter, including costs and financial statements.",
   "more": "- If the document was late or had serious gaps, you can cancel within **60 days** of getting it.\n- If you never got one, you can cancel within **two years** of signing.\n- The seller then has 60 days to refund you.\n- Alberta, British Columbia, Manitoba, New Brunswick, Prince Edward Island and Saskatchewan also have franchise laws. The other provinces and territories do not have one on the lists we read.\n- Have a lawyer read the document, and talk to current owners.",
   "where": "Ontario",
   "tags": [
@@ -3529,7 +3524,7 @@
   "group": "Government rules and special duties",
   "q": "Can I take a large cash payment?",
   "a": "Yes, for now. There is no general federal ban on large cash payments yet. If your business is covered by the money laundering rules, you must report $10,000 or more in cash and check who is paying.",
-  "more": "- **Bill S-8**, introduced in the Senate on November 3, 2026, would stop certain businesses from accepting cash payments of $10,000 or more. It is **not law yet**.\n- Record the sale and charge GST/HST as usual. Hiding cash sales is tax evasion.\n- Splitting a payment so that a covered business does not have to report it is a crime.\n- Handling money you know comes from crime is a crime for everyone.",
+  "more": "- **Bill S-8**, introduced in the Senate on November 3, 2026, would stop almost all businesses from accepting cash payments of $10,000 or more. Some, such as banks, would be exempt. It is **not law yet**.\n- Record the sale and charge GST/HST as usual. Hiding cash sales is tax evasion.\n- Splitting a payment so that a covered business does not have to report it is a crime.\n- Handling money you know comes from crime is a crime for everyone.",
   "where": "Canada",
   "tags": [
    "cash payment",

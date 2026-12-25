@@ -277,7 +277,7 @@
   "group": "Buying and selling privately",
   "q": "Do I pay tax when I buy a car from a private seller?",
   "a": "Usually yes, to the province, when you register it. GST and HST generally do not apply to a private sale.",
-  "more": "- **Ontario:** 13% of the higher of price and wholesale value\n- **British Columbia:** 12% in most cases, on the higher of price and average wholesale value\n- **Quebec:** 9.975% of the higher of price and estimated value\n- **New Brunswick:** 15% of the higher of price and average wholesale value\n- **Saskatchewan:** none if you buy it for personal or farm use at $5,000 or less\n- **Manitoba:** tax is charged at registration, on the higher of price and average wholesale value\n\nWe did not confirm the rate for vehicles of $125,000 or more in British Columbia.",
+  "more": "- **Ontario:** 13% of the higher of price and wholesale value\n- **British Columbia:** 12% below $125,000, 15% from $125,000 and 20% from $150,000 for a passenger vehicle, on the higher of price and average wholesale value\n- **Quebec:** 9.975% of the higher of price and estimated value\n- **New Brunswick:** 15% of the higher of price and average wholesale value\n- **Saskatchewan:** none if you buy it for personal or farm use at $5,000 or less\n- **Manitoba:** tax is charged at registration, on the higher of price and average wholesale value",
   "where": "Canada",
   "tags": [
    "tax",
@@ -320,6 +320,11 @@
    {
     "url": "https://www.mpi.mb.ca/Pages/retail-sales-tax.aspx",
     "label": "Manitoba Public Insurance: retail sales tax",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/12035_03",
+    "label": "Provincial Sales Tax Act (British Columbia), s. 34",
     "checked": "2026-12-25"
    }
   ]
@@ -1423,8 +1428,8 @@
   ],
   "cites": [
    {
-    "url": "https://www.ontario.ca/laws/statute/s24027",
-    "label": "Safer Roads and Communities Act, 2024 (Ontario)",
+    "url": "https://www.ontario.ca/laws/statute/90h08",
+    "label": "Highway Traffic Act (Ontario), s. 9.1",
     "checked": "2026-12-25"
    },
    {
@@ -1475,7 +1480,7 @@
   "group": "Repairs and right to repair",
   "q": "How long is the warranty on a car repair?",
   "a": "In Ontario and Manitoba, 90 days or 5,000 km, whichever comes first. In Quebec, three months or 5,000 km for repairs over $50.",
-  "more": "The Ontario and Manitoba warranties cover parts and labour. We could not confirm a legal minimum in Alberta, so ask the shop to put its warranty in writing.",
+  "more": "The Ontario and Manitoba warranties cover parts and labour. In Ontario the warranty covers new or reconditioned parts, but not fluids, filters, lights, tires or batteries. We could not confirm a legal minimum in Alberta, so ask the shop to put its warranty in writing.",
   "where": "Canada",
   "tags": [
    "repair warranty"
@@ -1495,6 +1500,11 @@
     "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/vehicle/repairing/advice",
     "label": "Office de la protection du consommateur (Quebec): having a vehicle repaired",
     "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/laws/regulation/050017",
+    "label": "O. Reg. 17/05 (Ontario), s. 50",
+    "checked": "2026-12-25"
    }
   ]
  },
@@ -1504,7 +1514,7 @@
   "group": "Repairs and right to repair",
   "q": "Can I ask for my old parts back?",
   "a": "Yes in Ontario. The shop must offer to return replaced parts.",
-  "more": "Ask before the work starts. Parts replaced under warranty or sent back for a core credit may be treated differently.",
+  "more": "Ask before the work starts. There are two exceptions: parts that must go back to the maker under a warranty, and parts or work you were not charged for.",
   "where": "Ontario",
   "tags": [
    "old parts",
@@ -1514,6 +1524,11 @@
    {
     "url": "https://www.ontario.ca/page/car-repair-shops-your-rights",
     "label": "Government of Ontario: car repair shops, your rights",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/laws/statute/02c30",
+    "label": "Consumer Protection Act, 2002 (Ontario), s. 61",
     "checked": "2026-12-25"
    }
   ]
@@ -1773,7 +1788,7 @@
   "topic": "automotive",
   "group": "Loans, liens and towing",
   "q": "A tow truck showed up and wants to take my car. Do I have to agree?",
-  "a": "Not in Ontario, unless police direct the tow. You can also choose where the vehicle goes.",
+  "a": "Not in Ontario, unless police or another authorized official direct the tow, for example if you are parked illegally. You can also choose where the vehicle goes.",
   "more": "You can usually choose the operator, except in a restricted tow zone. The operator must show you the maximum rates and give an itemized invoice before payment. You can get your belongings free of charge during business hours.",
   "where": "Ontario",
   "tags": [

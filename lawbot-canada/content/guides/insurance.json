@@ -818,7 +818,7 @@
    "id": "home-condo-tenant",
    "title": "Home, condo and tenant insurance",
    "summary": "A home policy covers many sudden losses, but water, neglect and an empty house cause the most arguments.",
-   "body": "Home insurance is mostly a matter of contract. Most mortgage lenders want proof of it before they lend, and a condominium's own rules may require it.\n\n**What it usually covers.** Fire, theft, wind, some water damage, your belongings, your liability to others, and extra living costs if an insured loss forces you out.\n\n**Water is split into pieces.** A burst pipe is different from a sewer that backs up, and both are different from a river that floods. Sewer backup and overland flood are usually extras you must buy. In a known flood area they may be limited or not offered.\n\n**What it does not cover.** Poor maintenance is a common reason for refusal. So is a change you did not report, such as running a business from the house. Ask your insurer in writing what happens if you rent the house out or leave it empty.\n\n**Condos.** In Ontario the condominium corporation insures the common elements and a basic version of each unit, called the **standard unit**. You need your own policy for upgrades, belongings and liability. You can also be charged for the corporation's deductible if you caused the damage.\n\n**Tenants.** The landlord's policy covers the building, not your belongings. A tenant policy covers your things and your liability for damage you cause.\n\n**Government help is limited.** Ontario's disaster recovery program covers basic needs after certain natural disasters. It is not a replacement for insurance.\n\n**Wildfire.** Nearly all Alberta property policies cover fire, including wildfire. Most home and tenant policies also pay living expenses during a mandatory evacuation.",
+   "body": "Home insurance is mostly a matter of contract. Most mortgage lenders want proof of it before they lend, and a condominium's own rules may require it.\n\n**What it usually covers.** Fire, theft, wind, some water damage, your belongings, your liability to others, and extra living costs if an insured loss forces you out.\n\n**Water is split into pieces.** A burst pipe is different from a sewer that backs up, and both are different from a river that floods. Sewer backup and overland flood are usually extras you must buy. In a known flood area they may be limited or not offered.\n\n**What it does not cover.** Poor maintenance is a common reason for refusal. So is a change you did not report, such as running a business from the house. Ask your insurer in writing what happens if you rent the house out or leave it empty.\n\n**Condos.** In Ontario the condominium corporation insures the common elements and a basic version of each unit, called the **standard unit**. You need your own policy for upgrades, belongings and liability. You can also be charged up to the corporation's deductible if you damage your own unit. A by-law can extend this to other damage.\n\n**Tenants.** The landlord's policy covers the building, not your belongings. A tenant policy covers your things and your liability for damage you cause.\n\n**Government help is limited.** Ontario's disaster recovery program covers basic needs after certain natural disasters. It is not a replacement for insurance.\n\n**Wildfire.** Nearly all Alberta property policies cover fire, including wildfire. Most home and tenant policies also pay living expenses during a mandatory evacuation.",
    "points": [
     {
      "text": "Basement water damage from a sewer backup is covered only if you bought that optional cover.",
@@ -866,7 +866,7 @@
      ]
     },
     {
-     "text": "In Ontario, a condo owner who causes damage can be charged the repair cost or the corporation's deductible, whichever is less.",
+     "text": "In Ontario, a condo owner who causes damage to their own unit can be charged the repair cost or the corporation's deductible, whichever is less.",
      "cites": [
       {
        "url": "https://www.ontario.ca/laws/statute/98c19",
@@ -3088,7 +3088,7 @@
   },
   {
    "what": "Insurer ends an auto policy early (Ontario)",
-   "when": "At least 15 days' notice by registered mail, or 5 days if delivered. Non-payment has its own rules.",
+   "when": "At least 15 days' notice by registered mail, or 5 days by hand, courier or agreed email. For non-payment, at least 30 days by registered mail or 10 days by the other methods.",
    "cites": [
     {
      "url": "https://www.ontario.ca/laws/regulation/930777",
