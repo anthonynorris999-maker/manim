@@ -1,7 +1,7 @@
 /* Page layouts */
 
 .top .wrap { position: relative; }
-.p-law, .top .wrap { max-width: 1560px; }
+.p-law, .app:has(.p-law) .top .wrap { max-width: 1560px; }
 .h-line { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 14px; }
 .h-line > a { font-weight: 600; }
 .dot { width: 10px; height: 10px; border-radius: 3px; flex: none; display: inline-block; background: var(--line-2); }
@@ -251,7 +251,7 @@ a:hover > .art .rain path, .t-hero .art .rain path { animation-play-state: runni
 
 .top .find .btn { background: #16483e; color: #fff; } .top .find .btn:hover { background: #0d3a31; }
 [data-world="automotive"] .top .find .btn { background: #8a1c38; } [data-world="insurance"] .top .find .btn { background: #1f5599; } [data-world="business"] .top .find .btn { background: #6f5207; }
-.check header .prog { white-space: nowrap; }
+.check header .prog { white-space: nowrap; flex: none; }
 
 @media (max-width: 1080px) and (min-width: 721px) {
   .side .go .dot { position: absolute; inset: 7px 6px auto auto; margin: 0; width: 7px; height: 7px; }
@@ -261,7 +261,7 @@ a:hover > .art .rain path, .t-hero .art .rain path { animation-play-state: runni
   .side .go .dot { display: none; }
   .side a.go, .side button.go { flex-basis: 68px; }
   .top .find .btn { display: none; } .top .find input { min-width: 0; text-overflow: ellipsis; }
-  .lawbar { flex-wrap: wrap; gap: 8px; } .lawbar .tabs { flex: 1 1 100%; margin-inline: -18px; padding-inline: 18px; }
+  .lawbar { flex-wrap: wrap; gap: 8px; } .lawbar .tabs { flex: 1 1 100%; margin-inline: calc(var(--gut) * -1); padding-inline: var(--gut); }
   .lawbar .acts { margin: 0; flex: 1 1 100%; justify-content: space-between; } .lawbar .acts .btn { flex: none; } .lawbar .acts .btn svg { display: none; }
   .tiles { gap: 5px; } .tile { border-radius: 9px; } .tile b { font-size: .9375rem; } .tile span { display: none; }
   .check { padding: 18px 16px; } .check header { flex-wrap: wrap; gap: 4px 12px; }
@@ -274,9 +274,31 @@ a:hover > .art .rain path, .t-hero .art .rain path { animation-play-state: runni
 @media (max-width: 720px) {
   .p-years span:nth-child(6) { display: none; }
   #q-g { flex-wrap: nowrap; overflow-x: auto; margin-inline: calc(var(--gut, 18px) * -1); padding: 4px var(--gut, 18px); scrollbar-width: none; } #q-g .chip { flex: none; }
-  .sec.mid .law { grid-template-columns: 3.3rem minmax(0, 1fr); }   .sec.long .law { grid-template-columns: 4.7rem minmax(0, 1fr); } .sec:first-child h3.big { padding-top: 4px; }
+  .sec.section.mid .law { grid-template-columns: 3.3rem minmax(0, 1fr); } .sec.section.long .law { grid-template-columns: 4.7rem minmax(0, 1fr); } .sec:first-child h3.big { padding-top: 4px; }
   .sec > header { flex-wrap: wrap; } .sec > header h3 { min-width: min-content; overflow-wrap: normal; }
   table.t.two td, table.t.two td:first-child { width: auto; } .lawbar #cite-btn { display: none; } .lawbar .acts { gap: 2px; }
 }
+.prov-n { display: flex; gap: 14px; margin: 0 0 28px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); max-width: 46rem; } .prov-n svg { flex: none; margin-top: 2px; color: var(--accent); } .prov-n p { margin: 4px 0 8px; color: var(--ink-2); }
 .fixed { background: var(--accent-wash); border-radius: 12px; padding: 12px 16px; margin-bottom: 22px; }
 .page:has(> .reader:not([data-tab="text"])) .lawbar .here { visibility: hidden; }
+.page:has(> .reader:not([data-tab="text"])) #toc-btn { display: none; }
+
+/* Paper: black on white whatever the theme, and only what somebody would want to keep. */
+@page { margin: 16mm 15mm; }
+@media print {
+  :root, :root[data-theme] { color-scheme: light; --field: #fff; --on-field: #000; --on-field-2: #333; --paper: #fff; --card: #fff; --sunk: #fff; --ink-3: #444; --shadow: 0 0% 100%; }
+  .side, .acts, .toc, .sum, .noprint, .peek, .toasts, .load, .skip, .tip, .pop, .lawbar, .tools, .find, .art, .ring, .tries, .crumb .icb, .chips, .q-top, .run-n, .ch-more, .addl, .ed-btn, .ed-bar .btn, .lib-f, .az, .tail, .p-strip, .p-years, .dec, .map-w, #s-more, .s-side, .note .btn, .check [data-drop], #page .btn, .h-line > a { display: none !important; }
+  html, body, .sheet { background: #fff; color: #000; }
+  .app, .run, .s-grid, .tm, .reader, .reader.with-sum { display: block; } .top { color: #000; padding: 0 0 14pt; border-bottom: 1px solid #999; } .top :is(.kind, .tag, .live, .chain a) { color: #000; } .top .chain a { background: none; padding: 0; } .t-hero, .hero { display: block; } .t-hero h1, .hero h1, h1 { font-size: 22pt; }
+  .sheet { padding: 14pt 0 0; box-shadow: none; border-radius: 0; } .page, .top .wrap, .col, .check { max-width: none !important; }
+  .row, .hit, .toc details { content-visibility: visible; } .scroll, .law .tw { overflow: visible; }
+  .chunk:not(.on) { display: none; } .text { padding-bottom: 0; } .hd { margin-top: 18pt; } .sec { padding: 6pt 0; margin: 0; } .law { font-size: 11pt; line-height: 1.5; }
+  .check { box-shadow: none; padding: 0; } .check + .check { margin-top: 24pt; } .checks { display: block; }
+  h1, h2, h3, h4, .hd, .sec > header, .law h5.mn { break-after: avoid; } .check li, .time li, .feed li, .term li, .note, tr, .facts > div { break-inside: avoid; } p { orphans: 3; widows: 3; }
+  .cite, .cite.web { background: none; padding: 0 8pt 0 0; color: #333; min-height: 0; } .cite .ic { display: none; } .law a, .md a { color: #000; }
+  .sec.flash, .qa.flash { animation: none; } .pv.at { background: none; box-shadow: none; } * { animation: none !important; transition: none !important; }
+  .qa .fold:not(.open) { display: none; } .qa-q .ic { display: none; }
+  /* The print menu of a law */
+  [data-print="section"] .chunk > :not(.print-me), [data-print="section"] .end-l { display: none; }
+  [data-print="summary"] .col { display: none; } [data-print="summary"] .reader .sum { display: block !important; position: static; transform: none; width: auto; max-height: none; overflow: visible; box-shadow: none; padding: 0; } [data-print="summary"] .sum .sum-h, [data-print="summary"] .sum .jumps { display: none; }
+}

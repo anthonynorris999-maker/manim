@@ -56,10 +56,21 @@ const STATUS = { in_force: 'In force', repealed: 'Repealed', not_in_force: 'Not 
 export const statusWord = (s) => STATUS[s] || s || '';
 export const statusClass = (s) => (s === 'repealed' || s === 'defeated' || s === 'died' || s === 'withdrawn') ? 'stat-out' : (s === 'not_in_force' || s === 'active') ? 'stat-wait' : '';
 
+/** How to name one piece of a law in an address. A schedule can hold its own "section 1" and every Part
+    its own "Division 1", so only the numbered sections of the body go by number. The rest go by their anchor. */
+export const secRef = (r) => (r.kind === 'section' && r.label && r.anchor === 's-' + r.label ? r.label : r.anchor || r.label || '');
+/** The schedule a piece of text sits in, if any: "Schedule II". */
+export function inSchedule(toc, r) {
+  if (r.kind !== 'section' || !/^sch-/.test(r.anchor || '')) return '';
+  const s = (toc || []).filter((t) => t.kind === 'schedule' && t.ord < r.ord && r.anchor.startsWith(t.anchor + '-')).at(-1);
+  return s ? s.label || s.title || 'Schedule' : 'Schedule';
+}
+
 /** Links. Everything after # so the same files work from any server. */
 export const url = {
   doc: (id, sec, hl) => `#/law/${encodeURIComponent(id)}${sec ? '/' + encodeURIComponent(sec) : ''}${hl ? '?hl=' + encodeURIComponent(hl) : ''}`,
   topic: (t, tab, item) => `#/${t}${tab ? '/' + tab : ''}${item ? '/' + encodeURIComponent(item) : ''}`,
+  row: (id, r, hl) => url.doc(id, secRef(r), hl),
   search: (q, more = {}) => '#/search?' + new URLSearchParams({ q, ...more }),
   library: (o = {}) => { const p = new URLSearchParams(Object.entries(o).filter(([, v]) => v)); return '#/library' + (String(p) ? '?' + p : ''); },
 };

@@ -1,5 +1,5 @@
 // My files: folders, stars, notes, the person's own entries and what they opened lately.
-import { $, $$, html, raw, set, num, ago, TOPICS, KINDS, md, plural } from '../lib.js';
+import { $, $$, html, raw, set, num, ago, TOPICS, KINDS, md, plural, calm } from '../lib.js';
 import { get, put, post, del } from '../api.js';
 import { ic, me, loadMe, targetUrl, toast, oops, ask, confirmBox, empty, SWATCH, popMenu } from '../ui.js';
 import { quietly } from '../app.js';
@@ -34,7 +34,7 @@ export default async function mine(route) {
     change: async (r) => { const t = TABS.some(([k]) => k === r.parts[0]) ? r.parts[0] : 'folders'; await open(t, Number(r.parts[1])); return true; },
     mount({ page, signal }) {
       const out = $('#m-out', page);
-      const draw = (move) => { set($('#m-bar', page), bar()); set(out, views[tab]()); if (move && !matchMedia('(prefers-reduced-motion: reduce)').matches) out.animate([{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }], { duration: 360, easing: 'cubic-bezier(.22,1,.36,1)' }); };
+      const draw = (move) => { set($('#m-bar', page), bar()); set(out, views[tab]()); if (move && !calm()) out.animate([{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }], { duration: 360, easing: 'cubic-bezier(.22,1,.36,1)' }); };
       const fill = async () => { if (tab !== 'folders' || !folder) return; const id = folder; try { const r = await get('folder', { id }, { fresh: true }); if (id === folder) { inside = r.items || []; draw(); } } catch (e) { inside = []; oops(e); draw(); } };
       open = async (t, f) => { const moved = t !== tab; tab = t; if (f && f !== folder) { folder = f; inside = null; } draw(moved); await fill(); };
       fill();

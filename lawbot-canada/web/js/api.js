@@ -3,6 +3,8 @@
 const cache = new Map();
 const LIMIT = 80;
 
+export const AWAY = 'LawBot is not answering. If this does not clear by itself, close this window and open the app again.';
+
 export class ApiError extends Error { constructor(msg, status) { super(msg); this.status = status; } }
 
 async function call(method, path, body, signal) {
@@ -11,7 +13,7 @@ async function call(method, path, body, signal) {
     res = await fetch('/api/' + path, { method, signal, headers: body ? { 'Content-Type': 'application/json' } : undefined, body: body ? JSON.stringify(body) : undefined });
   } catch (e) {
     if (e.name === 'AbortError') throw e;
-    throw new ApiError('LawBot is not answering. Close this window and open the app again.', 0);
+    throw new ApiError(AWAY, 0);
   }
   const data = res.headers.get('content-type')?.includes('json') ? await res.json() : null;
   if (!res.ok) throw new ApiError(data?.error || 'Something went wrong. Please try again.', res.status);

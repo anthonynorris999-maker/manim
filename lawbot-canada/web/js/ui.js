@@ -1,5 +1,5 @@
 // Shared interface parts: rows, summaries, citations, the side panel, filing, notes and editing.
-import { $, $$, html, raw, set, make, esc, num, plural, day, debounce, KINDS, TOPICS, statusWord, statusClass, url, md, copy, calm } from './lib.js';
+import { $, $$, html, raw, set, make, esc, num, plural, day, debounce, KINDS, TOPICS, statusWord, statusClass, url, secRef, inSchedule, md, copy, calm } from './lib.js';
 import { icon } from './icons.js';
 import { get, put, post, del, forget } from './api.js';
 
@@ -17,11 +17,22 @@ export const isStarred = (t) => me.stars.some((s) => s.target === t);
 export const noteFor = (t) => me.notes.find((n) => n.target === t);
 export const setting = (key, fallback) => (me.settings[key] === undefined || me.settings[key] === null ? fallback : me.settings[key]);
 export async function saveSetting(key, value) {
+  const was = me.settings[key];
   if (value === null) delete me.settings[key]; else me.settings[key] = value;
-  await put('setting', { key, value });
+  try { await put('setting', { key, value }); } catch (e) { if (was === undefined) delete me.settings[key]; else me.settings[key] = was; throw e; }
+  if (!key.startsWith('reader.')) tell();
 }
+/* Two windows can be open at once. Each tells the others when something was saved, so none works from an old copy. */
+const line = window.BroadcastChannel ? new BroadcastChannel('lawbot') : null;
+const tell = () => line?.postMessage('saved');
+if (line) line.onmessage = debounce(async () => {
+  try { await loadMe(); } catch { return; }
+  drop(); document.dispatchEvent(new CustomEvent('elsewhere')); document.dispatchEvent(new CustomEvent('mine'));
+  $$('[data-star]').forEach((b) => { const on = isStarred(b.dataset.star); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+}, 60);
 /** Anything cached from the server that carries stars, notes or edits is dropped after a change. */
-const stale = () => { for (const p of ['doc?', 'docs?', 'guide?', 'questions?', 'ask?', 'dashboard']) forget(p); };
+const drop = () => { for (const p of ['doc?', 'docs?', 'guide?', 'questions?', 'ask?', 'dashboard']) forget(p); };
+const stale = () => { drop(); tell(); };
 
 /** Where a saved item lives in the app. */
 export function targetUrl(target) {
@@ -40,10 +51,11 @@ export function targetUrl(target) {
 /* ---------- Notices ---------- */
 
 export function toast(message, { undo, label = 'Undo', ms = 5200 } = {}) {
+  const box = $('#toasts');
+  if (!undo) [...box.children].filter((x) => !$('button', x) && x.textContent === String(message)).forEach((x) => x.remove());
   const el = make(html`<div class="toast"><span>${message}</span>${undo && html`<button type="button">${label}</button>`}</div>`);
   const gone = () => { el.classList.add('out'); setTimeout(() => el.remove(), 320); };
-  if (undo) $('button', el).onclick = () => { gone(); undo(); };
-  const box = $('#toasts');
+  if (undo) $('button', el).onclick = async () => { gone(); try { await undo(); } catch (e) { oops(e); } };
   while (box.children.length > 2) box.firstElementChild.remove();
   box.append(el);
   setTimeout(gone, ms);
@@ -104,7 +116,7 @@ const drawn = {
   lead: (v) => html`<p class="lead2">${v}</p>`,
   answer: (v) => html`<p class="ans">${v}</p>`,
 };
-const originals = new Map(), userText = new Map();
+const originals = new Map(), userText = new Map(), drafts = new Map();
 /** A piece of text the person can rewrite. The original is always kept and can be brought back. */
 export function editable({ target, field, original = '', value, label, as = 'prose' }) {
   const key = `${target}|${field}`, mine = value !== undefined && value !== null && value !== original;
@@ -123,25 +135,32 @@ function redraw(box, value) {
   return next;
 }
 function startEdit(box) {
-  const o = originals.get(box.dataset.ed), before = [...box.childNodes], text = textOf(box);
+  const o = originals.get(box.dataset.ed), before = [...box.childNodes], key = box.dataset.ed, was = textOf(box), text = drafts.get(key) ?? was;
   const form = make(html`<form class="ed-form"><label class="f"><span>Edit the ${o.label}</span><textarea class="in" rows="5">${text}</textarea></label>
     <div class="acts"><button class="btn small main">Save</button><button type="button" class="btn small" data-x>Cancel</button><small>Only your copy changes. The official text stays as it is.</small></div></form>`);
   box.replaceChildren(form);
   const area = $('textarea', form); area.focus({ preventScroll: true }); area.setSelectionRange(area.value.length, area.value.length);
-  const back = () => { box.replaceChildren(...before); $('[data-act="edit"]', box)?.focus({ preventScroll: true }); };
+  area.oninput = () => { if (area.value === was) drafts.delete(key); else drafts.set(key, area.value); };
+  const back = () => {
+    const typed = area.value; drafts.delete(key);
+    box.replaceChildren(...before); $('[data-act="edit"]', box)?.focus({ preventScroll: true });
+    if (typed.trim() !== was.trim()) toast('Closed without saving.', { label: 'Bring it back', ms: 9000, undo: () => { const now = box.isConnected ? box : $(`[data-ed="${CSS.escape(key)}"]`); if (now && !$('form', now)) { drafts.set(key, typed); startEdit(now); } } });
+  };
   $('[data-x]', form).onclick = back;
   form.onkeydown = (e) => { if (e.key === 'Escape') { e.stopPropagation(); back(); } if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) form.requestSubmit(); };
   form.onsubmit = async (e) => {
     e.preventDefault();
     const v = area.value.trim();
     try {
-      if (!v || v === o.original.trim()) { await del('edit', { target: o.target, field: o.field }).catch(() => {}); stale(); redraw(box); toast('Back to the original text.'); return; }
-      await put('edit', { target: o.target, field: o.field, value: v }); stale();
+      if (!v || v === o.original.trim()) { await del('edit', { target: o.target, field: o.field }).catch((err) => { if (err.status !== 404) throw err; }); drafts.delete(key); stale(); $('[data-act="edit"]', redraw(box))?.focus({ preventScroll: true }); toast('Back to the original text.'); return; }
+      await put('edit', { target: o.target, field: o.field, value: v }); drafts.delete(key); stale();
       $('[data-act="edit"]', redraw(box, v))?.focus({ preventScroll: true });
       toast('Saved. Your version is shown from now on.');
     } catch (err) { oops(err); }
   };
 }
+/** Boxes with words typed but not saved. The words are kept until the box is opened again. */
+export const unsaved = (root = document) => $$('.ed-form', root).filter((f) => drafts.has(f.closest('.ed')?.dataset.ed));
 async function restore(box) {
   const o = originals.get(box.dataset.ed), mine = textOf(box);
   try {
@@ -165,8 +184,8 @@ export function lawRow(d, { why = false, i } = {}) {
 
 export function hitRow(h, q) {
   const place = h.label ? (h.kind === 'section' ? `Section ${h.label}` : h.label) : h.kind === 'preamble' ? 'Preamble' : '';
-  return html`<li class="hit" data-target="${h.doc.id}${h.label ? '#' + h.label : ''}" data-title="${place || h.doc.title}" data-sub="${h.doc.title}">
-    <a class="hit-a" href="${url.doc(h.doc.id, h.label || h.anchor, q)}" data-peek="${h.doc.id}" data-sec="${h.label || ''}" data-ord="${h.ord}" data-q="${q || ''}">
+  return html`<li class="hit" data-target="${h.doc.id}${secRef(h) ? '#' + secRef(h) : ''}" data-title="${place || h.doc.title}" data-sub="${h.doc.title}">
+    <a class="hit-a" href="${url.row(h.doc.id, h, q)}" data-peek="${h.doc.id}" data-sec="${h.label || ''}" data-ord="${h.ord}" data-q="${q || ''}">
       <span class="hit-t"><b>${h.title || place || h.doc.title}</b>${place && h.title && html`<span>${place}</span>`}</span>
       <span class="hit-s">${raw(h.snippet)}</span>
       <span class="hit-d">${ic(KINDS[h.doc.kind]?.icon || 'act', 15)}${h.doc.title}${h.doc.status === 'repealed' ? html`<span class="stat-out">Repealed</span>` : ''}</span></a></li>`;
@@ -218,6 +237,8 @@ export function markPart(root, section) {
   if (hit) hit.classList.add('at');
   return hit;
 }
+/** What a piece of a law is called in lists: "s. 5: Definitions", "Schedule II, s. 1". */
+export const named = (r, sched = '') => [[sched, r.kind === 'section' ? `s. ${r.label}` : r.label].filter(Boolean).join(', '), r.title].filter(Boolean).join(': ') || 'Preamble';
 async function drawPeek(ref) {
   const p = $('#peek'), wide = () => { p.classList.add('open'); p.inert = false; };
   const slow = setTimeout(() => { set(p, html`<header><h2>One moment</h2></header><div class="body">${skeleton(7)}</div>`); wide(); }, 140);
@@ -231,18 +252,18 @@ async function drawPeek(ref) {
     }
     clearTimeout(slow);
     if (peek.stack.at(-1) !== ref) return;
-    const row = rows[0], sec = ref.sec || row?.label || '', target = ref.doc + (sec ? '#' + (row?.label || sec) : '');
+    const row = rows[0], sec = ref.sec || row?.label || '', own = row ? secRef(row) : sec, target = ref.doc + (own ? '#' + own : ''), sched = row ? inSchedule(d.toc, row) : '', full = row && (sched || !ref.sec) ? own : sec;
     const heading = row ? (row.title || (row.kind === 'section' ? `Section ${row.label}` : row.label)) : d.doc.title;
-    set(p, html`<header><div><p>${row ? html`${row.kind === 'section' ? 'Section ' : ''}${sec} of the` : KINDS[d.doc.kind]?.one}</p>
+    set(p, html`<header><div><p>${row ? html`${sched && `${sched}, `}${row.kind === 'section' ? `${sched ? 'section' : 'Section'} ${ref.sec && !sched ? sec : row.label}` : row.label || (row.title ? 'Heading' : 'Text')} of the` : KINDS[d.doc.kind]?.one}</p>
         <h2 tabindex="-1">${row ? d.doc.title : heading}</h2></div>
         <div class="acts">${peek.stack.length > 1 && html`<button type="button" class="icb" data-act="peek-back" aria-label="Back" title="Back">${ic('back')}</button>`}<button type="button" class="icb" data-act="peek-close" aria-label="Close" title="Close">${ic('close')}</button></div></header>
-      <div class="body" data-target="${target}" data-title="${row ? `${row.kind === 'section' ? 's. ' : ''}${sec}${row.title ? ': ' + row.title : ''}` : d.doc.title}" data-sub="${row ? d.doc.title : d.doc.citation}">
+      <div class="body" data-target="${target}" data-title="${row ? named(row, sched) : d.doc.title}" data-sub="${row ? d.doc.title : d.doc.citation}">
         ${d.doc.status === 'repealed' && html`<p class="banner out">${ic('alert', 18)}This law has been repealed. ${d.doc.statusNote}</p>`}
         ${row ? html`<article class="sec solo" data-label="${row.label}">${row.title && html`<h3>${row.title}</h3>`}<div class="law">${lawHtml(row.html, ref.doc)}</div>${row.history && html`<p class="hist">${row.history}</p>`}</article>${noteBox(noteFor(target))}` : summaryView(d)}
       </div>
-      <footer><a class="btn main" href="${url.doc(ref.doc, sec, ref.q)}" data-act="peek-go">Open in the full law</a>
+      <footer><a class="btn main" href="${url.doc(ref.doc, full, ref.q)}" data-act="peek-go">Open in the full law</a>
         ${row && html`<button type="button" class="btn" data-act="copylaw">${ic('copy', 18)}Copy</button>`}
-        <span class="acts" data-target="${target}" data-title="${row ? `s. ${sec}${row.title ? ': ' + row.title : ''}` : d.doc.title}" data-sub="${row ? d.doc.title : d.doc.citation}">${starButton(target)}${fileButton()}<button type="button" class="icb" data-act="note" aria-label="Add a note" title="Add a note">${ic('note')}</button></span>
+        <span class="acts" data-target="${target}" data-title="${row ? named(row, sched) : d.doc.title}" data-sub="${row ? d.doc.title : d.doc.citation}">${starButton(target)}${fileButton()}<button type="button" class="icb" data-act="note" aria-label="Add a note" title="Add a note">${ic('note')}</button></span>
         ${row && html`<span class="acts step"><button type="button" class="icb" data-act="peek-step" data-to="${row.ord - 1}" ${raw(row.ord < 1 ? 'disabled' : '')} aria-label="Previous section" title="Previous section">${ic('back')}</button><button type="button" class="icb" data-act="peek-step" data-to="${row.ord + 1}" ${raw(row.ord + 1 >= total ? 'disabled' : '')} aria-label="Next section" title="Next section">${ic('right')}</button></span>`}</footer>`);
     peek.now = { d, row };
     wide();
@@ -299,6 +320,7 @@ export function popMenu(anchor, content) {
   const below = a.bottom + gap + b.height < innerHeight - 8;
   menu.style.left = x + 'px'; menu.style.top = (below ? a.bottom + gap : Math.max(8, a.top - gap - b.height)) + 'px';
   anchor.setAttribute('aria-expanded', 'true');
+  $('button, input', menu)?.focus({ preventScroll: true });
   const mine = menu;
   menu.addEventListener('toggle', (e) => { if (e.newState === 'closed') { anchor.setAttribute('aria-expanded', 'false'); if (mine.contains(document.activeElement) || document.activeElement === document.body) anchor.focus({ preventScroll: true }); setTimeout(() => mine.remove(), 0); } });
   return menu;
@@ -327,16 +349,31 @@ export function fileMenu(btn) {
   });
 }
 
-/** A dialog that resolves with the form's values, or null when it is closed. */
-export function ask(content, { focus } = {}) {
+/** A dialog that resolves with the form's values, or null when it is closed. With `save`, the dialog stays open,
+    and the words in it stay safe, until saving has worked. Closed by accident, it can be brought back as it was. */
+export function ask(content, { focus, save, typed } = {}) {
   return new Promise((done) => {
-    const d = make(html`<dialog class="dlg">${content}</dialog>`);
+    const d = make(html`<dialog class="dlg">${content}</dialog>`), form = $('form', d), values = () => Object.fromEntries(new FormData(form)), first = JSON.stringify(values());
+    if (typed) for (const [k, v] of Object.entries(typed)) if (form.elements[k]) form.elements[k].value = v;
     document.body.append(d); d.showModal();
     $(focus || 'input, textarea, .main', d)?.focus();
-    let result = null;
-    $('form', d).addEventListener('submit', (e) => { e.preventDefault(); result = Object.assign(Object.fromEntries(new FormData(e.target)), { _by: e.submitter?.value || '' }); d.close(); });
-    d.addEventListener('click', (e) => { if (e.target === d || e.target.closest('[data-x]')) d.close(); });
-    d.addEventListener('close', () => { done(result); setTimeout(() => d.remove(), 300); });
+    let result = null, busy = false, outside = false;
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault(); if (busy) return;
+      const r = Object.assign(values(), { _by: e.submitter?.value || '' });
+      if (save) {
+        busy = true; $('.wrong', form)?.remove();
+        try { await save(r); } catch (err) { $('.end', form).before(make(html`<p class="wrong" role="alert">${ic('alert', 18)}<span>${err.message}</span></p>`)); return; } finally { busy = false; }
+      }
+      result = r; d.close();
+    });
+    // A drag that starts in the text and ends outside is somebody selecting words, not closing the window.
+    d.addEventListener('pointerdown', (e) => { outside = e.target === d; });
+    d.addEventListener('click', (e) => { if ((e.target === d && outside) || e.target.closest('[data-x]')) d.close(); });
+    d.addEventListener('close', () => {
+      const now = values(); done(result); setTimeout(() => d.remove(), 300);
+      if (save && !result && JSON.stringify(now) !== first) toast('Closed without saving.', { label: 'Bring it back', ms: 9000, undo: () => { ask(content, { focus, save, typed: now }); } });
+    });
   });
 }
 export const confirmBox = async (title, text, yes = 'Delete') => Boolean(await ask(html`<form><h2>${title}</h2><p>${text}</p><div class="end"><button type="button" class="btn" data-x>Cancel</button><button class="btn main">${yes}</button></div></form>`));
@@ -344,43 +381,42 @@ export const confirmBox = async (title, text, yes = 'Delete') => Boolean(await a
 async function editNote(btn) {
   const t = info(btn); if (!t) return;
   const old = noteFor(t.target)?.body || '';
-  const r = await ask(html`<form><div><h2>${old ? 'Edit your note' : 'Add a note'}</h2><p class="legal">${t.title}</p></div>
+  await ask(html`<form><div><h2>${old ? 'Edit your note' : 'Add a note'}</h2><p class="legal">${t.title}</p></div>
     <label class="f"><span class="sr">Your note</span><textarea class="in" name="body" rows="6" placeholder="Write anything you want to remember about this.">${old}</textarea></label>
-    <div class="end">${old && html`<button class="btn quiet bad" value="delete">Delete the note</button>`}<button type="button" class="btn" data-x>Cancel</button><button class="btn main" value="save">Save the note</button></div></form>`, { focus: 'textarea' });
-  if (!r) return;
-  const body = r._by === 'delete' ? '' : r.body.trim();
-  await saveNote(t, body);
-  toast(body ? 'Note saved.' : 'Note deleted.', !body && old ? { undo: () => saveNote(t, old) } : {});
+    <div class="end">${old && html`<button class="btn quiet bad" value="delete">Delete the note</button>`}<button type="button" class="btn" data-x>Cancel</button><button class="btn main" value="save">Save the note</button></div></form>`, { focus: 'textarea', save: async (r) => {
+    const body = r._by === 'delete' ? '' : r.body.trim();
+    if (body === old) return;
+    await saveNote(t, body);
+    toast(body ? 'Note saved.' : 'Note deleted.', !body ? { undo: () => saveNote(t, old) } : {});
+  } });
 }
 async function saveNote(t, body) {
-  try {
-    await put('note', { ...t, body }); stale();
-    me.notes = me.notes.filter((n) => n.target !== t.target);
-    if (body) me.notes.unshift({ ...t, body, updated: new Date().toISOString() });
-    $$(`[data-note="${CSS.escape(t.target)}"]`).forEach((x) => x.remove());
-    document.dispatchEvent(new CustomEvent('note', { detail: { target: t.target } }));
-    document.dispatchEvent(new CustomEvent('mine'));
-  } catch (e) { oops(e); }
+  await put('note', { ...t, body }); stale();
+  me.notes = me.notes.filter((n) => n.target !== t.target);
+  if (body) me.notes.unshift({ ...t, body, updated: new Date().toISOString() });
+  $$(`[data-note="${CSS.escape(t.target)}"]`).forEach((x) => x.remove());
+  document.dispatchEvent(new CustomEvent('note', { detail: { target: t.target } }));
+  document.dispatchEvent(new CustomEvent('mine'));
 }
 
 /* ---------- The person's own entries ---------- */
 
 export async function entryDialog(entry = {}) {
   const isNew = !entry.id, type = entry.type || 'question';
-  const r = await ask(html`<form><h2>${isNew ? 'Add your own entry' : 'Edit your entry'}</h2>
+  let saved = null;
+  await ask(html`<form><h2>${isNew ? 'Add your own entry' : 'Edit your entry'}</h2>
     <label class="f">What is it?<select class="in" name="type">${[['question', 'A question and its answer'], ['law', 'A law or rule I found'], ['note', 'A note to myself']].map(([v, t]) => html`<option value="${v}" ${raw(v === type ? 'selected' : '')}>${t}</option>`)}</select></label>
     <label class="f">Section<select class="in" name="topic"><option value="">None</option>${Object.entries(TOPICS).map(([k, t]) => html`<option value="${k}" ${raw(k === entry.topic ? 'selected' : '')}>${t.title}</option>`)}</select></label>
     <label class="f">Title or question<input class="in" name="title" required maxlength="300" value="${entry.title || ''}"></label>
     <label class="f">Text<textarea class="in" name="body" rows="7">${entry.body || ''}</textarea></label>
     <label class="f">Link <small>Optional. Where you found it.</small><input class="in" name="link" type="url" placeholder="https://" value="${entry.link || ''}"></label>
-    <div class="end"><button type="button" class="btn" data-x>Cancel</button><button class="btn main">Save the entry</button></div></form>`, { focus: '[name=title]' });
-  if (!r) return null;
-  const body = { type: r.type, topic: r.topic, title: r.title.trim(), body: r.body.trim(), link: r.link.trim() };
-  try {
-    const saved = isNew ? await post('entry', body) : await put('entry', { id: entry.id, ...body });
+    <div class="end"><button type="button" class="btn" data-x>Cancel</button><button class="btn main">Save the entry</button></div></form>`, { focus: '[name=title]', save: async (r) => {
+    const body = { type: r.type, topic: r.topic, title: r.title.trim(), body: r.body.trim(), link: r.link.trim() };
+    saved = isNew ? await post('entry', body) : await put('entry', { id: entry.id, ...body });
     me.entries = [saved, ...me.entries.filter((x) => x.id !== saved.id)]; stale(); document.dispatchEvent(new CustomEvent('mine'));
-    toast('Entry saved.'); return saved;
-  } catch (e) { oops(e); return null; }
+    toast('Entry saved.');
+  } });
+  return saved;
 }
 export async function deleteEntry(id) {
   const old = me.entries.find((x) => x.id === id); if (!old) return;
@@ -421,7 +457,7 @@ export function suggest(input, { box, extra, onGo } = {}) {
   input.addEventListener('keydown', (e) => {
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { if (!links.length) return; e.preventDefault(); const n = links.length; mark(e.key === 'ArrowDown' ? (at + 1) % n : at <= 0 ? n - 1 : at - 1); }
     else if (e.key === 'Enter') { e.preventDefault(); const q = input.value.trim(); const go = at >= 0 && links[at] ? links[at].getAttribute('href') : q ? url.search(q) : null; if (go) { if (!box) show(false); onGo?.(); if (links[at]?.dataset.cmd) links[at].click(); else location.hash = go; } }
-    else if (e.key === 'Escape' && !box && !list.hidden) { e.stopPropagation(); show(false); }
+    else if (e.key === 'Escape' && !box && !list.hidden) { e.preventDefault(); e.stopPropagation(); abort?.abort(); show(false); }
   });
   list.addEventListener('mousedown', (e) => e.preventDefault());
   list.addEventListener('click', (e) => { if (e.target.closest('a')) { if (!box) show(false); onGo?.(); } });
@@ -448,7 +484,7 @@ export async function copySection(d, row) {
   t.querySelectorAll('.pv').forEach((p) => p.prepend('\n' + '    '.repeat(Math.max(0, Number(/\bl(\d)/.exec(p.className)?.[1] || 1) - 1))));
   t.querySelectorAll('.lb').forEach((x) => x.append(' ')); t.querySelectorAll('p, h4, h5, .df, li, tr').forEach((x) => x.append('\n'));
   const body = t.textContent.replace(/[ \t]+\n/g, '\n').replace(/\n{2,}/g, '\n').trim();
-  const s = row.kind === 'section' ? `s. ${row.label}` : row.label;
+  const s = [inSchedule(d.toc, row), row.kind === 'section' ? `s. ${row.label}` : row.label].filter(Boolean).join(', ');
   const ok = await copy(`${row.title ? row.title + '\n' : ''}${row.kind === 'section' ? row.label + ' ' : ''}${body}\n\nSource: ${[d.doc.title, d.doc.citation, s].filter(Boolean).join(', ')}.${d.doc.currentTo ? ` Current to ${day(d.doc.currentTo)}.` : ''}`);
   toast(ok ? 'Copied with its source.' : 'Copying is blocked in this browser.');
 }
@@ -475,7 +511,7 @@ export function wireShared() {
       if (a === 'peek-go') { peek.from = null; closePeek(); return; }
       if (a === 'copylaw') return copySection(peek.now.d, peek.now.row);
       if (a === 'print') return window.print();
-      if (a === 'back') return history.back();
+      if (a === 'back') { if (history.state?.k > 1) history.back(); else location.hash = url.library({ kind: /^(act|reg|enacted|bill)/.exec(location.hash.slice(6))?.[0] || 'act' }); return; }
     }
     const plain = e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey;
     const p = e.target.closest('[data-peek]');

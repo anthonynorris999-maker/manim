@@ -1,7 +1,7 @@
 // Start-up, navigation between pages, the command palette and the live link to the app.
 import { $, $$, html, raw, set, make, TOPICS, calm } from './lib.js';
-import { get, forget } from './api.js';
-import { ic, me, loadMe, wireShared, closePeek, peekOpen, suggest, toast, oops, clearHighlight, setting } from './ui.js';
+import { get, forget, AWAY } from './api.js';
+import { ic, me, loadMe, wireShared, closePeek, peekOpen, suggest, toast, oops, clearHighlight, setting, unsaved } from './ui.js';
 
 const PAGES = {
   '': () => import('./pages/home.js'), law: () => import('./pages/law.js'), library: () => import('./pages/library.js'), search: () => import('./pages/search.js'),
@@ -22,6 +22,9 @@ export const app = { status: null };
 let page = null, leave = null, turn = 0, steps = Number(history.state?.k || 0);
 const places = new Map();
 history.scrollRestoration = 'manual';
+// The place on each page survives a reload of the window.
+try { for (const [k, v] of JSON.parse(sessionStorage.getItem('lawbot-places') || '[]')) places.set(k, v); } catch { /* first visit */ }
+addEventListener('pagehide', () => { if (page) places.set(page.key, scrollY); try { sessionStorage.setItem('lawbot-places', JSON.stringify([...places].slice(-80))); } catch { /* private window */ } });
 
 export function readHash(hash = location.hash) {
   const [path, qs = ''] = hash.replace(/^#\/?/, '').split('?');
@@ -30,12 +33,14 @@ export function readHash(hash = location.hash) {
 }
 /** Change the address without redrawing the page (filters, tabs, the section being read). */
 export function quietly(hash) { if (hash !== location.hash) history.replaceState(history.state, '', hash); }
+/** Move within a page (from one section of a law to another) so that Back returns to the exact line left behind. */
+export function visit(hash) { places.set(page.key, scrollY); page.key = ++steps; history.pushState({ k: steps }, '', hash); }
 
 async function go() {
   if (location.hash && !location.hash.startsWith('#/')) return;
   const mine = ++turn, known = history.state?.k, route = readHash();
   if (page) places.set(page.key, scrollY);
-  const key = known ?? ++steps;
+  const key = known ?? ++steps; steps = Math.max(steps, key);
   if (known === undefined || known === null) history.replaceState({ k: key }, '');
   // Pages can take a change themselves (a new tab, another section of the same law).
   if (page?.name === route.name && page.view.change && await page.view.change(route, { back: known != null, top: places.get(key) })) { page.key = key; if (peekOpen()) closePeek(); return; }
@@ -47,23 +52,29 @@ async function go() {
     const view = await mod.default(route);
     if (mine !== turn) return;
     if (peekOpen()) closePeek();
-    await swap(route, view, () => {
+    const top = known != null ? places.get(key) : undefined;
+    await swap(route, view, top, () => {
       page = { name: route.name, view, key };
-      const top = places.get(key);
-      if (known != null && top !== undefined) scrollTo(0, top); else if (!view.keepScroll) scrollTo(0, 0);
+      // Rows off the screen only have a guessed height until they are drawn, so draw them before going back to a place.
+      const p = $('#page'); if (top) p.classList.add('drawn');
+      scrollTo(0, top ?? 0);
+      if (top) requestAnimationFrame(() => requestAnimationFrame(() => p.classList.remove('drawn')));
     });
   } catch (e) {
     if (e.name === 'AbortError' || mine !== turn) return;
     if (e.status === 503) { app.status = { ...(app.status || {}), ready: false }; return location.replace('#/setup'); }
     set($('#top'), html`<h1>That page did not open</h1>`);
-    set($('#page'), html`<div class="empty">${ic('alert', 40)}<h2>${e.message}</h2><p>Your notes and files are safe.</p><button class="btn main" type="button" id="again">Try again</button></div>`);
+    // Either the app's own server did not answer, or a file of the page did not arrive.
+    const lost = e.status === 0 || /import|fetch|load/i.test(e.message);
+    set($('#page'), html`<div class="empty" ${lost ? raw('data-lost') : ''}>${ic('alert', 40)}<h2>${lost ? AWAY : e.status ? e.message : 'Something went wrong on this page.'}</h2><p>Your notes and files are safe.</p><button class="btn main" type="button" id="again">Try again</button></div>`);
     $('#again').onclick = go;
     page = null;
   } finally { clearTimeout(slow); if (mine === turn) $('#load').classList.remove('on'); }
 }
 
-async function swap(route, view, then) {
+async function swap(route, view, top, then) {
   const root = document.documentElement, first = !page;
+  if (unsaved().length) toast('You left an edit open. Your words are kept: press Edit there again to go on.', { ms: 9000 });
   const paint = () => {
     leave?.abort(); leave = new AbortController(); clearHighlight();
     root.dataset.world = view.world || (TOPICS[route.name] ? route.name : 'home');
@@ -73,10 +84,12 @@ async function swap(route, view, then) {
     $$('#side [data-nav]').forEach((a) => { if (a.dataset.nav === (view.nav ?? route.name)) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     // On a phone the menu is a strip wider than the screen: bring the current section into view.
     const at = $('#side [aria-current]'); for (let s = at?.parentElement; s && s !== document.body; s = s.parentElement) if (s.scrollWidth > s.clientWidth + 1) { s.scrollTo({ left: at.offsetLeft - (s.clientWidth - at.offsetWidth) / 2, behavior: 'smooth' }); break; }
-    view.mount?.({ top: $('#top'), page: $('#page'), signal: leave.signal });
+    view.mount?.({ top: $('#top'), page: $('#page'), signal: leave.signal, back: top });
     then();
   };
-  if (first || calm() || !document.startViewTransition || document.hidden) paint();
+  // Into or out of the depths of a very long page the browser can flash an empty frame while it fades, so that change is made at once.
+  const deep = document.body.scrollHeight > 60000 || (view.long && (route.parts[1] || top));
+  if (first || deep || calm() || !document.startViewTransition || document.hidden) paint();
   else {
     const mineVt = root.dataset.vt = String(turn);
     const t = document.startViewTransition(paint);
@@ -140,7 +153,9 @@ export function look(key, value, save = true) {
 
 function live() {
   const es = new EventSource('/api/live');
-  let last = '';
+  let last = '', cut = false;
+  es.onerror = () => { cut = true; };
+  es.onopen = () => { if (!cut) return; cut = false; if ($('[data-lost]')) go(); else document.dispatchEvent(new CustomEvent('answering')); };
   es.onmessage = async (e) => {
     let job; try { job = JSON.parse(e.data); } catch { return; }
     document.dispatchEvent(new CustomEvent('job', { detail: job }));
@@ -159,7 +174,7 @@ function live() {
 async function start() {
   drawSide(); wireShared();
   $('#skip').onclick = () => $('#sheet').focus();
-  addEventListener('hashchange', go);
+  addEventListener('hashchange', () => { $$('dialog[open]').forEach((d) => d.close()); go(); }); // Back also closes a box left open; what was typed can be brought back
   addEventListener('keydown', (e) => {
     const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || e.target.isContentEditable;
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); palette(); }
@@ -173,6 +188,9 @@ async function start() {
   await go();
   if (me.notice) toast(me.notice, { ms: 15000 });
   live();
+  // Fetch the other pages' code while nothing is happening, so the first visit to each one is instant.
+  setTimeout(() => Object.values(PAGES).forEach((f) => f().catch(() => {})), 1500);
+  addEventListener('beforeunload', (e) => { if (unsaved().length || $$('dialog[open] textarea').some((t) => t.value !== t.defaultValue)) e.preventDefault(); });
 }
 start();
 export { raw };

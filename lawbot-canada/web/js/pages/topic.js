@@ -5,6 +5,7 @@ import { ic, setting, saveSetting, cites, editable, questionCard, lawRow, starBu
 import { ART } from '../art.js';
 import { quietly } from '../app.js';
 
+const CLEAR = html`<button type="button" class="btn small quiet" data-clear>Clear the ticks</button>`;
 const STATE = { 'in force': 'live', 'passed, not in force': 'wait', proposed: 'idea' };
 const fold = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 
@@ -42,7 +43,7 @@ export default async function topicPage(route) {
     return html`<section class="check" id="ck-${l.id}" data-list="${l.id}"><header><div><h2>${l.title}</h2>${l.intro && html`<p>${l.intro}</p>`}</div><p class="prog"><b>${n} of ${items.length}</b> done</p></header>
       <div class="meter" aria-hidden="true"><i style="transform:scaleX(${items.length ? n / items.length : 0})"></i></div>
       <ul>${items.map((x) => html`<li class="${done.includes(x.k) ? 'done' : ''}"><label><input type="checkbox" data-k="${x.k}" ${raw(done.includes(x.k) ? 'checked' : '')}><span>${x.text}</span></label>${x.own ? html`<button type="button" class="icb" data-drop="${x.text}" aria-label="Remove this line" title="Remove this line">${ic('close', 17)}</button>` : cites(x.cites, 'sub')}</li>`)}</ul>
-      <form class="addl"><input class="in" name="line" placeholder="Add your own line" aria-label="Add your own line" autocomplete="off" maxlength="300"><button class="btn small">${ic('plus', 17)}Add</button>${n > 0 && html`<button type="button" class="btn small quiet" data-clear>Clear the ticks</button>`}<button type="button" class="btn small quiet" data-print>${ic('print', 17)}Print</button></form></section>`; };
+      <form class="addl"><input class="in" name="line" placeholder="Add your own line" aria-label="Add your own line" autocomplete="off" maxlength="300"><button class="btn small">${ic('plus', 17)}Add</button>${n > 0 && CLEAR}<button type="button" class="btn small quiet" data-print>${ic('print', 17)}Print</button></form></section>`; };
 
   const lawTable = (rows, a, b) => html`<div class="scroll"><table class="t two"><thead><tr><th>${a[0]}</th><th>${b[0]}</th><th>Source</th></tr></thead><tbody>${rows.map((r) => html`<tr><td>${r[a[1]]}</td><td><b>${r[b[1]]}</b></td><td>${cites(r.cites)}</td></tr>`)}</tbody></table></div>`;
   const today = new Date().toLocaleDateString('en-CA'), ahead = changes.filter((c) => c.date > today).sort((a, b) => a.date.localeCompare(b.date)), past = changes.filter((c) => !(c.date > today)).sort((a, b) => b.date.localeCompare(a.date));
@@ -116,9 +117,10 @@ export default async function topicPage(route) {
       }, { signal });
       page.addEventListener('change', (e) => {
         const k = e.target.dataset.k; if (!k) return; const card = e.target.closest('[data-list]'), l = lists.find((x) => x.id === card.dataset.list), key = 'check.' + lineKey(l), done = setting(key, []);
-        const next = e.target.checked ? [...done, k] : done.filter((x) => x !== k); saveSetting(key, next).catch(oops);
+        const next = e.target.checked ? [...done, k] : done.filter((x) => x !== k); saveSetting(key, next).catch((err) => { oops(err); card.replaceWith(make(listCard(l))); });
         e.target.closest('li').classList.toggle('done', e.target.checked);
         const all = $$('[data-k]', card), n = all.filter((x) => x.checked).length; set($('.prog', card), html`<b>${n} of ${all.length}</b> done`); $('.meter i', card).style.transform = `scaleX(${n / all.length})`;
+        const wipe = $('[data-clear]', card); if (n > 0 && !wipe) $('[data-print]', card).before(make(CLEAR)); if (!n) wipe?.remove();
         if (n === all.length) toast(`${l.title}: all done.`);
       }, { signal });
       page.addEventListener('submit', (e) => {
@@ -127,6 +129,7 @@ export default async function topicPage(route) {
         saveSetting(key, [...new Set([...setting(key, []), v])]).catch(oops); const next = make(listCard(l)); card.replaceWith(next); $('[name=line]', next).focus();
       }, { signal });
 
+      document.addEventListener('elsewhere', () => $$('[data-list]', page).forEach((c) => { if (!c.contains(document.activeElement) || document.activeElement.type === 'checkbox') c.replaceWith(make(listCard(lists.find((x) => x.id === c.dataset.list)))); }), { signal });
       const filterQ = () => {
         const w = fold($('#q-f', page).value.trim()).split(/\s+/).filter(Boolean), g1 = $('[data-g][aria-pressed="true"]', page)?.dataset.g || ''; let n = 0;
         $$('.qg', page).forEach((s) => { let k = 0; $$('.qa', s).forEach((q) => { const t = (q._t ||= fold(q.textContent)), ok = w.every((x) => t.includes(x)); q.hidden = !ok; k += ok; }); const ok = (!g1 || s.dataset.qg === g1) && k > 0; s.hidden = !ok; if (ok) n += k; });
@@ -136,7 +139,7 @@ export default async function topicPage(route) {
       const simple = (inp, rows, group, none) => $(inp, page)?.addEventListener('input', debounce((e) => { const w = fold(e.target.value.trim()); let n = 0; $$(rows, page).forEach((r) => { const ok = !w || fold(r.textContent).includes(w); r.hidden = !ok; n += ok; }); if (group) $$(group, page).forEach((s) => { s.hidden = !$$(rows.split(' ').at(-1), s).some((r) => !r.hidden); }); if (none) $(none, page).hidden = n > 0; }, 90), { signal });
       simple('#w-f', '.gloss dl > div'); simple('#l-f', '#l-l .row', '.lg', '#l-none');
       document.addEventListener('note', (e) => { const el = $(`.ch[data-target="${CSS.escape(e.detail.target)}"], .qa[data-target="${CSS.escape(e.detail.target)}"] .qa-b`, page), n = noteFor(e.detail.target); if (el && n) { const box = make(noteBox(n)), acts = $('.qa-acts', el); if (acts) acts.before(box); else el.append(box); } }, { signal });
-      document.addEventListener('mine', () => { if (loaded.q && tab === 'questions') { const open = $$('.qa.open', page).map((q) => q.id); loadQuestions().then(() => open.forEach((i) => { const q = document.getElementById(i); if (q) { q.classList.add('open'); $('.fold', q).classList.add('open'); } })).catch(oops); } }, { signal });
+      document.addEventListener('mine', () => { if (loaded.q && tab === 'questions') { const open = $$('.qa.open', page).map((q) => q.id); loadQuestions().then(() => { open.forEach((i) => { const q = document.getElementById(i); if (q) { q.classList.add('open'); $('.fold', q).classList.add('open'); $('.qa-q', q).setAttribute('aria-expanded', 'true'); } }); filterQ(); }).catch(oops); } }, { signal });
 
       // Mark the chapter being read
       const marks = new Map($$('[data-ch]', page).map((a) => [a.dataset.ch, a]));
