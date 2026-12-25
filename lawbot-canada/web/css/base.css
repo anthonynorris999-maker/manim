@@ -133,7 +133,7 @@ mark { background: light-dark(#ffe9a3, #5c4a12); color: inherit; border-radius: 
 .side .grow { flex: 1 1 12px; }
 .side kbd { margin-inline-start: auto; font: 500 .75rem/1 var(--ui); padding: 4px 6px; border-radius: 6px; background: rgb(255 255 255 / .1); }
 
-.main { display: flex; flex-direction: column; min-width: 0; }
+.app > .main { display: flex; flex-direction: column; min-width: 0; }
 .top { color: var(--on-field); padding: 22px var(--gut) 30px; }
 .top a { color: inherit; }
 .top .lead { color: var(--on-field-2); max-width: 62ch; margin-top: 10px; font-size: 1.0625rem; }

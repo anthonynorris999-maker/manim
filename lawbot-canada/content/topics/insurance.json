@@ -20,13 +20,13 @@
  },
  {
   "doc": "reg:SOR-2005-267",
-  "tier": "core",
+  "tier": "related",
   "group": "Insurers and how they are supervised",
   "why": "Lists the breaches that can bring an OSFI penalty, including late filings by insurers."
  },
  {
   "doc": "reg:SOR-92-529",
-  "tier": "core",
+  "tier": "related",
   "group": "Insurers and how they are supervised",
   "why": "Defines the regulatory capital of a federal insurer."
  },
@@ -38,33 +38,21 @@
  },
  {
   "doc": "reg:SOR-2002-450",
-  "tier": "core",
+  "tier": "related",
   "group": "Insurers and how they are supervised",
   "why": "Sets how much foreign insurers must keep in Canada to back their Canadian policies."
  },
  {
   "doc": "reg:SOR-2001-56",
-  "tier": "core",
-  "group": "Insurers and how they are supervised",
-  "why": "Stops an insurer from disclosing its supervisory ratings and directions."
- },
- {
-  "doc": "reg:SOR-2001-484",
   "tier": "related",
   "group": "Insurers and how they are supervised",
-  "why": "Same secrecy rule for insurance holding companies."
+  "why": "Stops an insurer from disclosing its supervisory ratings and directions."
  },
  {
   "doc": "reg:SOR-2016-297",
   "tier": "related",
   "group": "Insurers and how they are supervised",
   "why": "Sets how OSFI bills insurers and other institutions for the cost of supervision."
- },
- {
-  "doc": "reg:SOR-99-182",
-  "tier": "related",
-  "group": "Insurers and how they are supervised",
-  "why": "Deals with money spent when OSFI has to run or protect a troubled insurer."
  },
  {
   "doc": "reg:SOR-2002-337",
@@ -97,12 +85,6 @@
   "why": "Lists the financial statements an insurer must include in its annual statement."
  },
  {
-  "doc": "reg:SOR-2003-31",
-  "tier": "related",
-  "group": "Insurers and how they are supervised",
-  "why": "Lets information about foreign insurers be published in another way than the Canada Gazette."
- },
- {
   "doc": "act:P-24.501",
   "tier": "core",
   "group": "Insurers and how they are supervised",
@@ -114,7 +96,7 @@
  },
  {
   "doc": "reg:SOR-2002-184",
-  "tier": "core",
+  "tier": "related",
   "group": "Insurers and how they are supervised",
   "why": "The detailed record keeping and client identity rules for life insurance."
  },
@@ -149,12 +131,6 @@
   "why": "Investment limits for fraternal benefit societies."
  },
  {
-  "doc": "reg:SOR-2001-364",
-  "tier": "related",
-  "group": "How insurers are owned, financed and invest",
-  "why": "How to calculate a company's total financial exposure to one party."
- },
- {
   "doc": "reg:SOR-2001-366",
   "tier": "related",
   "group": "How insurers are owned, financed and invest",
@@ -173,34 +149,10 @@
   "why": "Lets life insurers invest in permitted infrastructure projects."
  },
  {
-  "doc": "reg:SOR-2001-385",
-  "tier": "related",
-  "group": "How insurers are owned, financed and invest",
-  "why": "Exempts some investments from ownership restrictions."
- },
- {
-  "doc": "reg:SOR-2003-244",
-  "tier": "related",
-  "group": "How insurers are owned, financed and invest",
-  "why": "Lets life insurers invest in some in-house service companies without approval."
- },
- {
   "doc": "reg:SOR-2001-404",
   "tier": "related",
   "group": "How insurers are owned, financed and invest",
   "why": "When an insurer can hold a minority stake in another business."
- },
- {
-  "doc": "reg:SOR-2001-405",
-  "tier": "related",
-  "group": "How insurers are owned, financed and invest",
-  "why": "Minority investment rules for insurance holding companies."
- },
- {
-  "doc": "reg:SOR-2001-429",
-  "tier": "related",
-  "group": "How insurers are owned, financed and invest",
-  "why": "When a life insurer can own a specialized financing entity."
  },
  {
   "doc": "reg:SOR-92-281",
@@ -239,30 +191,6 @@
   "why": "Limits an insurer's dealing in securities."
  },
  {
-  "doc": "reg:SOR-92-315",
-  "tier": "related",
-  "group": "How insurers are owned, financed and invest",
-  "why": "When a subsidiary may hold its parent insurer's shares."
- },
- {
-  "doc": "reg:SOR-2008-59",
-  "tier": "related",
-  "group": "How insurers are owned, financed and invest",
-  "why": "Allows certain share exchanges inside an insurance group."
- },
- {
-  "doc": "reg:SOR-2001-380",
-  "tier": "related",
-  "group": "How insurers are owned, financed and invest",
-  "why": "How to calculate the equity of an insurer."
- },
- {
-  "doc": "reg:SOR-2001-437",
-  "tier": "related",
-  "group": "How insurers are owned, financed and invest",
-  "why": "How to calculate total assets for ownership rules."
- },
- {
   "doc": "reg:SOR-2002-162",
   "tier": "related",
   "group": "How insurers are owned, financed and invest",
@@ -285,12 +213,6 @@
   "tier": "related",
   "group": "How insurers are owned, financed and invest",
   "why": "Prospectus rules when insurers issue securities."
- },
- {
-  "doc": "reg:SOR-2006-305",
-  "tier": "related",
-  "group": "How insurers are owned, financed and invest",
-  "why": "Says which insurers count as distributing companies."
  },
  {
   "doc": "reg:SOR-2003-67",
@@ -320,12 +242,6 @@
   "why": "Says which consumer breaches FCAC can penalize."
  },
  {
-  "doc": "reg:SOR-2001-474",
-  "tier": "related",
-  "group": "Policyholder rights and consumer protection",
-  "why": "How FCAC's costs are shared among institutions."
- },
- {
   "doc": "reg:SOR-2010-234",
   "tier": "core",
   "group": "Policyholder rights and consumer protection",
@@ -342,7 +258,7 @@
  },
  {
   "doc": "reg:SOR-2001-372",
-  "tier": "core",
+  "tier": "related",
   "group": "Policyholder rights and consumer protection",
   "why": "The same complaint information rule for foreign insurers in Canada."
  },
@@ -390,7 +306,7 @@
  },
  {
   "doc": "reg:SOR-2006-316",
-  "tier": "core",
+  "tier": "related",
   "group": "Policyholder rights and consumer protection",
   "why": "Rules for company meetings and proposals, including voting policyholders."
  },
@@ -402,7 +318,7 @@
  },
  {
   "doc": "reg:SOR-99-128",
-  "tier": "core",
+  "tier": "related",
   "group": "Policyholder rights and consumer protection",
   "why": "How a mutual life insurer becomes a stock company, and what policyholders receive.",
   "aka": [
@@ -417,7 +333,7 @@
  },
  {
   "doc": "reg:SOR-2015-167",
-  "tier": "core",
+  "tier": "related",
   "group": "Policyholder rights and consumer protection",
   "why": "Conversion of a mutual home and auto insurer where every policyholder is mutual.",
   "aka": [
@@ -426,7 +342,7 @@
  },
  {
   "doc": "reg:SOR-2015-168",
-  "tier": "core",
+  "tier": "related",
   "group": "Policyholder rights and consumer protection",
   "why": "Conversion of a mutual home and auto insurer that also has non-mutual policyholders.",
   "aka": [
@@ -465,9 +381,9 @@
  },
  {
   "doc": "reg:SOR-92-331",
-  "tier": "core",
+  "tier": "related",
   "group": "Banks and lenders selling insurance",
-  "why": "The same limits for federal trust and loan companies."
+  "why": "The bank insurance limits, applied to federal trust and loan companies."
  },
  {
   "doc": "reg:SOR-2003-300",
@@ -546,13 +462,13 @@
  },
  {
   "doc": "reg:SOR-2010-68",
-  "tier": "core",
+  "tier": "related",
   "group": "Mortgage insurance",
   "why": "Sets how a lender works out the actual cost of mortgage insurance, which is the most it can charge you."
  },
  {
   "doc": "reg:SOR-2010-69",
-  "tier": "core",
+  "tier": "related",
   "group": "Mortgage insurance",
   "why": "What a lender must tell you about mortgage insurance."
  },
@@ -582,13 +498,13 @@
  },
  {
   "doc": "reg:SOR-93-516",
-  "tier": "core",
+  "tier": "related",
   "group": "Deposit insurance",
   "why": "The terms of the deposit insurance policy between CDIC and its members."
  },
  {
   "doc": "reg:SOR-2019-312",
-  "tier": "core",
+  "tier": "related",
   "group": "Deposit insurance",
   "why": "Records needed so joint and trust deposits get their own coverage."
  },
@@ -605,12 +521,6 @@
   "why": "What an institution must file to apply for deposit insurance."
  },
  {
-  "doc": "reg:SOR-2000-277",
-  "tier": "related",
-  "group": "Deposit insurance",
-  "why": "Fee for a provincial institution that applies for deposit insurance."
- },
- {
   "doc": "reg:SOR-94-142",
   "tier": "related",
   "group": "Deposit insurance",
@@ -623,21 +533,6 @@
   "why": "Data members must keep so deposits can be paid out quickly."
  },
  {
-  "doc": "reg:SOR-2019-138",
-  "tier": "related",
-  "group": "Deposit insurance",
-  "why": "Requires large banks to keep a resolution plan."
- },
- {
-  "doc": "reg:SOR-2018-57",
-  "tier": "related",
-  "group": "Deposit insurance",
-  "why": "Which bank debts can be converted to shares in a failure.",
-  "aka": [
-   "bail-in"
-  ]
- },
- {
   "doc": "reg:SOR-2018-59",
   "tier": "related",
   "group": "Deposit insurance",
@@ -648,36 +543,6 @@
   "tier": "related",
   "group": "Deposit insurance",
   "why": "Financial contracts with special treatment when a CDIC member fails."
- },
- {
-  "doc": "reg:SOR-2022-55",
-  "tier": "related",
-  "group": "Deposit insurance",
-  "why": "Which eligible financial contracts fall under the CDIC stay rules."
- },
- {
-  "doc": "reg:SOR-99-381",
-  "tier": "related",
-  "group": "Deposit insurance",
-  "why": "Notice to depositors when a bank wants to operate without deposit insurance."
- },
- {
-  "doc": "reg:SOR-99-382",
-  "tier": "related",
-  "group": "Deposit insurance",
-  "why": "Fee to operate without deposit insurance."
- },
- {
-  "doc": "reg:SOR-2000-42",
-  "tier": "related",
-  "group": "Deposit insurance",
-  "why": "Deposits under $150,000 that count when a bank asks to operate without deposit insurance."
- },
- {
-  "doc": "reg:SOR-2000-54",
-  "tier": "related",
-  "group": "Deposit insurance",
-  "why": "The small deposits that banks without deposit insurance must watch for."
  },
  {
   "doc": "reg:SOR-2008-64",
@@ -698,22 +563,10 @@
   "why": "What must be disclosed about GICs and similar products."
  },
  {
-  "doc": "act:F-11.3",
-  "tier": "related",
-  "group": "Deposit insurance",
-  "why": "Earlier law that amended the deposit insurance system."
- },
- {
   "doc": "act:F-11.4",
   "tier": "related",
   "group": "Deposit insurance",
   "why": "Compensated depositors of two failed banks, Canadian Commercial Bank and Northland Bank."
- },
- {
-  "doc": "reg:SI-91-66",
-  "tier": "related",
-  "group": "Deposit insurance",
-  "why": "Tax relief for depositors of the failed Standard Trust."
  },
  {
   "doc": "act:W-11",
@@ -783,7 +636,7 @@
  },
  {
   "doc": "act:W-12.3",
-  "tier": "core",
+  "tier": "related",
   "group": "Marine, air, rail and nuclear insurance",
   "why": "Requires wreck removal insurance for ships of 300 gross tonnage and over."
  },
@@ -801,13 +654,13 @@
  },
  {
   "doc": "reg:SOR-88-58",
-  "tier": "core",
+  "tier": "related",
   "group": "Marine, air, rail and nuclear insurance",
   "why": "Sets the minimum liability insurance for air carriers."
  },
  {
   "doc": "reg:SOR-96-337",
-  "tier": "core",
+  "tier": "related",
   "group": "Marine, air, rail and nuclear insurance",
   "why": "Third party liability insurance needed to build or run a railway."
  },
@@ -828,7 +681,7 @@
  },
  {
   "doc": "act:N-28.1",
-  "tier": "core",
+  "tier": "related",
   "group": "Marine, air, rail and nuclear insurance",
   "why": "Makes nuclear operators carry insurance and sets how victims claim."
  },
@@ -865,7 +718,7 @@
  },
  {
   "doc": "reg:SOR-96-445",
-  "tier": "core",
+  "tier": "related",
   "group": "Employment insurance",
   "why": "EI for self-employed fishers.",
   "aka": [
@@ -874,7 +727,7 @@
  },
  {
   "doc": "reg:SOR-97-33",
-  "tier": "core",
+  "tier": "related",
   "group": "Employment insurance",
   "why": "What counts as insurable earnings, and how premiums are collected."
  },
@@ -898,7 +751,7 @@
  },
  {
   "doc": "reg:SOR-2022-256",
-  "tier": "core",
+  "tier": "related",
   "group": "Employment insurance",
   "why": "Procedure at the Social Security Tribunal."
  },
@@ -933,26 +786,11 @@
   ]
  },
  {
-  "doc": "act:U-1.5",
-  "tier": "related",
-  "group": "Employment insurance",
-  "why": "A 1987 fix for how pension income affected unemployment insurance."
- },
- {
   "doc": "act:C-4.4",
   "tier": "related",
   "group": "Employment insurance",
   "why": "Repealed. It created a board to finance EI.",
   "historical": true
- },
- {
-  "doc": "reg:SI-2021-19",
-  "tier": "related",
-  "group": "Employment insurance",
-  "why": "Relief for some people who had to repay the emergency response benefit.",
-  "aka": [
-   "CERB"
-  ]
  },
  {
   "doc": "act:G-2.5",
@@ -971,15 +809,15 @@
  },
  {
   "doc": "reg:SOR-80-68",
-  "tier": "core",
+  "tier": "related",
   "group": "Life, health and group benefits",
   "why": "Says when insurance and pension plans at work may treat people differently."
  },
  {
   "doc": "act:L-2",
-  "tier": "related",
+  "tier": "core",
   "group": "Life, health and group benefits",
-  "why": "Requires federal employers to insure long-term disability plans."
+  "why": "Requires federally regulated employers to insure long-term disability plans."
  },
  {
   "doc": "act:C-6",
@@ -1139,13 +977,13 @@
  },
  {
   "doc": "reg:SOR-2005-62",
-  "tier": "core",
+  "tier": "related",
   "group": "Crop, export and government-backed insurance",
   "why": "What every crop insurance agreement must contain."
  },
  {
   "doc": "act:E-20",
-  "tier": "core",
+  "tier": "related",
   "group": "Crop, export and government-backed insurance",
   "why": "Creates Export Development Canada, which insures exporters.",
   "aka": [
@@ -1157,30 +995,6 @@
   "tier": "related",
   "group": "Crop, export and government-backed insurance",
   "why": "Federal cover for travelling museum exhibitions."
- },
- {
-  "doc": "reg:SOR-99-467",
-  "tier": "related",
-  "group": "Crop, export and government-backed insurance",
-  "why": "How to apply for travelling exhibition cover."
- },
- {
-  "doc": "reg:SOR-88-503",
-  "tier": "related",
-  "group": "Crop, export and government-backed insurance",
-  "why": "Older federal loan insurance for Northern Ontario."
- },
- {
-  "doc": "reg:SOR-90-289",
-  "tier": "related",
-  "group": "Crop, export and government-backed insurance",
-  "why": "Older federal loan insurance in Atlantic Canada."
- },
- {
-  "doc": "reg:SOR-86-524",
-  "tier": "related",
-  "group": "Crop, export and government-backed insurance",
-  "why": "Older loan insurance for Atlantic businesses."
  },
  {
   "doc": "act:C-44",
@@ -1215,7 +1029,7 @@
  },
  {
   "doc": "enacted:2001-c9",
-  "tier": "core",
+  "tier": "related",
   "group": "Acts that changed insurance law since 2001",
   "why": "Created FCAC, OSFI penalties and insurance holding companies."
  },
@@ -1233,19 +1047,19 @@
  },
  {
   "doc": "enacted:2007-c6",
-  "tier": "core",
+  "tier": "related",
   "group": "Acts that changed insurance law since 2001",
   "why": "A full review of the financial institution laws, including the Insurance Companies Act."
  },
  {
   "doc": "enacted:2012-c5",
-  "tier": "core",
+  "tier": "related",
   "group": "Acts that changed insurance law since 2001",
   "why": "Another full review of the financial institution laws."
  },
  {
   "doc": "enacted:2018-c12",
-  "tier": "core",
+  "tier": "related",
   "group": "Acts that changed insurance law since 2001",
   "why": "Allowed infrastructure investments and updated deposit insurance. Some parts are not in force."
  },
@@ -1263,7 +1077,7 @@
  },
  {
   "doc": "enacted:2023-c26",
-  "tier": "core",
+  "tier": "related",
   "group": "Acts that changed insurance law since 2001",
   "why": "Gave OSFI its integrity and security mandate and created the EI Board of Appeal."
  },
@@ -1271,7 +1085,7 @@
   "doc": "enacted:2024-c15",
   "tier": "related",
   "group": "Acts that changed insurance law since 2001",
-  "why": "Let insurers hold some meetings virtually and created an EI benefit for adoption."
+  "why": "Let insurers hold some meetings virtually and passed an EI adoption benefit. That benefit is not in the current EI Act text."
  },
  {
   "doc": "enacted:2024-c17",
@@ -1329,7 +1143,7 @@
  },
  {
   "doc": "enacted:2011-c15",
-  "tier": "core",
+  "tier": "related",
   "group": "Acts that changed insurance law since 2001",
   "why": "Enacted the private mortgage insurance law and paused mutual insurer conversions."
  },
@@ -1341,7 +1155,7 @@
  },
  {
   "doc": "enacted:2005-c30",
-  "tier": "core",
+  "tier": "related",
   "group": "Acts that changed insurance law since 2001",
   "why": "Raised the deposit insurance limit from $60,000 to $100,000."
  },
@@ -1371,7 +1185,7 @@
  },
  {
   "doc": "enacted:2017-c3",
-  "tier": "core",
+  "tier": "related",
   "group": "Acts that changed insurance law since 2001",
   "why": "The original genetic non-discrimination law."
  },
@@ -1389,7 +1203,7 @@
  },
  {
   "doc": "enacted:2015-c31",
-  "tier": "core",
+  "tier": "related",
   "group": "Acts that changed insurance law since 2001",
   "why": "Set minimum insurance levels for freight railways."
  },
@@ -1431,7 +1245,7 @@
  },
  {
   "doc": "enacted:2009-c33",
-  "tier": "core",
+  "tier": "related",
   "group": "Acts that changed insurance law since 2001",
   "why": "Opened EI special benefits to self-employed people."
  },

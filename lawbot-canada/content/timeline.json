@@ -425,7 +425,7 @@
   {
    "date": "1874-05-26",
    "title": "Dominion Elections Act: the secret ballot",
-   "detail": "Voters in federal elections will mark their ballots in secret, and almost every riding will vote on the same day.",
+   "detail": "Voters in federal elections will mark their ballots in secret, and a general election will be held on the same day in every riding.",
    "kind": "act",
    "topics": [],
    "cites": [
@@ -825,7 +825,7 @@
   {
    "date": "1910",
    "title": "Insurance Act and Combines Investigation Act",
-   "detail": "Parliament rewrites the licensing rules for insurers. In the same year it lets citizens ask for an investigation of suspected price-fixing.",
+   "detail": "Parliament rewrites the licensing rules for insurers. In the same year it sets up a way to investigate groups of companies suspected of limiting competition.",
    "kind": "act",
    "topics": [
     "insurance",
@@ -1141,7 +1141,7 @@
   {
    "date": "1927-03-31",
    "title": "Old Age Pensions Act",
-   "detail": "Canada gets its first public old age pension. It pays up to $20 a month to people aged 70 and over who pass a means test, with the cost shared by the provinces.",
+   "detail": "Parliament sets up a pension of up to $20 a month for poor seniors who pass a means test.",
    "kind": "act",
    "topics": [],
    "cites": [
@@ -1830,12 +1830,11 @@
    ]
   },
   {
-   "date": "1976",
+   "date": "1976-01-01",
    "title": "Competition law reaches services",
-   "detail": "The first stage of a competition reform extends the Combines Investigation Act to services such as banking, insurance and real estate.",
+   "detail": "The first stage of a competition reform extends the Combines Investigation Act from goods to services and tightens the rules on misleading advertising.",
    "kind": "act",
    "topics": [
-    "insurance",
     "business"
    ],
    "cites": [
@@ -3447,6 +3446,22 @@
    ]
   },
   {
+   "date": "2023-06-23",
+   "title": "Fines for breaking vehicle safety rules",
+   "detail": "New regulations let Transport Canada fine companies that break the Motor Vehicle Safety Act without taking them to court.",
+   "kind": "milestone",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "reg:SOR-2023-154",
+     "label": "Administrative Monetary Penalties (Motor Vehicle Safety) Regulations"
+    }
+   ]
+  },
+  {
    "date": "2023-11-02",
    "title": "A public registry of who controls companies",
    "detail": "Federal corporations must send in the names of the people who really control them, and part of that information is made public. The rules start on 22 January 2024.",
@@ -3499,6 +3514,28 @@
    ]
   },
   {
+   "date": "2023-12-15",
+   "title": "Sales targets for electric vehicles",
+   "detail": "New rules tell car makers what share of the new light vehicles they supply must be zero-emission: 20% in 2026, rising to 100% in 2035. The government moves to repeal them three years later.",
+   "kind": "milestone",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "reg:SOR-2010-201",
+     "label": "Passenger Automobile and Light Truck Greenhouse Gas Emission Regulations",
+     "section": "2"
+    },
+    {
+     "url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-08-15/html/reg2-eng.html",
+     "label": "Canada Gazette, Part I, 15 August 2026, proposed repeal",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
    "date": "2024-06-20",
    "title": "New auto theft offences",
    "detail": "A budget Act creates crimes aimed at motor vehicle theft, including having or handing out an electronic device for stealing vehicles.",
@@ -3537,6 +3574,27 @@
     {
      "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/L.html",
      "label": "Justice Canada, Table of Public Statutes, L",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2024-10-01",
+   "title": "A 100% surtax on Chinese electric vehicles",
+   "detail": "Canada puts an extra 100% tariff on electric vehicles made in China. It is lifted in 2026.",
+   "kind": "milestone",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "reg:SOR-2024-187",
+     "label": "China Surtax Order (2024)"
+    },
+    {
+     "url": "https://www.international.gc.ca/news-nouvelles/2026/2026-01-16-china-chine.aspx?lang=eng",
+     "label": "Global Affairs Canada, 16 January 2026",
      "checked": "2026-12-25"
     }
    ]
@@ -3608,6 +3666,23 @@
     {
      "doc": "act:B-9.89",
      "label": "Building Canada Act"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-05",
+   "title": "A new federal auto strategy",
+   "detail": "The Prime Minister announces a plan for Canada's car industry, which includes replacing the electric vehicle sales targets.",
+   "kind": "milestone",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://www.pm.gc.ca/en/news/news-releases/2026/02/05/prime-minister-carney-launches-new-strategy-transform-canadas-auto",
+     "label": "Prime Minister of Canada, news release, 5 February 2026",
+     "checked": "2026-12-25"
     }
    ]
   },
@@ -3828,6 +3903,28 @@
      "url": "https://laws-lois.justice.gc.ca/eng/annualstatutes/index2026.html",
      "label": "Justice Canada, 2026 Annual Statutes",
      "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Cabinet repeals the electric vehicle sales targets",
+   "detail": "An order in council makes the regulations that end the zero-emission vehicle sales targets. The date they take effect could not be confirmed, and the app's text still shows the old rules.",
+   "kind": "milestone",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://orders-in-council.canada.ca/attachment.php?attach=49464&lang=en&pc-number=2026-1250",
+     "label": "Order in Council P.C. 2026-1250",
+     "checked": "2026-12-25"
+    },
+    {
+     "doc": "reg:SOR-2010-201",
+     "label": "Passenger Automobile and Light Truck Greenhouse Gas Emission Regulations",
+     "section": "2"
     }
    ]
   },

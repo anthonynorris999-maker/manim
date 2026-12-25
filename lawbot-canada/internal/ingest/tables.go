@@ -12,6 +12,7 @@ import (
 type cell struct {
 	n        *node
 	col      int // first column, from 0
+	gap      int // empty columns before it
 	colspan  int
 	rowspan  int
 	head     bool
@@ -110,11 +111,9 @@ func (r *renderer) rows(rows []tableRow, cols int, open, end string) {
 
 func (r *renderer) row(row tableRow, cols int) {
 	r.w.open("<tr>")
-	at := 0
 	for _, c := range row.cells {
-		// A cell that starts further right than expected: fill the gap.
-		if c.col > at {
-			r.w.open("<td" + span("colspan", c.col-at) + ">")
+		if c.gap > 0 {
+			r.w.open("<td" + span("colspan", c.gap) + ">")
 			r.w.close("</td>")
 		}
 		tag := "td"
@@ -124,7 +123,6 @@ func (r *renderer) row(row tableRow, cols int) {
 		r.w.open("<" + tag + span("colspan", c.colspan) + span("rowspan", c.rowspan) + ">")
 		r.cell(c)
 		r.w.close("</" + tag + ">")
-		at = c.col + c.colspan
 	}
 	r.w.close("</tr>")
 }
@@ -233,6 +231,11 @@ func layout(g *node) (rows []tableRow, head, cols int) {
 				}
 				c.col = at
 				if v, ok := names[first(e.get("namest"), e.get("colname"))]; ok && v >= at {
+					for ; at < v; at++ {
+						if at < cols && taken[at] == 0 {
+							c.gap++ // a cell the file leaves out
+						}
+					}
 					c.col = v
 				}
 				if v, ok := names[e.get("nameend")]; ok && v >= c.col {

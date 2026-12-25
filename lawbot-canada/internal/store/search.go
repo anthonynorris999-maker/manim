@@ -245,6 +245,10 @@ func (r *Reader) rankNew(q *query, scope int32) (*ranking, error) {
 	if err := c.scoped(); err != nil {
 		return nil, err
 	}
+	if scope == hiddenDoc && q.docs != nil && q.section == "" &&
+		len(q.content(func(u *unit) bool { return q.inDoc(u) || u.stop })) == 0 {
+		c.opening(q.docs[0])
+	}
 	all := q.content(nil)
 	n, err := c.match(ftsJoin(all, " AND ", false), tierAll, 0, 0)
 	if err != nil {
@@ -498,7 +502,7 @@ func (x *lawIndex) sectionRange(d int32) (lo, hi int64) {
 func (c *collector) reference() error {
 	q := c.q
 	if q.section == "" {
-		return nil
+		return c.everyday()
 	}
 	docs := q.docs
 	if c.scope != hiddenDoc {
@@ -520,6 +524,40 @@ func (c *collector) reference() error {
 		c.add(s.id, tierExact-float64(i))
 	}
 	return nil
+}
+
+// everyday puts the sections on top that everyday words stand for.
+func (c *collector) everyday() error {
+	x := c.r.idx
+	for i, p := range c.q.pointed() {
+		d, ok := x.byID[p[0]]
+		if !ok {
+			continue
+		}
+		s, err := c.r.findSection(&x.docs[d], p[1])
+		if err == ErrNotFound {
+			continue
+		} else if err != nil {
+			return err
+		}
+		if x.secFlag[s.id] == 0 {
+			c.add(s.id, tierExact-float64(i))
+		}
+	}
+	return nil
+}
+
+// opening lists the first sections of the law whose name was typed, for a name
+// such as PIPEDA that its own text never uses.
+func (c *collector) opening(d int32) {
+	x := c.r.idx
+	lo, hi := x.sectionRange(d)
+	for id, n := lo, 0; id <= hi && hi > 0 && n < 5; id++ {
+		if x.secDoc[id] == d && x.secKind[id] == secSection && x.secFlag[id] == 0 {
+			c.add(id, tierExact-float64(n))
+			n++
+		}
+	}
 }
 
 // anyDocSection handles "section 320.14" without a law: every document that has
@@ -645,7 +683,7 @@ func (c *collector) loosen(all []*unit, found int) error {
 		if err != nil {
 			return err
 		}
-		if n == 0 && !u.quoted && !u.number && len(u.words) == 1 {
+		if n == 0 && !u.quoted && !u.number && len(u.words) == 1 && !c.q.inDoc(u) {
 			w, wn, err := c.r.respell(u.words[0])
 			if err != nil {
 				return err

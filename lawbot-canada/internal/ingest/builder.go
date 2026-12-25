@@ -35,7 +35,8 @@ type doc struct {
 	chapter                     string // "2018-27"
 	summary                     *store.Summary
 	source                      string
-	decade                      int // when first enacted, 0 when the files do not say
+	changed                     []int // years in which another law changed its text
+	decade                      int   // when first enacted, 0 when the files do not say
 	problems                    []string
 }
 
@@ -179,7 +180,7 @@ func (b *builder) body(kids []*node, sc scope) {
 			b.add(row{kind: "note", title: txt, history: b.sec.history(), anchor: sc.pre + b.next("n-")})
 		case "PageBreak", "RunningHead":
 		case "FormGroup":
-			if h := findHead(k.kids); h != nil && h.name == "ScheduleFormHeading" {
+			if h := findHead(k.kids); h != nil && h != b.skip && h.name == "ScheduleFormHeading" {
 				b.flush(sc)
 				b.schedule(k, sc)
 				continue
@@ -666,11 +667,10 @@ func (b *builder) collectLabels(kids []*node) {
 // ---- which laws an Act as passed changes ----
 
 var (
-	rsChapter  = regexp.MustCompile(`^R\.S\.(?:, 1985)?, c\. ?([A-Z]-[\d.]+)`)
-	rsSupp     = regexp.MustCompile(`^R\.S\.(?:, 1985)?, c\. ?(\d+) \((\d)\w+ Supp\.\)`)
-	scChapter  = regexp.MustCompile(`^(\d{4})(?:-\d{2,4})*, c\. ?(\d+)`)
-	changeVerb = regexp.MustCompile(`\b(?:is|are) (?:amended|replaced|repealed|renumbered|struck|deleted|further amended)|\badding the following|\bcomes? into force`)
-	amendVerb  = regexp.MustCompile(`\b(?:is|are) (?:further )?(?:amended|replaced|repealed|renumbered|struck|deleted)|\badding the following`)
+	rsChapter = regexp.MustCompile(`^R\.S\.(?:, 1985)?, c\. ?([A-Z]-[\d.]+)`)
+	rsSupp    = regexp.MustCompile(`^R\.S\.(?:, 1985)?, c\. ?(\d+) \((\d)\w+ Supp\.\)`)
+	scChapter = regexp.MustCompile(`^(\d{4})(?:-\d{2,4})*, c\. ?(\d+)`)
+	amendVerb = regexp.MustCompile(`\b(?:is|are) (?:further )?(?:amended|replaced|repealed|renumbered|struck|deleted)|\badding the following`)
 )
 
 // byCite finds the law printed in the margin beside a heading:

@@ -830,9 +830,8 @@ func (m *Mine) Backup() ([]byte, error) {
 	return json.MarshalIndent(b, "", " ")
 }
 
-// Restore brings back everything in a backup. Where both have the same item the
-// backup wins; anything only the current file has is kept. A copy of the
-// current file is made first.
+// Restore puts the contents of a backup in the place of everything personal, all
+// or nothing. A copy of the current file is kept in the backups folder first.
 func (m *Mine) Restore(js []byte) error {
 	var b backupFile
 	if err := json.Unmarshal(js, &b); err != nil || b.Kind != backupKind {
@@ -854,6 +853,11 @@ func (m *Mine) Restore(js []byte) error {
 		return s
 	}
 	return m.tx(func(tx *sql.Tx) error {
+		for _, table := range []string{"filed", "folders", "stars", "notes", "edits", "entries", "settings", "seen"} {
+			if _, err := tx.Exec(`DELETE FROM ` + table); err != nil {
+				return err
+			}
+		}
 		// Entries first: their ids can change, and other items point at them.
 		moved := map[string]string{}
 		for i := len(b.Entries) - 1; i >= 0; i-- {

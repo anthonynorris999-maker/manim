@@ -15,7 +15,10 @@ export default async function home() {
   const held = [[acts.in_force, 'Acts in force', url.library({ kind: 'act', status: 'in_force' })], [regs.in_force, 'regulations in force', url.library({ kind: 'reg', status: 'in_force' })],
     [c.enacted?.total, 'Acts as passed', url.library({ kind: 'enacted' })], [c.bill?.total, 'bills', url.library({ kind: 'bill' })]].filter(([n]) => n);
   const topic = Object.fromEntries((d.topics || []).map((t) => [t.topic, t]));
-  const seen = me.recent.slice(0, 6), changes = (d.recent || []).slice(0, 9), years = d.passedPerYear || [], decades = d.byDecade || [];
+  const seen = me.recent.slice(0, 4), changes = (d.recent || []).slice(0, 9), years = d.passedPerYear || [], decades = d.byDecade || [];
+
+  const lists = (await Promise.all(Object.keys(TOPICS).map((t) => get('guide', { topic: t }).then((g) => (g.checklists || []).slice(0, 2).map((x) => ({ ...x, t }))).catch(() => [])))).flat();
+  const ready = lists.length > 0 && html`<div class="h-line ready"><h2>Checklists to work through</h2></div><ul class="feed plain">${lists.slice(0, seen.length ? 6 : 3).map((x) => html`<li><a href="${url.topic(x.t)}/checklists"><i class="dot ${x.t}"></i><span><b>${x.title}</b><small>${plural((x.items || []).length, 'step')}</small></span></a></li>`)}</ul>`;
 
   return {
     top: html`<div class="hero"><div class="hero-l">
@@ -34,7 +37,7 @@ export default async function home() {
           <ol class="feed">${changes.map((r) => html`<li><a href="${url.doc(r.doc.id)}"><time datetime="${r.date}">${day(r.date, true)}</time><span><b>${r.doc.title}</b><small>${r.by ? html`Changed by ${r.by.title}` : html`Changed by ${r.citation}`}</small></span></a></li>`)}</ol>
           ${!changes.length && html`<p class="legal">No recent changes are listed.</p>`}</div>
         <div><div class="h-line"><h2>${seen.length ? 'Pick up where you left off' : 'New to this?'}</h2>${seen.length > 0 && html`<a href="#/mine/recent">See all</a>`}</div>
-          ${seen.length ? html`<ul class="feed plain">${seen.map((r) => html`<li><a href="${targetUrl(r.target)}">${ic(KINDS[r.target.split(':')[0]]?.icon || 'question', 20)}<span><b>${r.title}</b><small>${r.sub}${r.at ? html`, ${ago(r.at)}` : ''}</small></span></a></li>`)}</ul>`
+          ${seen.length ? html`<ul class="feed plain">${seen.map((r) => html`<li><a href="${targetUrl(r.target)}">${ic(KINDS[r.target.split(':')[0]]?.icon || 'question', 20)}<span><b>${r.title}</b><small>${r.sub}${r.at ? html`, ${ago(r.at)}` : ''}</small></span></a></li>`)}</ul>${ready}`
           : html`<ol class="how"><li><b>Open a section</b><span>Automotive, Insurance and Business each have a full rundown with the exact law behind every line.</span></li><li><b>Press Summary</b><span>Any law gives you a plain-language version beside the official text.</span></li><li><b>Star it or file it</b><span>Keep what matters under My files, with your own notes. You can rewrite any summary.</span></li><li><b>Press Ctrl K</b><span>Jump to any law, question or word from anywhere.</span></li></ol>`}</div>
       </section>
 

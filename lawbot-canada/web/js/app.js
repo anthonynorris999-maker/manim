@@ -11,7 +11,7 @@ const PAGES = {
 };
 const NAV = [
   ['', 'Home', 'home'], ['automotive', 'Automotive', 'car'], ['insurance', 'Insurance', 'umbrella'], ['business', 'Business', 'store'], null,
-  ['library', 'All laws', 'library'], ['timeline', 'Timeline', 'history'], ['provinces', 'Provinces', 'map'], ['words', 'Dictionary', 'words'], null,
+  ['library', 'All laws', 'library', '?kind=act'], ['timeline', 'Timeline', 'history'], ['provinces', 'Provinces', 'map'], ['words', 'Dictionary', 'words'], null,
   ['mine', 'My files', 'folder'],
 ];
 
@@ -89,7 +89,7 @@ async function swap(route, view, then) {
 function drawSide() {
   set($('#side'), html`<a class="brand" href="#/"><img src="img/icon.png" alt="" width="34" height="34"><span>LawBot<small>Canada</small></span></a>
     <button type="button" class="go" id="cmd-open">${ic('search')}<span>Search</span><kbd>Ctrl K</kbd></button>
-    ${NAV.map((n) => n ? html`<a class="go" href="#/${n[0]}" data-nav="${n[0]}" title="${n[1]}">${ic(n[2])}<span>${n[1]}</span>${TOPICS[n[0]] && html`<i class="dot ${n[0]}"></i>`}</a>` : html`<hr>`)}
+    ${NAV.map((n) => n ? html`<a class="go" href="#/${n[0]}${n[3] || ''}" data-nav="${n[0]}" title="${n[1]}">${ic(n[2])}<span>${n[1]}</span>${TOPICS[n[0]] && html`<i class="dot ${n[0]}"></i>`}</a>` : html`<hr>`)}
     <div class="grow"></div>
     <a class="go" href="#/settings" data-nav="settings" title="Settings">${ic('settings')}<span>Settings</span></a>`);
   $('#cmd-open').onclick = palette;
@@ -169,6 +169,7 @@ async function start() {
     for (const k of ['theme', 'size', 'face', 'motion']) if (me.settings['look.' + k]) look(k, me.settings['look.' + k], false);
   } catch (e) { oops(e); }
   await go();
+  if (me.notice) toast(me.notice, { ms: 15000 });
   live();
 }
 start();

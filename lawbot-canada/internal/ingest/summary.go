@@ -27,6 +27,55 @@ func (d *doc) summarize(cat *catalog, w *written) {
 		d.summary = d.auto(cat)
 	}
 	d.summary.Jumps = d.jumps()
+	d.preview = d.makePreview()
+}
+
+// clipSentence shortens text to about n characters, ending on a sentence when
+// it can. The result is never longer than 240 characters.
+func clipSentence(s string, n int) string {
+	s = strings.TrimSpace(strings.ReplaceAll(s, "\n", " "))
+	r := []rune(s)
+	if len(r) <= n {
+		return s
+	}
+	best := 0
+	for i := 0; i < len(r)-1 && i < 240; i++ {
+		if (r[i] == '.' || r[i] == '?' || r[i] == '!') && r[i+1] == ' ' && i > 40 && !abbreviation.MatchString(string(r[max(0, i-6):i+1])) {
+			if i >= n && best > 0 {
+				break
+			}
+			best = i + 1
+		}
+	}
+	if best > 0 {
+		return string(r[:best])
+	}
+	return clip(s, 240)
+}
+
+// Full stops that do not end a sentence: "s. 4", "R.S.", "St. John's".
+var abbreviation = regexp.MustCompile(`(?:^|[^\p{L}])(?:ss?|c|p|no|nos|par|art|St|Mr|Mrs|Dr|vs?|\p{Lu})\.$`)
+
+var opening = regexp.MustCompile(`^\(\d+(?:\.\d+)?\)\s*`)
+
+// lead is the start of a section as it can be quoted: without the number of
+// its first subsection.
+func lead(rw *row, n int) string { return clipSentence(opening.ReplaceAllString(rw.plain, ""), n) }
+
+func (d *doc) makePreview() string {
+	if d.summary != nil && d.summary.Source != "auto" {
+		return clipSentence(d.summary.Plain, 220)
+	}
+	if p := d.purpose(); p != nil {
+		return lead(p, 220)
+	}
+	if d.long != "" && normTitle(d.long) != normTitle(d.title) {
+		return clip(d.long, 240)
+	}
+	if d.summary != nil {
+		return clipSentence(d.summary.Plain, 220)
+	}
+	return ""
 }
 
 var blockEnd = regexp.MustCompile(`</(?:p|div|li|h4|h5)>`)
@@ -92,7 +141,7 @@ func (d *doc) auto(cat *catalog) *store.Summary {
 		clear(seen)
 		for i := range d.rows {
 			rw := &d.rows[i]
-			if rw.kind != "heading" || rw.level != lv || rw.flag != "" || rw.title == "" || strings.HasPrefix(rw.anchor, "sch-") {
+			if rw.kind != "heading" || rw.level != lv || rw.flag != "" || rw.title == "" || dullHead.MatchString(rw.title) || strings.HasPrefix(rw.anchor, "sch-") {
 				continue
 			}
 			t := sentenceCase(oneLine(rw.title))
@@ -105,50 +154,62 @@ func (d *doc) auto(cat *catalog) *store.Summary {
 			}
 		}
 	}
-	if d.status == "repealed" {
-		t := "This " + what + " is no longer in force."
-		if d.note != "" {
-			t += " The official note reads: " + d.note
-		}
-		s = append(s, t)
-	}
-	if d.status == "not_in_force" {
-		s = append(s, "This "+what+" is not yet in force.")
-	}
-	if d.kind == "reg" {
+	switch d.kind {
+	case "reg":
 		var names []string
 		for _, id := range d.enabling {
 			if h := cat.byID[id]; h != nil {
 				names = append(names, "the "+strings.TrimPrefix(h.title, "The "))
 			}
 		}
+		t := "A federal regulation"
 		if len(names) > 0 {
-			s = append(s, "Made under "+listWords(names)+".")
+			t = "A regulation under " + listWords(names)
 		}
 		if day := longDate(d.enacted); day != "" {
-			s = append(s, "Registered on "+day+".")
+			t += ", registered on " + day
 		}
-	} else if day := longDate(d.enacted); day != "" {
-		s = append(s, "This Act received royal assent on "+day+".")
+		s = append(s, t+".")
+	case "prov":
+		s = append(s, "A provincial law.")
+	default:
+		t := "An Act of Parliament"
+		if day := longDate(d.enacted); day != "" {
+			t += " that received royal assent on " + day
+		}
+		s = append(s, t+".")
+	}
+	if d.status == "repealed" {
+		t := "This " + what + " is no longer in force."
+		if d.note != "" {
+			t += " The official note reads: " + strings.TrimSuffix(d.note, ".") + "."
+		}
+		s = append(s, t)
+	}
+	if d.status == "not_in_force" {
+		s = append(s, "It is not yet in force.")
 	}
 	if d.kind != "reg" && d.long != "" && normTitle(d.long) != normTitle(d.title) {
 		s = append(s, "Its full title is \u201c"+strings.TrimSuffix(d.long, ".")+"\u201d.")
 	}
-	size := ""
+	size, has := "", "It has "
+	if d.status == "repealed" {
+		has = "The text kept here has "
+	}
 	if d.sections > 0 {
-		size = "It has " + plural(d.sections, "section")
+		size = has + plural(d.sections, "section")
 		if scheds > 0 {
 			size += " and " + plural(scheds, "schedule")
 		}
 	} else if scheds > 0 {
-		size = "It has " + plural(scheds, "schedule")
+		size = has + plural(scheds, "schedule")
 	}
 	if size != "" {
 		s = append(s, size+".")
 	}
 	plain := strings.Join(s, " ")
 	if p := d.purpose(); p != nil {
-		plain += "\n\nIts purpose section (section " + p.label + ") begins: \u201c" + clip(p.plain, 320) + "\u201d"
+		plain += "\n\nIts purpose section (section " + p.label + ") begins: \u201c" + lead(p, 300) + "\u201d"
 	}
 	out := &store.Summary{Source: "auto", Plain: plain}
 	if len(heads) > 1 {
@@ -162,6 +223,9 @@ func (d *doc) auto(cat *catalog) *store.Summary {
 	}
 	return out
 }
+
+// Headings that say nothing about what a law covers.
+var dullHead = regexp.MustCompile(`(?i)^(?:short title|title|alternative title|interpretation|definitions?|definitions and interpretation|application|general|coming into force|commencement|repeals?|transitional.*|consequential.*|related.*|coordinating.*|schedules?|(?:repeals? )?and coming into force|repeals? and coming into force)$`)
 
 var hasLower = regexp.MustCompile(`[a-z]`)
 

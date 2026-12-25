@@ -26,6 +26,11 @@ func (w *hw) text(s string) {
 			w.space = true
 			continue
 		}
+		if wideSpace(s[i:]) {
+			w.space = true
+			i += 2
+			continue
+		}
 		w.flush()
 		w.begin, w.joined, w.ink = false, true, true
 		switch c {
@@ -49,6 +54,13 @@ func (w *hw) flush() {
 		}
 		w.space = false
 	}
+}
+
+// wideSpace reports whether s starts with one of the typographic spaces U+2000
+// to U+200A. The files use them for looks only, and leaving them in glues words
+// together wherever text is searched, cut or copied.
+func wideSpace(s string) bool {
+	return len(s) > 2 && s[0] == 0xe2 && s[1] == 0x80 && s[2] >= 0x80 && s[2] <= 0x8a
 }
 
 // open and close write a block tag: white space around it is dropped.
@@ -160,6 +172,9 @@ func plainText(h string) string {
 		case isXMLSpace(c):
 			space = true
 			i++
+		case c == 0xc2 && i+1 < len(h) && h[i+1] == 0xa0: // no-break space
+			space = true
+			i += 2
 		case c == '&':
 			e := strings.IndexByte(h[i:min(len(h), i+10)], ';')
 			if e < 0 {

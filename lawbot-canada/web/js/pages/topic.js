@@ -25,7 +25,7 @@ export default async function topicPage(route) {
       <header><h2>${c.title}</h2>${tools(t)}</header>
       <p class="lead2">${c.summary}</p>
       <div class="full"><div>${editable({ target: t, field: 'body', original: c.body, value: e.body, label: 'chapter', as: 'md' })}
-        ${c.points?.length > 0 && html`<ul class="pts pro">${c.points.map((p) => html`<li><span>${p.text}</span>${cites(p.cites, 'in')}</li>`)}</ul>`}
+        ${c.points?.length > 0 && html`<ul class="pts pro">${c.points.map((p) => html`<li><span>${p.text}</span>${cites(p.cites, 'sub')}</li>`)}</ul>`}
         ${c.cites?.length > 0 && html`<div class="more-law"><b>The law behind this chapter</b>${cites(c.cites)}</div>`}</div></div>
       <button type="button" class="btn small quiet ch-more" data-open>${ic('down', 16)}Read this chapter</button>
       ${noteBox(noteFor(t))}</section>`; };
@@ -41,7 +41,7 @@ export default async function topicPage(route) {
   const listCard = (l) => { const own = setting('checkx.' + lineKey(l), []), done = setting('check.' + lineKey(l), []), items = [...l.items.map((x, i) => ({ ...x, k: 'i' + i })), ...own.map((t) => ({ text: t, k: 'o' + t, own: true }))], n = items.filter((x) => done.includes(x.k)).length;
     return html`<section class="check" id="ck-${l.id}" data-list="${l.id}"><header><div><h2>${l.title}</h2>${l.intro && html`<p>${l.intro}</p>`}</div><p class="prog"><b>${n} of ${items.length}</b> done</p></header>
       <div class="meter" aria-hidden="true"><i style="transform:scaleX(${items.length ? n / items.length : 0})"></i></div>
-      <ul>${items.map((x) => html`<li class="${done.includes(x.k) ? 'done' : ''}"><label><input type="checkbox" data-k="${x.k}" ${raw(done.includes(x.k) ? 'checked' : '')}><span>${x.text}</span></label>${x.own ? html`<button type="button" class="icb" data-drop="${x.text}" aria-label="Remove this line" title="Remove this line">${ic('close', 17)}</button>` : cites(x.cites, 'in')}</li>`)}</ul>
+      <ul>${items.map((x) => html`<li class="${done.includes(x.k) ? 'done' : ''}"><label><input type="checkbox" data-k="${x.k}" ${raw(done.includes(x.k) ? 'checked' : '')}><span>${x.text}</span></label>${x.own ? html`<button type="button" class="icb" data-drop="${x.text}" aria-label="Remove this line" title="Remove this line">${ic('close', 17)}</button>` : cites(x.cites, 'sub')}</li>`)}</ul>
       <form class="addl"><input class="in" name="line" placeholder="Add your own line" aria-label="Add your own line" autocomplete="off" maxlength="300"><button class="btn small">${ic('plus', 17)}Add</button>${n > 0 && html`<button type="button" class="btn small quiet" data-clear>Clear the ticks</button>`}<button type="button" class="btn small quiet" data-print>${ic('print', 17)}Print</button></form></section>`; };
 
   const lawTable = (rows, a, b) => html`<div class="scroll"><table class="t two"><thead><tr><th>${a[0]}</th><th>${b[0]}</th><th>Source</th></tr></thead><tbody>${rows.map((r) => html`<tr><td>${r[a[1]]}</td><td><b>${r[b[1]]}</b></td><td>${cites(r.cites)}</td></tr>`)}</tbody></table></div>`;

@@ -258,51 +258,57 @@ func parseHead(data []byte) (*node, error) {
 // scanLabels collects the section numbers of the main text by looking at the
 // raw bytes. It only serves to check that a link leads somewhere.
 func scanLabels(data []byte) map[string]bool {
-	end := len(data)
-	for at := 0; ; {
-		i := bytes.Index(data[at:], []byte("</Body>"))
-		if i < 0 {
-			break
-		}
-		at += i + len("</Body>")
-		rest := bytes.TrimLeft(data[at:min(len(data), at+64)], " \t\r\n")
-		if bytes.HasPrefix(rest, []byte("<Schedule")) || bytes.HasPrefix(rest, []byte("<Recent")) ||
-			bytes.HasPrefix(rest, []byte("<Order")) || bytes.HasPrefix(rest, []byte("</Statute")) ||
-			bytes.HasPrefix(rest, []byte("</Regulation")) {
-			end = at
-			break
-		}
-	}
 	out := map[string]bool{}
-	open := []byte("<Section")
-	for at := 0; at < end; {
-		i := bytes.Index(data[at:end], open)
+	depth, quoted := 0, 0 // inside <Body>; inside text quoted from another law
+	for at := 0; at < len(data); {
+		i := bytes.IndexByte(data[at:], '<')
 		if i < 0 {
 			break
 		}
-		at += i + len(open)
-		if c := data[at]; c != ' ' && c != '>' {
-			continue // <SectionPiece>
+		at += i + 1
+		end := bytes.IndexAny(data[at:min(len(data), at+40)], " >/")
+		if end == 0 && data[at] == '/' {
+			end = 1 + bytes.IndexAny(data[at+1:min(len(data), at+41)], " >")
 		}
-		i = bytes.Index(data[at:end], []byte("<Label"))
-		if i < 0 {
-			break
-		}
-		if j := bytes.Index(data[at:at+i], open); j >= 0 && (data[at+j+len(open)] == ' ' || data[at+j+len(open)] == '>') {
-			continue // no number of its own
-		}
-		p := at + i
-		i = bytes.IndexByte(data[p:end], '>')
-		j := bytes.Index(data[p:end], []byte("</Label>"))
-		if i < 0 || j < i {
+		if end <= 0 {
 			continue
 		}
-		s := data[p+i+1 : p+j]
-		if len(s) > 200 {
-			continue
-		}
-		if k := labelText(s); k != "" {
-			out[k] = true
+		switch string(data[at : at+end]) {
+		case "Body":
+			depth++
+		case "/Body":
+			if depth--; depth == 0 {
+				return out // the main text is the first <Body>
+			}
+		case "Schedule":
+			if depth == 0 {
+				return out
+			}
+			quoted++
+		case "AmendedText", "ReadAsText", "QuotedText", "AmendedContent", "ReadAsContent":
+			quoted++
+		case "/Schedule", "/AmendedText", "/ReadAsText", "/QuotedText", "/AmendedContent", "/ReadAsContent":
+			quoted--
+		case "Section":
+			if depth != 1 || quoted > 0 {
+				continue
+			}
+			p := bytes.Index(data[at:], []byte("<Label"))
+			if p < 0 {
+				return out
+			}
+			if q := bytes.Index(data[at:at+p], []byte("<Text")); q >= 0 {
+				continue // no number of its own
+			}
+			p += at
+			a := bytes.IndexByte(data[p:], '>')
+			z := bytes.Index(data[p:], []byte("</Label>"))
+			if a < 0 || z < a || z-a > 200 {
+				continue
+			}
+			if k := labelText(data[p+a+1 : p+z]); k != "" {
+				out[k] = true
+			}
 		}
 	}
 	return out
@@ -317,7 +323,7 @@ func labelText(s []byte) string {
 	if bytes.IndexByte(s, '<') >= 0 {
 		s = anyTag.ReplaceAll(footRefTag.ReplaceAll(s, nil), nil)
 	}
-	return squash(string(s))
+	return strings.TrimSpace(strings.TrimSuffix(squash(string(s)), "."))
 }
 
 // ---- small shared helpers ----

@@ -11,6 +11,7 @@ import (
 const siteLaws = "https://laws-lois.justice.gc.ca/eng/"
 
 var (
+	startsLaw = regexp.MustCompile(`(?i)^(?:\(1\) )?(?:the provisions of )?(?:this|these) (?:act|regulations?|order|rules?)\b.{0,80}\bcomes? into force`)
 	assented  = regexp.MustCompile(`assented to (\d{1,2})(?:st|nd|rd|th)? ([A-Z][a-z]+),? (\d{4})`)
 	suppNum   = regexp.MustCompile(`^(\d+) \((\d)\w+ Supp\.\)`)
 	plainNum  = regexp.MustCompile(`^(\d+)`)
@@ -157,13 +158,16 @@ func buildLaw(cat *catalog, h *docHead, data []byte) (*doc, error) {
 		b.enabling(ident)
 	}
 	b.build(root)
+	d.finish()
 
-	secs, off, live := 0, 0, 0
+	secs, off, live, start := 0, 0, 0, 0
 	for i := range d.rows {
 		if rw := &d.rows[i]; rw.main && rw.kind == "section" {
 			secs++
 			if rw.flag == "not_in_force" {
 				off++
+			} else if rw.flag == "" && startsLaw.MatchString(clipBytes(rw.plain, 600)) {
+				start++ // the section that says when the rest begins is always in force
 			}
 			if rw.flag != "repealed" {
 				live++
@@ -174,7 +178,7 @@ func buildLaw(cat *catalog, h *docHead, data []byte) (*doc, error) {
 	case root.child("Repealed") != nil:
 		d.status = "repealed"
 		d.sections = secs
-	case live > 0 && off == live:
+	case off > 0 && off+start == live:
 		d.status, d.note = "not_in_force", "Not yet in force"
 		d.sections = live
 	default:
@@ -184,7 +188,6 @@ func buildLaw(cat *catalog, h *docHead, data []byte) (*doc, error) {
 			d.note = "Partly in force: " + strconv.Itoa(off) + " of " + strconv.Itoa(live) + " sections are not yet in force"
 		}
 	}
-	d.finish()
 	if h.kind == "act" {
 		d.decade = d.firstDecade(ident)
 	}
@@ -270,10 +273,13 @@ func buildEnacted(cat *catalog, id string, data []byte) (*doc, error) {
 	return d, nil
 }
 
+// The year of an amending regulation: SOR/86-123, SOR/2004-36.
+var sorYear = regexp.MustCompile(`S(?:OR|I)/(\d{4}|\d{2})-\d+[A-Z]?`)
+
 // finish computes what depends on the finished rows.
 func (d *doc) finish() {
 	d.sort = sortTitle(d.title)
-	chapters := map[string]bool{}
+	chapters, years := map[string]bool{}, map[int]bool{}
 	for i := range d.rows {
 		rw := &d.rows[i]
 		rw.plain = plainText(rw.html)
@@ -285,6 +291,16 @@ func (d *doc) finish() {
 			for _, c := range chaptersIn(rw.history) {
 				chapters[c] = true
 			}
+			for _, m := range sorYear.FindAllStringSubmatch(rw.history, -1) {
+				if m[0] == d.citation {
+					continue // the instrument that made it
+				}
+				y := atoi(m[1])
+				if y < 100 {
+					y += 1900
+				}
+				years[y] = true
+			}
 		}
 	}
 	for _, n := range d.notes {
@@ -295,14 +311,14 @@ func (d *doc) finish() {
 	delete(chapters, d.chapter)
 	for c := range chapters {
 		d.by = append(d.by, c)
+		years[firstYear(c)] = true
 	}
-	d.preview = d.makePreview()
+	delete(years, 0)
+	d.changed = keys(years)
 }
 
 var (
 	purposeNote = regexp.MustCompile(`(?i)^(?:purposes?|objects?|objectives?|purposes? of (?:this )?(?:the )?(?:act|regulations?|order).*)$`)
-	dullNote    = regexp.MustCompile(`(?i)^(?:short title|alternative title|title|definitions?|interpretation|.*coming into force.*)$`)
-	shortTitle  = regexp.MustCompile(`(?i)^(?:this act|these regulations|these rules|this order|this regulation|this by-law) (?:may be cited|comes? into force)`)
 )
 
 // purpose returns the section that states what the law is for.
@@ -314,22 +330,6 @@ func (d *doc) purpose() *row {
 		}
 	}
 	return nil
-}
-
-func (d *doc) makePreview() string {
-	if p := d.purpose(); p != nil {
-		return clip(p.plain, 240)
-	}
-	if d.long != "" && normTitle(d.long) != normTitle(d.title) {
-		return clip(d.long, 240)
-	}
-	for i := range d.rows {
-		rw := &d.rows[i]
-		if rw.main && rw.flag == "" && rw.plain != "" && !dullNote.MatchString(rw.title) && !shortTitle.MatchString(rw.plain) {
-			return clip(rw.plain, 240)
-		}
-	}
-	return clip(d.long, 240)
 }
 
 var (
@@ -394,9 +394,12 @@ func buildBill(b Bill) *doc {
 		d.extra["chapter"] = b.Chapter
 	}
 	d.sort = sortTitle(d.title)
-	if normTitle(d.long) != normTitle(d.title) {
-		d.preview = clip(d.long, 240)
-	}
+	d.summary = billSummary(b)
+	return d
+}
+
+// billSummary says where a bill stands, from its record alone.
+func billSummary(b Bill) *store.Summary {
 	s := "Bill " + b.Number + " was introduced in the " + ordinal(b.Session) + " Session of the " + ordinal(b.Parliament) + " Parliament"
 	if day := longDate(b.IntroducedOn); day != "" {
 		s += " on " + day
@@ -408,11 +411,11 @@ func buildBill(b Bill) *doc {
 	if b.StageText != "" {
 		s += " Latest stage: " + strings.TrimSuffix(b.StageText, ".") + "."
 	}
-	d.summary = &store.Summary{Source: "auto", Plain: s}
+	out := &store.Summary{Source: "auto", Plain: s}
 	if b.Sponsor != "" {
-		d.summary.Points = append(d.summary.Points, "Sponsor: "+b.Sponsor)
+		out.Points = append(out.Points, "Sponsor: "+b.Sponsor)
 	}
-	return d
+	return out
 }
 
 func ordinal(n int) string {

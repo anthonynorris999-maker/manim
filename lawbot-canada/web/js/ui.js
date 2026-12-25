@@ -99,7 +99,7 @@ export function summaryView(d, { compact = false } = {}) {
 const drawn = {
   prose: (v) => v.split(/\n{2,}/).map((p) => html`<p>${p}</p>`),
   who: (v) => html`<p class="who"><b>Who it affects:</b> ${v}</p>`,
-  points: (v) => html`<ul class="pts">${v.split('\n').map((x) => x.trim()).filter(Boolean).map((x) => html`<li>${x}</li>`)}</ul>`,
+  points: (v) => html`<ul class="pts">${v.split('\n').map((x) => x.trim()).filter(Boolean).map((x) => html`<li>${x.replace(/\((ss?\.|c\.) /g, '($1\u00a0')}</li>`)}</ul>`,
   md: (v) => html`<div class="md">${md(v)}</div>`,
   lead: (v) => html`<p class="lead2">${v}</p>`,
   answer: (v) => html`<p class="ans">${v}</p>`,
@@ -112,7 +112,7 @@ export function editable({ target, field, original = '', value, label, as = 'pro
   if (mine) userText.set(key, value); else userText.delete(key);
   return html`<div class="ed" data-ed="${key}">${drawn[as](mine ? value : original || '')}
     <div class="ed-bar">${mine && html`<span class="yours">${ic('edit', 15)}Edited by you</span>`}
-      <button type="button" class="btn small quiet ed-btn" data-act="edit">${!mine && ic('edit', 16)}${mine ? 'Edit again' : 'Edit'}</button>
+      <button type="button" class="ed-btn" data-act="edit" title="Edit the ${label}">${ic('edit', 15)}${mine ? 'Edit again' : 'Edit'}</button>
       ${mine && html`<button type="button" class="btn small quiet" data-act="restore">${ic('undo', 16)}Restore the original</button>`}</div></div>`;
 }
 const textOf = (box) => userText.get(box.dataset.ed) ?? originals.get(box.dataset.ed).original;

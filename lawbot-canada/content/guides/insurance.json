@@ -439,7 +439,7 @@
    "id": "auto-canada",
    "title": "Auto insurance by province: what is mandatory and who pays",
    "summary": "Every province and territory makes auto insurance mandatory. The minimum, the seller and your right to sue all change at the border.",
-   "body": "**Public systems.** ICBC sells basic insurance in British Columbia, SGI in Saskatchewan and Manitoba Public Insurance in Manitoba. In Quebec the SAAQ pays for injuries and private insurers cover damage to property.\n\n**Private systems.** Ontario, Alberta, the Atlantic provinces and the territories use private insurers.\n\n**Minimum liability cover**\n\n- $200,000 in most provinces and all three territories\n- $500,000 in Nova Scotia\n- $500,000 in basic cover in Manitoba\n- $50,000 in Quebec, where injuries fall under the public plan\n\nThese are minimums. A serious injury claim can be far larger, and you owe the difference.\n\n**Your own car.** In Ontario, Quebec, Alberta and the Atlantic provinces, direct compensation means your own insurer pays for the damage that was not your fault. In Ontario the insurer decides fault using fixed rules, whatever the weather or road conditions.\n\n**Your own injuries.** Every system pays some accident benefits no matter who was at fault. The amounts differ widely.\n\n**Suing**\n\n- **Quebec and Manitoba:** no lawsuits over injuries covered by the public plan.\n- **British Columbia:** only in limited cases, such as when the at-fault driver is convicted of certain Criminal Code offences.\n- **Saskatchewan:** you choose No Fault or Tort cover before a crash.\n- **Ontario:** you can sue, but pain and suffering needs a serious injury and a deductible often applies.\n- **Alberta:** you can sue for crashes up to December 31, 2026. After that, only in set cases.",
+   "body": "**Public systems.** ICBC sells basic insurance in British Columbia, SGI in Saskatchewan and Manitoba Public Insurance in Manitoba. In Quebec the SAAQ pays for injuries and private insurers cover damage to property.\n\n**Private systems.** Ontario, Alberta, the Atlantic provinces and the territories use private insurers.\n\n**Minimum liability cover**\n\n- $200,000 in most provinces and all three territories\n- $500,000 in Nova Scotia\n- $500,000 in basic cover in Manitoba\n- $50,000 in Quebec, where injuries fall under the public plan\n\nThese are minimums. A serious injury claim can be far larger, and you owe the difference.\n\n**Your own car.** In Ontario, Quebec, Alberta and the Atlantic provinces, direct compensation means your own insurer pays for the damage that was not your fault. In Ontario the insurer decides fault using fixed rules, whatever the weather or road conditions.\n\n**Your own injuries.** Most systems pay accident benefits no matter who was at fault. The amounts differ widely, and in some places part of the cover is optional.\n\n**Suing**\n\n- **Quebec and Manitoba:** no lawsuits over injuries covered by the public plan.\n- **British Columbia:** only in limited cases, such as when the at-fault driver is convicted of certain Criminal Code offences.\n- **Saskatchewan:** you choose No Fault or Tort cover before a crash.\n- **Ontario:** you can sue, but pain and suffering needs a permanent serious injury. A deductible applies to smaller awards. It is $47,913.01 in 2026 and $49,398.31 in 2027.\n- **Alberta:** you can sue for crashes up to December 31, 2026. After that, only in set cases.",
    "points": [
     {
      "text": "Nova Scotia requires at least $500,000 in third party liability cover.",
@@ -467,16 +467,6 @@
      ]
     },
     {
-     "text": "Manitoba's basic Autopac cover includes up to $500,000 in third party liability.",
-     "cites": [
-      {
-       "url": "https://www.mpi.mb.ca/wp-content/uploads/guide-to-autopac.pdf",
-       "label": "Manitoba Public Insurance: 2026 Guide to Autopac",
-       "checked": "2026-12-25"
-      }
-     ]
-    },
-    {
      "text": "Saskatchewan's basic plate insurance includes $200,000 in liability. No Fault injury cover applies unless you choose Tort.",
      "cites": [
       {
@@ -492,7 +482,7 @@
      ]
     },
     {
-     "text": "New Brunswick requires at least $200,000. Prince Edward Island sets the same minimum in its Insurance Act.",
+     "text": "New Brunswick requires at least $200,000. Prince Edward Island has the same minimum and also uses direct compensation.",
      "cites": [
       {
        "url": "https://fcnb.ca/en/insurance/automobile-insurance",
@@ -502,6 +492,11 @@
       {
        "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/i-04-insurance_act.pdf",
        "label": "Insurance Act (Prince Edward Island)",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.princeedwardisland.ca/en/information/justice-and-public-safety/direct-compensation-property-damage-dcpd",
+       "label": "Prince Edward Island: Direct Compensation - Property Damage",
        "checked": "2026-12-25"
       }
      ]
@@ -542,6 +537,21 @@
      ]
     },
     {
+     "text": "Ontario's deductible on pain and suffering is $49,398.31 from January 1, 2027. It does not apply to awards above $164,659.68.",
+     "cites": [
+      {
+       "url": "https://www.fsrao.ca/industry/auto-insurance/automobile-insurance-indexation-amounts",
+       "label": "FSRA: Automobile insurance indexation amounts",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.ontario.ca/laws/statute/90i08",
+       "label": "Insurance Act (Ontario), s. 267.5",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
      "text": "If nobody has insurance to cover you in Ontario, the Motor Vehicle Accident Claims Fund can pay up to $200,000 per accident.",
      "cites": [
       {
@@ -552,7 +562,7 @@
      ]
     },
     {
-     "text": "Manitoba's plan pays injured Manitobans regardless of fault and replaced lawsuits over injuries.",
+     "text": "Manitoba's basic Autopac includes up to $500,000 in liability cover. Its injury plan pays regardless of fault and replaced injury lawsuits.",
      "cites": [
       {
        "url": "https://www.mpi.mb.ca/personal-injury-protection-plan/",
@@ -808,7 +818,7 @@
    "id": "home-condo-tenant",
    "title": "Home, condo and tenant insurance",
    "summary": "A home policy covers many sudden losses, but water, neglect and an empty house cause the most arguments.",
-   "body": "Home insurance is mostly a matter of contract. A lender normally asks for proof of it before it gives you a mortgage, and a condominium's own rules may require it.\n\n**What it usually covers.** Fire, theft, wind, some water damage, your belongings, your liability to others, and extra living costs if an insured loss forces you out.\n\n**Water is split into pieces.** A burst pipe is different from a sewer that backs up, and both are different from a river that floods. Sewer backup and overland flood are usually extras you must buy. In a known flood area they may be limited or not offered.\n\n**What it does not cover.** Poor maintenance is a common reason for refusal. So is a change you did not report, such as renting out the house, running a business from it or leaving it empty. Ask your insurer in writing what its vacancy rule is.\n\n**Condos.** In Ontario the condominium corporation insures the common elements and a basic version of each unit, called the **standard unit**. You need your own policy for upgrades, belongings and liability. You can also be charged for the corporation's deductible if you caused the damage.\n\n**Tenants.** The landlord's policy covers the building, not your belongings.\n\n**Government help is limited.** Ontario's disaster recovery program covers basic needs after certain natural disasters. It is not a replacement for insurance.\n\n**Wildfire.** Nearly all Alberta property policies cover fire, including wildfire. Most home and tenant policies also pay living expenses during a mandatory evacuation.",
+   "body": "Home insurance is mostly a matter of contract. Most mortgage lenders want proof of it before they lend, and a condominium's own rules may require it.\n\n**What it usually covers.** Fire, theft, wind, some water damage, your belongings, your liability to others, and extra living costs if an insured loss forces you out.\n\n**Water is split into pieces.** A burst pipe is different from a sewer that backs up, and both are different from a river that floods. Sewer backup and overland flood are usually extras you must buy. In a known flood area they may be limited or not offered.\n\n**What it does not cover.** Poor maintenance is a common reason for refusal. So is a change you did not report, such as running a business from the house. Ask your insurer in writing what happens if you rent the house out or leave it empty.\n\n**Condos.** In Ontario the condominium corporation insures the common elements and a basic version of each unit, called the **standard unit**. You need your own policy for upgrades, belongings and liability. You can also be charged for the corporation's deductible if you caused the damage.\n\n**Tenants.** The landlord's policy covers the building, not your belongings. A tenant policy covers your things and your liability for damage you cause.\n\n**Government help is limited.** Ontario's disaster recovery program covers basic needs after certain natural disasters. It is not a replacement for insurance.\n\n**Wildfire.** Nearly all Alberta property policies cover fire, including wildfire. Most home and tenant policies also pay living expenses during a mandatory evacuation.",
    "points": [
     {
      "text": "Basement water damage from a sewer backup is covered only if you bought that optional cover.",
@@ -891,6 +901,21 @@
       {
        "url": "https://www.ontario.ca/page/apply-disaster-recovery-assistance",
        "label": "Ontario: Apply for disaster recovery assistance",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Most lenders insist on home insurance before lending. A home business must be reported to the insurer.",
+     "cites": [
+      {
+       "url": "https://www.ibc.ca/insurance-basics/home/how-to-buy-home-insurance",
+       "label": "Insurance Bureau of Canada: How to buy home insurance",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "http://www.ibc.ca/pe/business/business-insurance-coverage/home-business",
+       "label": "Insurance Bureau of Canada: Home business",
        "checked": "2026-12-25"
       }
      ]
@@ -1011,7 +1036,7 @@
    "id": "life-health-travel",
    "title": "Life, health, disability and travel insurance",
    "summary": "Most refusals come down to what was written on the application and how the policy defines a word.",
-   "body": "**The first two years.** Most life insurance policies have a two-year **contestability** period. During it, the insurer can review the application and refuse a claim if an answer was incomplete or wrong. After it, the insurer can contest only for fraud. Most policies also exclude suicide for the first two years.\n\n**Changing your mind.** The industry's own guideline gives you 10 days to cancel a new individual life policy.\n\n**Disability.** Read the definition. **Own occupation** means you cannot do your own job. **Any occupation** means you cannot do any job you are qualified for. Many plans start with the first and switch after 12 or 24 months. That switch is when many benefits stop.\n\n**Travel.** The usual reason for refusal is a **pre-existing condition**. A stability clause says your condition must not have changed for a set time before you leave. A new dose or a referral can count as a change.\n\n**Genetic tests.** Federal law bans anyone from requiring a genetic test, or its results, as a condition of a contract. An insurer can still ask about diagnosed conditions and family history.\n\n**Work plans.** Some federally regulated employers must insure their long-term disability plans, so the money does not disappear if the employer fails.\n\n**Tax.** Benefits from a wage loss plan are taxable if your employer paid part of the premium. Premiums you pay for a private health plan can count as a medical expense.\n\n**Reading the results.** A denial letter should say which clause was used. Ask for the full policy and the application you signed.",
+   "body": "**The first two years.** Most life insurance policies have a two-year **contestability** period. During it, the insurer can review the application and refuse a claim if an answer was incomplete or wrong. After it, the insurer can contest only for fraud. Most policies also exclude suicide for the first two years.\n\n**Changing your mind.** The industry's own guideline gives you 10 days to cancel a new individual life policy.\n\n**Disability.** Read the definition. **Own occupation** means you cannot do your own job. **Any occupation** means you cannot do any job you are qualified for. Many plans start with the first and switch after 12 or 24 months. That switch is when many benefits stop.\n\n**Travel.** The usual reason for refusal is a **pre-existing condition**. A stability clause says your condition must not have changed for a set time before you leave. A new treatment or a new type or dose of medication can count as a change.\n\n**Genetic tests.** Federal law bans anyone from requiring a genetic test, or its results, as a condition of a contract. An insurer can still ask about diagnosed conditions and family history.\n\n**Work plans.** Some federally regulated employers must insure their long-term disability plans, so the money does not disappear if the employer fails.\n\n**Tax.** Benefits from a wage loss plan are taxable if your employer paid part of the premium. Premiums you pay for a private health plan can count as a medical expense.\n\n**Reading the results.** A denial letter should say which clause was used. Ask for the full policy and the application you signed.",
    "points": [
     {
      "text": "Most life policies have a two-year contestability period. After that the insurer cannot contest except for fraud.",
@@ -1054,7 +1079,7 @@
      ]
     },
     {
-     "text": "A travel policy's stability clause sets how long a pre-existing condition must stay unchanged before the trip.",
+     "text": "A travel policy's stability clause sets how long a pre-existing condition must stay unchanged before the trip. A changed dose can break it.",
      "cites": [
       {
        "url": "https://olhi.ca/tag/travel-insurance/",
@@ -1062,8 +1087,8 @@
        "checked": "2026-12-25"
       },
       {
-       "url": "https://lautorite.qc.ca/en/general-public/insurance/travel-insurance",
-       "label": "AMF (Quebec): Travel insurance",
+       "url": "https://lautorite.qc.ca/fileadmin/lautorite/grand_public/publications/consommateurs/assurance/assurance-voyage_an.pdf",
+       "label": "AMF (Quebec): Choosing travel insurance",
        "checked": "2026-12-25"
       }
      ]
@@ -1104,12 +1129,12 @@
      ]
     },
     {
-     "text": "Insurers must give yearly information to holders of participating policies.",
+     "text": "If the insurer changes an adjustable life policy, it must send you a notice within 30 days after the policy anniversary.",
      "cites": [
       {
        "doc": "reg:SOR-2010-234",
-       "section": "3",
-       "label": "Policyholders Disclosure Regulations, s. 3"
+       "section": "7",
+       "label": "Policyholders Disclosure Regulations, s. 7"
       }
      ]
     }
@@ -1852,7 +1877,7 @@
    "id": "brokers-taxes-complaints",
    "title": "Brokers, agents, taxes and complaints",
    "summary": "Sellers need a provincial licence, some provinces tax premiums, and free complaint services exist.",
-   "body": "**Broker or agent?** An agent sells for one or more insurers. In Ontario a broker is licensed by the Registered Insurance Brokers of Ontario (RIBO) and can shop several insurers. FSRA licenses life agents, general agents and adjusters. In British Columbia the Insurance Council of BC licenses them all. In Quebec it is the Autorité des marchés financiers (AMF).\n\nCheck the licence before you pay anyone. A person selling very cheap auto insurance through social media and asking for an e-transfer may be a **ghost broker** with no policy behind them.\n\n**Taxes on premiums**\n\n- GST and HST do not apply to insurance.\n- Ontario charges 8% retail sales tax on many premiums, including home and group insurance. Mandatory auto insurance and individual life and health policies are exempt.\n- Quebec charges 9%, rising to 9.975% for premiums paid after December 31, 2026.\n- Saskatchewan charges 6% provincial sales tax on taxable insurance contracts.\n\n**How to complain**\n\n1. Write to the insurer's complaint officer. Ask for a **final position letter**.\n2. For home, auto and business insurance, go to the General Insurance OmbudService (GIO).\n3. For life, health, disability and travel, go to the OmbudService for Life and Health Insurance (OLHI).\n4. In Quebec, ask for your file to be sent to the AMF.\n5. Report unfair conduct to the provincial regulator.\n\nThese services are free. They do not replace a lawsuit, and the time limit to sue may keep running, so get legal advice early if the amount is large.",
+   "body": "**Broker or agent?** An agent sells for one or more insurers. In Ontario a broker is licensed by the Registered Insurance Brokers of Ontario (RIBO) and can shop several insurers. FSRA licenses life agents, general agents and adjusters. In British Columbia the Insurance Council of BC licenses them all. In Quebec it is the Autorité des marchés financiers (AMF).\n\nCheck the licence with the regulator before you pay anyone.\n\n**Taxes on premiums**\n\n- GST and HST do not apply to insurance.\n- Ontario charges 8% retail sales tax on many premiums, including home and group insurance. Mandatory auto insurance and individual life and health policies are exempt.\n- Quebec charges 9%, rising to 9.975% for premiums paid after December 31, 2026.\n- Saskatchewan charges 6% provincial sales tax on taxable insurance contracts.\n\n**How to complain**\n\n1. Write to the insurer's complaint officer. Ask for a **final position letter**.\n2. For home, auto and business insurance, go to the General Insurance OmbudService (GIO).\n3. For life, health, disability and travel, go to the OmbudService for Life and Health Insurance (OLHI).\n4. In Quebec, ask for your file to be sent to the AMF.\n5. Report unfair conduct to the provincial regulator.\n\nThese services are free. They do not replace a lawsuit, and the time limit to sue may keep running, so get legal advice early if the amount is large.",
    "points": [
     {
      "text": "A federally regulated insurer must have complaint procedures and tell customers how to use them.",
@@ -2431,12 +2456,17 @@
      ]
     },
     {
-     "text": "If you arrange life insurance, set up a compliance program for money laundering rules.",
+     "text": "If you arrange life insurance, set up a compliance program under the money laundering law.",
      "cites": [
       {
        "doc": "act:P-24.501",
        "section": "5(c)",
        "label": "Proceeds of Crime (Money Laundering) and Terrorist Financing Act, s. 5(c)"
+      },
+      {
+       "doc": "act:P-24.501",
+       "section": "9.6",
+       "label": "Proceeds of Crime (Money Laundering) and Terrorist Financing Act, s. 9.6"
       }
      ]
     }
@@ -3338,6 +3368,17 @@
    ]
   },
   {
+   "term": "LICAT",
+   "meaning": "OSFI's capital test for life insurers. The minimum total ratio is 90% and the supervisory target is 100%.",
+   "cites": [
+    {
+     "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/life-insurance-capital-adequacy-test-2025-chapter-1-overview-general-requirements",
+     "label": "OSFI: Life Insurance Capital Adequacy Test (2025), chapter 1",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
    "term": "Life insurance",
    "meaning": "Insurance payable on death or on a date or event that depends on human life, including term certain and annuity contracts of that kind.",
    "cites": [
@@ -3356,6 +3397,17 @@
      "doc": "act:E-5.6",
      "section": "6(1)",
      "label": "Employment Insurance Act, s. 6(1)"
+    }
+   ]
+  },
+  {
+   "term": "Minimum Capital Test (MCT)",
+   "meaning": "OSFI's capital test for home, auto and business insurers. The minimum ratio is 100% and the supervisory target is 150%.",
+   "cites": [
+    {
+     "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/minimum-capital-test-guideline-2026",
+     "label": "OSFI: Minimum Capital Test guideline (2026)",
+     "checked": "2026-12-25"
     }
    ]
   },
@@ -3562,7 +3614,7 @@
    "date": "2027-01-01",
    "title": "Quebec raises its tax on insurance premiums",
    "status": "passed, not in force",
-   "detail": "The rate goes from 9% to 9.975% for premiums paid after December 31, 2026. It was announced in the 2025-2026 budget.",
+   "detail": "The rate goes from 9% to 9.975% for premiums paid after December 31, 2026. The change was announced in the 2025-2026 budget and Revenu Québec has published the new rate.",
    "cites": [
     {
      "url": "https://www.revenuquebec.ca/en/press-room/tax-news/details/2026-04-09/harmonization-of-the-insurance-premiums-tax-rate-with-the-qst-rate/",

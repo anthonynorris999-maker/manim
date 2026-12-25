@@ -154,7 +154,7 @@ func (r *renderer) inline(kids []*node) {
 			r.breakPara(k)
 		case "HistoricalNote":
 			r.histNote(k)
-		case "InlineFont", "Keep", "IBR", "Ins", "XRefSection", "DefinitionEnOnly", "DefinitionFrOnly",
+		case "InlineFont", "Keep", "IBR", "Ins", "XRefSection", "HistoricalNoteSubItem", "DefinitionEnOnly", "DefinitionFrOnly",
 			"MSub", "MSup", "Base", "Separator", "Numerator", "Denominator":
 			r.inline(k.kids)
 		default:
@@ -1184,7 +1184,8 @@ func (r *renderer) innerHeading(k *node) {
 	r.w.open(`<h4 class="gh">`)
 	for i, c := range k.kids {
 		switch c.name {
-		case "Label", "TitleText", "Separator":
+		case "Separator":
+		case "Label", "TitleText":
 			if !ink(c.kids) {
 				continue
 			}

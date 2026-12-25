@@ -103,6 +103,18 @@ func start(t *testing.T, p *parliament) *run {
 	return r
 }
 
+// paced returns a run that asks p directly and keeps its real pace. Inside a
+// synctest bubble that costs no time, and requests start in a fixed order.
+func paced(p *parliament) *run {
+	return newRun(&http.Client{Transport: roundTrip(func(r *http.Request) (*http.Response, error) {
+		rec := httptest.NewRecorder()
+		p.ServeHTTP(rec, r)
+		res := rec.Result()
+		res.Request = r
+		return res, nil
+	})}, nil)
+}
+
 func file(t *testing.T, name string) string {
 	t.Helper()
 	b, err := os.ReadFile(filepath.Join("testdata", name))
@@ -416,88 +428,93 @@ func TestUnnumberedRecordIsReported(t *testing.T) {
 
 func TestDetailsStopWhenServerGoesQuiet(t *testing.T) {
 	t.Parallel()
-	p := usual(t)
-	var many []string
-	for i := range 60 {
-		many = append(many, fmt.Sprint("C-", i+201))
-	}
-	p.lists["43-1"] = list(session{43, 1}, many...)
-	p.before = func(w http.ResponseWriter, r *http.Request, _ int) bool {
-		if strings.Contains(r.URL.Path, "/bill/43-1/") {
-			w.WriteHeader(500)
-			return true
+	synctest.Test(t, func(t *testing.T) {
+		p := usual(t)
+		var many []string
+		for i := range 60 {
+			many = append(many, fmt.Sprint("C-", i+201))
 		}
-		return false
-	}
-	got, err := start(t, p).refresh(t.Context(), nil)
-	var partial *PartialError
-	if !errors.As(err, &partial) || partial.Basic < 60 {
-		t.Fatal(err)
-	}
-	if n := p.asked("/bill/43-1/"); n > (giveUpAfter+parallel)*billTries {
-		t.Errorf("%d requests to a server that no longer answers", n)
-	}
-	if m := byID(got); m["bill:43-1-C-260"].Status != "died" || m["bill:44-1-C-18"].Sponsor == "" {
-		t.Error("what was read should be kept")
-	}
+		p.lists["43-1"] = list(session{43, 1}, many...)
+		p.before = func(w http.ResponseWriter, r *http.Request, _ int) bool {
+			if strings.Contains(r.URL.Path, "/bill/43-1/") {
+				w.WriteHeader(500)
+				return true
+			}
+			return false
+		}
+		got, err := paced(p).refresh(t.Context(), nil)
+		var partial *PartialError
+		if !errors.As(err, &partial) || partial.Basic < 60 {
+			t.Fatal(err)
+		}
+		if n := p.asked("/bill/43-1/"); n > (giveUpAfter+parallel)*billTries {
+			t.Errorf("%d requests to a server that no longer answers", n)
+		}
+		if m := byID(got); m["bill:43-1-C-260"].Status != "died" || m["bill:44-1-C-18"].Sponsor == "" {
+			t.Error("what was read should be kept")
+		}
+	})
 }
 
 func TestRefresh(t *testing.T) {
 	t.Parallel()
-	p := usual(t)
-	first, err := start(t, p).refresh(t.Context(), nil)
-	if err != nil {
-		t.Fatal(err)
-	}
-	have := append([]ingest.Bill{
-		{ID: "bill:44-1-C-777", Number: "C-777", Parliament: 44, Session: 1, Status: "active", StageText: "At third reading in the Senate"},
-	}, first...)
-
-	p2 := usual(t)
-	delete(p2.lists, "36-1")      // cannot be read this time
-	delete(p2.bills, "44-1/c-18") // not needed again
-	p2.before = func(w http.ResponseWriter, r *http.Request, _ int) bool {
-		if strings.Contains(r.URL.Path, "/bill/45-1/c-34/") {
-			w.WriteHeader(500)
-			return true
+	synctest.Test(t, func(t *testing.T) {
+		p := usual(t)
+		first, err := paced(p).refresh(t.Context(), nil)
+		if err != nil {
+			t.Fatal(err)
 		}
-		return false
-	}
-	p2.lists["45-1"] = strings.Replace(p2.lists["45-1"], "At consideration in committee in the House of Commons", "At report stage in the House of Commons", 2)
-	got, err := start(t, p2).refresh(t.Context(), have)
-	var partial *PartialError
-	if !errors.As(err, &partial) || len(partial.Sessions) != 1 {
-		t.Fatal(err)
-	}
-	m, was := byID(got), byID(first)
-	if !reflect.DeepEqual(m["bill:36-1-C-2"], was["bill:36-1-C-2"]) || !reflect.DeepEqual(m["bill:44-1-C-18"], was["bill:44-1-C-18"]) {
-		t.Error("saved bills changed")
-	}
-	if b := m["bill:45-1-C-34"]; b.StageText != "At report stage in the House of Commons" || b.Sponsor != "Marc Miller" || len(b.Stages) != 2 {
-		t.Errorf("new status with the old details expected: %+v", b)
-	}
-	if b := m["bill:44-1-C-777"]; b.Status != "died" || b.StageText != "At third reading in the Senate when the session ended" {
-		t.Errorf("a saved bill that is no longer listed: %+v", b)
-	}
-	if n := p2.asked("/bill/44-1/c-18/"); n != 0 {
-		t.Error("asked again about a law of an ended session")
-	}
-	if n := p2.asked("/bill/45-1/c-34/"); n != billTries {
-		t.Errorf("%d tries for a bill that can change", n)
-	}
+		have := append([]ingest.Bill{
+			{ID: "bill:44-1-C-777", Number: "C-777", Parliament: 44, Session: 1, Status: "active", StageText: "At third reading in the Senate"},
+		}, first...)
+
+		p2 := usual(t)
+		p2.bills["45-1/c-1"] = list(session{45, 1}, "C-1") // so that the server is known to answer
+		delete(p2.lists, "36-1")                           // cannot be read this time
+		delete(p2.bills, "44-1/c-18")                      // not needed again
+		p2.before = func(w http.ResponseWriter, r *http.Request, _ int) bool {
+			if strings.Contains(r.URL.Path, "/bill/45-1/c-34/") {
+				w.WriteHeader(500)
+				return true
+			}
+			return false
+		}
+		p2.lists["45-1"] = strings.Replace(p2.lists["45-1"], "At consideration in committee in the House of Commons", "At report stage in the House of Commons", 2)
+		got, err := paced(p2).refresh(t.Context(), have)
+		var partial *PartialError
+		if !errors.As(err, &partial) || len(partial.Sessions) != 1 {
+			t.Fatal(err)
+		}
+		m, was := byID(got), byID(first)
+		if !reflect.DeepEqual(m["bill:36-1-C-2"], was["bill:36-1-C-2"]) || !reflect.DeepEqual(m["bill:44-1-C-18"], was["bill:44-1-C-18"]) {
+			t.Error("saved bills changed")
+		}
+		if b := m["bill:45-1-C-34"]; b.StageText != "At report stage in the House of Commons" || b.Sponsor != "Marc Miller" || len(b.Stages) != 2 {
+			t.Errorf("new status with the old details expected: %+v", b)
+		}
+		if b := m["bill:44-1-C-777"]; b.Status != "died" || b.StageText != "At third reading in the Senate when the session ended" {
+			t.Errorf("a saved bill that is no longer listed: %+v", b)
+		}
+		if n := p2.asked("/bill/44-1/c-18/"); n != 0 {
+			t.Error("asked again about a law of an ended session")
+		}
+		if n := p2.asked("/bill/45-1/c-34/"); n != billTries {
+			t.Errorf("%d tries for a bill that can change", n)
+		}
+	})
 }
 
 func TestCancelKeepsWhatWasRead(t *testing.T) {
 	t.Parallel()
 	ctx, cancel := context.WithCancel(t.Context())
-	p := usual(t)
-	p.before = func(_ http.ResponseWriter, r *http.Request, _ int) bool {
-		if strings.Contains(r.URL.Path, "/bill/42-1/") {
+	defer cancel()
+	r := start(t, usual(t))
+	r.bar.fn = func(_, _ int, detail string) {
+		if strings.HasPrefix(detail, "Bill C-34") {
 			cancel()
 		}
-		return false
 	}
-	got, err := start(t, p).refresh(ctx, nil)
+	got, err := r.refresh(ctx, nil)
 	if !errors.Is(err, context.Canceled) || byID(got)["bill:45-1-C-34"].Sponsor != "Marc Miller" || byID(got)["bill:35-1-C-2"].ID == "" {
 		t.Errorf("%d bills, %v", len(got), err)
 	}

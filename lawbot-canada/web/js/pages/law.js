@@ -37,7 +37,7 @@ function rowHtml(r, d) {
   const id = d.doc.id;
   if (r.kind === 'heading') return html`<h2 class="hd l${r.level || 1}" id="${r.anchor}" data-ord="${r.ord}">${r.label && html`<span>${r.label}</span> `}${r.title}</h2>`;
   const target = `${id}#${r.label || r.anchor}`, name = r.kind === 'section' ? `s. ${r.label}${r.title ? ': ' + r.title : ''}` : [r.label, r.title].filter(Boolean).join(': ') || 'Preamble';
-  return html`<article class="sec ${r.kind} ${r.flag || ''}" id="${r.anchor}" data-ord="${r.ord}" data-target="${target}" data-title="${name}" data-sub="${d.doc.title}">
+  return html`<article class="sec ${r.kind} ${r.flag || ''} ${(r.label || '').length > 5 ? 'long' : ''}" id="${r.anchor}" data-ord="${r.ord}" data-target="${target}" data-title="${name}" data-sub="${d.doc.title}">
     <header>${r.kind === 'section' ? html`<h3>${r.title || html`<span class="sr">Section ${r.label}</span>`}</h3>` : html`<h3 class="big">${r.label && html`<span>${r.label}</span>`}${r.title || (r.label ? '' : { preamble: 'Preamble' }[r.kind] || '')}</h3>`}
       ${r.flag === 'not_in_force' && html`<span class="tagline stat-wait">Not yet in force</span>`}
       <div class="tools">${isStarred(target) || r.kind !== 'enacts' ? html`${starButton(target)}${fileButton()}<button type="button" class="icb" data-act="note" aria-label="Add a note" title="Add a note">${ic('note', 18)}</button><button type="button" class="icb" data-copy="${r.ord}" aria-label="Copy with its source" title="Copy with its source">${ic('copy', 18)}</button>` : ''}</div></header>
@@ -60,7 +60,7 @@ export default async function law(route) {
 
   const top = html`<div class="crumb"><button type="button" class="icb" data-act="back" aria-label="Back" title="Back">${ic('back')}</button>${kindOf(doc.kind)}${doc.citation && html`<span>${doc.citation}</span>`}${stateTag}${topicTags((d.topics || []).filter((t) => t.tier === 'core').map((t) => t.topic))}</div>
     <h1 class="${doc.title.length > 110 ? 'xlong' : doc.title.length > 60 ? 'long' : ''}">${doc.title}</h1>
-    ${doc.aka?.length > 0 && html`<p class="aka">Also called ${doc.aka.join(', ')}</p>`}
+    ${((a) => a.length > 0 && html`<p class="aka">Also called ${a.join(', ')}</p>`)((doc.aka || []).filter((x) => x.toLowerCase() !== doc.title.toLowerCase()))}
     ${doc.longTitle && doc.longTitle !== doc.title && doc.longTitle.length < 420 && html`<p class="lead">${doc.longTitle}</p>`}
     ${chain.length > 0 && html`<p class="chain">${chain.map(([i, x, w]) => html`<a href="${url.doc(x.id)}">${ic(i, 17)}<span>${w}: ${i === 'act' ? x.title : x.citation || x.title}</span></a>`)}</p>`}`;
 
@@ -101,7 +101,7 @@ export default async function law(route) {
   let api = null;
   const view = {
     title: doc.title, nav: 'library', cls: 'p-law', top, body, keepScroll: false,
-    world: (d.topics || []).find((t) => t.tier === 'core')?.topic,
+    world: ((c) => (c.length === 1 ? c[0].topic : ''))((d.topics || []).filter((t) => t.tier === 'core')),
     change: async (r, how) => { if (r.parts[0] !== id || !api) return false; api.show(wantTab(r), r.parts[1], how, r.params.get('hl')); return true; },
     mount({ page, signal }) { api = run(page, signal); if (route.parts[1] || route.params.get('hl')) queueMicrotask(() => api.show(tab, route.parts[1], {}, route.params.get('hl'))); },
   };
@@ -117,12 +117,12 @@ export default async function law(route) {
 
     const fill = (i) => done[i] ||= get('sections', { doc: id, from: i * SIZE, n: SIZE }).then((r) => {
       if (signal.aborted) return;
-      const b = boxes[i]; set(b, r.items.map((x) => rowHtml(x, d))); b.classList.add('in'); b.style.minHeight = ''; heights[i] = b.offsetHeight; b.rows = r.items;
+      const b = boxes[i]; set(b, r.items.map((x) => rowHtml(x, d))); b.classList.add('on'); b.style.minHeight = ''; heights[i] = b.offsetHeight; b.rows = r.items;
       if (hl) highlight(b, hl);
     }).catch((e) => { done[i] = null; oops(e); });
     const near = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { fill(Number(e.target.dataset.i)); near.unobserve(e.target); } }), { rootMargin: '1500px 0px' });
     boxes.forEach((b) => near.observe(b));
-    const resize = new ResizeObserver((es) => es.forEach((e) => { if (e.target.classList.contains('in')) heights[e.target.dataset.i] = e.target.offsetHeight; }));
+    const resize = new ResizeObserver((es) => es.forEach((e) => { if (e.target.classList.contains('on')) heights[e.target.dataset.i] = e.target.offsetHeight; }));
     boxes.forEach((b) => resize.observe(b));
 
     async function jump(ref, { smooth = true, flash = true } = {}) {
@@ -133,7 +133,7 @@ export default async function law(route) {
       if (turn !== jumping || signal.aborted) return;
       const el = document.getElementById(t.anchor); if (!el) return;
       $$('.pv.at', page).forEach((x) => x.classList.remove('at'));
-      const spot = (typeof ref === 'string' && markPart(el, ref)) || el, y = spot.getBoundingClientRect().top + scrollY - (spot === el ? 84 : 150);
+      const spot = (typeof ref === 'string' && markPart(el, ref)) || el, y = spot.getBoundingClientRect().top + scrollY - ($('.lawbar', page).offsetHeight + (spot === el ? 26 : 92));
       scrollTo({ top: y, behavior: smooth && !calm() && Math.abs(y - scrollY) < innerHeight * 2.5 ? 'smooth' : 'instant' });
       if (flash) { el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); }
       setTimeout(track, 60);
@@ -167,7 +167,7 @@ export default async function law(route) {
         if (!ref && scrollY > 200) scrollTo(0, Math.max(0, $('.lawbar', page).offsetTop + $('.sheet').offsetTop - 0));
       }
       if (tab === 'changes') history1();
-      if (words !== undefined && words !== null && words !== hl) { hl = words; clearHighlight(); $$('.chunk.in', page).forEach((b) => highlight(b, hl)); }
+      if (words !== undefined && words !== null && words !== hl) { hl = words; clearHighlight(); $$('.chunk.on', page).forEach((b) => highlight(b, hl)); }
       if (how.back && how.top !== undefined) { scrollTo(0, how.top); return; }
       if (ref && tab === 'text') await jump(ref, { smooth: !how.first });
     }
@@ -207,7 +207,7 @@ export default async function law(route) {
       try {
         const r = await get('search', { q, doc: id, per: 60 }, { signal: stop.signal });
         set(out, html`<p class="n-h">${exact ? 'Section ' + q : r.total ? plural(r.total, 'place') : 'Nothing found'}</p>${exact && html`<a href="${url.doc(id, q)}" data-jump="${q}"><b>${exact.title || 'Go to section ' + q}</b></a>`}${r.items.map((h) => html`<a href="${url.doc(id, h.label || h.anchor)}" data-go="${h.ord}"><b>${h.kind === 'section' ? h.label + ' ' : ''}${h.title}</b><span>${raw(h.snippet)}</span></a>`)}`);
-        out.hidden = false; tocB.hidden = true; $$('.chunk.in', page).forEach((b) => highlight(b, q));
+        out.hidden = false; tocB.hidden = true; $$('.chunk.on', page).forEach((b) => highlight(b, q));
       } catch (e) { oops(e); }
     }, 180), { signal });
     find.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); $('a', out)?.click(); } if (e.key === 'Escape') { find.value = ''; find.dispatchEvent(new Event('input')); } }, { signal });

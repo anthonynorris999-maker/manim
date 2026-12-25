@@ -186,7 +186,7 @@
   "group": "Buying from a dealer",
   "q": "Does an Alberta dealer have to have the used car inspected?",
   "a": "Yes. The dealer must give you a mechanical fitness assessment before you sign the contract.",
-  "more": "The assessment is valid for 120 days. It does not promise that the vehicle will pass an out of province inspection. Private sellers do not have to provide one.",
+  "more": "The assessment is valid for 120 days. Private sellers do not have to provide one.",
   "where": "Alberta",
   "tags": [
    "inspection",
@@ -665,7 +665,7 @@
   "topic": "automotive",
   "group": "Recalls and safety defects",
   "q": "Can I bring a child car seat from the United States?",
-  "a": "Not to sell. A company cannot import a child seat without Canada's national safety mark, and a seat made only for the United States market will not have it.",
+  "a": "Avoid it. A company cannot import a child seat without Canada's national safety mark, and a seat made only for the United States market is unlikely to have one.",
   "more": "The import ban in the child seat rules is written for companies. Provincial seat belt laws decide which seat you may use on the road, so check those before you travel. A seat with the mark meets Canadian standards.",
   "where": "Canada",
   "tags": [
@@ -775,7 +775,7 @@
   "group": "Importing and exporting",
   "q": "Can I import a 25-year-old Japanese car?",
   "a": "Yes. Vehicles made 15 years or more before import are outside the federal safety standards and exempt from the used vehicle ban.",
-  "more": "You still report it, pay duty and tax, and pass your province's inspection. Some provinces have extra rules for right-hand-drive vehicles, so ask the registry before you ship it.",
+  "more": "You still report it, pay duty and tax, and pass your province's inspection. Ask the registry about right-hand-drive vehicles before you ship it, because provincial rules differ.",
   "where": "Canada",
   "tags": [
    "JDM",
@@ -932,7 +932,7 @@
   "group": "Importing and exporting",
   "q": "Can I bring in an electric car made in China?",
   "a": "Only with an import permit, under a yearly quota. The 100% surtax ended on March 1, 2026.",
-  "more": "The quota is 49,000 vehicles a year at a 6.1% duty and grows by 6.5% a year. In practice, permits go to businesses. Vehicles must also meet Canadian safety standards.",
+  "more": "The quota is 49,000 vehicles a year at a 6.1% duty and grows by 6.5% a year. Vehicles must also meet Canadian safety standards.",
   "where": "Canada",
   "tags": [
    "China",
@@ -1657,7 +1657,7 @@
   "group": "Defects and warranties",
   "q": "Can I force the manufacturer to buy back my car?",
   "a": "Sometimes. A CAMVAP arbitrator can order a buyback if the vehicle has less than 60,000 km and 36 months or less in service at the hearing.",
-  "more": "Outside those limits an arbitrator can still order repairs or repayment. In Quebec, a court can cancel the sale of a seriously defective vehicle.",
+  "more": "Outside those limits an arbitrator can still order repairs or repayment. In Quebec, a vehicle that meets the seriously defective test gives you a stronger claim in court.",
   "where": "Canada",
   "tags": [
    "buyback",
@@ -1753,7 +1753,7 @@
   "group": "Loans, liens and towing",
   "q": "Can a mechanic keep my car until I pay?",
   "a": "Yes in Ontario, under the Repair and Storage Liens Act. Other provinces have similar laws with their own steps.",
-  "more": "In Ontario the shop may sell the vehicle once the bill is at least 60 days overdue, after at least 15 days of written notice. If you dispute the bill, the Act has a process for getting the vehicle back by paying money into court.",
+  "more": "In Ontario the shop may sell the vehicle once the bill is at least 60 days overdue, after at least 15 days of written notice. If you dispute the bill, you can apply to court, pay in the full amount claimed or give security, and get the vehicle back while the dispute is settled.",
   "where": "Ontario",
   "tags": [
    "lien",
@@ -1892,7 +1892,7 @@
   "group": "Taxes and business use",
   "q": "Can I claim back the GST on a car for my business?",
   "a": "Partly. A registrant's credit is limited by the same price ceiling that income tax uses.",
-  "more": "If you are a sole proprietor or in a partnership, you get the full credit only if the vehicle is used exclusively in commercial activities. Otherwise the credit follows the depreciation you claim each year. A corporation has different rules.",
+  "more": "If you are a sole proprietor or in a partnership, you get the full credit only if the vehicle is used exclusively in commercial activities. Otherwise the credit follows the depreciation you claim each year. This test applies to individuals and partnerships, not corporations.",
   "where": "Canada",
   "tags": [
    "input tax credit",
@@ -2084,7 +2084,7 @@
   "group": "Running a dealership or repair shop",
   "q": "What must a dealership do with a copy of a customer's driver's licence?",
   "a": "Collect it only for a purpose a reasonable person would accept, keep it safe, and tell people about a serious breach.",
-  "more": "You need valid consent. If a breach creates a real risk of significant harm, report it to the Privacy Commissioner and tell the people affected. Keep a record of every breach. Quebec, British Columbia and Alberta have their own private sector privacy laws.",
+  "more": "You need valid consent. If a breach creates a real risk of significant harm, report it to the Privacy Commissioner and tell the people affected. Keep a record of every breach. Businesses in Quebec, British Columbia and Alberta are generally exempt from the federal law for what they do inside the province, where a provincial privacy law applies instead.",
   "where": "Canada",
   "tags": [
    "privacy",
@@ -2092,6 +2092,18 @@
    "breach"
   ],
   "cites": [
+   {
+    "doc": "reg:SOR-2003-374",
+    "label": "Organizations in the Province of Quebec Exemption Order"
+   },
+   {
+    "doc": "reg:SOR-2004-220",
+    "label": "Organizations in the Province of British Columbia Exemption Order"
+   },
+   {
+    "doc": "reg:SOR-2004-219",
+    "label": "Organizations in the Province of Alberta Exemption Order"
+   },
    {
     "doc": "act:P-8.6",
     "section": "5(3)",
@@ -2127,6 +2139,11 @@
    "driving time"
   ],
   "cites": [
+   {
+    "doc": "reg:SOR-2005-313",
+    "section": "11",
+    "label": "Commercial Vehicle Drivers Hours of Service Regulations, s. 11"
+   },
    {
     "doc": "reg:SOR-2005-313",
     "section": "12",

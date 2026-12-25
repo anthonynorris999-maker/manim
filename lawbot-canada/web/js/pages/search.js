@@ -16,9 +16,10 @@ export default async function search(route) {
       ${me.recent.length > 0 && html`<h2>Opened lately</h2><ul class="feed plain">${me.recent.slice(0, 8).map((r) => html`<li><a href="${url.doc(r.target)}">${ic('clock')}<span><b>${r.title}</b><small>${r.sub}</small></span></a></li>`)}</ul>`}`;
     const { r, a } = got, qs = (a.questions || []).filter((x) => !f.topic || x.topic === f.topic).slice(0, 4), terms = (a.terms || []).slice(0, 3), fk = r.facets?.kind || {}, ft = r.facets?.topic || {};
     return html`<div class="s-grid"><div class="s-main">
+        ${(r.corrected || a.corrected) && html`<p class="fixed">Nothing matched “${f.q}”, so these are results for <b>${r.corrected || a.corrected}</b>.</p>`}
         ${qs.length > 0 && html`<section class="s-q"><h2>Answered questions</h2>${qs.map((q, i) => questionCard(q, { topic: true, open: i === 0 }))}</section>`}
         ${r.titles?.length > 0 && html`<section><h2>Laws with that name</h2><ul class="rows">${r.titles.slice(0, 5).map((d) => lawRow(d))}</ul></section>`}
-        <section><h2>In the text of the law</h2><p class="count" aria-live="polite">${r.total ? html`<b>${plural(r.total, 'place')}</b> found in ${r.tookMs < 1000 ? `${Math.max(1, Math.round(r.tookMs))} thousandths of a second` : `${(r.tookMs / 1000).toFixed(1)} seconds`}` : 'No section has all of those words.'}</p>
+        <section><h2>In the text of the law</h2><p class="count" aria-live="polite">${r.total ? html`<b>${plural(r.total, 'place')}</b> found in ${r.tookMs < 1000 ? `${(Math.max(1, Math.round(r.tookMs)) / 1000).toFixed(3)} seconds` : `${(r.tookMs / 1000).toFixed(1)} seconds`}` : 'No section has all of those words.'}</p>
           <ul class="hits" id="hits">${r.items.map((h) => hitRow(h, f.q))}</ul>${r.total > r.items.length ? html`<button type="button" class="btn" id="s-more">Show more</button>` : ''}
           ${!r.total && !qs.length && !r.titles?.length ? empty('search', `Nothing found for “${f.q}”`, 'Check the spelling, or use fewer words.') : ''}</section></div>
       <aside class="s-side"><h3>Narrow it down</h3>

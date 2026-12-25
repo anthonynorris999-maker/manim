@@ -77,6 +77,11 @@
    "cites": [
     {
      "doc": "reg:SOR-2005-313",
+     "section": "11",
+     "label": "Commercial Vehicle Drivers Hours of Service Regulations, s. 11"
+    },
+    {
+     "doc": "reg:SOR-2005-313",
      "section": "12",
      "label": "Commercial Vehicle Drivers Hours of Service Regulations, s. 12"
     }
@@ -597,7 +602,7 @@
    "id": "emissions-electric",
    "title": "Emissions, fuel and electric vehicles",
    "summary": "The federal electric vehicle sales targets are being removed, but emission standards and provincial rules remain.",
-   "body": "Vehicle emissions fall under the **Canadian Environmental Protection Act, 1999**. It works like the safety law. A company cannot apply the national emissions mark, sell a marked vehicle or import one unless it met the emission standards for its class when it was built. Importers who are not companies must meet most of the same conditions.\n\n**The electric vehicle sales targets.** Regulations made in December 2023 told manufacturers that a rising share of new light vehicles had to be zero-emission: 20% for the 2026 model year, up to 100% for 2035. The government said on February 5, 2026 that it would end them.\n\n- On August 15, 2026 it published a proposal to repeal them.\n- On December 11, 2026 Cabinet made the repeal regulations by order in council.\n- The repeal takes effect on the day the regulations are registered. We could not confirm that date or the registration number.\n\nThe consolidated federal text we hold was still showing the targets in early December 2026. The targets were always a duty on manufacturers and importers, not on drivers or dealers.\n\n**What is left.** The greenhouse gas and air pollutant standards stay. An interim order made on October 13, 2026 suspends the greenhouse gas standards for trailers and keeps other rules in line with United States certification.\n\n**Buying help.** The federal Electric Vehicle Affordability Program started on February 16, 2026. It offers up to $5,000 for a battery electric or fuel cell vehicle and up to $2,500 for a plug-in hybrid.\n\n**Electric vehicles from China.** The 100% surtax ended on March 1, 2026. Imports now need a permit under a yearly quota of 49,000 vehicles at the ordinary 6.1% duty.\n\n**Provinces have their own targets.** British Columbia lowered its 2035 target from 100% to 75% in May 2026. Quebec announced a cut from 100% to 80%.\n\n**Fuel tax.** The federal excise tax on gasoline and diesel is zero for tax payable after April 19, 2026 and before February 2027. Parliament has passed a half rate for February and March 2027, but the text we hold still lists it as not in force.",
+   "body": "Vehicle emissions fall under the **Canadian Environmental Protection Act, 1999**. It works like the safety law: a company cannot apply the national emissions mark, sell a marked vehicle or import one unless it met the emission standards for its class when it was built. Importers who are not companies must meet most of the same conditions.\n\n**The electric vehicle sales targets.** Regulations made in December 2023 told manufacturers that a rising share of new light vehicles had to be zero-emission: 20% for the 2026 model year, up to 100% for 2035. The government said on February 5, 2026 that it would end them.\n\n- On August 15, 2026 it published a proposal to repeal them.\n- On December 11, 2026 Cabinet made the repeal regulations by order in council.\n- The repeal takes effect on the day the regulations are registered. We could not confirm that date or the registration number.\n\nThe consolidated federal text we hold was still showing the targets in early December 2026. The targets were always a duty on manufacturers and importers, not on drivers or dealers.\n\n**What is left.** The greenhouse gas and air pollutant standards stay. An interim order made on October 13, 2026 suspends the greenhouse gas standards for trailers and keeps other rules in line with United States certification.\n\n**Buying help.** The federal Electric Vehicle Affordability Program started on February 16, 2026. It offers up to $5,000 for a battery electric or fuel cell vehicle and up to $2,500 for a plug-in hybrid.\n\n**Electric vehicles from China.** The 100% surtax ended on March 1, 2026. Imports now need a permit under a yearly quota of 49,000 vehicles at the ordinary 6.1% duty.\n\n**Provinces have their own targets.** British Columbia lowered its 2035 target from 100% to 75% in May 2026. Quebec announced a cut from 100% to 80%.\n\n**Fuel tax.** The federal excise tax on gasoline and diesel is zero for tax payable after April 19, 2026 and before February 2027. Parliament has passed a half rate for February and March 2027, but it is not yet in force.",
    "points": [
     {
      "text": "A company cannot apply the national emissions mark to a vehicle or engine, sell a marked one or import one unless it conformed to the emission standards when its main assembly was completed.",
@@ -779,6 +784,11 @@
     {
      "text": "South of latitude 60, nobody may drive after 13 hours of driving time or 14 hours of on-duty time in a day.",
      "cites": [
+      {
+       "doc": "reg:SOR-2005-313",
+       "section": "11",
+       "label": "Commercial Vehicle Drivers Hours of Service Regulations, s. 11"
+      },
       {
        "doc": "reg:SOR-2005-313",
        "section": "12",
