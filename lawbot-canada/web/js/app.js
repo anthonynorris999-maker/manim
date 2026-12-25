@@ -71,6 +71,8 @@ async function swap(route, view, then) {
     set($('#top'), view.top); set($('#page'), view.body);
     $('#page').className = 'wrap page ' + (view.cls || '');
     $$('#side [data-nav]').forEach((a) => { if (a.dataset.nav === (view.nav ?? route.name)) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    // On a phone the menu is a strip wider than the screen: bring the current section into view.
+    const at = $('#side [aria-current]'); for (let s = at?.parentElement; s && s !== document.body; s = s.parentElement) if (s.scrollWidth > s.clientWidth + 1) { s.scrollTo({ left: at.offsetLeft - (s.clientWidth - at.offsetWidth) / 2, behavior: 'smooth' }); break; }
     view.mount?.({ top: $('#top'), page: $('#page'), signal: leave.signal });
     then();
   };

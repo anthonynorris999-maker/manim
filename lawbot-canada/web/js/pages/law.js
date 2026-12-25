@@ -37,7 +37,7 @@ function rowHtml(r, d) {
   const id = d.doc.id;
   if (r.kind === 'heading') return html`<h2 class="hd l${r.level || 1}" id="${r.anchor}" data-ord="${r.ord}">${r.label && html`<span>${r.label}</span> `}${r.title}</h2>`;
   const target = `${id}#${r.label || r.anchor}`, name = r.kind === 'section' ? `s. ${r.label}${r.title ? ': ' + r.title : ''}` : [r.label, r.title].filter(Boolean).join(': ') || 'Preamble';
-  return html`<article class="sec ${r.kind} ${r.flag || ''} ${(r.label || '').length > 5 ? 'long' : ''}" id="${r.anchor}" data-ord="${r.ord}" data-target="${target}" data-title="${name}" data-sub="${d.doc.title}">
+  return html`<article class="sec k-${r.kind} ${r.kind === 'section' ? 'section' : ''} ${r.flag || ''} ${(r.label || '').length > 5 ? 'long' : (r.label || '').length > 4 ? 'mid' : ''}" id="${r.anchor}" data-ord="${r.ord}" data-target="${target}" data-title="${name}" data-sub="${d.doc.title}">
     <header>${r.kind === 'section' ? html`<h3>${r.title || html`<span class="sr">Section ${r.label}</span>`}</h3>` : html`<h3 class="big">${r.label && html`<span>${r.label}</span>`}${r.title || (r.label ? '' : { preamble: 'Preamble' }[r.kind] || '')}</h3>`}
       ${r.flag === 'not_in_force' && html`<span class="tagline stat-wait">Not yet in force</span>`}
       <div class="tools">${isStarred(target) || r.kind !== 'enacts' ? html`${starButton(target)}${fileButton()}<button type="button" class="icb" data-act="note" aria-label="Add a note" title="Add a note">${ic('note', 18)}</button><button type="button" class="icb" data-copy="${r.ord}" aria-label="Copy with its source" title="Copy with its source">${ic('copy', 18)}</button>` : ''}</div></header>

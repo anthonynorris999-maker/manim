@@ -101,7 +101,7 @@ a:hover > .art .rain path, .t-hero .art .rain path { animation-play-state: runni
 .tabs .n { font-weight: 500; font-size: .875rem; opacity: .75; margin-inline-start: 6px; }
 
 /* Reader */
-.crumb { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 16px; color: var(--on-field-2); margin-inline-start: -9px; margin-bottom: 8px; }
+.crumb { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 16px; color: var(--on-field-2); margin-bottom: 8px; } .crumb > .icb:first-child { margin-inline-start: -9px; }
 .crumb .kind { color: #fff; } .live { display: inline-flex; gap: 6px; align-items: center; }
 .top h1 { max-width: 26ch; } .top h1.long { font-size: clamp(1.5rem, 2.5vw, 2.125rem); max-width: 44ch; } .top h1.xlong { font-size: clamp(1.25rem, 1.8vw, 1.5rem); max-width: 72ch; line-height: 1.25; }
 .aka { color: var(--on-field-2); margin-top: 8px; }
@@ -239,7 +239,7 @@ a:hover > .art .rain path, .t-hero .art .rain path { animation-play-state: runni
 }
 @media (max-width: 1000px) {
   .hero { grid-template-columns: minmax(0, 1fr); } .ring { justify-self: center; width: min(100%, 460px); } .split, .split.wide-r, .split.wide-l, .s-grid, .fo { grid-template-columns: minmax(0, 1fr); } .doors { grid-template-columns: minmax(0, 1fr); } .door { min-height: 0; } .billets { grid-template-columns: minmax(0, 1fr); } .s-side { position: static; order: -1; } .s-side .defs, .s-side h3:has(+ .defs), .s-side .defs + a { display: none; } .s-side > h3 { display: none; } .fac { display: flex; flex-wrap: wrap; margin: 0; }
-  .run { grid-template-columns: minmax(0, 1fr); } .run-n { position: static; max-height: none; } .run-n ol { display: none; } .lib-f { grid-template-columns: repeat(3, minmax(0, 1fr)); } .lib-f .find { grid-column: 1 / -1; }
+  .run { grid-template-columns: minmax(0, 1fr); } .run-n { position: static; max-height: none; overflow: visible; padding: 0; } .run-n ol { display: none; } .lib-f { grid-template-columns: repeat(3, minmax(0, 1fr)); } .lib-f .find { grid-column: 1 / -1; }
   .reader.with-sum { grid-template-columns: minmax(0, 1fr); } .reader.with-sum .sum { position: fixed; inset: 0 0 0 auto; z-index: 45; width: min(400px, 94vw); max-height: none; border-radius: 18px 0 0 18px; box-shadow: var(--float); padding-bottom: 90px; } .sum .sum-h { display: flex; justify-content: space-between; align-items: center; } .lawbar { flex-wrap: wrap; } .lawbar .here { display: none; }
 }
 @media (max-width: 720px) {
@@ -273,6 +273,8 @@ a:hover > .art .rain path, .t-hero .art .rain path { animation-play-state: runni
 @media (max-width: 1080px) { .sec { scroll-margin-top: 118px; } }
 @media (max-width: 720px) {
   .p-years span:nth-child(6) { display: none; }
+  .sec.mid .law { grid-template-columns: 3.3rem minmax(0, 1fr); }   .sec.long .law { grid-template-columns: 4.7rem minmax(0, 1fr); } .sec:first-child h3.big { padding-top: 4px; }
+  .sec > header { flex-wrap: wrap; } .sec > header h3 { min-width: min-content; overflow-wrap: normal; }
   table.t.two td, table.t.two td:first-child { width: auto; } .lawbar #cite-btn { display: none; } .lawbar .acts { gap: 2px; }
 }
 .fixed { background: var(--accent-wash); border-radius: 12px; padding: 12px 16px; margin-bottom: 22px; }
