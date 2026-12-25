@@ -96,6 +96,10 @@
    "topics": [],
    "cites": [
     {
+     "doc": "act:CONST-1867",
+     "label": "Constitution Act, 1867"
+    },
+    {
      "url": "https://laws-lois.justice.gc.ca/eng/const/page-1.html",
      "label": "Justice Canada, Constitution Act, 1867",
      "checked": "2026-12-25"
@@ -112,6 +116,11 @@
     "business"
    ],
    "cites": [
+    {
+     "doc": "act:CONST-1867",
+     "label": "Constitution Act, 1867",
+     "section": "3"
+    },
     {
      "url": "https://laws-lois.justice.gc.ca/eng/const/page-1.html",
      "label": "Justice Canada, Constitution Act, 1867",
@@ -1297,6 +1306,11 @@
    ],
    "cites": [
     {
+     "doc": "act:CONST-1867",
+     "label": "Constitution Act, 1867",
+     "section": "91"
+    },
+    {
      "url": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/digest/archive/2018-october-authority.html",
      "label": "Employment and Social Development Canada, authority for the program",
      "checked": "2026-12-25"
@@ -1933,6 +1947,10 @@
    ],
    "cites": [
     {
+     "doc": "act:CONST-1982",
+     "label": "Constitution Act, 1982"
+    },
+    {
      "url": "https://laws-lois.justice.gc.ca/eng/const/page-12.html",
      "label": "Justice Canada, Constitution Act, 1982",
      "checked": "2026-12-25"
@@ -2016,6 +2034,11 @@
     "business"
    ],
    "cites": [
+    {
+     "doc": "act:CONST-1982",
+     "label": "Constitution Act, 1982",
+     "section": "2"
+    },
     {
      "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/43/index.do",
      "label": "Supreme Court of Canada, R. v. Big M Drug Mart (1985)",

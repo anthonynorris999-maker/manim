@@ -1,7 +1,8 @@
 LawBot Canada
 =============
 
-Canadian federal law on your own computer: every Act and regulation in force,
+Canadian federal law on your own computer: the Constitution and Charter,
+every Act and regulation in force,
 Acts as Parliament passed them, and rundowns for cars, insurance and business.
 
 To start
