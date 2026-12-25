@@ -273,6 +273,7 @@ a:hover > .art .rain path, .t-hero .art .rain path { animation-play-state: runni
 @media (max-width: 1080px) { .sec { scroll-margin-top: 118px; } }
 @media (max-width: 720px) {
   .p-years span:nth-child(6) { display: none; }
+  #q-g { flex-wrap: nowrap; overflow-x: auto; margin-inline: calc(var(--gut, 18px) * -1); padding: 4px var(--gut, 18px); scrollbar-width: none; } #q-g .chip { flex: none; }
   .sec.mid .law { grid-template-columns: 3.3rem minmax(0, 1fr); }   .sec.long .law { grid-template-columns: 4.7rem minmax(0, 1fr); } .sec:first-child h3.big { padding-top: 4px; }
   .sec > header { flex-wrap: wrap; } .sec > header h3 { min-width: min-content; overflow-wrap: normal; }
   table.t.two td, table.t.two td:first-child { width: auto; } .lawbar #cite-btn { display: none; } .lawbar .acts { gap: 2px; }
