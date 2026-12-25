@@ -1,0 +1,80 @@
+{
+ "_source": "Rebuilt, not a download: www.parl.ca could not be opened here. Key names as seen in https://www.parl.ca/legisinfo/en/bill/44-1/c-18/json. Seen: Id, titles, status, sponsor, the four dates below, statute year and chapter, publication names. Stage dates repeat those four; the State numbers are made up.",
+ "Id": 11668222,
+ "NumberCode": "C-18",
+ "NumberPrefix": "C",
+ "Number": 18,
+ "ParliamentNumber": 44,
+ "SessionNumber": 1,
+ "IsSessionOngoing": false,
+ "LongTitleEn": "An Act respecting online communications platforms that make news content available to persons in Canada",
+ "ShortTitleEn": "Online News Act",
+ "BillDocumentTypeId": 3,
+ "BillDocumentTypeNameEn": "House Government Bill",
+ "StatusId": 357,
+ "StatusNameEn": "Royal assent received",
+ "StatusNameFr": "Sanction royale reçue",
+ "LatestCompletedMajorStageId": 60046,
+ "LatestCompletedMajorStageNameEn": "Royal assent",
+ "LatestBillEventTypeNameEn": "Royal assent",
+ "SponsorPersonOfficialFirstName": "Pablo",
+ "SponsorPersonOfficialLastName": "Rodriguez",
+ "PassedHouseFirstReadingDateTime": "2022-04-05T10:03:43.88",
+ "PassedHouseThirdReadingDateTime": "2022-12-14T15:10:00",
+ "PassedSenateThirdReadingDateTime": "2023-06-15T16:58:00",
+ "ReceivedRoyalAssentDateTime": "2023-06-22T19:00:00",
+ "StatuteYear": 2023,
+ "StatuteChapter": 23,
+ "BillStages": {
+  "HouseBillStages": [
+   {
+    "BillStageNameEn": "First reading",
+    "ChamberOrganizationId": 1,
+    "State": 4,
+    "StateName": "Completed",
+    "StateNameEn": "Completed",
+    "StateAsOfDate": "2022-04-05T10:03:43.88"
+   },
+   {
+    "BillStageNameEn": "Third reading",
+    "ChamberOrganizationId": 1,
+    "State": 4,
+    "StateName": "Completed",
+    "StateNameEn": "Completed",
+    "StateAsOfDate": "2022-12-14T15:10:00"
+   }
+  ],
+  "SenateBillStages": [
+   {
+    "BillStageNameEn": "Third reading",
+    "ChamberOrganizationId": 2,
+    "State": 4,
+    "StateName": "Completed",
+    "StateNameEn": "Completed",
+    "StateAsOfDate": "2023-06-15T16:58:00"
+   }
+  ],
+  "RoyalAssent": {
+   "BillStageNameEn": "Royal assent",
+   "ChamberOrganizationId": null,
+   "State": 4,
+   "StateName": "Completed",
+   "StateNameEn": "Completed",
+   "StateAsOfDate": "2023-06-22T19:00:00"
+  }
+ },
+ "Publications": [
+  {
+   "PublicationTypeNameEn": "First Reading"
+  },
+  {
+   "PublicationTypeNameEn": "As amended by committee"
+  },
+  {
+   "PublicationTypeNameEn": "As passed by the House of Commons"
+  },
+  {
+   "PublicationTypeNameEn": "Royal Assent"
+  }
+ ]
+}

@@ -329,6 +329,8 @@ type doc struct {
 	sections int
 }
 
+func (d *doc) ref() DocRef { return d.card.DocRef }
+
 type termEntry struct {
 	id    int64
 	term  string

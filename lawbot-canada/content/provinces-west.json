@@ -251,7 +251,7 @@
    "employmentAct": "Employment Standards Act, R.S.B.C. 1996, c. 113",
    "minimumWage": {
     "value": "$18.25 an hour",
-    "effective": "June 1, 2026"
+    "effective": "2026-06-01"
    },
    "salesTax": "GST 5% + PST 7%",
    "consumerAct": "Business Practices and Consumer Protection Act, S.B.C. 2004, c. 2",
@@ -820,7 +820,7 @@
    "employmentAct": "Employment Standards Code, R.S.A. 2000, c. E-9",
    "minimumWage": {
     "value": "$15.00 an hour",
-    "effective": "October 1, 2018"
+    "effective": "2018-10-01"
    },
    "salesTax": "GST 5% only (no provincial sales tax)",
    "consumerAct": "Consumer Protection Act, R.S.A. 2000, c. C-26.3",
@@ -1096,7 +1096,7 @@
   "name": "Saskatchewan",
   "lawSite": {
    "name": "Saskatchewan Publications Centre",
-   "url": "https://publications.saskatchewan.ca/#/products/69362"
+   "url": "https://publications.saskatchewan.ca/"
   },
   "snapshot": "Basic car insurance comes with your licence plates from the public insurer, SGI, and you can choose between No Fault coverage and the right to sue. Sales tax is GST 5% plus PST 6%, and PST applies to used vehicles and most insurance.",
   "auto": {
@@ -1160,7 +1160,7 @@
      ]
     },
     {
-     "text": "Driving an unregistered vehicle means driving without plate insurance. The vehicle can be impounded for 7 days on a second offence within 12 months. We could not confirm the current fine from an official source.",
+     "text": "A vehicle caught on the road unregistered can be impounded for 7 days on a second or later offence within 12 months, and the owner pays the costs. We could not confirm the current fines for driving unregistered or uninsured from an official source.",
      "cites": [
       {
        "url": "https://sgi.sk.ca/handbook/-/knowledge_base/drivers/the-traffic-safety-act",
@@ -1328,7 +1328,7 @@
    "employmentAct": "The Saskatchewan Employment Act, S.S. 2013, c. S-15.1",
    "minimumWage": {
     "value": "$15.70 an hour",
-    "effective": "October 1, 2026"
+    "effective": "2026-10-01"
    },
    "salesTax": "GST 5% + PST 6%",
    "consumerAct": "The Consumer Protection and Business Practices Act, S.S. 2013, c. C-30.2",
@@ -1467,7 +1467,7 @@
     "title": "The Driver Licensing and Suspension Regulations, 2006",
     "citation": "R.R.S. c. T-18.1 Reg 2",
     "url": "https://publications.saskatchewan.ca/api/v1/products/82393/formats/94424/download",
-    "what": "Licence classes, demerit points and suspensions."
+    "what": "Licence classes, demerit points and suspensions. The linked copy is dated January 2016."
    },
    {
     "topic": "automotive",
@@ -1481,7 +1481,7 @@
     "title": "The Automobile Accident Insurance Act",
     "citation": "R.S.S. 1978, c. A-35",
     "url": "https://publications.saskatchewan.ca/api/v1/products/75755/formats/84733/download",
-    "what": "SGI's plate insurance: No Fault, Tort, damage and liability."
+    "what": "SGI's plate insurance: No Fault, Tort, damage and liability. The linked copy may not include recent changes."
    },
    {
     "topic": "insurance",
@@ -1499,9 +1499,9 @@
    },
    {
     "topic": "insurance",
-    "title": "The Saskatchewan Government Insurance Act",
-    "citation": "R.S.S. 1978, c. S-19",
-    "url": "https://publications.saskatchewan.ca/api/v1/products/64116/formats/71388/download",
+    "title": "The Saskatchewan Government Insurance Act, 1980",
+    "citation": "S.S. 1979-80, c. S-19.1",
+    "url": "https://publications.saskatchewan.ca/api/v1/products/846/formats/1329/download",
     "what": "Sets up SGI, the public insurer."
    },
    {
@@ -1596,7 +1596,7 @@
     "benefits": "Personal Injury Protection Plan (PIPP): no-fault care and income benefits, 90% of net income on gross pay up to $123,000 a year",
     "other": "Damage to your own vehicle is covered too, with a $1,000 basic deductible for most vehicles"
    },
-   "fault": "Injury benefits are paid whoever caused the crash. The law says they replace the right to sue for bodily injury. Fault still matters for vehicle damage and driver ratings.",
+   "fault": "Injury benefits are paid whoever caused the crash. The law says they replace the right to sue for bodily injury. Fault still decides who pays your vehicle deductible, and each at-fault claim lowers your Driver Safety Rating by five levels.",
    "uninsured": "Driving without liability insurance is an offence under s. 226(1) of The Highway Traffic Act. The ticket total was $672 in the fine schedule we read (first half of 2026). The schedule was amended in September 2026 and we could not confirm the current amount.",
    "dealers": {
     "name": "MPI Vehicle Safety, for the Registrar of Motor Vehicles",
@@ -1701,6 +1701,11 @@
     }
    ],
    "cites": [
+    {
+     "url": "https://www.mpi.mb.ca/whos-at-fault/",
+     "label": "MPI: Who's at fault",
+     "checked": "2026-12-25"
+    },
     {
      "url": "https://www.mpi.mb.ca/wp-content/uploads/guide-to-autopac.pdf",
      "label": "MPI: 2026 Guide to Autopac",
@@ -1818,7 +1823,7 @@
    "employmentAct": "The Employment Standards Code, C.C.S.M. c. E110",
    "minimumWage": {
     "value": "$16.40 an hour",
-    "effective": "October 1, 2026"
+    "effective": "2026-10-01"
    },
    "salesTax": "GST 5% + RST 7%",
    "consumerAct": "The Consumer Protection Act, C.C.S.M. c. C200, and The Business Practices Act, C.C.S.M. c. B120",
@@ -2095,7 +2100,7 @@
   "name": "Yukon",
   "lawSite": {
    "name": "Yukon Legislation",
-   "url": "https://laws.yukon.ca/cms/table-of-public-statutes.html?view=article&id=261%3Atable-of-public-statutes-t&catid=95"
+   "url": "https://laws.yukon.ca/"
   },
   "snapshot": "Private companies sell car insurance, and an injured person can sue the at-fault driver. There is no territorial sales tax, and the minimum wage goes up with inflation every April.",
   "auto": {
@@ -2106,7 +2111,7 @@
     "url": "https://yukon.ca/en/doing-business/professional-licensing/insurance-professionals-and-companies"
    },
    "minimum": {
-    "liability": "Not confirmed. The amount is set in the Insurance Act, and we could not read it on an official page.",
+    "liability": null,
     "benefits": "Not confirmed. Accident benefits are set in the Insurance Act.",
     "other": "You must carry a proof of insurance card. It can be paper or electronic."
    },
@@ -2154,7 +2159,7 @@
      ]
     },
     {
-     "text": "An electronic proof of insurance card is accepted in Yukon, but keep a paper copy because other places may not accept it.",
+     "text": "Liability insurance is required, but we could not confirm the minimum amount from an official page. An electronic proof of insurance card is accepted in Yukon, but keep a paper copy because other places may not accept it.",
      "cites": [
       {
        "url": "https://yukon.ca/sites/default/files/cs/cs-plra-insurance-bulletin-may282020.pdf",
@@ -2242,7 +2247,7 @@
    "employmentAct": "Employment Standards Act, R.S.Y. 2002, c. 72",
    "minimumWage": {
     "value": "$18.51 an hour",
-    "effective": "April 1, 2026"
+    "effective": "2026-04-01"
    },
    "salesTax": "GST 5% only (no territorial sales tax)",
    "consumerAct": "Consumers Protection Act, R.S.Y. 2002, c. 40",
@@ -2521,7 +2526,7 @@
      ]
     },
     {
-     "text": "The Insurance Act has its own time limits for claims. We could not read their wording, so check the Act before a deadline.",
+     "text": "We could not confirm the time limits for suing an insurer or for lawsuits in general. Check the Insurance Act and the Limitation of Actions Act, or ask a lawyer, before a deadline.",
      "cites": [
       {
        "url": "https://www.justice.gov.nt.ca/en/files/legislation/insurance/insurance.a.pdf",
@@ -2552,7 +2557,7 @@
    "employmentAct": "Employment Standards Act, S.N.W.T. 2007, c. 13",
    "minimumWage": {
     "value": "$17.20 an hour",
-    "effective": "September 1, 2026"
+    "effective": "2026-09-01"
    },
    "salesTax": "GST 5% only (no territorial sales tax)",
    "consumerAct": "Consumer Protection Act, R.S.N.W.T. 1988, c. C-17",
@@ -2737,7 +2742,7 @@
   "name": "Nunavut",
   "lawSite": {
    "name": "Nunavut Legislation",
-   "url": "https://www.nunavutlegislation.ca/en/consolidated-law/current?title=T"
+   "url": "https://www.nunavutlegislation.ca/en/consolidated-law/current"
   },
   "snapshot": "Private companies sell car insurance, and at least $200,000 of liability coverage is required. There is no territorial sales tax, and the minimum wage of $20.17 an hour is among the highest in Canada.",
   "auto": {
@@ -2776,7 +2781,7 @@
      ]
     },
     {
-     "text": "The $200,000 minimum comes from the territory's driver's manual, which is a 2014 edition. The Insurance Act sets the amount.",
+     "text": "The $200,000 minimum comes from the territory's driver's manual, which is a 2014 edition. We could not confirm the fine for driving without insurance.",
      "cites": [
       {
        "url": "https://www.gov.nu.ca/sites/default/files/documents/2022-12/driversmanual_eng.pdf",
@@ -2874,7 +2879,7 @@
    "employmentAct": "Labour Standards Act, C.S.Nu., c. L-10",
    "minimumWage": {
     "value": "$20.17 an hour",
-    "effective": "September 1, 2026"
+    "effective": "2026-09-01"
    },
    "salesTax": "GST 5% only (no territorial sales tax)",
    "consumerAct": "Consumer Protection Act (Nunavut)",
@@ -3027,7 +3032,7 @@
     "title": "Limitation of Actions Act",
     "citation": "C.S.Nu., c. L-100",
     "url": "https://www.nunavutlegislation.ca/en/file-download/download/public/8460",
-    "what": "How long you have to start a lawsuit."
+    "what": "How long you have to start a lawsuit. The linked copy is dated November 8, 2022 and was changed in 2023."
    },
    {
     "topic": "business",

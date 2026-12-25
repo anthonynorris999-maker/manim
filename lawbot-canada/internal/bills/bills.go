@@ -132,6 +132,7 @@ type entry struct {
 	row  record      // from the session list
 	bill ingest.Bill // what we can tell so far
 	own  bool        // bill was made from the bill's own record
+	read bool        // LEGISinfo has nothing more to tell about it
 }
 
 func (r *run) refresh(ctx context.Context, have []ingest.Bill) ([]ingest.Bill, error) {
@@ -179,7 +180,8 @@ func (r *run) refresh(ctx context.Context, have []ingest.Bill) ([]ingest.Bill, e
 		}
 	}
 	if ctx.Err() == nil && len(entries) == 0 {
-		return nil, fmt.Errorf("no bill could be recognised in what LEGISinfo sent: %w", cmp.Or[error](partial, nil))
+		// %v, not %w: this must not pass for a PartialError, which means usable bills.
+		return nil, fmt.Errorf("no bill could be recognised in what LEGISinfo sent: %v", partial)
 	}
 
 	var ask []*entry
@@ -193,7 +195,10 @@ func (r *run) refresh(ctx context.Context, have []ingest.Bill) ([]ingest.Bill, e
 	slices.SortFunc(ask, func(a, b *entry) int {
 		return cmp.Or(b.key.ses.compare(a.key.ses), a.key.num.compare(b.key.num))
 	})
-	partial.Basic = r.details(ctx, ask, over)
+	basic, stopped := r.details(ctx, ask, over)
+	if stopped {
+		partial.Basic = basic
+	}
 
 	for id, b := range saved {
 		if e := entries[id]; e != nil {
@@ -214,7 +219,11 @@ func (r *run) refresh(ctx context.Context, have []ingest.Bill) ([]ingest.Bill, e
 	}
 	sortBills(result)
 
-	r.bar.say(thousands(len(result)) + " bills read")
+	done := thousands(len(result)) + " bills read"
+	if basic > 0 {
+		done += ", " + thousands(basic) + " of them with basic facts only for now"
+	}
+	r.bar.say(done)
 	if err := ctx.Err(); err != nil {
 		return result, err
 	}
@@ -369,9 +378,9 @@ func (r *run) list(ctx context.Context, s session, tries int) ([]record, error) 
 }
 
 // details reads the own record of each bill. It returns how many had to do
-// without because LEGISinfo stopped answering. The odd bill that fails on its
-// own keeps its basic facts and is asked for again next time.
-func (r *run) details(ctx context.Context, ask []*entry, over map[session]bool) (basic int) {
+// without, and whether that is because LEGISinfo stopped answering. The odd bill
+// that fails on its own keeps its basic facts and is asked for again next time.
+func (r *run) details(ctx context.Context, ask []*entry, over map[session]bool) (basic int, stopped bool) {
 	r.bar.plan(r.bar.count() + len(ask))
 	ctx, stop := context.WithCancel(ctx)
 	defer stop()
@@ -385,13 +394,14 @@ func (r *run) details(ctx context.Context, ask []*entry, over map[session]bool) 
 		case ctx.Err() != nil:
 			return
 		case err == nil:
-			e.bill, e.own = convert(e.key, merge(e.row, own), over[e.key.ses], true), true
+			e.bill = convert(e.key, merge(e.row, own), over[e.key.ses], true)
+			e.own, e.read = true, true
 			answered.Add(1)
 			silent.Store(0)
 		case missing(err) && answered.Load() > 0:
 			// Other bills have a record of their own and this one has none: the row
 			// in the list is all there is.
-			e.bill = convert(e.key, e.row, over[e.key.ses], true)
+			e.bill, e.read = convert(e.key, e.row, over[e.key.ses], true), true
 			silent.Store(0)
 		default:
 			if silent.Add(1) >= giveUpAfter {
@@ -401,15 +411,12 @@ func (r *run) details(ctx context.Context, ask []*entry, over map[session]bool) 
 		}
 		r.bar.step(e.key.name())
 	})
-	if !gaveUp.Load() {
-		return 0
-	}
 	for _, e := range ask {
-		if !detailed(e.bill) {
+		if !e.read {
 			basic++
 		}
 	}
-	return basic
+	return basic, gaveUp.Load() || basic > 0 && answered.Load() == 0
 }
 
 // own reads one bill's own record.

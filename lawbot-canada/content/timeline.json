@@ -3,7 +3,7 @@
  "coverage": [
   {
    "period": "1867 to 1984",
-   "what": "This app does not hold these Acts as they were first passed. It holds only the old Acts that are still on the books, in their current wording, such as the Manitoba-era Oaths of Allegiance rules and the National Battlefields at Quebec Act. For everything else in this period the app gives you this timeline, not the text.",
+   "what": "This app does not hold these Acts as they were first passed. It holds only the old Acts that are still on the books, in their current wording, such as an 1870 Act on works on the Ottawa River and the National Battlefields at Quebec Act. For everything else in this period the app gives you this timeline, not the text.",
    "where": "The original Acts, the revised statutes, the bills and the debates exist mainly as scanned pages on Canadiana and the Canadian Parliamentary Historical Resources site. Scans can be read, but this app cannot search them.",
    "cites": [
     {
@@ -20,6 +20,10 @@
      "url": "https://parl.canadiana.ca/browse",
      "label": "Canadian Parliamentary Historical Resources (scans)",
      "checked": "2026-12-25"
+    },
+    {
+     "doc": "act:O-9.5",
+     "label": "An Act respecting certain Works on the Ottawa River"
     },
     {
      "doc": "act:N-3.4",
@@ -269,13 +273,13 @@
   {
    "date": "1870-05-12",
    "title": "An 1870 Act that is still on the books",
-   "detail": "Parliament passes a small Ontario boundaries-era statute that still appears in today's list of federal Acts. It is the oldest Act whose text is in this app.",
+   "detail": "Parliament passes An Act respecting certain Works on the Ottawa River. It is still in force and is the oldest Act of Parliament in this app.",
    "kind": "act",
    "topics": [],
    "cites": [
     {
      "doc": "act:O-9.5",
-     "label": "Act of 1870 still in the consolidated statutes"
+     "label": "An Act respecting certain Works on the Ottawa River"
     }
    ]
   },
@@ -315,6 +319,65 @@
    ]
   },
   {
+   "date": "1871-07-20",
+   "title": "British Columbia joins Canada",
+   "detail": "British Columbia becomes the sixth province.",
+   "kind": "constitution",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://www.bac-lac.gc.ca/eng/discover/politics-government/canadian-confederation/Pages/british-columbia-1871.aspx",
+     "label": "Library and Archives Canada, British Columbia (1871)",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1872-06-14",
+   "title": "Trade Unions Act",
+   "detail": "Parliament declares that a union is not an illegal conspiracy just because it restrains trade. A companion Act keeps many picketing and strike tactics criminal.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/14610/index.do",
+     "label": "Supreme Court of Canada, Saskatchewan Federation of Labour v. Saskatchewan (2015)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/origins-of-labour-day-feature",
+     "label": "The Canadian Encyclopedia, Origins of Labour Day",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.canlii.org/w/canlii/1995CanLIIDocs148.pdf",
+     "label": "CanLII, Labour and the Liberal State",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1873-05-23",
+   "title": "The North-West Mounted Police",
+   "detail": "Parliament passes an Act for a mounted police force in the North-West Territories. The force later becomes the Royal Canadian Mounted Police.",
+   "kind": "institution",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/timeline/the-law",
+     "label": "The Canadian Encyclopedia, timeline: The Law",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/north-west-mounted-police",
+     "label": "The Canadian Encyclopedia, North-West Mounted Police",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
    "date": "1873-07-01",
    "title": "Prince Edward Island joins Canada",
    "detail": "The Island becomes the seventh province.",
@@ -339,6 +402,77 @@
      "url": "https://www.scc-csc.ca/150/expo_eng.html",
      "label": "Supreme Court of Canada, 150th anniversary exhibition",
      "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1875-07-01",
+   "title": "First federal Superintendent of Insurance",
+   "detail": "John Bradford Cherriman takes office as superintendent of insurance, a post Parliament created that year to watch over insurance companies. Today's Superintendent of Financial Institutions carries on that work.",
+   "kind": "institution",
+   "topics": [
+    "insurance",
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://www.biographi.ca/en/bio/cherriman_john_bradford_13E.html",
+     "label": "Dictionary of Canadian Biography, John Bradford Cherriman",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://cbr.cba.org/index.php/cbr/article/download/2048/2048",
+     "label": "Canadian Bar Review, legislation and life insurance in Canada",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1876-04-12",
+   "title": "Indian Act",
+   "detail": "Parliament joins earlier laws about First Nations into one Act that gives the government wide control over their lives, lands and status. It has been changed many times and is still in force.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://publications.gc.ca/collections/collection_2017/aanc-inac/R32-342-1984-eng.pdf",
+     "label": "Government of Canada, history of the Indian Act",
+     "checked": "2026-12-25"
+    },
+    {
+     "doc": "act:I-5",
+     "label": "Indian Act (today's version)"
+    }
+   ]
+  },
+  {
+   "date": "1881-02-16",
+   "title": "The Canadian Pacific Railway Company is incorporated",
+   "detail": "The company gets its charter under the first Act of 1881, along with $25 million, 25 million acres of land and tax concessions to build a line to the Pacific.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/canadian-pacific-railway",
+     "label": "The Canadian Encyclopedia, Canadian Pacific Railway",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1882-05-17",
+   "title": "Port Warden Act for Montreal",
+   "detail": "Parliament updates the law on the port warden, who inspects ships and cargo at the Harbour of Montreal. The Act is still in force.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:O-2.6",
+     "label": "Act on the Port Warden for the Harbour of Montreal"
     }
    ]
   },
@@ -413,6 +547,27 @@
    ]
   },
   {
+   "date": "1907-03-22",
+   "title": "Industrial Disputes Investigation Act",
+   "detail": "Workers and employers in mines and public utilities must go through conciliation before a strike or lockout.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Report_of_the_Department_of_Labour_for_the_fiscal_year_ending_March_31,_1920._(IA_1921v57i9p37_1591).pdf",
+     "label": "Department of Labour, annual report 1919-20 (scan)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://digitalcommons.law.buffalo.edu/cgi/viewcontent.cgi?article=2491&context=buffalolawreview",
+     "label": "Buffalo Law Review, public interest labour disputes in Canada",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
    "date": "1908-03-17",
    "title": "National Battlefields at Quebec Act",
    "detail": "Parliament sets up a commission to buy and protect the Plains of Abraham. The Act is still in force.",
@@ -422,6 +577,64 @@
     {
      "doc": "act:N-3.4",
      "label": "National Battlefields at Quebec Act"
+    }
+   ]
+  },
+  {
+   "date": "1909-05-19",
+   "title": "Canadian Red Cross Society Act",
+   "detail": "Parliament incorporates the Canadian Red Cross Society. The Act is still in force.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "act:C-22.4",
+     "label": "Canadian Red Cross Society Act"
+    }
+   ]
+  },
+  {
+   "date": "1917-09-20",
+   "title": "First federal income tax, and votes for some women",
+   "detail": "The Income War Tax Act gets royal assent as a wartime measure. The same day the Wartime Elections Act gives the vote to female relatives of soldiers and takes it from many citizens born in enemy countries.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/income-tax",
+     "label": "The Canadian Encyclopedia, Income Tax in Canada",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://thecanadianencyclopedia.ca/en/timeline/womens-suffrage",
+     "label": "The Canadian Encyclopedia, timeline: Women's Suffrage",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.elections.ca/content.aspx?section=vot&dir=bkg&document=mils&lang=e",
+     "label": "Elections Canada, milestones",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1918-05-24",
+   "title": "Women win the federal vote",
+   "detail": "Women aged 21 and over may vote in federal elections. Many people are still shut out because of race or because they have status under the Indian Act.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://lop.parl.ca/en/parlinfo/elections/womenvote",
+     "label": "Library of Parliament, Women's Right to Vote in Canada",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/suffrage",
+     "label": "The Canadian Encyclopedia, Women's Suffrage in Canada",
+     "checked": "2026-12-25"
     }
    ]
   },
@@ -443,6 +656,35 @@
      "url": "https://lop.parl.ca/sites/PublicWebsite/default/en_CA/ResearchPublications/202310E",
      "label": "Library of Parliament, paper 2023-10-E",
      "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1920-07-01",
+   "title": "Life insurance for returned soldiers",
+   "detail": "The Returned Soldiers' Insurance Act lets veterans of the First World War and their widows buy life insurance from the federal government.",
+   "kind": "act",
+   "topics": [
+    "insurance"
+   ],
+   "cites": [
+    {
+     "doc": "act:R-7.4",
+     "label": "Returned Soldiers' Insurance Act",
+     "section": "3"
+    }
+   ]
+  },
+  {
+   "date": "1921-05-03",
+   "title": "Lake of the Woods Control Board Act",
+   "detail": "Canada and Ontario set up a joint board to control water levels in the Lake of the Woods. The Act is still in force.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "act:T-10.4",
+     "label": "The Lake of the Woods Control Board Act, 1921"
     }
    ]
   },
@@ -472,6 +714,67 @@
     {
      "doc": "act:A-10.6",
      "label": "Alberta Natural Resources Act"
+    }
+   ]
+  },
+  {
+   "date": "1931-12-11",
+   "title": "Statute of Westminster",
+   "detail": "The British Parliament gives up its power to make law for Canada unless Canada asks. Changes to the main constitutional Acts still have to be made in London until 1982.",
+   "kind": "constitution",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/statute-of-westminster-canadas-declaration-of-independence-feature",
+     "label": "The Canadian Encyclopedia, Statute of Westminster",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/const/page-12.html",
+     "label": "Justice Canada, Constitution Act, 1982",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1932-05-26",
+   "title": "New federal insurance laws",
+   "detail": "After the courts strike down earlier federal rules, three new Acts take effect. They cover the Department of Insurance, Canadian and British insurers, and foreign insurers.",
+   "kind": "act",
+   "topics": [
+    "insurance",
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://cbr.cba.org/index.php/cbr/article/download/1270/1270",
+     "label": "Canadian Bar Review, The Regulation of Insurance (1946)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://cbr.cba.org/index.php/cbr/article/download/2048/2048",
+     "label": "Canadian Bar Review, legislation and life insurance in Canada",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1934-07-03",
+   "title": "Bank of Canada Act",
+   "detail": "Royal assent is given to the Act creating a central bank. The Bank of Canada opens on 11 March 1935 with private shareholders and becomes fully government-owned in 1938.",
+   "kind": "institution",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://www.bankofcanada.ca/about/our-history/",
+     "label": "Bank of Canada, Our history",
+     "checked": "2026-12-25"
+    },
+    {
+     "doc": "act:B-2",
+     "label": "Bank of Canada Act (today's version)"
     }
    ]
   },
@@ -512,6 +815,27 @@
     {
      "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/N.html",
      "label": "Justice Canada, Table of Public Statutes, N",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1949-12-10",
+   "title": "Trans-Canada Highway Act",
+   "detail": "Parliament agrees to share with the provinces the cost of a highway from coast to coast.",
+   "kind": "act",
+   "topics": [
+    "automotive"
+   ],
+   "cites": [
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/trans-canada-highway",
+     "label": "The Canadian Encyclopedia, Trans-Canada Highway",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Saskatchewan_Highway_1",
+     "label": "Wikipedia, Saskatchewan Highway 1 (gives the date and chapter)",
      "checked": "2026-12-25"
     }
    ]
@@ -575,6 +899,45 @@
    ]
   },
   {
+   "date": "1954-07-01",
+   "title": "Trade Marks Act",
+   "detail": "A new Act replaces the Unfair Competition Act and still forms the base of today's trademark law. It had been passed in 1953.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://lawjournal.mcgill.ca/article/trade-mark-expungement-under-canadian-law/",
+     "label": "McGill Law Journal, trademark expungement",
+     "checked": "2026-12-25"
+    },
+    {
+     "doc": "act:T-13",
+     "label": "Trademarks Act (today's version)"
+    }
+   ]
+  },
+  {
+   "date": "1960-07-01",
+   "title": "First Nations people can vote without losing their status",
+   "detail": "First Nations people with status gain the right to vote in federal elections and keep their status and treaty rights.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://thecanadianencyclopedia.ca/en/timeline/voting-rights-in-canada",
+     "label": "The Canadian Encyclopedia, timeline: Voting Rights",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.elections.ca/content.aspx?section=vot&dir=bkg&document=mils&lang=e",
+     "label": "Elections Canada, milestones",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
    "date": "1960-08-10",
    "title": "Canadian Bill of Rights",
    "detail": "Parliament passes a bill of rights for federal laws. It is an ordinary Act, not part of the Constitution, and it is still in force.",
@@ -584,6 +947,27 @@
     {
      "doc": "act:C-12.3",
      "label": "Canadian Bill of Rights"
+    }
+   ]
+  },
+  {
+   "date": "1962-09-03",
+   "title": "The Trans-Canada Highway is officially opened",
+   "detail": "Prime Minister John Diefenbaker opens the highway at Rogers Pass, British Columbia. Work to finish it to the promised standard goes on for years.",
+   "kind": "milestone",
+   "topics": [
+    "automotive"
+   ],
+   "cites": [
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/trans-canada-highway",
+     "label": "The Canadian Encyclopedia, Trans-Canada Highway",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://niche-canada.org/2012/09/11/opening-the-trans-canada-highway/",
+     "label": "Network in Canadian History and Environment, Opening the Trans-Canada Highway",
+     "checked": "2026-12-25"
     }
    ]
   },
@@ -605,6 +989,48 @@
     {
      "url": "https://www.wto.org/english/tratop_e/dispu_e/2823d.pdf",
      "label": "World Trade Organization, panel report on Canada's auto measures",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1969-06-27",
+   "title": "Criminal Law Amendment Act, 1968-69",
+   "detail": "Royal assent is given to a huge criminal law bill. It eases the law on homosexuality, abortion and lotteries and makes it a crime to drive with more than 80 mg of alcohol in 100 mL of blood.",
+   "kind": "act",
+   "topics": [
+    "automotive"
+   ],
+   "cites": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Criminal_Law_Amendment_Act,_1968%E2%80%9369",
+     "label": "Wikipedia, Criminal Law Amendment Act, 1968-69",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/impaired-driving",
+     "label": "The Canadian Encyclopedia, Impaired Driving",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1969-12-01",
+   "title": "The breathalyzer law begins",
+   "detail": "Driving over the 0.08 limit becomes an offence, and so does refusing to give a breath sample. In 1970 the Supreme Court of Canada rules that the law was properly brought into force.",
+   "kind": "milestone",
+   "topics": [
+    "automotive"
+   ],
+   "cites": [
+    {
+     "url": "https://www.canlii.org/en/ca/scc/doc/1970/1970canlii129/1970canlii129.html",
+     "label": "Supreme Court of Canada, 1970 reference on the breathalyzer law",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://lop.parl.ca/staticfiles/PublicWebsite/Home/ResearchPublications/LegislativeSummaries/PDF/42-1/c46-e.pdf",
+     "label": "Library of Parliament, legislative summary of Bill C-46",
      "checked": "2026-12-25"
     }
    ]
@@ -644,6 +1070,19 @@
    ]
   },
   {
+   "date": "1977-07-14",
+   "title": "James Bay and Northern Quebec settlement becomes law",
+   "detail": "Parliament approves the land claim agreement with the Cree and Inuit of northern Quebec.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "act:J-0.3",
+     "label": "James Bay and Northern Quebec Native Claims Settlement Act"
+    }
+   ]
+  },
+  {
    "date": "1982-04-17",
    "title": "Constitution Act, 1982 and the Charter",
    "detail": "Canada takes full control of its Constitution. The Canadian Charter of Rights and Freedoms becomes part of it, and laws that break it can be struck down.",
@@ -661,14 +1100,43 @@
   },
   {
    "date": "1984-06-14",
-   "title": "Cree-Naskapi (of Quebec) Act",
+   "title": "Cree and Naskapi local government",
    "detail": "Parliament passes a law on local government for the Cree and Naskapi communities of northern Quebec.",
    "kind": "act",
    "topics": [],
    "cites": [
     {
      "doc": "act:C-45.7",
-     "label": "Cree-Naskapi legislation"
+     "label": "Naskapi and the Cree-Naskapi Commission Act"
+    }
+   ]
+  },
+  {
+   "date": "1984-06-28",
+   "title": "Inuvialuit land claim settlement",
+   "detail": "Parliament approves the Western Arctic claim agreement with the Inuvialuit.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "act:W-6.7",
+     "label": "Western Arctic (Inuvialuit) Claims Settlement Act"
+    }
+   ]
+  },
+  {
+   "date": "1985-04-24",
+   "title": "The Sunday closing law falls",
+   "detail": "In R. v. Big M Drug Mart the Supreme Court strikes down the federal Lord's Day Act of 1906 because it breaks the Charter's freedom of religion.",
+   "kind": "court",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/43/index.do",
+     "label": "Supreme Court of Canada, R. v. Big M Drug Mart (1985)",
+     "checked": "2026-12-25"
     }
    ]
   },
@@ -710,6 +1178,22 @@
      "url": "https://www.ourcommons.ca/documentviewer/en/36-1/JURI/report-21/page-31",
      "label": "House of Commons Justice Committee, report on impaired driving",
      "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1985-12-20",
+   "title": "Payouts after two bank failures",
+   "detail": "Parliament agrees to compensate depositors after the Canadian Commercial Bank and the Northland Bank fail.",
+   "kind": "act",
+   "topics": [
+    "insurance",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:F-11.4",
+     "label": "Financial Institutions Depositors Compensation Act"
     }
    ]
   },
@@ -779,7 +1263,7 @@
   },
   {
    "date": "1988-01-01",
-   "title": "Trucking is opened to competition",
+   "title": "A new federal trucking law",
    "detail": "The Motor Vehicle Transport Act, 1987 takes effect and replaces the 1954 law on trucks and buses that cross provincial borders.",
    "kind": "act",
    "topics": [
@@ -876,7 +1360,7 @@
   {
    "date": "1991-01-01",
    "title": "The GST begins",
-   "detail": "The goods and services tax replaces the hidden federal tax on manufacturers. Parliament had passed it on 17 December 1990 after a long fight in the Senate.",
+   "detail": "The goods and services tax replaces the hidden federal tax on manufacturers. Parliament had passed it on 17 December 1990.",
    "kind": "milestone",
    "topics": [
     "automotive",
@@ -1005,8 +1489,7 @@
    "cites": [
     {
      "doc": "act:N-23.8",
-     "label": "North American Free Trade Agreement Implementation Act",
-     "historical": true
+     "label": "North American Free Trade Agreement Implementation Act"
     },
     {
      "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/N.html",
@@ -1065,7 +1548,7 @@
   {
    "date": "1996-07-01",
    "title": "Canada Transportation Act",
-   "detail": "A new law on rail and air transport takes effect and creates the Canadian Transportation Agency.",
+   "detail": "A new law on rail and air transport takes effect, and the federal regulator becomes the Canadian Transportation Agency.",
    "kind": "act",
    "topics": [
     "business"

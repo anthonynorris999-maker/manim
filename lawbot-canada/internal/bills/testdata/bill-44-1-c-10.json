@@ -1,0 +1,36 @@
+[
+ {
+  "_source": "Rebuilt, not a download: www.parl.ca could not be opened here. Key names as seen in https://www.parl.ca/legisinfo/en/bill/44-1/c-10/json. Seen: sponsor, the two dates of 4 March 2022, statute year and chapter, publication names. Wrapped in a list on purpose: it is not known which form LEGISinfo sends.",
+  "NumberCode": "C-10",
+  "NumberPrefix": "C",
+  "Number": 10,
+  "ParliamentNumber": 44,
+  "SessionNumber": 1,
+  "IsSessionOngoing": false,
+  "LongTitleEn": "An Act respecting certain measures related to COVID-19",
+  "ShortTitleEn": "",
+  "BillDocumentTypeNameEn": "House Government Bill",
+  "StatusNameEn": "Royal assent received",
+  "SponsorPersonId": 89408,
+  "SponsorPersonOfficialFirstName": "Jean-Yves",
+  "SponsorPersonOfficialLastName": "Duclos",
+  "SponsorAffiliationTitleEn": "Minister of Health",
+  "PassedSenateThirdReadingDateTime": "2022-03-04T12:00:00",
+  "ReceivedRoyalAssentDateTime": "2022-03-04T13:00:00",
+  "IsFullLegislativeSummaryAvailable": false,
+  "StatuteYear": 2022,
+  "StatuteChapter": 2,
+  "BillStages": null,
+  "Publications": [
+   {
+    "PublicationTypeNameEn": "First Reading"
+   },
+   {
+    "PublicationTypeNameEn": "As passed by the House of Commons"
+   },
+   {
+    "PublicationTypeNameEn": "Royal Assent"
+   }
+  ]
+ }
+]

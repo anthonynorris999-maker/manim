@@ -24,6 +24,8 @@ type tableRow struct {
 }
 
 func (r *renderer) tableGroup(k *node) {
+	split := r.split // tables inside this table are never cut
+	r.split = nil
 	under := func(c *node) bool { return c.name == "Caption" && c.get("position") == "under" }
 	var after []*node
 	for i, c := range k.kids {
@@ -32,7 +34,7 @@ func (r *renderer) tableGroup(k *node) {
 			continue
 		}
 		if c.name == "table" {
-			r.table(c, nil)
+			r.table(c, split)
 			r.flow(after)
 			after = nil
 			continue
@@ -44,11 +46,9 @@ func (r *renderer) tableGroup(k *node) {
 	r.flow(after)
 }
 
-// split, when not nil, is asked before every body row whether the table should
-// be broken there; it ends the current piece and starts the next one.
-type tableSplit func(r *renderer) bool
-
-func (r *renderer) table(t *node, split tableSplit) {
+// table writes a table. split, when not nil, is asked before every body row
+// whether to cut there; called with cut set, it stores the piece written so far.
+func (r *renderer) table(t *node, split func(*renderer, bool) bool) {
 	if tt := t.child("title"); tt != nil && ink(tt.kids) {
 		r.w.open(`<h4 class="gh">`)
 		r.inline(tt.kids)
@@ -64,7 +64,7 @@ func (r *renderer) table(t *node, split tableSplit) {
 	}
 }
 
-func (r *renderer) tgroup(g *node, split tableSplit) {
+func (r *renderer) tgroup(g *node, split func(*renderer, bool) bool) {
 	rows, headRows, cols := layout(g)
 	if len(rows) == 0 {
 		return
@@ -77,11 +77,11 @@ func (r *renderer) tgroup(g *node, split tableSplit) {
 		r.w.open("<tbody>")
 		busy := 0 // rows still covered by a cell from above
 		for i := headRows; i < len(rows); i++ {
-			if busy == 0 && i > headRows && split != nil && split(nil) {
+			if busy == 0 && i > headRows && split != nil && split(r, false) {
 				r.w.close("</tbody></table></div>")
-				split(r)
+				split(r, true)
 				r.w.open(`<div class="tw"><table>`)
-				r.rows(rows[:headRows], cols, "<thead data-cont>", "</thead>")
+				r.rows(rows[:headRows], cols, `<thead data-cont="1">`, "</thead>")
 				r.w.open("<tbody>")
 			}
 			r.row(rows[i], cols)

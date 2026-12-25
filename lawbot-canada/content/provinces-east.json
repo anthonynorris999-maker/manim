@@ -1727,7 +1727,7 @@
    },
    "minimum": {
     "liability": "$500,000",
-    "benefits": "Section B accident benefits, whoever is at fault: at least up to $50,000 in medical coverage and up to $250 a week for lost income.",
+    "benefits": "Section B accident benefits, whoever is at fault: up to $50,000 for medical costs and up to $250 a week for lost income.",
     "other": "Direct compensation for damage to your vehicle, and coverage for uninsured or unidentified drivers."
    },
    "fault": "Your own insurer pays accident benefits and the vehicle damage you were not at fault for. You can sue the driver at fault for injuries, but pain and suffering for a minor injury is capped.",
@@ -2974,6 +2974,13 @@
     "citation": "C.N.L.R. 1002/96",
     "url": "https://www.assembly.nl.ca/Legislation/sr/Regulations/rc961002.htm",
     "what": "Rules for the garages that do safety inspections."
+   },
+   {
+    "topic": "insurance",
+    "title": "Fault Determination Regulations",
+    "citation": "N.L.R. 57/19",
+    "url": "https://www.assembly.nl.ca/Legislation/sr/regulations/rc190057.htm",
+    "what": "Standard rules for who is at fault in a vehicle insurance claim."
    }
   ]
  }

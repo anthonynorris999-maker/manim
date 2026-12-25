@@ -1,0 +1,83 @@
+{
+ "_source": "Rebuilt, not a download: www.parl.ca could not be opened here. Key names as seen in https://www.parl.ca/legisinfo/en/bill/45-1/c-34/json. Seen: sponsor, riding, the dates (not the times of day), Report stage with State 1, Not reached and no date. The other State numbers are made up.",
+ "NumberCode": "C-34",
+ "NumberPrefix": "C",
+ "Number": 34,
+ "ParliamentNumber": 45,
+ "SessionNumber": 1,
+ "IsSessionOngoing": true,
+ "LongTitleEn": "An Act to enact the Digital Safety Act and the Digital Safety Commission of Canada Act",
+ "ShortTitleEn": "Safe Social Media Act",
+ "BillDocumentTypeNameEn": "House Government Bill",
+ "StatusNameEn": "At consideration in committee in the House of Commons",
+ "SponsorPersonId": 88660,
+ "SponsorPersonOfficialFirstName": "Marc",
+ "SponsorPersonOfficialLastName": "Miller",
+ "SponsorConstituencyNameEn": "Ville-Marie—Le Sud-Ouest—Île-des-Soeurs",
+ "SponsorAffiliationTitleEn": "Minister of Canadian Identity and Culture and Minister responsible for Official Languages",
+ "StatuteYear": null,
+ "StatuteChapter": null,
+ "PassedHouseFirstReadingDateTime": "2026-06-10T15:00:00",
+ "PassedHouseSecondReadingDateTime": "2026-10-29T15:00:00",
+ "LatestBillEventDateTime": "2026-10-29T15:00:00",
+ "ReceivedRoyalAssentDateTime": null,
+ "BillStages": {
+  "HouseBillStages": [
+   {
+    "BillStageNameEn": "First reading",
+    "ChamberOrganizationId": 1,
+    "State": 4,
+    "StateName": "Completed",
+    "StateNameEn": "Completed",
+    "StateAsOfDate": "2026-06-10T15:00:00"
+   },
+   {
+    "BillStageNameEn": "Second reading",
+    "ChamberOrganizationId": 1,
+    "State": 4,
+    "StateName": "Completed",
+    "StateNameEn": "Completed",
+    "StateAsOfDate": "2026-10-29T15:00:00"
+   },
+   {
+    "BillStageNameEn": "Consideration in committee",
+    "ChamberOrganizationId": 1,
+    "State": 2,
+    "StateName": "No activity",
+    "StateNameEn": "No activity",
+    "StateAsOfDate": null
+   },
+   {
+    "BillStageNameEn": "Report stage",
+    "ChamberOrganizationId": 1,
+    "State": 1,
+    "StateName": "Not reached",
+    "StateNameEn": "Not reached",
+    "StateAsOfDate": null
+   }
+  ],
+  "SenateBillStages": [
+   {
+    "BillStageNameEn": "First reading",
+    "ChamberOrganizationId": 2,
+    "State": 1,
+    "StateName": "Not reached",
+    "StateNameEn": "Not reached",
+    "StateAsOfDate": null
+   }
+  ],
+  "RoyalAssent": {
+   "BillStageNameEn": "Royal assent",
+   "ChamberOrganizationId": null,
+   "State": 1,
+   "StateName": "Not reached",
+   "StateNameEn": "Not reached",
+   "StateAsOfDate": null
+  }
+ },
+ "Publications": [
+  {
+   "PublicationTypeNameEn": "First Reading"
+  }
+ ]
+}

@@ -28,8 +28,12 @@ type renderer struct {
 	ct    bool     // the next Text continues the one before a list
 	link  bool     // inside <a>, which cannot nest
 	inP   bool
-	pAt   int                // where the open paragraph starts
-	tail  map[*node][]*node // definition notes to add after this Text
+	pAt   int                              // where the open paragraph starts
+	tail  map[*node][]*node                // definition notes to add after this Text
+	split func(r *renderer, cut bool) bool // where a long table may be cut
+	skip  *node                            // a heading already used as a title
+	want  bool                             // collect defined terms
+	defs  []term
 }
 
 func (b *builder) renderer() *renderer { return &renderer{b: b, w: hw{begin: true}} }
@@ -367,7 +371,10 @@ func (r *renderer) xrefExternal(k *node, next []*node) {
 		}
 		after += n.text
 	}
-	id := r.b.cat.resolve(r.b.d, typ, k.get("link"), title, after)
+	id := r.b.local[normTitle(title)]
+	if id == "" {
+		id = r.b.cat.resolve(r.b.d, typ, k.get("link"), title, after)
+	}
 	if id == "" || id == r.b.d.id {
 		r.tag("<cite>", k, "</cite>")
 		return
@@ -580,6 +587,9 @@ func run(kids []*node, ok func(*node) bool) (hits []*node, used int) {
 // list, and returns how many nodes it used.
 func (r *renderer) block(kids []*node) int {
 	k := kids[0]
+	if k == r.skip {
+		return 1
+	}
 	switch k.name {
 	case "Text":
 		r.text(k)
@@ -895,12 +905,37 @@ func (r *renderer) definition(k *node) {
 			}
 		}
 	}
+	start := len(r.w.b)
 	r.w.open(`<div class="df">`)
 	save, ct := r.level, r.ct
 	r.level, r.ct = max(r.level, 1), false
 	r.flow(rest)
 	r.level, r.ct = save, ct
 	r.w.close("</div>")
+	if r.want && r.quote == 0 {
+		r.defined(k, start)
+	}
+}
+
+// defined records the terms a definition defines, with its plain text.
+func (r *renderer) defined(k *node, start int) {
+	t := k.child("Text")
+	if t == nil {
+		return
+	}
+	text := ""
+	t.walk(func(n *node) bool {
+		if n.name != "DefinedTermEn" {
+			return true
+		}
+		if text == "" {
+			text = plainText(string(r.w.b[start:]))
+		}
+		if s := r.plain(n.kids); s != "" && !strings.Contains(clipBytes(text, len(s)+60), "[Repealed") {
+			r.defs = append(r.defs, term{term: s, text: text})
+		}
+		return false
+	})
 }
 
 // repeatsTerm reports whether the definition's own text opens with the term in
