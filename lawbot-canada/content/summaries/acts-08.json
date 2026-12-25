@@ -726,7 +726,7 @@
   ]
  },
  "act:P-25.7": {
-  "plain": "Lets the federal government back certain mortgage insurance provided by approved insurance companies. If an approved insurer is wound up, the government may pay claims or buy replacement insurance, to support a stable housing finance market. It also sets conditions for insurers to be approved, including capital requirements and fees.",
+  "plain": "Lets the federal government back certain mortgage insurance provided by approved insurance companies. If an approved insurer is wound up, the government must pay certain unpaid claims or arrange replacement insurance, to support a stable housing finance market. It also sets conditions for insurers to be approved, including capital requirements and fees.",
   "who": "Approved mortgage insurers, lenders and, indirectly, home buyers.",
   "points": [
    "Purposes are to support the housing finance market and financial stability and manage related risk (s. 3).",
@@ -777,7 +777,7 @@
   "points": [
    "Importing food that cannot be sold under the Food and Drugs Act is prohibited (s. 4).",
    "Selling food under a recall order is prohibited (s. 5).",
-   "Most offences carry up to $5,000,000 or two years on indictment, with a due diligence defence (s. 39).",
+   "Most offences carry up to $5,000,000, two years in prison, or both on indictment, with a due diligence defence (s. 39).",
    "A judge may order seized items forfeited on an inspector's application (s. 37)."
   ]
  },
@@ -801,12 +801,12 @@
   ]
  },
  "act:S-8.35": {
-  "plain": "Creates a federal tax on certain expensive items, including vehicles, aircraft and boats, above set price thresholds. It covers sales, imports and improvements, and requires registration and returns from those covered. It also provides certificates, rebates and ways for the government to administer and enforce the tax.",
+  "plain": "Creates a federal tax on certain expensive vehicles above a set price threshold. It also covered aircraft and boats, but tax on them is no longer payable where it would become payable after November 4, 2025. It covers sales, imports and improvements, and requires registration and returns from those covered. It also provides certificates, rebates and ways for the government to administer and enforce the tax.",
   "who": "Buyers, sellers and importers of high-priced vehicles, aircraft and vessels.",
   "points": [
    "Tax applies when the taxable amount of a covered item exceeds its price threshold (s. 18).",
    "Tax is generally the lesser of 10% of the taxable amount or 20% of the amount above the threshold (s. 34).",
-   "Some aircraft and vessel importers may apply for a special import certificate (s. 38).",
+   "Tax on aircraft and vessels is not payable if it would become payable after November 4, 2025 (s. 1.1).",
    "The Act binds the federal and provincial Crown (s. 17)."
   ]
  },

@@ -407,7 +407,7 @@
   "group": "Buying and selling privately",
   "q": "What happens if I buy a stolen car without knowing?",
   "a": "You can lose the vehicle and the money, because you do not become the owner of stolen goods just by paying. You commit a crime only if you know it was obtained by crime.",
-  "more": "A missing or altered VIN counts as proof the vehicle was obtained by crime, unless there is evidence to the contrary. Check the number in more than one place and keep records of the sale. If you suspect a problem, call police and do not resell it.",
+  "more": "A removed or obliterated VIN counts as proof the vehicle was obtained by crime, unless there is evidence to the contrary. Check the number in more than one place and keep records of the sale. If you suspect a problem, call police and do not resell it.",
   "where": "Canada",
   "tags": [
    "stolen",
@@ -1225,7 +1225,7 @@
   "topic": "automotive",
   "group": "Impaired and dangerous driving",
   "q": "What happens if I drive while banned?",
-  "a": "It is a separate crime, with up to 10 years on indictment, or a summary conviction.",
+  "a": "If the ban comes from a criminal conviction, driving is a separate crime, with up to 10 years on indictment, or a summary conviction.",
   "more": "You are not guilty if you are registered in your province's ignition interlock program and follow its conditions.",
   "where": "Canada",
   "tags": [
@@ -1550,7 +1550,7 @@
   "group": "Repairs and right to repair",
   "q": "Can a manufacturer refuse to give an independent shop its diagnostic tools?",
   "a": "It can still refuse, but the shop can ask the Competition Tribunal for permission to seek an order.",
-  "more": "Since June 20, 2025, a means of diagnosis or repair is covered by the refusal to deal rules. The shop must show it is substantially affected, that competition is insufficient, that it can meet the usual trade terms and that the refusal harms competition.\n\nQuebec has a direct rule: makers must give owners and their mechanics access to vehicle data for repair.",
+  "more": "Since June 20, 2024, a means of diagnosis or repair is covered by the refusal to deal rules. The shop must show it is substantially affected, that competition is insufficient, that it can meet the usual trade terms and that the refusal harms competition.\n\nQuebec has a direct rule: makers must give owners and their mechanics access to vehicle data for repair.",
   "where": "Canada",
   "tags": [
    "independent shop",
@@ -1856,7 +1856,7 @@
   "group": "Taxes and business use",
   "q": "How much of my car can I write off for my business?",
   "a": "For 2026, the cost of a passenger vehicle is capped at $39,000 before tax, or $61,000 for an eligible zero-emission passenger vehicle. Lease costs are capped at $1,100 a month.",
-  "more": "Interest is capped at $350 a month. For vehicles acquired on or after January 1, 2027, the government announced a $40,000 ceiling. You can deduct only the business share, so keep a mileage log.",
+  "more": "The government announced the $39,000 figure, but the regulation text we hold still shows $38,000. Interest is capped at $350 a month. For vehicles acquired on or after January 1, 2027, the government announced a $40,000 ceiling. You can deduct only the business share, so keep a mileage log.",
   "where": "Canada",
   "tags": [
    "write-off",
@@ -2172,7 +2172,7 @@
   "group": "Trucking and fleets",
   "q": "Do I need an ELD in my truck?",
   "a": "Yes, if you are under the federal hours of service rules, unless an exception applies.",
-  "more": "The exceptions are vehicles under a permit, carriers with an exemption, rentals of 30 days or less, and vehicles made before model year 2000. You can also skip it if you stay within 160 km of your home terminal, return each day, and the carrier keeps time records for six months.",
+  "more": "The exceptions are vehicles under a permit, carriers with an exemption, rentals of 30 days or less that are not extended or renewed, and vehicles made before model year 2000. You can also skip it if you stay within 160 km of your home terminal, return each day, and the carrier keeps time records for six months.",
   "where": "Canada",
   "tags": [
    "ELD",
@@ -2201,7 +2201,7 @@
   "topic": "automotive",
   "group": "Trucking and fleets",
   "q": "Does my pickup need a safety fitness certificate?",
-  "a": "Not if its registered gross weight, with any trailer, is 4,500 kg or less.",
+  "a": "Not if its registered gross weight and its actual weight, with any trailer, are both 4,500 kg or less.",
   "more": "The federal rule covers trucks and trailers over 4,500 kg and buses for more than 10 people, when the business crosses a provincial or national border. Your province may set lower limits.",
   "where": "Canada",
   "tags": [

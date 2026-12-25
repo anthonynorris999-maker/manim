@@ -594,7 +594,7 @@
   "group": "Corporations, directors and shareholders",
   "q": "My business partner owns 60% and is freezing me out. What can I do?",
   "a": "If it is a federal corporation, you can ask a court for an oppression remedy. The court can order almost anything that is fair, including making the majority buy your shares.",
-  "more": "- The test is conduct that is oppressive, unfairly prejudicial or that unfairly disregards your interests.\n- You can also look at the corporation's records, demand a meeting if you hold at least **5%** of the voting shares, or ask permission to sue in the corporation's name.\n- Check your shareholder agreement first. It may set a buy-out price or a way to settle disputes.\n- Provincial corporations have similar remedies in their own Act.\n- Get a lawyer early. These cases turn on documents.",
+  "more": "- The test is conduct that is oppressive, unfairly prejudicial or that unfairly disregards your interests.\n- You can also look at some of the corporation's records, demand a meeting if you hold at least **5%** of the voting shares, or ask permission to sue in the corporation's name.\n- Check your shareholder agreement first. It may set a buy-out price or a way to settle disputes.\n- Provincial corporations have similar remedies in their own Act.\n- Get a lawyer early. These cases turn on documents.",
   "where": "Canada",
   "tags": [
    "minority shareholder",
@@ -849,7 +849,7 @@
   "topic": "business",
   "group": "Not-for-profits and co-operatives",
   "q": "How do I start a co-operative?",
-  "a": "Most co-ops register in one province. To use the federal law, you need at least three people and must carry on business in two or more provinces.",
+  "a": "Most co-ops register in one province. To use the federal law, you need at least three people. The co-op must carry on business in two or more provinces, with a fixed place of business in more than one.",
   "more": "- Members own the co-op. Each member has **one vote**, however many shares they hold.\n- Limits apply to how much can be paid on shares and member loans.\n- Surplus can go back to members based on how much they used the co-op.\n- A federal co-op needs at least three directors and files an annual return.\n- A worker co-op has extra rules.",
   "where": "Canada",
   "tags": [
@@ -858,6 +858,11 @@
    "worker co-op"
   ],
   "cites": [
+   {
+    "doc": "act:C-1.7",
+    "section": "3(2)",
+    "label": "Canada Cooperatives Act, s. 3(2)"
+   },
    {
     "doc": "act:C-1.7",
     "section": "7(1)",
@@ -1339,7 +1344,7 @@
   "topic": "business",
   "group": "Taxes",
   "q": "Is there a tax credit for research and development?",
-  "a": "Yes. The federal SR&ED credit is 35% for a Canadian-controlled private corporation on up to $6 million of eligible spending a year, and 15% for others. The 35% credit can be paid out in cash.",
+  "a": "Yes. The federal SR&ED credit is 35% for a Canadian-controlled private corporation, or an eligible Canadian public corporation, on up to $6 million of eligible spending a year, and 15% for others. The 35% credit can be paid out in cash.",
   "more": "- The work must be a **systematic investigation** in science or technology by experiment or analysis.\n- Routine work, market research, quality control and style changes do not count.\n- The $6 million limit starts to shrink when taxable capital passes **$15 million**.\n- File the claim form within 12 months after your return is due. For a corporation that is 18 months after its year end.\n- Many provinces add their own credit.",
   "where": "Canada",
   "tags": [
@@ -2580,7 +2585,7 @@
   "group": "Privacy, data and email",
   "q": "Do I need consent to email my customers?",
   "a": "Yes. A marketing email or text needs consent, your contact details and an unsubscribe link. If someone bought from you in the last two years, consent is implied.",
-  "more": "- **Express consent** lasts until the person withdraws it. A pre-checked box is risky because you have to prove that the person agreed.\n- **Implied consent:** two years after a purchase, or six months after an inquiry.\n- Receipts, delivery notices, warranty and safety notices do not need consent, but must still identify you.\n- Act on an unsubscribe within **10 business days**.\n- The penalty for a business is up to **$10 million**.",
+  "more": "- **Express consent** lasts until the person withdraws it. A pre-checked box is risky because you have to prove that the person agreed.\n- **Implied consent:** two years after a purchase, or six months after an inquiry.\n- Receipts, delivery notices, warranty and safety notices do not need consent, but must still identify you and include an unsubscribe link.\n- Act on an unsubscribe within **10 business days**.\n- The penalty for a business is up to **$10 million**.",
   "where": "Canada",
   "tags": [
    "CASL",

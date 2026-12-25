@@ -832,7 +832,7 @@
      ]
     },
     {
-     "text": "Commercial vehicles must have an electronic logging device, except those under a permit or exemption, rented for no longer than 30 days, or made before model year 2000.",
+     "text": "Commercial vehicles must have an electronic logging device, except those under a permit or exemption, rented for no longer than 30 days without an extension or renewal, or made before model year 2000.",
      "cites": [
       {
        "doc": "reg:SOR-2005-313",
@@ -960,7 +960,7 @@
      ]
     },
     {
-     "text": "If someone is hurt, dangerous driving, impaired driving, refusal and failure to stop carry up to 14 years on indictment. If someone dies, the maximum is life.",
+     "text": "If someone is hurt, dangerous driving, impaired driving, refusal and failure to stop after a crash carry up to 14 years on indictment. If someone dies, the maximum is life.",
      "cites": [
       {
        "doc": "act:C-46",
@@ -1341,7 +1341,7 @@
    "id": "taxes-tariffs",
    "title": "Taxes, tariffs and buying a car as a business",
    "summary": "Sales tax, the luxury tax, tariffs on vehicles from the United States, and what a business may deduct.",
-   "body": "**Sales tax.** A dealer charges GST or HST. When you trade in a vehicle and do not have to charge tax yourself, tax applies only to the difference. On a private sale there is generally no GST or HST, but most provinces charge their own tax when you register:\n\n- **Ontario:** 13% on the higher of price and wholesale value\n- **British Columbia:** 12% in most cases, on the same kind of test\n- **Quebec:** 9.975% on the higher of price and estimated value\n- **New Brunswick:** 15% on the higher of price and wholesale value\n- **Saskatchewan:** no tax on a used vehicle bought privately for personal or farm use at $5,000 or less\n\n**Luxury tax.** New vehicles priced over $100,000 are taxed at the lesser of 10% of the full price and 20% of the part above $100,000. Boats and aircraft were removed after November 4, 2025, but vehicles were not.\n\n**Other federal charges.** Cars that burn 13 litres or more per 100 km carry an excise tax of $1,000 to $4,000. Air conditioners add $100.\n\n**United States surtax.** Since April 9, 2025, vehicles made in the United States can carry a 25% surtax on import. It covers the whole value if the vehicle does not qualify under the trade agreement. If it qualifies, the Canadian and Mexican content can be taken out. Named automakers have relief for imports up to April 8, 2027.\n\n**Business vehicles.** Deductions are capped. For 2026 the federal limits are:\n\n- $39,000 before tax for the cost of a passenger vehicle\n- $61,000 before tax for an eligible zero-emission passenger vehicle\n- $1,100 a month for a lease\n- $350 a month for interest\n\nThe cost limit rises to $40,000 for vehicles acquired on or after January 1, 2027. Your input tax credit is capped by the same ceiling, and sole proprietors have an extra test. Consumer rights often do not apply to business purchases.",
+   "body": "**Sales tax.** A dealer charges GST or HST. When you trade in a vehicle and do not have to charge tax yourself, tax applies only to the difference. On a private sale there is generally no GST or HST, but most provinces charge their own tax when you register:\n\n- **Ontario:** 13% on the higher of price and wholesale value\n- **British Columbia:** 12% in most cases, on the same kind of test\n- **Quebec:** 9.975% on the higher of price and estimated value\n- **New Brunswick:** 15% on the higher of price and wholesale value\n- **Saskatchewan:** no tax on a used vehicle bought privately for personal or farm use at $5,000 or less\n\n**Luxury tax.** New vehicles priced over $100,000 are taxed at the lesser of 10% of the full price and 20% of the part above $100,000. Boats and aircraft were removed after November 4, 2025, but vehicles were not.\n\n**Other federal charges.** Cars that burn 13 litres or more per 100 km carry an excise tax of $1,000 to $4,000. Air conditioners add $100.\n\n**United States surtax.** Since April 9, 2025, vehicles made in the United States can carry a 25% surtax on import. It covers the whole value if the vehicle does not qualify under the trade agreement. If it qualifies, the Canadian and Mexican content can be taken out. Some importers on an unpublished list have relief for a set number of qualifying vehicles imported up to April 8, 2027.\n\n**Business vehicles.** Deductions are capped. For 2026 the federal limits are:\n\n- $39,000 before tax for the cost of a passenger vehicle, as announced (the regulation text we hold still shows $38,000)\n- $61,000 before tax for an eligible zero-emission passenger vehicle\n- $1,100 a month for a lease\n- $350 a month for interest\n\nThe government has announced a $40,000 cost limit for vehicles acquired on or after January 1, 2027. Your input tax credit is capped by the same ceiling, and sole proprietors have an extra test. Consumer rights often do not apply to business purchases.",
    "points": [
     {
      "text": "GST is 5% of the price of a taxable sale, and provinces with HST add their own part.",
@@ -1804,8 +1804,8 @@
   {
    "id": "repairs-data",
    "title": "Repairs, right to repair and your car's data",
-   "summary": "Estimates and repair warranties by province, the 2024 and 2025 right to repair changes, and who may use your car's data.",
-   "body": "**Repair rules are provincial.** The common pattern is a written estimate, your approval, and a limit on going over it.\n\n- **Ontario:** a written estimate unless you decline it and set a maximum. The bill cannot be more than 10% over. Repairs carry a warranty of 90 days or 5,000 km, whichever comes first.\n- **Manitoba:** a written estimate must be offered for work over $100. The bill can exceed it by 10%, up to $100. The warranty is 90 days or 5,000 km.\n- **Alberta:** written authorization before any work. The bill can exceed a requested estimate by 10%, up to $100.\n- **Quebec:** a written evaluation for work over $100, and the shop cannot charge more. Repairs over $50 are guaranteed for three months or 5,000 km.\n\nWe did not confirm an official repair rule for every other province, so ask before you authorize work.\n\n**Right to repair: two federal changes.** Since November 7, 2024, the **Copyright Act** lets you break a digital lock for the sole purpose of diagnosing, maintaining or repairing a product. You can also do it for someone else. It does not lift the separate ban on selling tools made to break locks.\n\nSince June 20, 2025, the **Competition Act** says a means of diagnosis or repair counts as a product. The Competition Tribunal can order a supplier to make it available, if the business is substantially affected and the other conditions are met. That is a case you must bring, not an automatic right to parts or codes.\n\n**Quebec goes further.** A vehicle maker there must give the owner, a long-term lessee or their mechanic access to the vehicle's data for diagnosis, maintenance or repair.\n\n**Your data.** Cars record location, trips, contacts and driving habits. The federal privacy law requires valid consent and a purpose a reasonable person would accept. A business must report a breach that creates a real risk of significant harm. Before you sell, unpair your phone and reset the system.",
+   "summary": "Estimates and repair warranties by province, the 2024 right to repair changes, and who may use your car's data.",
+   "body": "**Repair rules are provincial.** The common pattern is a written estimate, your approval, and a limit on going over it.\n\n- **Ontario:** a written estimate unless you decline it and set a maximum. The bill cannot be more than 10% over. Repairs carry a warranty of 90 days or 5,000 km, whichever comes first.\n- **Manitoba:** a written estimate must be offered for work over $100. The bill can exceed it by 10%, up to $100. The warranty is 90 days or 5,000 km.\n- **Alberta:** written authorization before any work. The bill can exceed a requested estimate by 10%, up to $100.\n- **Quebec:** a written evaluation for work over $100, and the shop cannot charge more. Repairs over $50 are guaranteed for three months or 5,000 km.\n\nWe did not confirm an official repair rule for every other province, so ask before you authorize work.\n\n**Right to repair: two federal changes.** Since November 7, 2024, the **Copyright Act** lets you break a digital lock for the sole purpose of diagnosing, maintaining or repairing a product. You can also do it for someone else. It does not lift the separate ban on selling tools made to break locks.\n\nSince June 20, 2024, the **Competition Act** says a means of diagnosis or repair counts as a product. The Competition Tribunal can order a supplier to make it available, if the business is substantially affected and the other conditions are met. That is a case you must bring, not an automatic right to parts or codes.\n\n**Quebec goes further.** A vehicle maker there must give the owner, a long-term lessee or their mechanic access to the vehicle's data for diagnosis, maintenance or repair.\n\n**Your data.** Cars record location, trips, contacts and driving habits. The federal privacy law requires valid consent and a purpose a reasonable person would accept. A business must report a breach that creates a real risk of significant harm. Before you sell, unpair your phone and reset the system.",
    "points": [
     {
      "text": "In Ontario, the final repair bill cannot be more than 10% above the estimate, and parts and labour are covered for 90 days or 5,000 km, whichever comes first.",
@@ -2934,7 +2934,7 @@
    ]
   },
   {
-   "what": "Impaired or dangerous driving, refusal or failing to stop, causing bodily harm",
+   "what": "Impaired or dangerous driving, refusal or failing to stop after a crash, with bodily harm",
    "max": "Indictable: 14 years. Summary: $5,000 fine, two years less a day, or both",
    "cites": [
     {
@@ -2945,7 +2945,7 @@
    ]
   },
   {
-   "what": "Impaired or dangerous driving, refusal or failing to stop, causing death",
+   "what": "Impaired or dangerous driving, refusal or failing to stop after a crash, with a death",
    "max": "Indictable: life in prison",
    "cites": [
     {
@@ -3760,9 +3760,9 @@
   },
   {
    "date": "2025-06-20",
-   "title": "Diagnosis and repair added to competition law",
+   "title": "Private cases against deceptive marketing",
    "status": "in force",
-   "detail": "The Competition Tribunal can order a supplier to provide a means of diagnosis or repair. Private parties can ask to bring deceptive marketing cases.",
+   "detail": "Private parties can ask the Competition Tribunal for permission to bring deceptive marketing cases. The rule on access to a means of diagnosis or repair started a year earlier, on June 20, 2024.",
    "cites": [
     {
      "doc": "act:C-34",

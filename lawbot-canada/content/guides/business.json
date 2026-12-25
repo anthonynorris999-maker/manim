@@ -283,12 +283,17 @@
   {
    "value": "$10,000",
    "label": "Cash amount that covered businesses must report",
-   "detail": "It applies to businesses under the money laundering rules, such as real estate brokers, accountants and money services. Cash received in one transaction counts.",
+   "detail": "It applies to businesses under the money laundering rules, such as real estate brokers, accountants and money services. Cash received in one transaction, or from the same person within 24 hours, counts.",
    "cites": [
     {
      "doc": "reg:SOR-2002-184",
      "section": "7(1)",
      "label": "Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations, s. 7(1)"
+    },
+    {
+     "doc": "reg:SOR-2002-184",
+     "section": "126",
+     "label": "Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations, s. 126"
     },
     {
      "doc": "act:P-24.501",
@@ -469,7 +474,7 @@
      ]
     },
     {
-     "text": "The register of individuals with significant control must hold each person's name, date of birth, last known residential address, address for service, citizenship, tax residence, the dates they gained and lost control, and how they hold it.",
+     "text": "The register of individuals with significant control must hold each person's name, date of birth, residential address, address for service, citizenship, tax residence, the dates they gained and lost control, and how they hold it.",
      "cites": [
       {
        "doc": "act:C-44",
@@ -559,7 +564,7 @@
      ]
     },
     {
-     "text": "Shareholders and creditors may look at the corporation's records during usual business hours.",
+     "text": "Shareholders and creditors may look at the corporation's articles, by-laws, shareholder minutes, director notices and share register during usual business hours.",
      "cites": [
       {
        "doc": "act:C-44",
@@ -2120,7 +2125,7 @@
    "id": "trade",
    "title": "Importing, exporting, tariffs and sanctions",
    "summary": "Setting up to import, duties and surtaxes, permits, sanctions, and the yearly report on forced labour.",
-   "body": "Border rules are **federal**.\n\n**Setting up.** A commercial importer needs a business number, an import program account and an account in the online **CARM** portal. You can hire a customs broker, but you stay responsible for the duties and the paperwork.\n\n**At the border.** Report the goods, then declare three things: **tariff classification**, **origin** and **value**. These set the duty. GST applies to most imports too. Keep import records for **six years**.\n\n**Trade agreements.** Goods that meet the origin rules of a deal such as CUSMA, CETA or the CPTPP can enter at a lower or zero duty rate. You need proof of origin.\n\n**Surtaxes.** Canada charges extra duty on listed goods from the **United States**. Since September 2026, one order covers a wide list at 15%, 25% or 50%. Separate orders cover steel, aluminum and vehicles. Other orders cover goods from **China**, some steel from countries over a quota, steel products, wood cabinets and canned vegetables. These lists change often, so check the current order before each shipment. Relief is possible in some cases.\n\n**Exporting.** Goods on the Export Control List need a **permit**, wherever they are going. Some exports must also be reported in writing to the border agency.\n\n**Sanctions.** Federal sanctions bind everyone in Canada. Check that your customer, supplier, bank and shipper are not listed.\n\n**Forced labour.** Goods made even partly with forced or child labour are **banned from import**. Larger companies must also publish a report on this each year by **May 31**.",
+   "body": "Border rules are **federal**.\n\n**Setting up.** A commercial importer needs a business number, an import program account and an account in the online **CARM** portal. You can hire a customs broker, but you stay responsible for the duties and the paperwork.\n\n**At the border.** Report the goods, then declare three things: **tariff classification**, **origin** and **value**. These set the duty. GST applies to most imports too. Keep import records for **six years**.\n\n**Trade agreements.** Goods that meet the origin rules of a deal such as CUSMA, CETA or the CPTPP can enter at a lower or zero duty rate. You need proof of origin.\n\n**Surtaxes.** Canada charges extra duty on listed goods from the **United States**. Since September 2026, one order covers a wide list at 15%, 25% or 50%. Separate orders cover steel, aluminum and vehicles. Other orders cover goods from **China**, some steel from countries over a quota, steel products, wood cabinets and canned vegetables. These lists change often, so check the current order before each shipment. Relief is possible in some cases.\n\n**Exporting.** Goods on the Export Control List need a **permit**. Some of them do not need one if they are going to the United States. Some exports must also be reported in writing to the border agency.\n\n**Sanctions.** Federal sanctions bind everyone in Canada. Check that your customer, supplier, bank and shipper are not listed.\n\n**Forced labour.** Goods made even partly with forced or child labour are **banned from import**. Larger companies must also publish a report on this each year by **May 31**.",
    "points": [
     {
      "text": "All imported goods must be reported to customs.",
@@ -3911,7 +3916,7 @@
    ]
   },
   {
-   "what": "Knowingly filing a false or misleading report, return or notice under the federal corporations law",
+   "what": "Filing a false or misleading report, return or notice under the federal corporations law",
    "max": "Fine of up to $5,000 or six months in jail, or both",
    "cites": [
     {
@@ -4310,7 +4315,7 @@
    ]
   },
   {
-   "what": "Failing to report a suspicious transaction on purpose",
+   "what": "Failing to report a suspicious transaction",
    "max": "On indictment, up to $20 million, or five years in prison, or both",
    "cites": [
     {

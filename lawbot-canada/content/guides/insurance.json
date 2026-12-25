@@ -32,7 +32,7 @@
   {
    "value": "January 1, 2027",
    "label": "Alberta's Care-First start date",
-   "detail": "Crashes on or after this date fall under the new system, with limited rights to sue.",
+   "detail": "Crashes on or after this date fall under the new system, with limited rights to sue. The government confirms this date. The order that brings the law into force was not found when this was checked in December 2026, so confirm it before you rely on it.",
    "cites": [
     {
      "url": "https://www.alberta.ca/automobile-insurance-reform",
@@ -223,7 +223,7 @@
      ]
     },
     {
-     "text": "A foreign insurer cannot insure a risk in Canada without the Superintendent's order. It must keep assets in trust in Canada, at least $5 million to start.",
+     "text": "A foreign insurer cannot do insurance business in Canada without the Superintendent's order. It must keep assets in trust in Canada, at least $5 million to start.",
      "cites": [
       {
        "doc": "act:I-11.8",
@@ -268,7 +268,7 @@
      ]
     },
     {
-     "text": "The federal law has an expiry date. Insurers may not carry on business under the Act after June 30, 2033 unless Parliament renews it.",
+     "text": "The federal law has an expiry date. Insurers may not carry on business under the Act after June 30, 2033 unless Parliament renews it or a short extension in the Act applies.",
      "cites": [
       {
        "doc": "act:I-11.8",
@@ -439,7 +439,7 @@
    "id": "auto-canada",
    "title": "Auto insurance by province: what is mandatory and who pays",
    "summary": "Every province and territory makes auto insurance mandatory. The minimum, the seller and your right to sue all change at the border.",
-   "body": "**Public systems.** ICBC sells basic insurance in British Columbia, SGI in Saskatchewan and Manitoba Public Insurance in Manitoba. In Quebec the SAAQ pays for injuries and private insurers cover damage to property.\n\n**Private systems.** Ontario, Alberta, the Atlantic provinces and the territories use private insurers.\n\n**Minimum liability cover**\n\n- $200,000 in most provinces and all three territories\n- $500,000 in Nova Scotia\n- $500,000 in basic cover in Manitoba\n- $50,000 in Quebec, where injuries fall under the public plan\n\nThese are minimums. A serious injury claim can be far larger, and you owe the difference.\n\n**Your own car.** In Ontario, Quebec, Alberta and the Atlantic provinces, direct compensation means your own insurer pays for the damage that was not your fault. In Ontario the insurer decides fault using fixed rules, whatever the weather or road conditions.\n\n**Your own injuries.** Most systems pay accident benefits no matter who was at fault. The amounts differ widely, and in some places part of the cover is optional.\n\n**Suing**\n\n- **Quebec and Manitoba:** no lawsuits over injuries covered by the public plan.\n- **British Columbia:** only in limited cases, such as when the at-fault driver is convicted of certain Criminal Code offences.\n- **Saskatchewan:** you choose No Fault or Tort cover before a crash.\n- **Ontario:** you can sue, but pain and suffering needs a permanent serious injury. A deductible applies to smaller awards. It is $47,913.01 in 2026 and $49,398.31 in 2027.\n- **Alberta:** you can sue for crashes up to December 31, 2026. After that, only in set cases.",
+   "body": "**Public systems.** ICBC sells basic insurance in British Columbia, SGI in Saskatchewan and Manitoba Public Insurance in Manitoba. In Quebec the SAAQ pays for injuries and private insurers cover damage to property.\n\n**Private systems.** Ontario, Alberta, the Atlantic provinces and the territories use private insurers.\n\n**Minimum liability cover**\n\n- $200,000 in most provinces, the Northwest Territories and Nunavut. Yukon's figure was not confirmed\n- $500,000 in Nova Scotia\n- $500,000 in basic cover in Manitoba\n- $50,000 in Quebec, where injuries fall under the public plan\n\nThese are minimums. A serious injury claim can be far larger, and you owe the difference.\n\n**Your own car.** In Ontario, Quebec, Alberta and the Atlantic provinces, direct compensation means your own insurer pays for the damage that was not your fault. In Ontario the insurer decides fault using fixed rules, whatever the weather or road conditions.\n\n**Your own injuries.** Most systems pay accident benefits no matter who was at fault. The amounts differ widely, and in some places part of the cover is optional.\n\n**Suing**\n\n- **Quebec and Manitoba:** no lawsuits over injuries covered by the public plan.\n- **British Columbia:** only in limited cases, such as when the at-fault driver is convicted of certain Criminal Code offences.\n- **Saskatchewan:** you choose No Fault or Tort cover before a crash.\n- **Ontario:** you can sue, but pain and suffering needs a permanent serious injury. A deductible applies to smaller awards. It is $47,913.01 in 2026 and $49,398.31 in 2027.\n- **Alberta:** you can sue for crashes up to December 31, 2026. After that, only in set cases.",
    "points": [
     {
      "text": "Nova Scotia requires at least $500,000 in third party liability cover.",
@@ -1036,7 +1036,7 @@
    "id": "life-health-travel",
    "title": "Life, health, disability and travel insurance",
    "summary": "Most refusals come down to what was written on the application and how the policy defines a word.",
-   "body": "**The first two years.** Most life insurance policies have a two-year **contestability** period. During it, the insurer can review the application and refuse a claim if an answer was incomplete or wrong. After it, the insurer can contest only for fraud. Most policies also exclude suicide for the first two years.\n\n**Changing your mind.** The industry's own guideline gives you 10 days to cancel a new individual life policy.\n\n**Disability.** Read the definition. **Own occupation** means you cannot do your own job. **Any occupation** means you cannot do any job you are qualified for. Many plans start with the first and switch after 12 or 24 months. That switch is when many benefits stop.\n\n**Travel.** The usual reason for refusal is a **pre-existing condition**. A stability clause says your condition must not have changed for a set time before you leave. A new treatment or a new type or dose of medication can count as a change.\n\n**Genetic tests.** Federal law bans anyone from requiring a genetic test, or its results, as a condition of a contract. An insurer can still ask about diagnosed conditions and family history.\n\n**Work plans.** Some federally regulated employers must insure their long-term disability plans, so the money does not disappear if the employer fails.\n\n**Tax.** Benefits from a wage loss plan are taxable if your employer paid part of the premium. Premiums you pay for a private health plan can count as a medical expense.\n\n**Reading the results.** A denial letter should say which clause was used. Ask for the full policy and the application you signed.",
+   "body": "**The first two years.** Most life insurance policies have a two-year **contestability** period. During it, the insurer can review the application and refuse a claim if an answer was incomplete or wrong. After it, the insurer can contest only for fraud. Most policies also exclude suicide for the first two years.\n\n**Changing your mind.** The industry's own guideline gives you 10 days to cancel a new individual life policy.\n\n**Disability.** Read the definition. **Own occupation** means you cannot do your own job. **Any occupation** means you cannot do any job you are qualified for. Many plans start with the first and switch after 12 or 24 months. That switch is when many benefits stop.\n\n**Travel.** The usual reason for refusal is a **pre-existing condition**. A stability clause says your condition must not have changed for a set time before you leave. A new treatment or a new type or dose of medication can count as a change.\n\n**Genetic tests.** Federal law bans anyone from requiring a genetic test, or its results, as a condition of a contract. An insurer can still ask about diagnosed conditions and family history.\n\n**Work plans.** Federally regulated employers must insure their long-term disability plans, with some exceptions, so the money does not disappear if the employer fails.\n\n**Tax.** Benefits from a wage loss plan are taxable if your employer paid part of the premium. Premiums you pay for a private health plan can count as a medical expense.\n\n**Reading the results.** A denial letter should say which clause was used. Ask for the full policy and the application you signed.",
    "points": [
     {
      "text": "Most life policies have a two-year contestability period. After that the insurer cannot contest except for fraud.",
@@ -1145,7 +1145,7 @@
    "id": "mortgage",
    "title": "Mortgage insurance",
    "summary": "Mortgage default insurance protects the lender, not you, and federal rules decide which mortgages qualify.",
-   "body": "Two very different products share the name.\n\n**Mortgage default insurance** protects the lender if you stop paying. You pay for it, usually by adding the premium to the loan, but it does not cancel your debt. The National Housing Act says so directly: the borrower's obligations are not released by the insurance. It is sold by Canada Mortgage and Housing Corporation (CMHC) and by private insurers approved by the federal government.\n\n**Mortgage life or disability insurance** is creditor insurance. It pays down the loan if you die or become disabled. It is optional and is a separate product.\n\n**When default insurance is needed.** A bank generally cannot make a residential mortgage loan above 80% of the property's value unless the part above that line is insured. The same rule applies to insurers that lend. That is why a down payment under 20% brings a premium.\n\n**What the federal rules require for a high ratio loan** (more than 80% of value):\n\n- The home must be worth less than $1.5 million.\n- The loan cannot exceed 95% of the first $500,000 of value plus 90% of the rest.\n- Amortization is 25 years at most, or 30 years for a first-time buyer or a newly built home.\n- At least one borrower or guarantor needs a credit score of 600 or more, with a small exception for lenders.\n- Housing costs cannot pass 39% of gross income, and all debts together cannot pass 44%, tested at the higher of 5.25% or the contract rate plus 2%.\n- You or a close relative must live in one of the units.\n\n**If a private mortgage insurer fails**, the Minister of Finance must cover the lender's claims under approved policies, less 10% of the original loan. That guarantee protects lenders and the housing market. It is not a benefit paid to homeowners.",
+   "body": "Two very different products share the name.\n\n**Mortgage default insurance** protects the lender if you stop paying. You pay for it, usually by adding the premium to the loan, but it does not cancel your debt. The National Housing Act says so directly: the borrower's obligations are not released by the insurance. It is sold by Canada Mortgage and Housing Corporation (CMHC) and by private insurers approved by the federal government.\n\n**Mortgage life or disability insurance** is creditor insurance. It pays down the loan if you die or become disabled. It is optional and is a separate product.\n\n**When default insurance is needed.** A bank generally cannot make a residential mortgage loan above 80% of the property's value unless the part above that line is insured. The same rule applies to insurers that lend. That is why a down payment under 20% brings a premium.\n\n**What the federal rules require for a high ratio loan** (more than 80% of value):\n\n- The home must be worth less than $1.5 million.\n- The loan cannot exceed 95% of the first $500,000 of value plus 90% of the rest.\n- Amortization is 25 years at most, or 30 years for a first-time buyer or a newly built home.\n- At least one borrower or guarantor needs a credit score of 600 or more, with a small exception for lenders.\n- Housing costs cannot pass 39% of gross income, and all debts together cannot pass 44%, tested at the higher of 5.25% or the contract rate plus 2%.\n- One of the units must be lived in by you, or by someone related to you by marriage, common-law partnership or a parent-child relationship.\n\n**If a private mortgage insurer fails**, the Minister of Finance must cover the lender's claims under approved policies, less 10% of the original loan. That guarantee protects lenders and the housing market. It is not a benefit paid to homeowners.",
    "points": [
     {
      "text": "Insuring a housing loan indemnifies the lender. It does not release or discharge the borrower's obligations.",
@@ -1353,7 +1353,7 @@
      ]
     },
     {
-     "text": "An operator carrying passengers by ship between places in Canada must have liability insurance of at least $250,000 multiplied by the passenger capacity of the ship.",
+     "text": "An operator carrying passengers by ship on a trip that starts and ends in Canada must have liability insurance of at least $250,000 multiplied by the passenger capacity of the ship.",
      "cites": [
       {
        "doc": "reg:SOR-2018-245",
@@ -1513,7 +1513,7 @@
      ]
     },
     {
-     "text": "The Commission can impose a penalty of up to three times your weekly benefit rate for each false statement.",
+     "text": "The Commission can impose a penalty of up to three times your weekly benefit rate for each statement you knew was false. The limit for hiding earnings can be higher.",
      "cites": [
       {
        "doc": "act:E-5.6",
@@ -1628,7 +1628,7 @@
      ]
     },
     {
-     "text": "A federal insurer must become a member of a compensation association designated by the Minister before it insures the public, with limited exceptions.",
+     "text": "A federal insurer that insures the public must be a member of the compensation association the Minister designates for its class of insurance, with limited exceptions.",
      "cites": [
       {
        "doc": "act:I-11.8",
@@ -1880,7 +1880,7 @@
    "body": "**Broker or agent?** An agent sells for one or more insurers. In Ontario a broker is licensed by the Registered Insurance Brokers of Ontario (RIBO) and can shop several insurers. FSRA licenses life agents, general agents and adjusters. In British Columbia the Insurance Council of BC licenses them all. In Quebec it is the Autorité des marchés financiers (AMF).\n\nCheck the licence with the regulator before you pay anyone.\n\n**Taxes on premiums**\n\n- GST and HST do not apply to insurance.\n- Ontario charges 8% retail sales tax on many premiums, including home and group insurance. Mandatory auto insurance and individual life and health policies are exempt.\n- Quebec charges 9%, rising to 9.975% for premiums paid after December 31, 2026.\n- Saskatchewan charges 6% provincial sales tax on taxable insurance contracts.\n\n**How to complain**\n\n1. Write to the insurer's complaint officer. Ask for a **final position letter**.\n2. For home, auto and business insurance, go to the General Insurance OmbudService (GIO).\n3. For life, health, disability and travel, go to the OmbudService for Life and Health Insurance (OLHI).\n4. In Quebec, ask for your file to be sent to the AMF.\n5. Report unfair conduct to the provincial regulator.\n\nThese services are free. They do not replace a lawsuit, and the time limit to sue may keep running, so get legal advice early if the amount is large.",
    "points": [
     {
-     "text": "A federally regulated insurer must have complaint procedures and tell customers how to use them.",
+     "text": "A federal insurer must have complaint procedures, post them on its website and send them in writing to anyone who asks.",
      "cites": [
       {
        "doc": "act:I-11.8",
@@ -1890,7 +1890,7 @@
      ]
     },
     {
-     "text": "It must also belong to an independent complaint organization.",
+     "text": "It must also belong to an independent complaint organization, unless provincial law already puts it under one.",
      "cites": [
       {
        "doc": "act:I-11.8",
@@ -2182,7 +2182,7 @@
      "cites": []
     },
     {
-     "text": "Report all earnings and any time you were away or not available for work. False statements can bring a penalty of up to three times your weekly benefit for each one.",
+     "text": "Report all earnings and any time you were away or not available for work. Statements you know are false can bring a penalty of up to three times your weekly benefit for each one, and hiding earnings can cost more.",
      "cites": [
       {
        "doc": "act:E-5.6",
@@ -2460,8 +2460,8 @@
      "cites": [
       {
        "doc": "act:P-24.501",
-       "section": "5(c)",
-       "label": "Proceeds of Crime (Money Laundering) and Terrorist Financing Act, s. 5(c)"
+       "section": "5(i)",
+       "label": "Proceeds of Crime (Money Laundering) and Terrorist Financing Act, s. 5(i)"
       },
       {
        "doc": "act:P-24.501",
@@ -2823,7 +2823,7 @@
    ]
   },
   {
-   "what": "Unpaid 10% tax on insurance placed abroad (Canada)",
+   "what": "Filing the return late for the 10% tax on insurance placed abroad (Canada)",
    "max": "1% of the unpaid tax plus 0.25% for each month, up to 12 months",
    "cites": [
     {
@@ -2835,7 +2835,7 @@
   },
   {
    "what": "False statement to get EI benefits (Canada)",
-   "max": "Penalty of up to three times the weekly benefit for each act",
+   "max": "Penalty of up to three times the weekly benefit for each act. The limit for hiding earnings can be higher.",
    "cites": [
     {
      "doc": "act:E-5.6",
@@ -3237,17 +3237,6 @@
    ]
   },
   {
-   "term": "Direct compensation",
-   "meaning": "A system where your own insurer pays for damage to your car that was not your fault.",
-   "cites": [
-    {
-     "url": "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/what-standard-auto-insurance-policy",
-     "label": "FSRA: What is in a standard auto insurance policy?",
-     "checked": "2026-12-25"
-    }
-   ]
-  },
-  {
    "term": "Duty to defend",
    "meaning": "The insurer's duty to pay for your defence when a claim might be covered.",
    "cites": [
@@ -3583,7 +3572,7 @@
    "date": "2027-01-01",
    "title": "Alberta Care-First auto insurance starts",
    "status": "passed, not in force",
-   "detail": "The Automobile Insurance Act applies to crashes on or after this date.",
+   "detail": "The Automobile Insurance Act applies to crashes on or after this date. The government confirms this date. The order that brings the law into force was not found when this was checked in December 2026, so confirm it before you rely on it.",
    "cites": [
     {
      "url": "https://www.alberta.ca/automobile-insurance-reform",
