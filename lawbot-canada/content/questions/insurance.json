@@ -347,7 +347,7 @@
   "group": "Car insurance: what you must have",
   "q": "What is Alberta's Care-First auto insurance?",
   "a": "It is Alberta's new auto insurance system for crashes on or after January 1, 2027. Your own insurer pays for treatment and lost income no matter who caused the crash, and most lawsuits against the at-fault driver end.",
-  "more": "**What stays the same.** Private insurers still sell the policies.\n\n**What changes.**\n- Medical, rehabilitation and income benefits are richer and last longer.\n- Suing is limited to set cases, such as when the at-fault driver is convicted of certain serious offences.\n- Disputes with your insurer about care are meant to go to a new Alberta Automobile Care-First Tribunal.\n\nThe law is the Automobile Insurance Act (Bill 47), which received royal assent on May 15, 2025. A crash on or before December 31, 2026 is handled under the old rules.\n\n**Still to confirm.** The government confirms this date. The order that brings the law into force was not found when this was checked in December 2026, so confirm it before you rely on it.",
+  "more": "**What stays the same.** Private insurers still sell the policies.\n\n**What changes.**\n- Medical, rehabilitation and income benefits are richer and last longer.\n- Suing is limited to set cases, such as when the at-fault driver is convicted of certain serious offences.\n- Disputes with your insurer about care are meant to go to a new Alberta Automobile Care-First Tribunal.\n\nThe law is the Automobile Insurance Act (Bill 47), which received royal assent on May 15, 2025. A crash on or before December 31, 2026 is handled under the old rules.\n\n**Start date.** The government confirms this date. News reports say cabinet made the order bringing the law into force in December 2026 (O.C. 420/2026), but we could not open the order itself.",
   "where": "Alberta",
   "tags": [
    "care-first",
@@ -369,6 +369,11 @@
    {
     "url": "https://www.alberta.ca/enabling-better-auto-insurance",
     "label": "Alberta: Enabling better auto insurance (Bill 47)",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://medicinehatnews.com/news/local-news/2026/12/12/albertas-orders-in-council-automobile-insurance-framework-enacted-health-agency-rules-updated-and-lloydminster-libraries-aligned/",
+    "label": "Medicine Hat News, December 12, 2026: Alberta orders in council",
     "checked": "2026-12-25"
    }
   ]
@@ -404,7 +409,7 @@
   "topic": "insurance",
   "group": "Car insurance: what you must have",
   "q": "What is the minimum car insurance in each province?",
-  "a": "The liability minimum is $200,000 in most provinces, the Northwest Territories and Nunavut. Yukon's figure was not confirmed. It is $500,000 in Nova Scotia and $50,000 in Quebec, and Manitoba's basic plan includes $500,000.",
+  "a": "The liability minimum is $200,000 in most provinces and all three territories. It is $500,000 in Nova Scotia and $50,000 in Quebec, and Manitoba's basic plan includes $500,000.",
   "more": "Quebec's amount looks low because the public plan pays for injuries there, so the $50,000 is mainly for property damage.\n\nIf you drive to another province or cause a serious crash, the minimum may not be enough. You owe whatever the policy does not pay.",
   "where": "Canada",
   "tags": [

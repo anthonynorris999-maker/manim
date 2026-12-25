@@ -32,11 +32,16 @@
   {
    "value": "January 1, 2027",
    "label": "Alberta's Care-First start date",
-   "detail": "Crashes on or after this date fall under the new system, with limited rights to sue. The government confirms this date. The order that brings the law into force was not found when this was checked in December 2026, so confirm it before you rely on it.",
+   "detail": "Crashes on or after this date fall under the new system, with limited rights to sue. The government confirms this date. News reports say cabinet made the order bringing the law into force in December 2026 (O.C. 420/2026), but we could not open the order itself.",
    "cites": [
     {
      "url": "https://www.alberta.ca/automobile-insurance-reform",
      "label": "Alberta: Automobile insurance reform",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://medicinehatnews.com/news/local-news/2026/12/12/albertas-orders-in-council-automobile-insurance-framework-enacted-health-agency-rules-updated-and-lloydminster-libraries-aligned/",
+     "label": "Medicine Hat News, December 12, 2026: Alberta orders in council",
      "checked": "2026-12-25"
     }
    ]
@@ -439,7 +444,7 @@
    "id": "auto-canada",
    "title": "Auto insurance by province: what is mandatory and who pays",
    "summary": "Every province and territory makes auto insurance mandatory. The minimum, the seller and your right to sue all change at the border.",
-   "body": "**Public systems.** ICBC sells basic insurance in British Columbia, SGI in Saskatchewan and Manitoba Public Insurance in Manitoba. In Quebec the SAAQ pays for injuries and private insurers cover damage to property.\n\n**Private systems.** Ontario, Alberta, the Atlantic provinces and the territories use private insurers.\n\n**Minimum liability cover**\n\n- $200,000 in most provinces, the Northwest Territories and Nunavut. Yukon's figure was not confirmed\n- $500,000 in Nova Scotia\n- $500,000 in basic cover in Manitoba\n- $50,000 in Quebec, where injuries fall under the public plan\n\nThese are minimums. A serious injury claim can be far larger, and you owe the difference.\n\n**Your own car.** In Ontario, Quebec, Alberta and the Atlantic provinces, direct compensation means your own insurer pays for the damage that was not your fault. In Ontario the insurer decides fault using fixed rules, whatever the weather or road conditions.\n\n**Your own injuries.** Most systems pay accident benefits no matter who was at fault. The amounts differ widely, and in some places part of the cover is optional.\n\n**Suing**\n\n- **Quebec and Manitoba:** no lawsuits over injuries covered by the public plan.\n- **British Columbia:** only in limited cases, such as when the at-fault driver is convicted of certain Criminal Code offences.\n- **Saskatchewan:** you choose No Fault or Tort cover before a crash.\n- **Ontario:** you can sue, but pain and suffering needs a permanent serious injury. A deductible applies to smaller awards. It is $47,913.01 in 2026 and $49,398.31 in 2027.\n- **Alberta:** you can sue for crashes up to December 31, 2026. After that, only in set cases.",
+   "body": "**Public systems.** ICBC sells basic insurance in British Columbia, SGI in Saskatchewan and Manitoba Public Insurance in Manitoba. In Quebec the SAAQ pays for injuries and private insurers cover damage to property.\n\n**Private systems.** Ontario, Alberta, the Atlantic provinces and the territories use private insurers.\n\n**Minimum liability cover**\n\n- $200,000 in most provinces and all three territories\n- $500,000 in Nova Scotia\n- $500,000 in basic cover in Manitoba\n- $50,000 in Quebec, where injuries fall under the public plan\n\nThese are minimums. A serious injury claim can be far larger, and you owe the difference.\n\n**Your own car.** In Ontario, Quebec, Alberta and the Atlantic provinces, direct compensation means your own insurer pays for the damage that was not your fault. In Ontario the insurer decides fault using fixed rules, whatever the weather or road conditions.\n\n**Your own injuries.** Most systems pay accident benefits no matter who was at fault. The amounts differ widely, and in some places part of the cover is optional.\n\n**Suing**\n\n- **Quebec and Manitoba:** no lawsuits over injuries covered by the public plan.\n- **British Columbia:** only in limited cases, such as when the at-fault driver is convicted of certain Criminal Code offences.\n- **Saskatchewan:** you choose No Fault or Tort cover before a crash.\n- **Ontario:** you can sue, but pain and suffering needs a permanent serious injury. A deductible applies to smaller awards. It is $47,913.01 in 2026 and $49,398.31 in 2027.\n- **Alberta:** you can sue for crashes up to December 31, 2026. After that, only in set cases.",
    "points": [
     {
      "text": "Nova Scotia requires at least $500,000 in third party liability cover.",
@@ -572,6 +577,21 @@
       {
        "url": "https://www.mpi.mb.ca/wp-content/uploads/guide-to-autopac.pdf",
        "label": "Manitoba Public Insurance: 2026 Guide to Autopac",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The liability minimum is $200,000 in Yukon, the Northwest Territories and Nunavut. Yukon's figure comes from the Insurance Bureau of Canada.",
+     "cites": [
+      {
+       "url": "https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage/mandatory-auto-insurance-requirements",
+       "label": "Insurance Bureau of Canada: Mandatory auto coverages where you live",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.canlii.org/en/nu/laws/stat/csnu-c-i-40/latest/csnu-c-i-40.html",
+       "label": "Insurance Act (Nunavut)",
        "checked": "2026-12-25"
       }
      ]
@@ -1877,7 +1897,7 @@
    "id": "brokers-taxes-complaints",
    "title": "Brokers, agents, taxes and complaints",
    "summary": "Sellers need a provincial licence, some provinces tax premiums, and free complaint services exist.",
-   "body": "**Broker or agent?** An agent sells for one or more insurers. In Ontario a broker is licensed by the Registered Insurance Brokers of Ontario (RIBO) and can shop several insurers. FSRA licenses life agents, general agents and adjusters. In British Columbia the Insurance Council of BC licenses them all. In Quebec it is the Autorité des marchés financiers (AMF).\n\nCheck the licence with the regulator before you pay anyone.\n\n**Taxes on premiums**\n\n- GST and HST do not apply to insurance.\n- Ontario charges 8% retail sales tax on many premiums, including home and group insurance. Mandatory auto insurance and individual life and health policies are exempt.\n- Quebec charges 9%, rising to 9.975% for premiums paid after December 31, 2026.\n- Saskatchewan charges 6% provincial sales tax on taxable insurance contracts.\n\n**How to complain**\n\n1. Write to the insurer's complaint officer. Ask for a **final position letter**.\n2. For home, auto and business insurance, go to the General Insurance OmbudService (GIO).\n3. For life, health, disability and travel, go to the OmbudService for Life and Health Insurance (OLHI).\n4. In Quebec, ask for your file to be sent to the AMF.\n5. Report unfair conduct to the provincial regulator.\n\nThese services are free. They do not replace a lawsuit, and the time limit to sue may keep running, so get legal advice early if the amount is large.",
+   "body": "**Broker or agent?** An agent sells for one or more insurers. In Ontario a broker is licensed by the Registered Insurance Brokers of Ontario (RIBO) and can shop several insurers. FSRA licenses life agents, general agents and adjusters. In British Columbia the Insurance Council of BC licenses them all. In Quebec it is the Autorité des marchés financiers (AMF).\n\nCheck the licence with the regulator before you pay anyone.\n\n**Taxes on premiums**\n\n- GST and HST do not apply to insurance.\n- Ontario charges 8% retail sales tax on many premiums, including home and group insurance. Mandatory auto insurance and individual life and health policies are exempt.\n- Quebec charges 9%, rising to 9.975% for premiums paid after December 31, 2026.\n- Saskatchewan charges 6% provincial sales tax on taxable insurance contracts.\n- Manitoba charges 7% retail sales tax on some policies, such as group life and disability cover. Autopac, home, and individual life and health policies are exempt.\n- Newfoundland and Labrador charges 15% retail sales tax on many property and liability premiums. Auto and home insurance are exempt.\n\n**How to complain**\n\n1. Write to the insurer's complaint officer. Ask for a **final position letter**.\n2. For home, auto and business insurance, go to the General Insurance OmbudService (GIO).\n3. For life, health, disability and travel, go to the OmbudService for Life and Health Insurance (OLHI).\n4. In Quebec, ask for your file to be sent to the AMF.\n5. Report unfair conduct to the provincial regulator.\n\nThese services are free. They do not replace a lawsuit, and the time limit to sue may keep running, so get legal advice early if the amount is large.",
    "points": [
     {
      "text": "A federal insurer must have complaint procedures, post them on its website and send them in writing to anyone who asks.",
@@ -1965,6 +1985,31 @@
       {
        "url": "https://lautorite.qc.ca/en/professionals/obligations-and-administrative-procedures/complaint-examination/complaint-processing-by-a-business",
        "label": "AMF (Quebec): Complaint processing by a business",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Manitoba's 7% retail sales tax applies to some insurance, such as group life and disability cover. It does not apply to Autopac or home insurance.",
+     "cites": [
+      {
+       "url": "https://www.gov.mb.ca/finance/taxation/pubs/bulletins/061.pdf",
+       "label": "Manitoba Finance: Bulletin 061, insurance",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.gov.mb.ca/finance/taxation/pubs/bulletins/030.pdf",
+       "label": "Manitoba Finance: Bulletin 030, summary of taxable and exempt goods and services",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Newfoundland and Labrador's 15% retail sales tax on premiums does not apply to auto or home insurance.",
+     "cites": [
+      {
+       "url": "https://www.gov.nl.ca/fin/faq/faq-retail-sales-tax-on-inspremiums/",
+       "label": "Government of NL: Retail sales tax on insurance premiums",
        "checked": "2026-12-25"
       }
      ]
@@ -3572,7 +3617,7 @@
    "date": "2027-01-01",
    "title": "Alberta Care-First auto insurance starts",
    "status": "passed, not in force",
-   "detail": "The Automobile Insurance Act applies to crashes on or after this date. The government confirms this date. The order that brings the law into force was not found when this was checked in December 2026, so confirm it before you rely on it.",
+   "detail": "The Automobile Insurance Act applies to crashes on or after this date. The government confirms this date. News reports say cabinet made the order bringing the law into force in December 2026 (O.C. 420/2026), but we could not open the order itself.",
    "cites": [
     {
      "url": "https://www.alberta.ca/automobile-insurance-reform",
@@ -3582,6 +3627,11 @@
     {
      "url": "https://www.alberta.ca/enabling-better-auto-insurance",
      "label": "Alberta: Enabling better auto insurance (Bill 47)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://medicinehatnews.com/news/local-news/2026/12/12/albertas-orders-in-council-automobile-insurance-framework-enacted-health-agency-rules-updated-and-lloydminster-libraries-aligned/",
+     "label": "Medicine Hat News, December 12, 2026: Alberta orders in council",
      "checked": "2026-12-25"
     }
    ]

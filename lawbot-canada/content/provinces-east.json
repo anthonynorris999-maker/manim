@@ -108,7 +108,7 @@
      ]
     },
     {
-     "text": "For 2026, a pain and suffering award is reduced by a deductible of $47,913.01 unless the award is higher than $159,708.71.",
+     "text": "For 2026, a pain and suffering award is reduced by a deductible of $47,913.01 unless the award is higher than $159,708.71. From January 1, 2027 the deductible is $49,398.31 and the cut-off is $164,659.68.",
      "cites": [
       {
        "url": "https://www.fsrao.ca/industry/auto-insurance/regulatory-framework/guidance-auto-insurance/2026-automobile-insurance-indexation-amounts-guidance",
@@ -118,6 +118,11 @@
       {
        "url": "https://www.ontario.ca/laws/statute/90i08",
        "label": "Insurance Act (Ontario), s. 267.5",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.fsrao.ca/industry/auto-insurance/automobile-insurance-indexation-amounts",
+       "label": "FSRA: Automobile insurance indexation amounts",
        "checked": "2026-12-25"
       }
      ]
@@ -1307,7 +1312,7 @@
     "other": "Direct compensation for damage to your vehicle, and coverage for uninsured or unidentified drivers."
    },
    "fault": "Your own insurer pays accident benefits and the vehicle damage you were not at fault for. You can sue the driver at fault for injuries, but pain and suffering for a minor injury is capped.",
-   "uninsured": "A fine of at least $1,000, based on a 2022 copy of the Motor Vehicle Act. Check the current Act.",
+   "uninsured": "A fine of at least $1,000 on conviction.",
    "dealers": {
     "name": "Registrar of Motor Vehicles",
     "url": "https://www.gnb.ca/en/topic/driving-transportation/registration-inspection/mv-dealer-licence.html"
@@ -1736,7 +1741,7 @@
     "name": "Registry of Motor Vehicles",
     "url": "https://novascotia.ca/sns/paal/rmv/paal276.asp"
    },
-   "inspection": "Passenger vehicles must pass a safety inspection every two years. A new vehicle's first periodic inspection is due after three years.",
+   "inspection": "Passenger vehicles must pass a safety inspection every two years. A new vehicle's first periodic inspection is due after three years. A used vehicle also needs an inspection done no more than 30 days before it is transferred to a buyer. The rules changed in October 2026, so check the details with the Registry of Motor Vehicles.",
    "notes": [
     {
      "text": "For accidents in 2026, the most you can get for pain and suffering from a minor injury is $10,862. It was $10,642 in 2025.",
@@ -1794,7 +1799,7 @@
      ]
     },
     {
-     "text": "Driving or owning an uninsured vehicle is an offence under sections 149 and 150 of the Traffic Safety Act, and $5,000 is the most the court can fine. The length of the suspension could not be confirmed from an official page.",
+     "text": "Driving or owning an uninsured vehicle is an offence under sections 149 and 150 of the Traffic Safety Act, and $5,000 is the most the court can fine. The length of the suspension could not be confirmed from an official page, so ask the Registry of Motor Vehicles.",
      "cites": [
       {
        "url": "https://novascotia.ca/just/regulations/regs/2026-223.pdf",
@@ -1843,6 +1848,11 @@
     {
      "url": "https://nslegislature.ca/sites/default/files/legc/statutes/insurance.pdf",
      "label": "Insurance Act (Nova Scotia)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://novascotia.ca/sns/rmv/registration/safeinsp.asp",
+     "label": "Service Nova Scotia: Vehicle safety inspections",
      "checked": "2026-12-25"
     }
    ]
@@ -2227,7 +2237,7 @@
      ]
     },
     {
-     "text": "Driving without insurance is an offence under the Highway Traffic Act. The size of the fine could not be confirmed from an official page, so check section 324 or ask the Highway Safety Division.",
+     "text": "Driving without insurance is an offence under the Highway Traffic Act. The size of the fine could not be confirmed from an official page, so check with the province (Highway Safety Division) before relying on any figure.",
      "cites": [
       {
        "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/h-05-highway_traffic_act.pdf",

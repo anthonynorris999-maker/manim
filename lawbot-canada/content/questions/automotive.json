@@ -1009,7 +1009,7 @@
   "group": "Electric vehicles, emissions and fuel",
   "q": "Is there a federal rebate for buying an electric car?",
   "a": "Yes. The Electric Vehicle Affordability Program offers up to $5,000 for a battery electric or fuel cell vehicle and up to $2,500 for a plug-in hybrid.",
-  "more": "The final transaction value must be $50,000 or less, unless the vehicle was made in Canada. It started on February 16, 2026 and runs to March 31, 2031, or until the money runs out. Leases of at least 12 months can get a share.\n\nFederal pages disagree about the 2027 amounts, so confirm before you sign.",
+  "more": "The final transaction value must be $50,000 or less, unless the vehicle was made in Canada. It started on February 16, 2026 and runs to March 31, 2031, or until the money runs out. Leases of at least 12 months can get a share.\n\nThese amounts stay the same through 2027. Some older federal pages still show a cut to $4,000 and $2,000 on January 1, 2027, which was cancelled.",
   "where": "Canada",
   "tags": [
    "rebate",
@@ -1017,6 +1017,11 @@
    "EVAP"
   ],
   "cites": [
+   {
+    "url": "https://www.canada.ca/en/transport-canada/news/2026/12/federal-government-maintains-electric-vehicle-affordability-program-incentive-amounts-in-2027.html",
+    "label": "Transport Canada news release, December 3, 2026: incentive amounts kept for 2027",
+    "checked": "2026-12-25"
+   },
    {
     "url": "https://tc.canada.ca/en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program/overview",
     "label": "Transport Canada: Electric Vehicle Affordability Program overview",
@@ -1938,7 +1943,7 @@
   "group": "Taxes and business use",
   "q": "What per-kilometre rate can I pay staff tax free in 2026?",
   "a": "73 cents a kilometre for the first 5,000 km and 67 cents after that. The territories get 4 cents more.",
-  "more": "For 2027 the government announced 77 cents for the first 5,000 km in the provinces and 81 cents in the territories.",
+  "more": "For 2027 the government announced 77 cents for the first 5,000 km and 71 cents after that. In the territories it is 81 and 75 cents.",
   "where": "Canada",
   "tags": [
    "mileage",

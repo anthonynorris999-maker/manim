@@ -5637,11 +5637,16 @@
    "date": "Before Parliament",
    "title": "Bill S-8, limits on large cash payments",
    "status": "proposed",
-   "detail": "Introduced in the Senate on November 3, 2026. It would stop almost all businesses, except some such as banks, from accepting cash of $10,000 or more and would limit cash deposits by third parties. We found no later stage.",
+   "detail": "Introduced in the Senate on November 3, 2026. It would stop almost all businesses, except some such as banks, from accepting cash of $10,000 or more and would limit cash deposits by third parties. It passed second reading on November 26, 2026 and went to a Senate committee. We found no later stage.",
    "cites": [
     {
      "url": "https://www.parl.ca/documentviewer/en/45-1/bill/S-8/first-reading",
      "label": "Parliament of Canada: Bill S-8 (45-1), first reading",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.parl.ca/legisinfo/en/bill/45-1/s-8",
+     "label": "Parliament of Canada: Bill S-8 (45-1) progress",
      "checked": "2026-12-25"
     }
    ]
@@ -5815,7 +5820,7 @@
    "date": "2026-06-30",
    "title": "Agreement to recognize each other's rules on goods",
    "status": "in force",
-   "detail": "Governments signed the agreement in November 2025. Each had until June 30, 2026 to bring it into effect. It covers most goods other than food. We could not confirm the status in every province.",
+   "detail": "Governments signed the agreement in November 2025. Each had until June 30, 2026 to bring it into effect. It covers most goods other than food. We could not confirm which provinces have brought it into effect, so check with the province before relying on it.",
    "cites": [
     {
      "url": "https://www.cfta-alec.ca/cmra",
@@ -6133,7 +6138,7 @@
    "date": "2024-06-25",
    "title": "Bigger lifetime capital gains exemption",
    "status": "in force",
-   "detail": "The lifetime limit rose to $1.25 million of gains on qualified small business shares and farm or fishing property. The Act states it as $625,000 of taxable gains. It is indexed to inflation for tax years after 2025, so the 2026 figure is a little higher. We could not confirm the exact 2026 amount on a tax agency page.",
+   "detail": "The lifetime limit rose to $1.25 million of gains on qualified small business shares and farm or fishing property. The Act states it as $625,000 of taxable gains. It is indexed to inflation for tax years after 2025, which brings it to $1.275 million for 2026. It rises again for 2027, so check the current figure before relying on it.",
    "cites": [
     {
      "doc": "act:I-3.3",
@@ -6154,6 +6159,11 @@
      "doc": "act:I-3.3",
      "section": "117.1(2)",
      "label": "Income Tax Act, s. 117.1(2)"
+    },
+    {
+     "url": "https://search.open.canada.ca/qpnotes/record/aafc-aac,AAFC-2026-QP-00023",
+     "label": "Government of Canada: question period note on the lifetime capital gains exemption, 2026",
+     "checked": "2026-12-25"
     }
    ]
   },

@@ -1298,8 +1298,8 @@
   "topic": "business",
   "group": "Taxes",
   "q": "Is there a tax break when I sell my small business?",
-  "a": "Yes, if you sell qualifying shares. An individual can shelter at least $1.25 million of capital gains over a lifetime. It does not apply when a corporation sells its assets.",
-  "more": "- The law states the limit as **$625,000 of taxable gains**, because half of a gain is taxable. It is indexed to inflation for tax years after 2025, so check the current figure.\n- The shares must be of a small business corporation, and no one but you or a related person can have owned them in the **24 months** before the sale.\n- Most of the company's assets must have been used in an active business in Canada during that time.\n- Family members who own shares may each have their own exemption.\n- Plan early with a tax adviser. Fixing the company's assets can take two years.",
+  "a": "Yes, if you sell qualifying shares. An individual can shelter up to $1.275 million of capital gains over a lifetime, for sales in 2026. It does not apply when a corporation sells its assets.",
+  "more": "- The law states the limit as **$625,000 of taxable gains**, because half of a gain is taxable. It is indexed to inflation for tax years after 2025, which makes it $637,500 for 2026. It rises again for 2027, so check the current figure.\n- The shares must be of a small business corporation, and no one but you or a related person can have owned them in the **24 months** before the sale.\n- Most of the company's assets must have been used in an active business in Canada during that time.\n- Family members who own shares may each have their own exemption.\n- Plan early with a tax adviser. Fixing the company's assets can take two years.",
   "where": "Canada",
   "tags": [
    "capital gains exemption",
@@ -1331,6 +1331,11 @@
     "doc": "act:I-3.3",
     "section": "117.1(2)",
     "label": "Income Tax Act, s. 117.1(2)"
+   },
+   {
+    "url": "https://search.open.canada.ca/qpnotes/record/aafc-aac,AAFC-2026-QP-00023",
+    "label": "Government of Canada: question period note on the lifetime capital gains exemption, 2026",
+    "checked": "2026-12-25"
    }
   ]
  },
@@ -1513,7 +1518,7 @@
   "group": "Employees",
   "q": "How much does an employee really cost on top of wages?",
   "a": "In 2026 an employer outside Quebec adds 5.95% for CPP and about 2.28% for EI, up to yearly limits. Vacation pay, workers' compensation and any provincial payroll tax come on top.",
-  "more": "- **CPP:** 5.95% on pay between $3,500 and $74,600, to a maximum of $4,230.45. Then 4% on pay up to $85,000, to a maximum of $416.\n- **EI:** 1.4 times what the employee pays, to a maximum of $1,572.30.\n- In **2027** the CPP rate drops to 5.75%.\n- Vacation pay is at least 4% in the federal sector and in Ontario.",
+  "more": "- **CPP:** 5.95% on pay between $3,500 and $74,600, to a maximum of $4,230.45. Then 4% on pay up to $85,000, to a maximum of $416.\n- **EI:** 1.4 times what the employee pays, to a maximum of $1,572.30.\n- In **2027** the CPP rate drops to 5.75% on pay up to $76,700, to a maximum of $4,209. The 4% part then applies up to $87,400, to a maximum of $428. The EI maximum for an employer rises to $1,625.57.\n- Vacation pay is at least 4% in the federal sector and in Ontario.",
   "where": "Canada",
   "tags": [
    "payroll cost",

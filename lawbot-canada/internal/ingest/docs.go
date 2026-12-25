@@ -188,6 +188,10 @@ func buildLaw(cat *catalog, h *docHead, data []byte) (*doc, error) {
 			d.note = "Partly in force: " + strconv.Itoa(off) + " of " + strconv.Itoa(live) + " sections are not yet in force"
 		}
 	}
+	if f, ok := constitution[h.id]; ok {
+		d.citation, d.url, d.note = f.citation, constitutionURL, constitutionNote
+		d.year = firstYear(d.enacted)
+	}
 	if h.kind == "act" {
 		d.decade = d.firstDecade(ident)
 	}

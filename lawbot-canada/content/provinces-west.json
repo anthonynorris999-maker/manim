@@ -25,7 +25,7 @@
     "name": "Vehicle Sales Authority of British Columbia",
     "url": "https://vsabc.ca/"
    },
-   "inspection": "Most used vehicles from outside B.C. must pass an inspection at a designated facility before ICBC will register them. A private vehicle from Alberta, Saskatchewan or Manitoba may be exempt if it is four model years old or newer, or passed an inspection in the last 90 days.",
+   "inspection": "Most used vehicles from outside B.C. must pass an inspection at a designated facility before ICBC will register them. If you are moving to B.C. with your own vehicle from Alberta, Saskatchewan or Manitoba, it may be exempt if it is four model years old or newer, or passed a provincial inspection in the last 90 days. A vehicle you buy in those provinces is not exempt.",
    "notes": [
     {
      "text": "ICBC's Basic rates will stay at current levels through March 31, 2028, the province said on December 4, 2026.",
@@ -587,7 +587,7 @@
    "inspection": "A licensed dealer must give you a completed mechanical fitness assessment before you sign for a used vehicle; it is valid for 120 days. Private sellers do not have to. Most vehicles from another province must pass an Alberta inspection before they can be registered.",
    "notes": [
     {
-     "text": "Care-First status: the Automobile Insurance Act got royal assent on May 15, 2025 and applies to crashes on or after January 1, 2027. It takes effect on proclamation. The government confirms the January 1, 2027 start, but we could not read the proclamation order itself.",
+     "text": "Care-First status: the Automobile Insurance Act got royal assent on May 15, 2025 and applies to crashes on or after January 1, 2027. The government confirms that start date. News reports say cabinet made the order bringing the Act into force in December 2026 (O.C. 420/2026), but we could not open the order itself.",
      "cites": [
       {
        "url": "https://kings-printer.alberta.ca/Documents/AnnualVolumes/2025/A47_2025.pdf",
@@ -602,6 +602,11 @@
       {
        "url": "https://www.alberta.ca/enabling-better-auto-insurance",
        "label": "Alberta government: Enabling better auto insurance",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://medicinehatnews.com/news/local-news/2026/12/12/albertas-orders-in-council-automobile-insurance-framework-enacted-health-agency-rules-updated-and-lloydminster-libraries-aligned/",
+       "label": "Medicine Hat News, December 12, 2026: Alberta orders in council",
        "checked": "2026-12-25"
       }
      ]
@@ -1160,11 +1165,16 @@
      ]
     },
     {
-     "text": "A vehicle caught on the road unregistered can be impounded for 7 days on a second or later offence within 12 months, and the owner pays the costs. We could not confirm the current fines for driving unregistered or uninsured from an official source.",
+     "text": "A vehicle caught on the road unregistered can be impounded for 7 days on a second or later offence within 12 months, and the owner pays the costs. We could not confirm the current fine for driving unregistered or uninsured. A published copy of the province's fine rules lists $500 for an unregistered vehicle, before the surcharge, but it may be out of date. Check with SGI before relying on this figure.",
      "cites": [
       {
        "url": "https://sgi.sk.ca/handbook/-/knowledge_base/drivers/the-traffic-safety-act",
        "label": "SGI Driver's Handbook: The Traffic Safety Act",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://publications.saskatchewan.ca/api/v1/products/1461/formats/2559/download",
+       "label": "Summary Offences Procedure Regulations, 1991 (Saskatchewan)",
        "checked": "2026-12-25"
       }
      ]
@@ -1597,7 +1607,7 @@
     "other": "Damage to your own vehicle is covered too, with a $1,000 basic deductible for most vehicles"
    },
    "fault": "Injury benefits are paid whoever caused the crash. The law says they replace the right to sue for bodily injury. Fault still decides who pays your vehicle deductible, and each at-fault claim lowers your Driver Safety Rating by five levels.",
-   "uninsured": "Driving without liability insurance is an offence under s. 226(1) of The Highway Traffic Act. The ticket total was $672 in the fine schedule we read (first half of 2026). The schedule was amended in September 2026 and we could not confirm the current amount.",
+   "uninsured": "Driving without liability insurance is an offence under s. 226(1) of The Highway Traffic Act. The ticket total is $672 in the province's fine schedule, last updated in September 2026.",
    "dealers": {
     "name": "MPI Vehicle Safety, for the Registrar of Motor Vehicles",
     "url": "https://www.mpi.mb.ca/wp-content/uploads/2022/10/dealers-permit-handbook.pdf"
@@ -2111,8 +2121,8 @@
     "url": "https://yukon.ca/en/doing-business/professional-licensing/insurance-professionals-and-companies"
    },
    "minimum": {
-    "liability": null,
-    "benefits": "Not confirmed. Accident benefits are set in the Insurance Act.",
+    "liability": "$200,000",
+    "benefits": "Accident benefits are mandatory, according to the Insurance Bureau of Canada. We did not confirm the amounts.",
     "other": "You must carry a proof of insurance card. It can be paper or electronic."
    },
    "fault": "Yukon uses an at-fault system. The insurer decides who caused the crash before it pays, and an injured person can take the person who caused the injury to court.",
@@ -2159,11 +2169,21 @@
      ]
     },
     {
-     "text": "Liability insurance is required, but we could not confirm the minimum amount from an official page. An electronic proof of insurance card is accepted in Yukon, but keep a paper copy because other places may not accept it.",
+     "text": "The $200,000 liability minimum comes from the Insurance Bureau of Canada. Section 150 of the Insurance Act sets the amount, but we could not read its wording. An electronic proof of insurance card is accepted in Yukon, but keep a paper copy because other places may not accept it.",
      "cites": [
+      {
+       "url": "https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage/mandatory-auto-insurance-requirements",
+       "label": "Insurance Bureau of Canada: Mandatory auto coverages where you live",
+       "checked": "2026-12-25"
+      },
       {
        "url": "https://yukon.ca/sites/default/files/cs/cs-plra-insurance-bulletin-may282020.pdf",
        "label": "Yukon Superintendent of Insurance: Bulletin, May 28, 2020",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://laws.yukon.ca/cms/images/LEGISLATION/acts/insurance.pdf",
+       "label": "Insurance Act (Yukon), s. 150",
        "checked": "2026-12-25"
       }
      ]
@@ -2183,6 +2203,11 @@
     {
      "url": "https://yukon.ca/en/driving-and-transportation/vehicle-registration/register-vehicle",
      "label": "Yukon government: Register a vehicle",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage/mandatory-auto-insurance-requirements",
+     "label": "Insurance Bureau of Canada: Mandatory auto coverages where you live",
      "checked": "2026-12-25"
     }
    ]
@@ -2439,7 +2464,7 @@
    "inspection": "We found no general safety inspection for used vehicles. A right-hand-drive vehicle must pass an inspection before it can be registered.",
    "notes": [
     {
-     "text": "Driving without insurance is an offence under section 36 of the Motor Vehicles Act. We could not confirm the current fine from an official source.",
+     "text": "Driving without insurance is an offence under section 36 of the Motor Vehicles Act. The fine went up to $1,700 on October 1, 2008. Many motor vehicle fines rose again in April 2017 and we could not confirm the current amount, so check with the territory before relying on this figure.",
      "cites": [
       {
        "url": "https://www.inf.gov.nt.ca/sites/inf/files/resources/2017-2018_annual_report_of_registrar_of_motor_vehicles_0.pdf",
@@ -2449,6 +2474,16 @@
       {
        "url": "https://www.inf.gov.nt.ca/sites/inf/files/resources/basic_manual.pdf",
        "label": "NWT Driver's Manual",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.ntlegislativeassembly.ca/hansard/hansard-october-3-2008",
+       "label": "NWT Legislative Assembly: Hansard, October 3, 2008",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.gov.nt.ca/newsroom/news/motor-vehicle-fines-increase-april-1-2017",
+       "label": "NWT government: Motor vehicle fines increase, April 1, 2017",
        "checked": "2026-12-25"
       }
      ]
@@ -2493,6 +2528,11 @@
     {
      "url": "https://www.justice.gov.nt.ca/en/files/legislation/motor-vehicles/motor-vehicles.r6.pdf",
      "label": "Motor Vehicles Act (NWT), Financial Responsibility Regulations",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage/mandatory-auto-insurance-requirements",
+     "label": "Insurance Bureau of Canada: Mandatory auto coverages where you live",
      "checked": "2026-12-25"
     }
    ]
@@ -2760,8 +2800,8 @@
    "fault": "Not confirmed from an official page. Insurance is private and the Insurance Act covers liability to people you injure.",
    "uninsured": null,
    "dealers": {
-    "name": "No separate dealer regulator confirmed. Contact Nunavut Consumer Affairs.",
-    "url": "https://www.gov.nu.ca/community-and-government-services/information/consumer-affairs"
+    "name": "Registrar of Motor Vehicles (issues dealer's permits)",
+    "url": "https://www.nunavutlegislation.ca/en/consolidated-law/traffic-safety-act-consolidation"
    },
    "inspection": null,
    "notes": [
@@ -2781,11 +2821,21 @@
      ]
     },
     {
-     "text": "The $200,000 minimum comes from the territory's driver's manual, which is a 2014 edition. We could not confirm the fine for driving without insurance.",
+     "text": "The $200,000 minimum is set by the Insurance Act. We could not confirm a specific fine for driving without insurance. The Traffic Safety Act's general penalty is a fine of up to $5,000, up to six months in jail, or both, in a copy current to December 2019. Check with the territory before relying on this figure.",
      "cites": [
       {
        "url": "https://www.gov.nu.ca/sites/default/files/documents/2022-12/driversmanual_eng.pdf",
        "label": "Nunavut Driver's Manual (2014 edition)",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.canlii.org/en/nu/laws/stat/csnu-c-i-40/latest/csnu-c-i-40.html",
+       "label": "Insurance Act (Nunavut)",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.nunavutlegislation.ca/en/consolidated-law/traffic-safety-act-consolidation",
+       "label": "Traffic Safety Act (Nunavut)",
        "checked": "2026-12-25"
       }
      ]
@@ -2796,6 +2846,16 @@
       {
        "url": "https://www.gov.nu.ca/sites/default/files/documents/2022-12/driversmanual_eng.pdf",
        "label": "Nunavut Driver's Manual (2014 edition)",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A business that sells or leases motor vehicles needs a dealer's permit from the Registrar of Motor Vehicles.",
+     "cites": [
+      {
+       "url": "https://www.nunavutlegislation.ca/en/file-download/download/public/8180",
+       "label": "Traffic Safety Act (Nunavut), ss. 4.1 to 4.3",
        "checked": "2026-12-25"
       }
      ]

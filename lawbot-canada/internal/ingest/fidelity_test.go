@@ -27,7 +27,7 @@ var scanned = sync.OnceValues(func() (*catalog, []job) {
 	if dir == "" {
 		dir = "/workspace/justicecanada/laws-lois-xml"
 	}
-	cat, jobs, err := scan(context.Background(), DirSource(dir), &Report{}, &progress{})
+	cat, jobs, err := scan(context.Background(), DirSource(dir), os.DirFS("../../content"), &Report{}, &progress{})
 	if err != nil {
 		panic(err)
 	}

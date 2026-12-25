@@ -107,7 +107,7 @@ func (n *node) first(name string) *node {
 // while reading, which keeps the biggest Act small in memory.
 var keepAttr = map[string]bool{
 	"id": true, "link": true, "reference-type": true, "type": true, "style": true, "level": true,
-	"in-force": true, "format-ref": true, "justification": true, "list-item": true, "xml:lang": true,
+	"in-force": true, "format-ref": true, "format": true, "justification": true, "list-item": true, "xml:lang": true,
 	"idref": true, "leader": true, "position": true, "cols": true, "colname": true, "colnum": true,
 	"namest": true, "nameend": true, "morerows": true, "rowheader": true, "topdouble": true,
 	"revised-statute": true, "stage": true, "status": true, "rid": true, "Label": true,

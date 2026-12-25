@@ -7,6 +7,7 @@ import (
 	"errors"
 	"fmt"
 	"io"
+	"io/fs"
 	"os"
 	"path/filepath"
 	"regexp"
@@ -48,11 +49,14 @@ func Build(ctx context.Context, src Source, opt Options) (*Report, error) {
 	p := &progress{fn: opt.Progress}
 	rep := &Report{Counts: map[string]int{}}
 	p.at("Reading the list of laws", 0, "")
-	cat, jobs, err := scan(ctx, src, rep, p)
+	cat, jobs, err := scan(ctx, src, opt.Content, rep, p)
 	if err != nil {
 		return nil, err
 	}
 	con := readContent(opt.Content)
+	for id, f := range constitution {
+		con.aka[id] = append(con.aka[id], f.names...)
+	}
 
 	tmp := opt.Out + ".tmp"
 	if err := os.MkdirAll(filepath.Dir(opt.Out), 0o755); err != nil {
@@ -138,7 +142,7 @@ var enactedName = regexp.MustCompile(`^(\d{4})-c0*(\d+)[_ ]*(?i:E?)[_ ]*$`)
 
 // scan is the quick first pass: it lists every file and learns the title,
 // number and section labels of every law.
-func scan(ctx context.Context, src Source, rep *Report, p *progress) (*catalog, []job, error) {
+func scan(ctx context.Context, src Source, content fs.FS, rep *Report, p *progress) (*catalog, []job, error) {
 	cat := newCatalog()
 	acts, err := listXML(src, dirActs)
 	if err != nil {
@@ -159,6 +163,7 @@ func scan(ctx context.Context, src Source, rep *Report, p *progress) (*catalog, 
 	if len(acts) == 0 {
 		return nil, nil, errors.New("no Acts found: this does not look like the official law files")
 	}
+	acts = append(acts, constitutionFiles(content)...)
 	err = src.Walk(fileLook, func(name string, open func() (io.ReadCloser, error)) error {
 		b, err := srcFile{name: name, open: open}.read()
 		if err != nil {
@@ -225,6 +230,7 @@ func scan(ctx context.Context, src Source, rep *Report, p *progress) (*catalog, 
 			continue
 		}
 		cat.add(h)
+		cat.nickname(h)
 		jobs = append(jobs, job{file: files[i], id: h.id, make: func(b []byte) (*doc, error) { return buildLaw(cat, h, b) }})
 	}
 	if cat.look != nil {

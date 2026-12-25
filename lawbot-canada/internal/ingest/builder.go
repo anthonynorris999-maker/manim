@@ -260,6 +260,9 @@ func joinNotes(a, b string) string {
 	if a == "" || b == "" {
 		return a + b
 	}
+	if strings.Contains(a+b, "\n") {
+		return a + "\n" + b
+	}
 	return a + "; " + b
 }
 

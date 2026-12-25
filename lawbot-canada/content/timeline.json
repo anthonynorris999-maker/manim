@@ -146,7 +146,7 @@
   {
    "date": "1867-11-07",
    "title": "The first bill, which was never meant to become law",
-   "detail": "By old custom each House begins a session with a pro forma bill, a formality showing it can act on its own before it turns to the Crown's business. The exact wording and number of the bills used at this first opening could not be confirmed.",
+   "detail": "By old custom each House begins a session with a pro forma bill, a formality showing it can act on its own before it turns to the Crown's business. After Confederation, Sir John A. Macdonald presented one on the administration of oaths of office, and the House has used that title almost ever since. The exact wording and number of the bills used at this first opening could not be confirmed.",
    "kind": "bill",
    "topics": [],
    "cites": [
@@ -3819,7 +3819,7 @@
   {
    "date": "2026-06-18",
    "title": "Combatting Hate Act and Protecting Victims Act",
-   "detail": "Two Acts change the Criminal Code. One creates a hate-motivated crime offence and protects access to places of worship; the other makes femicide first degree murder and creates an offence of coercive control. Most of the changes start on 18 July 2026, but coercive control may wait until 2028.",
+   "detail": "Two Acts change the Criminal Code. One creates a hate-motivated crime offence and protects access to places of worship; the other makes femicide first degree murder and creates an offence of coercive control. Most of the changes start on 18 July 2026. The coercive control offence waits for a date set by cabinet, and starts by 18 June 2028 at the latest.",
    "kind": "act",
    "topics": [],
    "cites": [
@@ -3841,6 +3841,11 @@
     {
      "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/C.html",
      "label": "Justice Canada, Table of Public Statutes, C",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.justice.gc.ca/eng/csj-sjc/pl/c16/index.html",
+     "label": "Department of Justice: Protecting Victims Act, start dates",
      "checked": "2026-12-25"
     }
    ]

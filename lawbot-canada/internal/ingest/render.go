@@ -47,7 +47,10 @@ func (r *renderer) html() string {
 
 // history returns the historical notes collected so far and starts afresh.
 func (r *renderer) history() string {
-	s := strings.Join(r.hist, "; ")
+	s := ""
+	for _, h := range r.hist {
+		s = joinNotes(s, h)
+	}
 	r.hist = nil
 	return s
 }
@@ -855,7 +858,11 @@ func (r *renderer) histNote(k *node) {
 				items[i] = strings.TrimSuffix(s, ";")
 			}
 		}
-		r.hist = append(r.hist, strings.Join(items, "; "))
+		sep := "; "
+		if k.get("format") == "paragraphs" { // the Constitution's notes are prose
+			sep = "\n"
+		}
+		r.hist = append(r.hist, strings.Join(items, sep))
 		return
 	}
 	r.hist = append(r.hist, r.plain(flatten(k.kids)))
