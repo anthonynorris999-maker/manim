@@ -11,6 +11,7 @@ import (
 type lookup struct {
 	regsOf map[string][]string // Act file name -> source ids of its regulations
 	newest string              // ISO date
+	listed map[string]bool     // source ids of the laws kept up to date
 }
 
 func readLookup(data []byte) (*lookup, error) {
@@ -18,7 +19,7 @@ func readLookup(data []byte) (*lookup, error) {
 	if err != nil {
 		return nil, err
 	}
-	l := &lookup{regsOf: map[string][]string{}}
+	l := &lookup{regsOf: map[string][]string{}, listed: map[string]bool{}}
 	txt := func(n *node, name string) string {
 		c := n.child(name)
 		if c == nil {
@@ -36,6 +37,7 @@ func readLookup(data []byte) (*lookup, error) {
 				continue
 			}
 			l.newest = max(l.newest, compactDate(txt(e, "LastConsolidationDate")))
+			l.listed[strings.TrimSuffix(e.get("id"), "e")] = true
 			if e.name != "Statute" {
 				continue
 			}

@@ -196,7 +196,7 @@
   "n": 7,
   "opened": "1891-04-29",
   "dissolved": "1896-04-24",
-  "sessions": null,
+  "sessions": 6,
   "pm": [
    "John A. Macdonald",
    "John Abbott",
@@ -213,6 +213,11 @@
    {
     "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-4/app13-e.html",
     "label": "House of Commons Procedure and Practice, 4th ed., Appendix 13",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://parl.canadiana.ca/browse",
+    "label": "Canadian Parliamentary Historical Resources, sessions list",
     "checked": "2026-12-25"
    },
    {
@@ -580,15 +585,20 @@
   "n": 19,
   "opened": "1940-05-16",
   "dissolved": "1945-04-16",
-  "sessions": null,
+  "sessions": 6,
   "pm": [
    "W. L. Mackenzie King"
   ],
-  "note": "Number of sessions not confirmed from an official page.",
+  "note": "",
   "cites": [
    {
     "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
     "label": "Library of Parliament, ParlInfo: Parliaments",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://parl.canadiana.ca/browse",
+    "label": "Canadian Parliamentary Historical Resources, sessions list",
     "checked": "2026-12-25"
    },
    {
@@ -1138,11 +1148,11 @@
   "n": 38,
   "opened": "2004-10-04",
   "dissolved": "2005-11-29",
-  "sessions": null,
+  "sessions": 1,
   "pm": [
    "Paul Martin"
   ],
-  "note": "Number of sessions not confirmed from an official page.",
+  "note": "",
   "cites": [
    {
     "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",
@@ -1273,11 +1283,11 @@
   "n": 43,
   "opened": "2019-12-05",
   "dissolved": "2021-08-15",
-  "sessions": null,
+  "sessions": 2,
   "pm": [
    "Justin Trudeau"
   ],
-  "note": "Number of sessions not confirmed from an official page.",
+  "note": "",
   "cites": [
    {
     "url": "https://lop.parl.ca/en/parlinfo/parliament/parliaments",

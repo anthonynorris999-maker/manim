@@ -102,12 +102,6 @@
   ]
  },
  {
-  "doc": "enacted:2009-c23",
-  "tier": "related",
-  "group": "Companies and organizations",
-  "why": "The original Act that created today's federal not-for-profit rules."
- },
- {
   "doc": "act:I-3.3",
   "tier": "core",
   "group": "Taxes",
@@ -178,22 +172,10 @@
   ]
  },
  {
-  "doc": "reg:SOR-91-26",
-  "tier": "related",
-  "group": "Taxes",
-  "why": "GST/HST rules for financial services and institutions."
- },
- {
   "doc": "reg:SOR-91-21",
   "tier": "related",
   "group": "Taxes",
   "why": "Which related corporations can skip GST/HST on sales to each other."
- },
- {
-  "doc": "reg:SOR-91-36",
-  "tier": "related",
-  "group": "Taxes",
-  "why": "Which joint ventures can choose one operator to handle GST/HST."
  },
  {
   "doc": "reg:SOR-91-37",
@@ -214,18 +196,6 @@
   ]
  },
  {
-  "doc": "reg:SOR-2010-1291",
-  "tier": "related",
-  "group": "Taxes",
-  "why": "How large institutions split GST/HST credits between taxable and exempt activity."
- },
- {
-  "doc": "reg:SOR-91-31",
-  "tier": "related",
-  "group": "Taxes",
-  "why": "Lists imported goods that do not attract GST/HST at the border."
- },
- {
   "doc": "act:S-8.35",
   "tier": "related",
   "group": "Taxes",
@@ -242,12 +212,13 @@
  },
  {
   "doc": "act:D-1.65",
-  "tier": "core",
+  "tier": "related",
   "group": "Taxes",
   "why": "The digital services tax on large digital companies, repealed on March 26, 2026.",
   "aka": [
    "DST"
-  ]
+  ],
+  "historical": true
  },
  {
   "doc": "act:U-0.5",
@@ -347,12 +318,6 @@
   "aka": [
    "CRA"
   ]
- },
- {
-  "doc": "act:D-2.8",
-  "tier": "related",
-  "group": "Taxes",
-  "why": "Limits fees charged by businesses that help people claim the disability tax credit."
  },
  {
   "doc": "act:L-2",
@@ -564,36 +529,12 @@
   ]
  },
  {
-  "doc": "act:C-13",
-  "tier": "related",
-  "group": "Employees and workplaces",
-  "why": "Creates the national centre for workplace safety information.",
-  "aka": [
-   "CCOHS"
-  ]
- },
- {
-  "doc": "act:N-23.6",
-  "tier": "related",
-  "group": "Employees and workplaces",
-  "why": "Controls smoking in federally regulated workplaces."
- },
- {
   "doc": "act:H-5",
   "tier": "related",
   "group": "Employees and workplaces",
   "why": "Names some federal holidays.",
   "aka": [
    "statutory holidays"
-  ]
- },
- {
-  "doc": "act:G-2",
-  "tier": "related",
-  "group": "Employees and workplaces",
-  "why": "Lets creditors garnish wages the federal government owes.",
-  "aka": [
-   "garnishment"
   ]
  },
  {
@@ -610,12 +551,6 @@
   "tier": "related",
   "group": "Employees and workplaces",
   "why": "Source of the federal pay equity law and equal treatment rules, some of which only started in 2026."
- },
- {
-  "doc": "enacted:2005-c47",
-  "tier": "related",
-  "group": "Employees and workplaces",
-  "why": "Created the program that pays workers of bankrupt employers."
  },
  {
   "doc": "enacted:2007-c36",
@@ -770,7 +705,7 @@
   "doc": "act:S-15.9",
   "tier": "related",
   "group": "Contracts, banking and borrowing",
-  "why": "New rules for companies that issue stablecoins. Most of it is not in force yet.",
+  "why": "New rules for companies that issue stablecoins. Passed in March 2026 but mostly not in force yet.",
   "aka": [
    "crypto"
   ]
@@ -803,12 +738,6 @@
   ]
  },
  {
-  "doc": "act:D-1.6",
-  "tier": "related",
-  "group": "Contracts, banking and borrowing",
-  "why": "Lets some notes and bills be held and traded electronically."
- },
- {
   "doc": "act:C-34.6",
   "tier": "related",
   "group": "Contracts, banking and borrowing",
@@ -834,15 +763,6 @@
   "why": "Lets foreign arbitration awards be enforced in Canada.",
   "aka": [
    "New York Convention"
-  ]
- },
- {
-  "doc": "act:S-8.5",
-  "tier": "related",
-  "group": "Contracts, banking and borrowing",
-  "why": "Settling investment disputes between investors and governments.",
-  "aka": [
-   "ICSID"
   ]
  },
  {
@@ -909,12 +829,6 @@
   "aka": [
    "merger notification"
   ]
- },
- {
-  "doc": "act:F-29.6",
-  "tier": "related",
-  "group": "Competition and advertising",
-  "why": "Limits on foreign magazine advertising services aimed at Canadians."
  },
  {
   "doc": "enacted:2024-c15",
@@ -1074,16 +988,16 @@
   "doc": "act:C-55.5",
   "tier": "related",
   "group": "Privacy, email and digital",
-  "why": "The 2026 cyber security law that changed telecom rules and created duties for critical systems.",
+  "why": "The 2026 cyber security law that changed telecom rules and enacted new duties for critical systems.",
   "aka": [
-   "Bill C-8"
+   "cyber security"
   ]
  },
  {
   "doc": "act:C-47.4",
   "tier": "related",
   "group": "Privacy, email and digital",
-  "why": "Cyber security duties for operators of critical systems such as banks, telecom and energy.",
+  "why": "Cyber security duties for operators of critical systems such as telecom, banking and energy. Passed in June 2026 but not in force yet.",
   "aka": [
    "CCSPA"
   ]
@@ -1194,12 +1108,6 @@
   "why": "Protects computer chip layouts."
  },
  {
-  "doc": "reg:SOR-93-212",
-  "tier": "related",
-  "group": "Trademarks, patents and copyright",
-  "why": "How to register a chip layout."
- },
- {
   "doc": "act:P-14.6",
   "tier": "related",
   "group": "Trademarks, patents and copyright",
@@ -1225,12 +1133,6 @@
   "aka": [
    "Olympic rings"
   ]
- },
- {
-  "doc": "act:S-15.6",
-  "tier": "related",
-  "group": "Trademarks, patents and copyright",
-  "why": "Protects names of spirits such as Scotch and Bourbon."
  },
  {
   "doc": "enacted:2012-c20",
@@ -1295,15 +1197,6 @@
   "tier": "related",
   "group": "Product safety and labelling",
   "why": "Flammability rules for children's sleepwear."
- },
- {
-  "doc": "reg:SOR-2016-152",
-  "tier": "related",
-  "group": "Product safety and labelling",
-  "why": "Safety rules for cribs, cradles and bassinets.",
-  "aka": [
-   "baby furniture"
-  ]
  },
  {
   "doc": "reg:SOR-2016-188",
@@ -1543,12 +1436,6 @@
   "why": "Licence classes, packaging and security for cannabis."
  },
  {
-  "doc": "act:R-1",
-  "tier": "related",
-  "group": "Product safety and labelling",
-  "why": "Safety of devices that give off radiation, such as lasers and microwaves."
- },
- {
   "doc": "act:P-9.01",
   "tier": "related",
   "group": "Product safety and labelling",
@@ -1562,18 +1449,6 @@
   "tier": "related",
   "group": "Product safety and labelling",
   "why": "Registration and labels for fertilizers."
- },
- {
-  "doc": "act:F-9",
-  "tier": "related",
-  "group": "Product safety and labelling",
-  "why": "Rules for animal feed."
- },
- {
-  "doc": "act:S-8",
-  "tier": "related",
-  "group": "Product safety and labelling",
-  "why": "Rules for selling seeds."
  },
  {
   "doc": "act:E-17",
@@ -1619,18 +1494,6 @@
   "aka": [
    "PFAS"
   ]
- },
- {
-  "doc": "reg:SOR-2014-254",
-  "tier": "related",
-  "group": "Product safety and labelling",
-  "why": "Limits on mercury in products."
- },
- {
-  "doc": "reg:SOR-2018-196",
-  "tier": "related",
-  "group": "Product safety and labelling",
-  "why": "Ban on asbestos in products."
  },
  {
   "doc": "act:T-19.01",
@@ -1762,8 +1625,16 @@
   "group": "Importing, exporting and trade",
   "why": "Permits for controlled exports and imports.",
   "aka": [
-   "EIPA"
+   "EIPA",
+   "import permit",
+   "export permit"
   ]
+ },
+ {
+  "doc": "reg:SOR-97-204",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "How to apply for an export permit."
  },
  {
   "doc": "reg:SOR-89-202",
@@ -1774,21 +1645,6 @@
    "ECL",
    "controlled goods"
   ]
- },
- {
-  "doc": "reg:C.R.C.,_c._604",
-  "tier": "related",
-  "group": "Importing, exporting and trade",
-  "why": "Lists goods that need an import permit.",
-  "aka": [
-   "ICL"
-  ]
- },
- {
-  "doc": "reg:SOR-81-543",
-  "tier": "related",
-  "group": "Importing, exporting and trade",
-  "why": "Lists countries for which every export needs a permit."
  },
  {
   "doc": "act:S-15",
@@ -2070,12 +1926,6 @@
   ]
  },
  {
-  "doc": "act:S-1",
-  "tier": "related",
-  "group": "Importing, exporting and trade",
-  "why": "Safety approval of shipping containers."
- },
- {
   "doc": "enacted:2020-c1",
   "tier": "related",
   "group": "Importing, exporting and trade",
@@ -2314,7 +2164,7 @@
   "doc": "act:U-3.5",
   "tier": "related",
   "group": "Government rules and special duties",
-  "why": "French at work and in service for federal private businesses in Quebec. The database text shows when each part applies.",
+  "why": "French at work and in service for federal private businesses in Quebec. Passed in 2023 but not in force yet.",
   "aka": [
    "Bill C-13"
   ]
@@ -2360,18 +2210,6 @@
   "aka": [
    "one-for-one rule"
   ]
- },
- {
-  "doc": "act:S-8.4",
-  "tier": "related",
-  "group": "Government rules and special duties",
-  "why": "Rules on federal service fees and refunds when service is late."
- },
- {
-  "doc": "act:F-11.64",
-  "tier": "related",
-  "group": "Government rules and special duties",
-  "why": "Lets provincial rules apply to big projects on reserve lands."
  },
  {
   "doc": "act:F-11.67",
@@ -2441,7 +2279,7 @@
   "doc": "enacted:2023-c15",
   "tier": "related",
   "group": "Government rules and special duties",
-  "why": "Updated official languages law and created the French at work law for federal businesses."
+  "why": "Updated official languages law and passed a French at work law for federal businesses, which is not in force yet."
  },
  {
   "doc": "act:B-3",

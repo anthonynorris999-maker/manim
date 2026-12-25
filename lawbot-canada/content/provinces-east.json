@@ -1307,7 +1307,7 @@
     "other": "Direct compensation for damage to your vehicle, and coverage for uninsured or unidentified drivers."
    },
    "fault": "Your own insurer pays accident benefits and the vehicle damage you were not at fault for. You can sue the driver at fault for injuries, but pain and suffering for a minor injury is capped.",
-   "uninsured": "A fine of at least $1,000.",
+   "uninsured": "A fine of at least $1,000, based on a 2022 copy of the Motor Vehicle Act. Check the current Act.",
    "dealers": {
     "name": "Registrar of Motor Vehicles",
     "url": "https://www.gnb.ca/en/topic/driving-transportation/registration-inspection/mv-dealer-licence.html"

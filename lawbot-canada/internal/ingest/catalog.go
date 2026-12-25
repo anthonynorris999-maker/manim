@@ -19,26 +19,27 @@ type catalog struct {
 	acts   map[string][]*docHead // "2018-27" -> consolidated Acts that chapter created
 	look   *lookup
 	tops   *tops
+	// enabledBy lists, by source id of a regulation, the Acts lookup.xml puts it under.
+	enabledBy map[string][]string
 }
 
 // docHead is what the first quick pass learns about one consolidated text.
 type docHead struct {
-	id, kind   string
-	title      string
-	long       string
-	year       int
-	chapter    string // annual chapter as "2018-27", when there is one
-	repealed   bool
-	stub       bool            // a placeholder page, not a law
-	labels     map[string]bool // section numbers of the main text
-	limsID     string
-	enablingID []string
+	id, kind string
+	title    string
+	long     string
+	year     int
+	chapter  string // annual chapter as "2018-27", when there is one
+	repealed bool
+	stub     bool            // a placeholder page, not a law
+	labels   map[string]bool // section numbers of the main text
+	limsID   string
 }
 
 func newCatalog() *catalog {
 	return &catalog{
 		byID: map[string]*docHead{}, titles: map[string][]*docHead{},
-		annual: map[string]string{}, acts: map[string][]*docHead{},
+		annual: map[string]string{}, enabledBy: map[string][]string{}, acts: map[string][]*docHead{},
 	}
 }
 
@@ -209,9 +210,7 @@ func readHead(id, kind string, data []byte) (*docHead, error) {
 		h.year, h.chapter = actYear(ident)
 		h.stub = len(data) < 64<<10 && bytes.Contains(data, []byte(stubPhrase))
 	} else {
-		if d := ident.at("RegistrationDate", "Date"); d != nil {
-			h.year, _ = strconv.Atoi(isoDate(d)[:4])
-		}
+		h.year = firstYear(isoDate(ident.at("RegistrationDate", "Date")))
 		if h.year == 0 && strings.Contains(id, "C.R.C.") {
 			h.year = 1978 // the Consolidated Regulations of Canada, 1978
 		}

@@ -322,6 +322,254 @@
    ]
   },
   {
+   "id": "contract",
+   "title": "The insurance contract: what you promise and what the insurer promises",
+   "summary": "Tell the truth, report changes and losses quickly, and read the exclusions. In return the insurer must deal with you fairly.",
+   "body": "An insurance policy is a contract with extra rules added by provincial law. In Ontario, **statutory conditions** are part of every fire and auto policy even when nobody mentions them. The insurer cannot change them in a way that hurts you.\n\n**When you apply.** Answer every question truthfully. In Ontario auto insurance, knowingly leaving out or misstating a required fact can cost you the claim. Quebec goes further: you must volunteer facts that would matter to an insurer. If you left something out honestly, a Quebec insurer that would still have covered you pays a reduced share instead of nothing.\n\n**After a loss.** Give notice at once, protect the property, and send a proof of loss. In British Columbia notice must be immediate and the proof of loss follows as soon as practicable.\n\n**If you slip up.** A court can grant **relief from forfeiture**. That means it can save a claim after a late or incomplete proof of loss when losing everything would be unfair.\n\n**If someone sues you.** A liability policy usually includes a **duty to defend**. The insurer must pay for your lawyer when there is even a mere possibility that the claim is covered. The insurer has to prove that an exclusion clearly applies.\n\n**Good faith.** An insurer must treat a claim fairly. Being wrong about a claim is not bad faith by itself. Refusing to pay for improper reasons can lead to punitive damages on top of the claim.\n\nExclusions still count. In 2026 the Supreme Court of Canada held that a promise to pay the full cost of rebuilding did not cancel a separate exclusion for the cost of meeting conservation rules.",
+   "points": [
+    {
+     "text": "In Ontario, the fire insurance statutory conditions are deemed part of every contract, and no change to them binds the insured.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/statute/90i08",
+       "label": "Insurance Act (Ontario), s. 148",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "In Ontario auto insurance, a knowing misstatement in the application, fraud or a wilfully false statement can make a claim invalid.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/statute/90i08",
+       "label": "Insurance Act (Ontario), s. 233",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "In Quebec, the client must disclose facts likely to materially influence the insurer. Misrepresentation lets the insurer have the contract cancelled.",
+     "cites": [
+      {
+       "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/ccq-1991",
+       "label": "Civil Code of Quebec, arts. 2408, 2410",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "In Quebec property and liability insurance, if bad faith is not proven and the insurer would have covered the risk, it pays in proportion to the premium it should have charged.",
+     "cites": [
+      {
+       "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/ccq-1991",
+       "label": "Civil Code of Quebec, art. 2411",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "An Ontario court can relieve a person from losing a claim because of imperfect compliance with a proof of loss condition.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/statute/90i08",
+       "label": "Insurance Act (Ontario), s. 129",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.canlii.org/en/commentary/doc/2014CanLIIDocs33401",
+       "label": "Relief from forfeiture under a contract governed by the Insurance Act (on Kozel v. Personal Insurance)",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The duty to defend is triggered by the mere possibility that a claim falls within the policy.",
+     "cites": [
+      {
+       "url": "https://www.canlii.org/en/ca/scc/doc/2010/2010scc33/2010scc33.html",
+       "label": "Progressive Homes Ltd. v. Lombard General Insurance Co. of Canada, 2010 SCC 33",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The Supreme Court of Canada upheld $1 million in punitive damages against an insurer that fought a house fire claim in bad faith.",
+     "cites": [
+      {
+       "url": "https://www.canlii.org/en/ca/scc/doc/2002/2002scc18/2002scc18.html",
+       "label": "Whiten v. Pilot Insurance Co., 2002 SCC 18",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "An insurer that wrongly denies a claim is not automatically in bad faith, but it can still owe damages for mental distress.",
+     "cites": [
+      {
+       "url": "https://www.canlii.org/en/ca/scc/doc/2006/2006scc30/2006scc30.html",
+       "label": "Fidler v. Sun Life Assurance Co. of Canada, 2006 SCC 30",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A guaranteed rebuilding cost endorsement did not override an exclusion for the cost of complying with rules on rebuilding.",
+     "cites": [
+      {
+       "url": "https://www.scc-csc.ca/judgments-jugements/cb/2026/41077/",
+       "label": "Supreme Court of Canada, case in brief: Emond v. Trillium Mutual Insurance Co., 2026 SCC 3",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "For marine insurance, federal law requires disclosure of every material circumstance the insured knows.",
+     "cites": [
+      {
+       "doc": "act:M-0.6",
+       "section": "21",
+       "label": "Marine Insurance Act, s. 21"
+      }
+     ]
+    }
+   ],
+   "cites": []
+  },
+  {
+   "id": "auto-canada",
+   "title": "Auto insurance by province: what is mandatory and who pays",
+   "summary": "Every province and territory makes auto insurance mandatory. The minimum, the seller and your right to sue all change at the border.",
+   "body": "**Public systems.** ICBC sells basic insurance in British Columbia, SGI in Saskatchewan and Manitoba Public Insurance in Manitoba. In Quebec the SAAQ pays for injuries and private insurers cover damage to property.\n\n**Private systems.** Ontario, Alberta, the Atlantic provinces and the territories use private insurers.\n\n**Minimum liability cover**\n\n- $200,000 in most provinces and all three territories\n- $500,000 in Nova Scotia\n- $500,000 in basic cover in Manitoba\n- $50,000 in Quebec, where injuries fall under the public plan\n\nThese are minimums. A serious injury claim can be far larger, and you owe the difference.\n\n**Your own car.** In Ontario, Quebec, Alberta and the Atlantic provinces, direct compensation means your own insurer pays for the damage that was not your fault. In Ontario the insurer decides fault using fixed rules, whatever the weather or road conditions.\n\n**Your own injuries.** Every system pays some accident benefits no matter who was at fault. The amounts differ widely.\n\n**Suing**\n\n- **Quebec and Manitoba:** no lawsuits over injuries covered by the public plan.\n- **British Columbia:** only in limited cases, such as when the at-fault driver is convicted of certain Criminal Code offences.\n- **Saskatchewan:** you choose No Fault or Tort cover before a crash.\n- **Ontario:** you can sue, but pain and suffering needs a serious injury and a deductible often applies.\n- **Alberta:** you can sue for crashes up to December 31, 2026. After that, only in set cases.",
+   "points": [
+    {
+     "text": "Nova Scotia requires at least $500,000 in third party liability cover.",
+     "cites": [
+      {
+       "url": "https://www.novascotia.ca/sites/default/files/documents/1-4388/nova-scotia-drivers-handbook-en.pdf",
+       "label": "Nova Scotia Driver's Handbook",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Quebec requires at least $50,000 in civil liability insurance. The SAAQ covers injuries regardless of fault.",
+     "cites": [
+      {
+       "url": "https://saaq.gouv.qc.ca/en/vehicle-registration/registering-vehicle/automobile-or-motor-home/car-or-motor-home-sold-between-individuals/insurance",
+       "label": "SAAQ: Insurance",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://saaq.gouv.qc.ca/en/traffic-accident/public-automobile-insurance-plan/in-brief/",
+       "label": "SAAQ: Quebec's public automobile insurance plan in brief",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Manitoba's basic Autopac cover includes up to $500,000 in third party liability.",
+     "cites": [
+      {
+       "url": "https://www.mpi.mb.ca/wp-content/uploads/guide-to-autopac.pdf",
+       "label": "Manitoba Public Insurance: 2026 Guide to Autopac",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Saskatchewan's basic plate insurance includes $200,000 in liability. No Fault injury cover applies unless you choose Tort.",
+     "cites": [
+      {
+       "url": "https://sgi.sk.ca/basic-auto-damage-insurance",
+       "label": "SGI: Basic auto damage insurance",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://sgi.sk.ca/basic-auto-injury-insurance",
+       "label": "SGI: Basic auto injury insurance",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "New Brunswick requires at least $200,000. Prince Edward Island sets the same minimum in its Insurance Act.",
+     "cites": [
+      {
+       "url": "https://fcnb.ca/en/insurance/automobile-insurance",
+       "label": "New Brunswick FCNB: Automobile insurance",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/i-04-insurance_act.pdf",
+       "label": "Insurance Act (Prince Edward Island)",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "British Columbia's basic insurance includes $200,000 in third party liability and Enhanced Accident Benefits.",
+     "cites": [
+      {
+       "url": "https://icbc.com/insurance/products-coverage/basic-insurance",
+       "label": "ICBC: Basic insurance and Enhanced Care",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "In Ontario the insurer must apply the Fault Determination Rules without regard to weather, road conditions or visibility.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/regulation/900668",
+       "label": "R.R.O. 1990, Reg. 668, Fault Determination Rules (Ontario)",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Nova Scotia's cap for minor injuries is $10,862 for 2026. Alberta's is $6,306 for crashes on or after January 1, 2026.",
+     "cites": [
+      {
+       "url": "https://notices.novascotia.ca/files/superindendent-insurance-bulletin/si-bulletin-2026-01.pdf",
+       "label": "Nova Scotia Superintendent of Insurance Bulletin 2026-01",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://open.alberta.ca/dataset/9e781ed4-de90-47b5-b57f-4ab96bdc7325/resource/1b98cd45-467a-43b2-a330-2c9e1f14d183/download/tbf-superintendent-of-insurance-2025-05-bulletin.pdf",
+       "label": "Alberta Interpretation Bulletin 05-2025: Minor Injury Regulation",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "If nobody has insurance to cover you in Ontario, the Motor Vehicle Accident Claims Fund can pay up to $200,000 per accident.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/page/motor-vehicle-accident-claims-fund",
+       "label": "Ontario: Motor Vehicle Accident Claims Fund",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Manitoba's plan pays injured Manitobans regardless of fault and replaced lawsuits over injuries.",
+     "cites": [
+      {
+       "url": "https://www.mpi.mb.ca/personal-injury-protection-plan/",
+       "label": "Manitoba Public Insurance: Personal Injury Protection Plan",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.mpi.mb.ca/wp-content/uploads/guide-to-autopac.pdf",
+       "label": "Manitoba Public Insurance: 2026 Guide to Autopac",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": []
+  },
+  {
    "id": "auto-reforms",
    "title": "Ontario and Alberta: the 2026 and 2027 auto reforms",
    "summary": "Ontario made most accident benefits optional on July 1, 2026. Alberta moves to a mostly no-lawsuit system on January 1, 2027.",
@@ -435,6 +683,438 @@
      "checked": "2026-12-25"
     }
    ]
+  },
+  {
+   "id": "dealers-garages-fleets",
+   "title": "Dealers, garages, tow trucks, fleets and rideshare",
+   "summary": "A normal owner's policy does not fit a business that handles other people's vehicles.",
+   "body": "**Dealers and garages.** In Ontario the standard policy for this work is the Ontario Garage Automobile Policy, known as the **OAP 4**. It is written for automobile dealers, repair garages, service stations, storage garages and parking lots. It can cover your own vehicles, vehicles you do not own, and customer cars in your care. Other auto policies commonly exclude people who sell, repair, store or park cars while they are doing that work.\n\nTell the insurer everything the business does. If you repair cars, sell them and rent a few out, all three belong on the application.\n\n**British Columbia.** ICBC sells a Garage Policy. Dealer (demonstration) plates need a valid dealer registration and a garage policy rated for those plates. Misusing a plate can void the cover. Report every employee, or a claim may be denied.\n\n**Selling insurance at the dealership.** From April 1, 2027, British Columbia will require a restricted insurance agency licence for dealers that sell credit protection, gap or vehicle warranty insurance. The start was moved from January 1, 2027.\n\n**Tow trucks and storage yards.** Ontario sets fixed minimums, listed below.\n\n**Trucks and fleets.** Ontario commercial operators must carry the minimum for their load. Air and rail carriers have federal rules.\n\n**Rideshare and delivery.** An ordinary Ontario auto policy does not let you carry paying passengers. Large app companies hold a fleet policy that applies from the time the app is turned on until the passenger gets out. When the app is off, your own policy applies. Tell your insurer before you start.",
+   "points": [
+    {
+     "text": "The Ontario garage policy covers owned, non-owned and customer automobiles. The current form applies from July 1, 2026.",
+     "cites": [
+      {
+       "url": "https://www.fsrao.ca/media/28941/download",
+       "label": "Ontario Garage Automobile Policy (OAP 4), 2026",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The Ontario certificate asks whether the business is an automobile dealer, repair garage, service station, storage garage or parking lot.",
+     "cites": [
+      {
+       "url": "https://www.fsrao.ca/media/28556/download",
+       "label": "Ontario garage policy certificate, AF-139E (2026)",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "In British Columbia, 100% of employees must be reported on an ICBC garage policy. If they are not, a claim may be denied.",
+     "cites": [
+      {
+       "url": "https://www.icbc.com/assets/en/4PVi0oL1Jmzxvw2TZlf0oE/guide-garage-operators-012025.pdf",
+       "label": "ICBC: Autoplan insurance guide for garage operators",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "British Columbia demonstration plates need a motor dealer registration and cannot be used on courtesy cars or staff vehicles.",
+     "cites": [
+      {
+       "url": "https://www.icbc.com/assets/en/62mnGx8WbjRRZOtJAd3rDs/demonstration-licence-number-plates.pdf",
+       "label": "ICBC: Demonstration licence and number plates",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "British Columbia's restricted insurance agency licence for dealers starts April 1, 2027, after a three month delay.",
+     "cites": [
+      {
+       "url": "https://news.gov.bc.ca/releases/2026FIN0039-001198",
+       "label": "British Columbia: Minister's statement on pausing restricted insurance agent licensing",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.insurancecouncilofbc.com/restricted-insurance-agency-licence/get-licensed/",
+       "label": "Insurance Council of BC: Getting a restricted insurance agency licence",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Ontario tow and storage operators need at least $2 million in liability cover, $100,000 for vehicle damage and $50,000 for cargo.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/regulation/230167",
+       "label": "O. Reg. 167/23, towing and vehicle storage (Ontario)",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Ontario commercial vehicle operators must insure each vehicle with the minimum cover that fits the load, such as dangerous goods.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/page/commercial-vehicle-operators-registration-cvor",
+       "label": "Ontario: Commercial vehicle operator's registration (CVOR)",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A standard Ontario policy does not cover carrying paying passengers. Approved rideshare products apply only to listed companies.",
+     "cites": [
+      {
+       "url": "https://www.fsrao.ca/consumers/auto-insurance/protect-yourself/ridesharing-carsharing-and-auto-insurance-ontario-protect-yourself",
+       "label": "FSRA: Ridesharing, carsharing and auto insurance in Ontario",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/what-not-covered",
+       "label": "FSRA: What is not covered",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "FSRA expects Ontario insurers to stop charging extra on a personal policy for rideshare use by January 1, 2027, unless they can show added personal risk.",
+     "cites": [
+      {
+       "url": "https://www.fsrao.ca/media/29051/download",
+       "label": "FSRA guidance AU0132APP on ridesharing",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.fsrao.ca/media/28941/download",
+     "label": "Ontario Garage Automobile Policy (OAP 4), 2026",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.icbc.com/assets/en/4PVi0oL1Jmzxvw2TZlf0oE/guide-garage-operators-012025.pdf",
+     "label": "ICBC: Autoplan insurance guide for garage operators",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "home-condo-tenant",
+   "title": "Home, condo and tenant insurance",
+   "summary": "A home policy covers many sudden losses, but water, neglect and an empty house cause the most arguments.",
+   "body": "Home insurance is mostly a matter of contract. A lender normally asks for proof of it before it gives you a mortgage, and a condominium's own rules may require it.\n\n**What it usually covers.** Fire, theft, wind, some water damage, your belongings, your liability to others, and extra living costs if an insured loss forces you out.\n\n**Water is split into pieces.** A burst pipe is different from a sewer that backs up, and both are different from a river that floods. Sewer backup and overland flood are usually extras you must buy. In a known flood area they may be limited or not offered.\n\n**What it does not cover.** Poor maintenance is a common reason for refusal. So is a change you did not report, such as renting out the house, running a business from it or leaving it empty. Ask your insurer in writing what its vacancy rule is.\n\n**Condos.** In Ontario the condominium corporation insures the common elements and a basic version of each unit, called the **standard unit**. You need your own policy for upgrades, belongings and liability. You can also be charged for the corporation's deductible if you caused the damage.\n\n**Tenants.** The landlord's policy covers the building, not your belongings.\n\n**Government help is limited.** Ontario's disaster recovery program covers basic needs after certain natural disasters. It is not a replacement for insurance.\n\n**Wildfire.** Nearly all Alberta property policies cover fire, including wildfire. Most home and tenant policies also pay living expenses during a mandatory evacuation.",
+   "points": [
+    {
+     "text": "Basement water damage from a sewer backup is covered only if you bought that optional cover.",
+     "cites": [
+      {
+       "url": "https://www.ibc.ca/stay-protected/severe-weather-centre/flooding-and-insurance",
+       "label": "Insurance Bureau of Canada: Flooding and insurance",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Overland flood cover is not automatically included in home policies in Ontario.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/page/floods",
+       "label": "Ontario: Floods",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "An insurer will not pay for damage caused by a lack of maintenance.",
+     "cites": [
+      {
+       "url": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/unexpected-events-disasters.html",
+       "label": "FCAC: Insurance for unexpected events and disasters",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "In Ontario, a condominium corporation must insure units against major perils, but only up to the standard unit.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/statute/98c19",
+       "label": "Condominium Act, 1998 (Ontario), s. 99",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.condoauthorityontario.ca/before-you-buy-or-rent-a-condo/fees-and-finances/insurance/",
+       "label": "Condominium Authority of Ontario: Insurance",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "In Ontario, a condo owner who causes damage can be charged the repair cost or the corporation's deductible, whichever is less.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/statute/98c19",
+       "label": "Condominium Act, 1998 (Ontario), s. 105",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Ontario law does not itself require condo owners to buy insurance, but the condo's governing documents may.",
+     "cites": [
+      {
+       "url": "https://www.condoauthorityontario.ca/before-you-buy-or-rent-a-condo/fees-and-finances/insurance/",
+       "label": "Condominium Authority of Ontario: Insurance",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "In Alberta, most home and tenant policies pay additional living expenses during a mandatory evacuation order.",
+     "cites": [
+      {
+       "url": "https://www.alberta.ca/floods-wildfires-voluntary-sector-property-insurance",
+       "label": "Alberta: Floods, wildfires and property insurance",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "In Ontario's disaster recovery program, only low-income households can get help for sewer backup damage.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/page/apply-disaster-recovery-assistance",
+       "label": "Ontario: Apply for disaster recovery assistance",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "In Quebec, an insurer must pay within 60 days after it receives the notice of loss or the information it asked for.",
+     "cites": [
+      {
+       "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/ccq-1991",
+       "label": "Civil Code of Quebec, art. 2473",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": []
+  },
+  {
+   "id": "business",
+   "title": "Business insurance: liability, cyber, interruption and directors",
+   "summary": "Each policy covers one kind of trouble. Gaps between them are where businesses lose money.",
+   "body": "Outside of vehicles, workers' compensation and some licensed trades, most business insurance is a choice. Landlords, lenders and customers often make it a condition of a contract.\n\n- **Commercial general liability** pays when your business injures someone or damages their property. It also pays legal defence costs.\n- **Professional liability**, also called errors and omissions, covers financial loss caused by your advice or service.\n- **Commercial property** covers the building, stock and equipment.\n- **Business interruption** replaces lost income after a covered loss, such as a fire. It is usually added to a property policy. A power or data outage may not count as a physical loss.\n- **Cyber** covers data breaches, extortion and recovery costs. Ordinary policies have very low limits for this.\n- **Directors and officers** protects the people who run the company from claims about their decisions.\n- **Crime** covers theft by employees and similar losses.\n\n**Directors.** Federal corporate law lets a corporation buy insurance for its directors and officers. It does not force the corporation to do so. Check before you join a board.\n\n**Contracts.** If a client asks to be an \"additional insured\", tell your broker. A certificate shows a policy exists. It does not widen it.\n\n**Lawsuits.** Send every claim or letter from a lawyer to the insurer at once. Do not admit fault or settle on your own.\n\n**Time limits in the policy count.** An Ontario court enforced a one-year limit in a commercial policy, even though the general limit is two years.\n\n**Taxes.** Premiums on a life policy assigned to a lender as security for a business loan can be partly deductible.",
+   "points": [
+    {
+     "text": "Commercial general liability covers injury and property damage suffered by others. Errors and omissions covers financial loss from professional services.",
+     "cites": [
+      {
+       "url": "https://www.ibc.ca/insurance-basics/business/types-of-business-insurance-coverage",
+       "label": "Insurance Bureau of Canada: Types of business coverage",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.ibc.ca/insurance-basics/glossary",
+       "label": "Insurance Bureau of Canada: Glossary",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Business interruption cover replaces lost income after a covered peril. Losing data or utilities may not count as a physical loss.",
+     "cites": [
+      {
+       "url": "https://www.ibc.ca/insurance-basics/business/types-of-business-insurance-coverage",
+       "label": "Insurance Bureau of Canada: Types of business coverage",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A federal business corporation may buy insurance for its directors and officers.",
+     "cites": [
+      {
+       "doc": "act:C-44",
+       "section": "124(6)",
+       "label": "Canada Business Corporations Act, s. 124(6)"
+      }
+     ]
+    },
+    {
+     "text": "The same power exists for federal not-for-profit corporations and cooperatives.",
+     "cites": [
+      {
+       "doc": "act:C-7.75",
+       "section": "151(6)",
+       "label": "Canada Not-for-profit Corporations Act, s. 151(6)"
+      },
+      {
+       "doc": "act:C-1.7",
+       "section": "113(6)",
+       "label": "Canada Cooperatives Act, s. 113(6)"
+      }
+     ]
+    },
+    {
+     "text": "The Ontario Court of Appeal enforced a one-year limitation period in a commercial policy because the policy was a business agreement.",
+     "cites": [
+      {
+       "url": "https://www.ontariocourts.ca/decisions/2015/2015ONCA0919.htm",
+       "label": "Daverne v. John Switzer Fuels Ltd., 2015 ONCA 919",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Under the Income Tax Act, premiums on a life policy assigned to a lender for a business loan can be deductible within limits.",
+     "cites": [
+      {
+       "doc": "act:I-3.3",
+       "section": "20(1)(e.2)",
+       "label": "Income Tax Act, s. 20(1)(e.2)"
+      }
+     ]
+    },
+    {
+     "text": "Federally regulated employers must insure their long-term disability plans with a licensed insurer, with some exceptions.",
+     "cites": [
+      {
+       "doc": "act:L-2",
+       "section": "239.2",
+       "label": "Canada Labour Code, s. 239.2"
+      }
+     ]
+    },
+    {
+     "text": "If the insurer fails, PACICC pays up to $400,000 for each commercial property or liability policy claim.",
+     "cites": [
+      {
+       "url": "https://www.pacicc.ca/what-we-do/coverage/",
+       "label": "PACICC: Coverage",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": []
+  },
+  {
+   "id": "life-health-travel",
+   "title": "Life, health, disability and travel insurance",
+   "summary": "Most refusals come down to what was written on the application and how the policy defines a word.",
+   "body": "**The first two years.** Most life insurance policies have a two-year **contestability** period. During it, the insurer can review the application and refuse a claim if an answer was incomplete or wrong. After it, the insurer can contest only for fraud. Most policies also exclude suicide for the first two years.\n\n**Changing your mind.** The industry's own guideline gives you 10 days to cancel a new individual life policy.\n\n**Disability.** Read the definition. **Own occupation** means you cannot do your own job. **Any occupation** means you cannot do any job you are qualified for. Many plans start with the first and switch after 12 or 24 months. That switch is when many benefits stop.\n\n**Travel.** The usual reason for refusal is a **pre-existing condition**. A stability clause says your condition must not have changed for a set time before you leave. A new dose or a referral can count as a change.\n\n**Genetic tests.** Federal law bans anyone from requiring a genetic test, or its results, as a condition of a contract. An insurer can still ask about diagnosed conditions and family history.\n\n**Work plans.** Some federally regulated employers must insure their long-term disability plans, so the money does not disappear if the employer fails.\n\n**Tax.** Benefits from a wage loss plan are taxable if your employer paid part of the premium. Premiums you pay for a private health plan can count as a medical expense.\n\n**Reading the results.** A denial letter should say which clause was used. Ask for the full policy and the application you signed.",
+   "points": [
+    {
+     "text": "Most life policies have a two-year contestability period. After that the insurer cannot contest except for fraud.",
+     "cites": [
+      {
+       "url": "https://clhia.ca/web/CLHIA_LP4W_LND_Webstation.nsf/page/FF801CA8A20C46568525780E00665851?OpenDocument=",
+       "label": "Canadian Life and Health Insurance Association: Glossary of insurance terms",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "In Quebec, a two-year suicide exclusion is counted from the day the contract takes effect.",
+     "cites": [
+      {
+       "url": "https://lautorite.qc.ca/en/general-public/insurance/cancelling-a-life-or-health-insurance-contract",
+       "label": "AMF (Quebec): Cancelling a life or health insurance contract",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "An industry guideline calls for a 10-day right to cancel an individual life insurance contract.",
+     "cites": [
+      {
+       "url": "https://www.clhia.ca/web/CLHIA_LP4W_LND_Webstation.nsf/page/D30A3EF6E290F84A85257841005B27F0/$file/G10.pdf",
+       "label": "CLHIA Guideline G10: 10-day insurance contract rescission right",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Many disability contracts use an own occupation test for the first 12 or 24 months, then an any occupation test.",
+     "cites": [
+      {
+       "url": "https://lautorite.qc.ca/en/general-public/insurance/disability-insurance-salary-insurance",
+       "label": "AMF (Quebec): Disability insurance",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A travel policy's stability clause sets how long a pre-existing condition must stay unchanged before the trip.",
+     "cites": [
+      {
+       "url": "https://olhi.ca/tag/travel-insurance/",
+       "label": "OLHI: Travel insurance",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://lautorite.qc.ca/en/general-public/insurance/travel-insurance",
+       "label": "AMF (Quebec): Travel insurance",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "It is prohibited to require a genetic test or its results as a condition of a contract.",
+     "cites": [
+      {
+       "doc": "act:G-2.5",
+       "section": "3",
+       "label": "Genetic Non-Discrimination Act, s. 3"
+      },
+      {
+       "doc": "act:G-2.5",
+       "section": "4",
+       "label": "Genetic Non-Discrimination Act, s. 4"
+      }
+     ]
+    },
+    {
+     "text": "Wage loss benefits are taxable if the employer contributed to the plan.",
+     "cites": [
+      {
+       "doc": "act:I-3.3",
+       "section": "6(1)(f)",
+       "label": "Income Tax Act, s. 6(1)(f)"
+      }
+     ]
+    },
+    {
+     "text": "Premiums for a private health services plan can count as a medical expense.",
+     "cites": [
+      {
+       "doc": "act:I-3.3",
+       "section": "118.2(2)(q)",
+       "label": "Income Tax Act, s. 118.2(2)(q)"
+      }
+     ]
+    },
+    {
+     "text": "Insurers must give yearly information to holders of participating policies.",
+     "cites": [
+      {
+       "doc": "reg:SOR-2010-234",
+       "section": "3",
+       "label": "Policyholders Disclosure Regulations, s. 3"
+      }
+     ]
+    }
+   ],
+   "cites": []
   },
   {
    "id": "mortgage",
@@ -1167,6 +1847,105 @@
      "label": "Organizations in the Province of British Columbia Exemption Order"
     }
    ]
+  },
+  {
+   "id": "brokers-taxes-complaints",
+   "title": "Brokers, agents, taxes and complaints",
+   "summary": "Sellers need a provincial licence, some provinces tax premiums, and free complaint services exist.",
+   "body": "**Broker or agent?** An agent sells for one or more insurers. In Ontario a broker is licensed by the Registered Insurance Brokers of Ontario (RIBO) and can shop several insurers. FSRA licenses life agents, general agents and adjusters. In British Columbia the Insurance Council of BC licenses them all. In Quebec it is the Autorité des marchés financiers (AMF).\n\nCheck the licence before you pay anyone. A person selling very cheap auto insurance through social media and asking for an e-transfer may be a **ghost broker** with no policy behind them.\n\n**Taxes on premiums**\n\n- GST and HST do not apply to insurance.\n- Ontario charges 8% retail sales tax on many premiums, including home and group insurance. Mandatory auto insurance and individual life and health policies are exempt.\n- Quebec charges 9%, rising to 9.975% for premiums paid after December 31, 2026.\n- Saskatchewan charges 6% provincial sales tax on taxable insurance contracts.\n\n**How to complain**\n\n1. Write to the insurer's complaint officer. Ask for a **final position letter**.\n2. For home, auto and business insurance, go to the General Insurance OmbudService (GIO).\n3. For life, health, disability and travel, go to the OmbudService for Life and Health Insurance (OLHI).\n4. In Quebec, ask for your file to be sent to the AMF.\n5. Report unfair conduct to the provincial regulator.\n\nThese services are free. They do not replace a lawsuit, and the time limit to sue may keep running, so get legal advice early if the amount is large.",
+   "points": [
+    {
+     "text": "A federally regulated insurer must have complaint procedures and tell customers how to use them.",
+     "cites": [
+      {
+       "doc": "act:I-11.8",
+       "section": "486",
+       "label": "Insurance Companies Act, s. 486"
+      }
+     ]
+    },
+    {
+     "text": "It must also belong to an independent complaint organization.",
+     "cites": [
+      {
+       "doc": "act:I-11.8",
+       "section": "486.1",
+       "label": "Insurance Companies Act, s. 486.1"
+      }
+     ]
+    },
+    {
+     "text": "RIBO requires a brokerage to carry errors and omissions cover of at least $3 million per claim and $6 million in total, and a $100,000 fidelity bond.",
+     "cites": [
+      {
+       "url": "https://www.ribo.com/licensee-resources/brokerage-resources/errors-and-omissions-fidelity-bond/",
+       "label": "RIBO (Ontario): Errors and omissions and fidelity bond",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A new life agent in Ontario must complete the qualification program, pass the exam and carry errors and omissions insurance.",
+     "cites": [
+      {
+       "url": "https://www.fsrao.ca/licensing/life-and-accident-sickness-agent/apply-new-life-and-accident-sickness-insurance-licence",
+       "label": "FSRA: Apply for a new life and accident and sickness insurance licence",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Ontario's 8% tax covers home and group insurance. Required auto insurance is exempt.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/document/retail-sales-tax/insurance-and-benefits-plans",
+       "label": "Ontario Retail Sales Tax: Insurance and benefits plans",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Quebec's tax on insurance premiums rises from 9% to 9.975% for premiums paid after December 31, 2026.",
+     "cites": [
+      {
+       "url": "https://www.revenuquebec.ca/en/press-room/tax-news/details/2026-04-09/harmonization-of-the-insurance-premiums-tax-rate-with-the-qst-rate/",
+       "label": "Revenu Quebec: Harmonization of the insurance premiums tax rate with the QST rate",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "OLHI can take a complaint without a final letter if the insurer has not answered within 90 days.",
+     "cites": [
+      {
+       "url": "https://olhi.ca/complaints/our-process",
+       "label": "OLHI: Our process",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "GIO is free for consumers. It uses conciliation, mediation and then senior adjudication.",
+     "cites": [
+      {
+       "url": "https://giocanada.org/how-the-process-works/",
+       "label": "General Insurance OmbudService: How the process works",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "In Quebec, a business must give a final written answer to a complaint within 60 days, or 90 days in exceptional cases.",
+     "cites": [
+      {
+       "url": "https://lautorite.qc.ca/en/professionals/obligations-and-administrative-procedures/complaint-examination/complaint-processing-by-a-business",
+       "label": "AMF (Quebec): Complaint processing by a business",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": []
   }
  ],
  "regulators": [
@@ -1214,6 +1993,46 @@
    "name": "Canada Employment Insurance Commission and Service Canada",
    "role": "Set the EI premium rate and run EI benefits.",
    "url": "https://www.canada.ca/en/services/benefits/ei.html"
+  },
+  {
+   "name": "General Insurance OmbudService (GIO)",
+   "role": "Free complaint service for home, auto and business insurance.",
+   "url": "https://giocanada.org/"
+  },
+  {
+   "name": "OmbudService for Life and Health Insurance (OLHI)",
+   "role": "Free complaint service for life, health, disability and travel insurance.",
+   "url": "https://olhi.ca/"
+  },
+  {
+   "name": "Autorité des marchés financiers (AMF)",
+   "role": "Regulates insurers, brokers and advisors in Quebec and examines complaints.",
+   "url": "https://lautorite.qc.ca/en/"
+  },
+  {
+   "name": "Registered Insurance Brokers of Ontario (RIBO)",
+   "role": "Licenses and disciplines insurance brokers in Ontario.",
+   "url": "https://www.ribo.com/"
+  },
+  {
+   "name": "Insurance Council of British Columbia",
+   "role": "Licenses agents, salespersons and adjusters in British Columbia.",
+   "url": "https://www.insurancecouncilofbc.com/"
+  },
+  {
+   "name": "Saskatchewan Government Insurance (SGI)",
+   "role": "Runs basic plate insurance in Saskatchewan.",
+   "url": "https://sgi.sk.ca/"
+  },
+  {
+   "name": "Manitoba Public Insurance (MPI)",
+   "role": "Runs basic Autopac insurance in Manitoba.",
+   "url": "https://www.mpi.mb.ca/"
+  },
+  {
+   "name": "Société de l'assurance automobile du Québec (SAAQ)",
+   "role": "Pays for injuries from road accidents in Quebec.",
+   "url": "https://saaq.gouv.qc.ca/en/"
   }
  ],
  "checklists": [
@@ -1379,6 +2198,412 @@
        "doc": "act:H-5.7",
        "section": "54.2(1)",
        "label": "Department of Employment and Social Development Act, s. 54.2(1)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "property-claim",
+   "title": "Making a home or business property claim",
+   "intro": "Start the same day if you can.",
+   "items": [
+    {
+     "text": "Make the place safe and stop more damage, such as shutting off the water.",
+     "cites": [
+      {
+       "url": "https://www.alberta.ca/floods-wildfires-voluntary-sector-property-insurance",
+       "label": "Alberta: Floods, wildfires and property insurance",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Call the insurer or broker right away. In Quebec you must report a loss as soon as you become aware of it.",
+     "cites": [
+      {
+       "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/ccq-1991",
+       "label": "Civil Code of Quebec, art. 2470",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Take photos and video before you clean up. Keep damaged items until the adjuster has seen them.",
+     "cites": []
+    },
+    {
+     "text": "Make a list with age, price and receipts. In British Columbia the proof of loss must be verified by a statutory declaration.",
+     "cites": [
+      {
+       "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/12001_02",
+       "label": "Insurance Act (British Columbia), s. 29",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Ask what living expenses are covered, and keep every receipt.",
+     "cites": [
+      {
+       "url": "https://www.alberta.ca/floods-wildfires-voluntary-sector-property-insurance",
+       "label": "Alberta: Floods, wildfires and property insurance",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Be exact and honest. A false claim can be charged as fraud.",
+     "cites": [
+      {
+       "doc": "act:C-46",
+       "section": "380(1)",
+       "label": "Criminal Code, s. 380(1)"
+      }
+     ]
+    },
+    {
+     "text": "Write down the date of the loss. An Ontario fire policy can bar a lawsuit started more than one year after it.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/statute/90i08",
+       "label": "Insurance Act (Ontario), s. 148",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.ontariocourts.ca/decisions/2015/2015ONCA0919.htm",
+       "label": "Daverne v. John Switzer Fuels Ltd., 2015 ONCA 919",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "denied-claim",
+   "title": "Disputing a denied claim",
+   "intro": "Keep everything in writing.",
+   "items": [
+    {
+     "text": "Ask for the refusal in writing, with the exact clause the insurer relies on.",
+     "cites": []
+    },
+    {
+     "text": "Ask for a full copy of the policy, the application and the insurer's file on you.",
+     "cites": [
+      {
+       "doc": "act:P-8.6",
+       "section": "8",
+       "label": "Personal Information Protection and Electronic Documents Act, s. 8"
+      }
+     ]
+    },
+    {
+     "text": "Check the deadline to sue first. Loss or damage to a car in Ontario has a one-year limit.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/statute/90i08",
+       "label": "Insurance Act (Ontario), s. 259.1",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Send a complaint to the insurer and ask for a final position letter.",
+     "cites": [
+      {
+       "doc": "act:I-11.8",
+       "section": "486",
+       "label": "Insurance Companies Act, s. 486"
+      },
+      {
+       "url": "https://giocanada.org/how-the-process-works/",
+       "label": "General Insurance OmbudService: How the process works",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Take home, auto and business disputes to GIO.",
+     "cites": [
+      {
+       "url": "https://giocanada.org/what-gio-can-and-cant-help-with/",
+       "label": "General Insurance OmbudService: What GIO can and can't help with",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Take life, health, disability and travel disputes to OLHI.",
+     "cites": [
+      {
+       "url": "https://olhi.ca/complaints/our-process",
+       "label": "OLHI: Our process",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "For Ontario accident benefits, apply to the Licence Appeal Tribunal within two years of the refusal.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/regulation/100034",
+       "label": "O. Reg. 34/10, Statutory Accident Benefits Schedule (Ontario), s. 56",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "For British Columbia accident benefits, use the Civil Resolution Tribunal.",
+     "cites": [
+      {
+       "url": "https://civilresolutionbc.ca/blog/enhanced-accident-benefits-disputes-regulations/",
+       "label": "Civil Resolution Tribunal (British Columbia): Enhanced accident benefits disputes",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "start-brokerage",
+   "title": "Starting a brokerage or life agency in Ontario",
+   "intro": "General insurance brokers go to RIBO. Life agents go to FSRA.",
+   "items": [
+    {
+     "text": "Pass the RIBO exam, get a criminal record check and join a RIBO brokerage before acting as a broker.",
+     "cites": [
+      {
+       "url": "https://www.ribo.com/getting-a-license/individual-licenses/",
+       "label": "RIBO (Ontario): Individual licences",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Set up an Ontario place of business or an attended Ontario mailing address for the firm.",
+     "cites": [
+      {
+       "url": "https://www.ribo.com/getting-a-license/brokerage-licenses/",
+       "label": "RIBO (Ontario): Brokerage licences",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Buy errors and omissions cover of at least $3 million per claim and $6 million in total, plus a $100,000 fidelity bond.",
+     "cites": [
+      {
+       "url": "https://www.ribo.com/licensee-resources/brokerage-resources/errors-and-omissions-fidelity-bond/",
+       "label": "RIBO (Ontario): Errors and omissions and fidelity bond",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Check the new RIBO insurance endorsement for policies that renew on or after January 1, 2027.",
+     "cites": [
+      {
+       "url": "https://www.ribo.com/licensee-resources/brokerage-resources/errors-and-omissions-fidelity-bond/",
+       "label": "RIBO (Ontario): Errors and omissions and fidelity bond",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "For life insurance, finish the qualification program, pass the exam and find a sponsoring insurer.",
+     "cites": [
+      {
+       "url": "https://www.fsrao.ca/licensing/life-and-accident-sickness-agent/apply-new-life-and-accident-sickness-insurance-licence",
+       "label": "FSRA: Apply for a new life and accident and sickness insurance licence",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "For a life agency, name a designated agent and insure the corporation for at least $1 million for each occurrence.",
+     "cites": [
+      {
+       "url": "https://www.fsrao.ca/licensing/life-and-accident-sickness-corporate-agency-or-partnership/apply-new-corporate-or-partnership-life-and-accident-sickness-insurance-licence",
+       "label": "FSRA: Apply for a corporate or partnership life insurance licence",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "If you arrange life insurance, set up a compliance program for money laundering rules.",
+     "cites": [
+      {
+       "doc": "act:P-24.501",
+       "section": "5(c)",
+       "label": "Proceeds of Crime (Money Laundering) and Terrorist Financing Act, s. 5(c)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "insure-dealership",
+   "title": "Insuring a dealership or garage",
+   "intro": "Written for Ontario, with British Columbia notes.",
+   "items": [
+    {
+     "text": "List every activity: sales, repair, storage, towing, rentals and parking.",
+     "cites": [
+      {
+       "url": "https://www.fsrao.ca/media/28556/download",
+       "label": "Ontario garage policy certificate, AF-139E (2026)",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Ask for the Ontario garage policy, OAP 4, rather than an ordinary owner's policy.",
+     "cites": [
+      {
+       "url": "https://www.fsrao.ca/media/28941/download",
+       "label": "Ontario Garage Automobile Policy (OAP 4), 2026",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Make sure customer vehicles in your care are covered for damage, fire and theft at your busiest value.",
+     "cites": [
+      {
+       "url": "https://www.fsrao.ca/media/28941/download",
+       "label": "Ontario Garage Automobile Policy (OAP 4), 2026",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Set rules for test drives and check each driver's licence.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/regulation/930777",
+       "label": "O. Reg. 777/93, Statutory Conditions, Automobile Insurance (Ontario)",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "In British Columbia, report every employee and use demonstration plates only as allowed.",
+     "cites": [
+      {
+       "url": "https://www.icbc.com/assets/en/4PVi0oL1Jmzxvw2TZlf0oE/guide-garage-operators-012025.pdf",
+       "label": "ICBC: Autoplan insurance guide for garage operators",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.icbc.com/assets/en/62mnGx8WbjRRZOtJAd3rDs/demonstration-licence-number-plates.pdf",
+       "label": "ICBC: Demonstration licence and number plates",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "If you tow or store vehicles in Ontario, meet the $2 million liability minimum.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/regulation/230167",
+       "label": "O. Reg. 167/23, towing and vehicle storage (Ontario)",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Add general liability, property, crime and cyber cover for the rest of the business.",
+     "cites": [
+      {
+       "url": "https://www.ibc.ca/insurance-basics/business/types-of-business-insurance-coverage",
+       "label": "Insurance Bureau of Canada: Types of business coverage",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "If you sell credit or warranty insurance in British Columbia, get the restricted licence by April 1, 2027.",
+     "cites": [
+      {
+       "url": "https://news.gov.bc.ca/releases/2026FIN0039-001198",
+       "label": "British Columbia: Minister's statement on pausing restricted insurance agent licensing",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "small-business",
+   "title": "Insuring a small business",
+   "intro": "Go through this with a broker each year.",
+   "items": [
+    {
+     "text": "List what could stop you from operating for a month.",
+     "cites": []
+    },
+    {
+     "text": "Get commercial general liability first.",
+     "cites": [
+      {
+       "url": "https://www.ibc.ca/insurance-basics/business/types-of-business-insurance-coverage",
+       "label": "Insurance Bureau of Canada: Types of business coverage",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Add professional liability if people pay you for advice or services.",
+     "cites": [
+      {
+       "url": "https://www.ibc.ca/insurance-basics/business/types-of-business-insurance-coverage",
+       "label": "Insurance Bureau of Canada: Types of business coverage",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Insure stock and equipment for what it costs to replace them today.",
+     "cites": []
+    },
+    {
+     "text": "Add business interruption, and ask what counts as a covered loss.",
+     "cites": [
+      {
+       "url": "https://www.ibc.ca/insurance-basics/business/types-of-business-insurance-coverage",
+       "label": "Insurance Bureau of Canada: Types of business coverage",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Ask for the cyber limit in dollars.",
+     "cites": [
+      {
+       "url": "https://www.ibc.ca/insurance-basics/business/types-of-business-insurance-coverage",
+       "label": "Insurance Bureau of Canada: Types of business coverage",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Use a business auto policy for vehicles used at work.",
+     "cites": [
+      {
+       "url": "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/what-not-covered",
+       "label": "FSRA: What is not covered",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Check the insurer is licensed. Buying from an unauthorized insurer can cost you a 10% federal tax.",
+     "cites": [
+      {
+       "doc": "act:E-15",
+       "section": "4(1)",
+       "label": "Excise Tax Act, s. 4(1)"
       }
      ]
     }
@@ -1599,6 +2824,50 @@
      "label": "Employment Insurance Act, s. 82"
     }
    ]
+  },
+  {
+   "what": "Driving without insurance (Quebec)",
+   "max": "Fine of $325 to $2,800",
+   "cites": [
+    {
+     "url": "https://saaq.gouv.qc.ca/en/vehicle-registration/registering-vehicle/automobile-or-motor-home/car-or-motor-home-sold-between-individuals/insurance",
+     "label": "SAAQ: Insurance",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "what": "Driving without insurance (Newfoundland and Labrador)",
+   "max": "Fine, 6 demerit points, cancelled registration and vehicle impoundment are all possible",
+   "cites": [
+    {
+     "url": "https://www.gov.nl.ca/motorregistration/vehicle-ownership/insurance-requirements/",
+     "label": "Newfoundland and Labrador: Insurance requirements",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "what": "Breaking Ontario insurance law: administrative penalty for an individual",
+   "max": "$100,000",
+   "cites": [
+    {
+     "url": "https://www.fsrao.ca/regulation/guidance/general-regulatory/enforcement-general-administrative-monetary-penalties-guidance",
+     "label": "FSRA: General administrative monetary penalties guidance",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "what": "Breaking Ontario insurance law: administrative penalty for a corporation",
+   "max": "$200,000",
+   "cites": [
+    {
+     "url": "https://www.fsrao.ca/regulation/guidance/general-regulatory/enforcement-general-administrative-monetary-penalties-guidance",
+     "label": "FSRA: General administrative monetary penalties guidance",
+     "checked": "2026-12-25"
+    }
+   ]
   }
  ],
  "deadlines": [
@@ -1721,6 +2990,104 @@
      "label": "Insurance Companies Act, s. 1029"
     }
    ]
+  },
+  {
+   "what": "Send the insurer a proof of loss for an auto claim (Ontario)",
+   "when": "Within 90 days of the loss",
+   "cites": [
+    {
+     "url": "https://www.ontario.ca/laws/regulation/930777",
+     "label": "O. Reg. 777/93, Statutory Conditions, Automobile Insurance (Ontario)",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "what": "Sue over loss or damage to a vehicle (Ontario)",
+   "when": "One year after the loss",
+   "cites": [
+    {
+     "url": "https://www.ontario.ca/laws/statute/90i08",
+     "label": "Insurance Act (Ontario), s. 259.1",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "what": "Sue under an Ontario fire policy",
+   "when": "One year after the loss, under statutory condition 14",
+   "cites": [
+    {
+     "url": "https://www.ontario.ca/laws/statute/90i08",
+     "label": "Insurance Act (Ontario), s. 148",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.ontariocourts.ca/decisions/2015/2015ONCA0919.htm",
+     "label": "Daverne v. John Switzer Fuels Ltd., 2015 ONCA 919",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "what": "Start most other lawsuits (Ontario and British Columbia)",
+   "when": "Two years after the claim was discovered",
+   "cites": [
+    {
+     "url": "https://www.ontario.ca/laws/statute/02l24",
+     "label": "Limitations Act, 2002 (Ontario), s. 4",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/12013_01",
+     "label": "Limitation Act (British Columbia)",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "what": "Sue over a property insurance claim (Alberta)",
+   "when": "Two years, under section 526 of the Insurance Act",
+   "cites": [
+    {
+     "url": "https://www.alberta.ca/insurance-superintendent-bulletins-notices-enforcement",
+     "label": "Alberta Superintendent of Insurance: bulletins and notices",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "what": "Insurer ends an auto policy early (Ontario)",
+   "when": "At least 15 days' notice by registered mail, or 5 days if delivered. Non-payment has its own rules.",
+   "cites": [
+    {
+     "url": "https://www.ontario.ca/laws/regulation/930777",
+     "label": "O. Reg. 777/93, Statutory Conditions, Automobile Insurance (Ontario)",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "what": "Insurer cancels a property policy (Quebec)",
+   "when": "15 days after you receive the notice",
+   "cites": [
+    {
+     "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/ccq-1991",
+     "label": "Civil Code of Quebec, art. 2477",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "what": "Insurer ends a property policy (British Columbia)",
+   "when": "15 days' notice by registered mail",
+   "cites": [
+    {
+     "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/12001_02",
+     "label": "Insurance Act (British Columbia), s. 29",
+     "checked": "2026-12-25"
+    }
+   ]
   }
  ],
  "glossary": [
@@ -1818,12 +3185,45 @@
    ]
   },
   {
+   "term": "Contestability period",
+   "meaning": "The first two years of most life policies, when the insurer can question the application.",
+   "cites": [
+    {
+     "url": "https://clhia.ca/web/CLHIA_LP4W_LND_Webstation.nsf/page/FF801CA8A20C46568525780E00665851?OpenDocument=",
+     "label": "Canadian Life and Health Insurance Association: Glossary of insurance terms",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
    "term": "Direct compensation",
    "meaning": "In some provinces your own insurer pays for damage to your car to the extent you were not at fault, instead of the other driver's insurer.",
    "cites": [
     {
      "url": "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/what-standard-auto-insurance-policy",
      "label": "FSRA: What is in a standard auto insurance policy?",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "term": "Direct compensation",
+   "meaning": "A system where your own insurer pays for damage to your car that was not your fault.",
+   "cites": [
+    {
+     "url": "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/what-standard-auto-insurance-policy",
+     "label": "FSRA: What is in a standard auto insurance policy?",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "term": "Duty to defend",
+   "meaning": "The insurer's duty to pay for your defence when a claim might be covered.",
+   "cites": [
+    {
+     "url": "https://www.canlii.org/en/ca/scc/doc/2010/2010scc33/2010scc33.html",
+     "label": "Progressive Homes Ltd. v. Lombard General Insurance Co. of Canada, 2010 SCC 33",
      "checked": "2026-12-25"
     }
    ]
@@ -1836,6 +3236,17 @@
      "doc": "reg:SOR-2012-282",
      "section": "1(1)",
      "label": "Insurable Housing Loan Regulations, s. 1(1)"
+    }
+   ]
+  },
+  {
+   "term": "Final position letter",
+   "meaning": "The insurer's last written answer to your complaint. You usually need it to go to an ombudservice.",
+   "cites": [
+    {
+     "url": "https://olhi.ca/complaints/our-process",
+     "label": "OLHI: Our process",
+     "checked": "2026-12-25"
     }
    ]
   },
@@ -1949,6 +3360,17 @@
    ]
   },
   {
+   "term": "OAP 4",
+   "meaning": "Ontario's standard garage policy for dealers, repair shops, storage and parking lots.",
+   "cites": [
+    {
+     "url": "https://www.fsrao.ca/media/28941/download",
+     "label": "Ontario Garage Automobile Policy (OAP 4), 2026",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
    "term": "Participating policy",
    "meaning": "A life policy that gives the holder a share in the insurer's profits, usually as dividends.",
    "cites": [
@@ -1978,6 +3400,50 @@
      "doc": "act:M-0.6",
      "section": "14",
      "label": "Marine Insurance Act, s. 14"
+    }
+   ]
+  },
+  {
+   "term": "Relief from forfeiture",
+   "meaning": "A court's power to save a claim after a technical breach.",
+   "cites": [
+    {
+     "url": "https://www.ontario.ca/laws/statute/90i08",
+     "label": "Insurance Act (Ontario), s. 129",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "term": "Stability clause",
+   "meaning": "Travel insurance wording that requires a medical condition to stay unchanged before a trip.",
+   "cites": [
+    {
+     "url": "https://olhi.ca/tag/travel-insurance/",
+     "label": "OLHI: Travel insurance",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "term": "Standard unit",
+   "meaning": "The basic version of a condo unit that the corporation insures in Ontario.",
+   "cites": [
+    {
+     "url": "https://www.condoauthorityontario.ca/before-you-buy-or-rent-a-condo/fees-and-finances/insurance/",
+     "label": "Condominium Authority of Ontario: Insurance",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "term": "Statutory conditions",
+   "meaning": "Terms that provincial law puts into every policy of a certain type.",
+   "cites": [
+    {
+     "url": "https://www.ontario.ca/laws/statute/90i08",
+     "label": "Insurance Act (Ontario), s. 148",
+     "checked": "2026-12-25"
     }
    ]
   },
@@ -2044,6 +3510,24 @@
  ],
  "changes": [
   {
+   "date": "2027-04-01",
+   "title": "British Columbia licence for businesses that sell insurance on the side",
+   "status": "passed, not in force",
+   "detail": "Vehicle dealers and other listed businesses will need a restricted insurance agency licence. The start was moved from January 1, 2027.",
+   "cites": [
+    {
+     "url": "https://news.gov.bc.ca/releases/2026FIN0039-001198",
+     "label": "British Columbia: Minister's statement on pausing restricted insurance agent licensing",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.insurancecouncilofbc.com/restricted-insurance-agency-licence/get-licensed/",
+     "label": "Insurance Council of BC: Getting a restricted insurance agency licence",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
    "date": "2027-01-01",
    "title": "Alberta Care-First auto insurance starts",
    "status": "passed, not in force",
@@ -2075,14 +3559,27 @@
    ]
   },
   {
+   "date": "2027-01-01",
+   "title": "Quebec raises its tax on insurance premiums",
+   "status": "passed, not in force",
+   "detail": "The rate goes from 9% to 9.975% for premiums paid after December 31, 2026. It was announced in the 2025-2026 budget.",
+   "cites": [
+    {
+     "url": "https://www.revenuquebec.ca/en/press-room/tax-news/details/2026-04-09/harmonization-of-the-insurance-premiums-tax-rate-with-the-qst-rate/",
+     "label": "Revenu Quebec: Harmonization of the insurance premiums tax rate with the QST rate",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
    "date": "2026-11-25",
    "title": "Proposal to raise deposit insurance limits",
    "status": "proposed",
-   "detail": "Budget 2026 proposed a $250,000 limit for non-registered deposit categories and full coverage for registered ones. The limit in the law is still $100,000.",
+   "detail": "Bill C-43 (first reading, November 2026) would raise the limit to $250,000 and remove it for registered categories. The limit in the law is still $100,000.",
    "cites": [
     {
-     "url": "https://budget.canada.ca/2026/report-rapport/anx3-en.html",
-     "label": "Budget 2026, Annex 3: Legislative measures",
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-43/first-reading",
+     "label": "Bill C-43 (45-1), Budget 2026 Implementation Act, No. 1, first reading",
      "checked": "2026-12-25"
     },
     {
@@ -2142,6 +3639,19 @@
     {
      "url": "https://www.canada.ca/en/department-finance/news/2026/03/legislation-passes-to-implement-budget-2025-canada-strong.html",
      "label": "Department of Finance: Legislation passes to implement Budget 2025",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2026-01-30",
+   "title": "Supreme Court of Canada decides Emond v. Trillium Mutual",
+   "status": "in force",
+   "detail": "2026 SCC 3. A guaranteed rebuilding cost promise did not override an exclusion for the cost of complying with building and conservation rules.",
+   "cites": [
+    {
+     "url": "https://www.scc-csc.ca/judgments-jugements/cb/2026/41077/",
+     "label": "Supreme Court of Canada, case in brief: Emond v. Trillium Mutual Insurance Co., 2026 SCC 3",
      "checked": "2026-12-25"
     }
    ]

@@ -154,9 +154,7 @@ select.in { appearance: none; padding-inline-end: 36px; background-image: linear
 .chart header { display: flex; align-items: start; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
 .chart header p { color: var(--ink-3); font-size: .9375rem; margin-top: 3px; }
 .cols { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); align-items: end; height: 190px; border-bottom: 1px solid var(--line-2); }
-.cols button { height: 100%; display: flex; align-items: end; justify-content: center; padding: 0 1px; }
 .cols i { display: block; width: min(24px, 100%); height: calc(var(--v) * 1%); min-height: 2px; border-radius: 4px 4px 0 0; background: var(--accent); transform-origin: bottom; animation: grow .8s var(--out) both; animation-delay: calc(var(--i) * 22ms); transition: background .2s; }
-.cols button:hover i, .cols button:focus-visible i { background: color-mix(in srgb, var(--accent) 72%, var(--ink)); }
 @keyframes grow { from { transform: scaleY(0); } }
 .xax { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); font-size: .8125rem; color: var(--ink-3); font-variant-numeric: tabular-nums; margin-top: 7px; }
 .xax span { text-align: center; white-space: nowrap; overflow: visible; }
