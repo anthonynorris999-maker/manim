@@ -43,6 +43,7 @@ p = f"{out}/index.html"
 s = open(p, encoding="utf-8").read()
 s = re.sub(r'<link rel="manifest".*?\n|<meta (?:property|name)="(?:og|twitter):.*?\n', "", s)
 s = s.replace("<title>LawBot Canada</title>", '<title>LawBot Canada</title>\n<meta name="claude:search" content="A pocket library of Canadian federal law: every Act and regulation in force, bills since 1994, and plain-language summaries. Search in everyday words, read a law with its summary beside it, and browse full rundowns on cars, insurance and business. Keep notes, stars and folders. Dark green with cream text and drawn car, umbrella and shop cards.">')
+s = s.replace(", viewport-fit=cover", "")  # keeps the header clear of a phone's notch
 s = s.replace("Every federal law of Canada on your own computer,", "Every federal law of Canada on your phone,").replace(" Works offline.", "")
 s = s.replace('href="css/pages.css">', 'href="css/pages.css">\n<link rel="stylesheet" href="css/phone.css">')
 open(p, "w", encoding="utf-8").write(s)
