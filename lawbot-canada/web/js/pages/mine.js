@@ -1,4 +1,5 @@
 // My files: folders, stars, notes, the person's own entries and what they opened lately.
+import { phone } from '../host.js';
 import { $, $$, html, raw, set, num, ago, TOPICS, KINDS, md, plural, calm } from '../lib.js';
 import { get, put, post, del } from '../api.js';
 import { ic, me, loadMe, targetUrl, toast, oops, ask, confirmBox, empty, SWATCH, popMenu } from '../ui.js';
@@ -29,7 +30,7 @@ export default async function mine(route) {
 
   return {
     title: 'My files', cls: 'p-mine',
-    top: html`<h1>My files</h1><p class="lead">Everything you keep, write and change. It stays on this computer and survives every update.</p>`,
+    top: html`<h1>My files</h1><p class="lead">Everything you keep, write and change. ${phone ? 'It is kept in your private storage, and only you can see it.' : 'It stays on this computer and survives every update.'}</p>`,
     body: html`<div class="lawbar" id="m-bar">${bar()}</div><div id="m-out">${views[tab]()}</div>`,
     change: async (r) => { const t = TABS.some(([k]) => k === r.parts[0]) ? r.parts[0] : 'folders'; await open(t, Number(r.parts[1])); return true; },
     mount({ page, signal }) {

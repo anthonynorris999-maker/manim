@@ -1,13 +1,20 @@
 // Talks to the app's own local server. Law answers are cached for the session.
 
+import { request, phone } from './host.js';
+
 const cache = new Map();
 const LIMIT = 80;
 
-export const AWAY = 'LawBot is not answering. If this does not clear by itself, close this window and open the app again.';
+export const AWAY = phone ? 'That did not load. Check your internet connection and try again.' : 'LawBot is not answering. If this does not clear by itself, close this window and open the app again.';
 
 export class ApiError extends Error { constructor(msg, status) { super(msg); this.status = status; } }
 
 async function call(method, path, body, signal) {
+  if (request) {
+    const { status, data } = await request(method, path, body, signal);
+    if (status >= 300) throw new ApiError(status === 500 ? AWAY : data?.error || 'Something went wrong. Please try again.', status === 500 ? 0 : status);
+    return data;
+  }
   let res;
   try {
     res = await fetch('/api/' + path, { method, signal, headers: body ? { 'Content-Type': 'application/json' } : undefined, body: body ? JSON.stringify(body) : undefined });

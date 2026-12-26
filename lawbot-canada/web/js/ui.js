@@ -25,11 +25,13 @@ export async function saveSetting(key, value) {
 /* Two windows can be open at once. Each tells the others when something was saved, so none works from an old copy. */
 const line = window.BroadcastChannel ? new BroadcastChannel('lawbot') : null;
 const tell = () => line?.postMessage('saved');
-if (line) line.onmessage = debounce(async () => {
+const heard = debounce(async () => {
   try { await loadMe(); } catch { return; }
   drop(); document.dispatchEvent(new CustomEvent('elsewhere')); document.dispatchEvent(new CustomEvent('mine'));
   $$('[data-star]').forEach((b) => { const on = isStarred(b.dataset.star); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
 }, 60);
+if (line) line.onmessage = heard;
+document.addEventListener('synced', heard); // the phone version fetched changes made on another device
 /** Anything cached from the server that carries stars, notes or edits is dropped after a change. */
 const drop = () => { for (const p of ['doc?', 'docs?', 'guide?', 'questions?', 'ask?', 'dashboard']) forget(p); };
 const stale = () => { drop(); tell(); };

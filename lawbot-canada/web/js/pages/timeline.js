@@ -1,4 +1,5 @@
 // Canadian law from 1867 to today: events, Parliaments, and an honest list of what this computer holds.
+import { phone, place } from '../host.js';
 import { $, $$, html, raw, set, day, TOPICS, url, calm, num } from '../lib.js';
 import { get } from '../api.js';
 import { ic, cites, empty } from '../ui.js';
@@ -24,8 +25,8 @@ export default async function timeline(route) {
         <div><div class="chips" role="group" aria-label="Show"><button type="button" class="chip" data-f="" aria-pressed="true">Everything</button>${Object.entries(TOPICS).map(([k, v]) => html`<button type="button" class="chip" data-f="t:${k}" aria-pressed="false"><i class="dot ${k}"></i>${v.title}</button>`)}${kinds.map((k) => html`<button type="button" class="chip" data-f="k:${k}" aria-pressed="false">${KIND[k][0]}</button>`)}</div>
           ${decades.map((d) => html`<section class="dc" id="d-${d}"><h2>${d}s</h2><ol class="time">${events.filter((e) => decade(e.date) === d).map((e) => html`<li data-k="${e.kind}" data-t="${(e.topics || []).join(' ')}" data-date="${e.date}"><time datetime="${e.date}">${day(e.date)}</time><div><h3>${e.title}</h3><p>${e.detail}</p><div class="me">${KIND[e.kind] ? html`<span class="kind">${ic(KIND[e.kind][1], 16)}${KIND[e.kind][0]}</span>` : ''}${(e.topics || []).map((k) => TOPICS[k] && html`<span class="tag ${k}">${TOPICS[k].title}</span>`)}</div>${cites(e.cites)}</div></li>`)}</ol></section>`)}
         </div></div>
-      ${t.coverage?.length > 0 && html`<section class="cov"><h2>What this computer holds, period by period</h2><p class="legal">Older bills exist only as scanned pages. This list says plainly what is here as searchable text and where the rest is kept.</p>
-        <div class="scroll"><table class="t"><thead><tr><th>Period</th><th>On this computer</th><th>Where the originals are</th></tr></thead><tbody>${t.coverage.map((c) => html`<tr><td><b>${c.period}</b></td><td>${c.what}</td><td>${c.where}${cites(c.cites)}</td></tr>`)}</tbody></table></div></section>`}`,
+      ${t.coverage?.length > 0 && html`<section class="cov"><h2>What ${place} holds, period by period</h2><p class="legal">Older bills exist only as scanned pages. This list says plainly what is here as searchable text and where the rest is kept.</p>
+        <div class="scroll"><table class="t"><thead><tr><th>Period</th><th>${phone ? 'In this library' : 'On this computer'}</th><th>Where the originals are</th></tr></thead><tbody>${t.coverage.map((c) => html`<tr><td><b>${c.period}</b></td><td>${c.what}</td><td>${c.where}${cites(c.cites)}</td></tr>`)}</tbody></table></div></section>`}`,
     change: async (r) => { if (r.parts[0]) $('#d-' + CSS.escape(r.parts[0]))?.scrollIntoView({ behavior: calm() ? 'instant' : 'smooth' }); return true; },
     mount({ page, signal }) {
       if (route.parts[0]) requestAnimationFrame(() => $('#d-' + CSS.escape(route.parts[0]))?.scrollIntoView({ behavior: 'instant' }));

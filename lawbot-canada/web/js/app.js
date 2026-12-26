@@ -1,6 +1,7 @@
 // Start-up, navigation between pages, the command palette and the live link to the app.
 import { $, $$, html, raw, set, make, TOPICS, calm } from './lib.js';
 import { get, forget, AWAY } from './api.js';
+import { phone } from './host.js';
 import { ic, me, loadMe, wireShared, closePeek, peekOpen, suggest, toast, oops, clearHighlight, setting, unsaved } from './ui.js';
 
 const PAGES = {
@@ -187,7 +188,7 @@ async function start() {
   } catch (e) { oops(e); }
   await go();
   if (me.notice) toast(me.notice, { ms: 15000 });
-  live();
+  if (!phone) live();
   // Fetch the other pages' code while nothing is happening, so the first visit to each one is instant.
   setTimeout(() => Object.values(PAGES).forEach((f) => f().catch(() => {})), 1500);
   addEventListener('beforeunload', (e) => { if (unsaved().length || $$('dialog[open] textarea').some((t) => t.value !== t.defaultValue)) e.preventDefault(); });

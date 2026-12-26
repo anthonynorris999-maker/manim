@@ -1,4 +1,5 @@
 // The dashboard.
+import { phone } from '../host.js';
 import { $, $$, html, raw, set, num, compact, plural, day, ago, debounce, TOPICS, KINDS, url } from '../lib.js';
 import { get } from '../api.js';
 import { ic, me, setting, suggest, targetUrl, topicTags } from '../ui.js';
@@ -25,12 +26,12 @@ export default async function home() {
   return {
     top: html`<div class="hero"><div class="hero-l">
         <h1>What do you need to know?</h1>
-        <p class="lead">Every federal law of Canada, on this computer. Type a word, or open a section and look around.</p>
+        <p class="lead">Every federal law of Canada, ${phone ? 'in your pocket' : 'on this computer'}. Type a word, or open a section and look around.</p>
         <form class="find" role="search" id="ask">${ic('search', 22)}<input type="search" placeholder="Try “recall”, “lapsed policy” or “GST”" aria-label="Search every law, question and word"><button class="btn main">Search</button></form>
         ${ask.length > 0 && html`<ul class="tries enter">${ask.slice(0, 5).map((q, i) => html`<li style="--i:${i + 4}"><a href="${url.topic(q.topic, 'questions', q.id)}"><i class="dot ${q.topic}"></i>${q.q}</a></li>`)}</ul>`}
       </div>
       ${d.shelf?.length > 0 && html`<div class="ring"><canvas width="10" height="10"></canvas>
-        <a class="ring-mid" href="${url.library({ kind: 'act' })}"><b>${num(d.shelf.length)}</b><span>federal Acts in force, A to Z. Point at a line to read its name.</span></a></div>`}</div>`,
+        <a class="ring-mid" href="${url.library({ kind: 'act' })}"><b>${num(d.shelf.length)}</b><span>federal Acts in force, A to Z. ${phone ? 'Touch' : 'Point at'} a line to read its name.</span></a></div>`}</div>`,
     body: html`
       <section class="doors" aria-label="Sections">${Object.entries(TOPICS).map(([k, t], i) => html`<a class="door ${k}" href="${url.topic(k)}" style="--i:${i}">${ART[k]}<span class="door-t"><b>${t.title}</b><span>${t.line}</span><small>${topic[k]?.questions ? html`${plural(topic[k].questions, 'answered question')}, ` : ''}${plural(topic[k]?.docs || 0, 'law')}</small></span></a>`)}</section>
 
@@ -53,7 +54,7 @@ export default async function home() {
       </section>
       ${d.billsLatest?.length > 0 && html`<section><div class="h-line"><h2>Latest in Parliament</h2><a href="${url.library({ kind: 'bill', sort: 'newest' })}">See all bills</a></div>
         <ul class="billets">${d.billsLatest.slice(0, 6).map((b) => html`<li><a href="${url.doc(b.id)}"><b>${b.billNumber}</b><span>${b.title}</span><small>${b.statusNote}</small></a></li>`)}</ul></section>`}
-      <footer class="foot"><p>On this computer: ${held.map(([n, t, h], i) => html`${i ? (i === held.length - 1 ? ' and ' : ', ') : ''}<a href="${h}">${compact(n)} ${t}</a>`)}.${app.status?.data?.lawsCurrentTo ? ` Federal law current to ${day(app.status.data.lawsCurrentTo)}.` : ''}</p>
+      <footer class="foot"><p>${phone ? 'In this library' : 'On this computer'}: ${held.map(([n, t, h], i) => html`${i ? (i === held.length - 1 ? ' and ' : ', ') : ''}<a href="${h}">${compact(n)} ${t}</a>`)}.${app.status?.data?.lawsCurrentTo ? ` Federal law current to ${day(app.status.data.lawsCurrentTo)}.` : ''}</p>
         <p>This is legal information, not legal advice. The official versions are published by the Department of Justice.</p></footer>`,
     mount({ top, page, signal }) {
       wireCharts(page, signal);
