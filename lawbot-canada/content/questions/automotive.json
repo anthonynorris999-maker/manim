@@ -1,0 +1,2336 @@
+[
+ {
+  "id": "auto-001",
+  "topic": "automotive",
+  "group": "Buying from a dealer",
+  "q": "I bought a car yesterday from an Ontario dealer. Can I return it?",
+  "a": "Not just because you changed your mind. Ontario has no cooling-off period for vehicles bought from a dealer.",
+  "more": "You may be able to cancel within 90 days of delivery if the dealer did not disclose certain facts, such as past use as a taxi, police car or daily rental, the branding, or the correct make, model and year.\n\nSome dealers offer their own return policy. If yours does, it should be in the contract.",
+  "where": "Ontario",
+  "tags": [
+   "cooling off",
+   "return",
+   "cancel",
+   "OMVIC"
+  ],
+  "cites": [
+   {
+    "url": "https://www.omvic.ca/buying/your-rights/",
+    "label": "OMVIC: your rights",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.omvic.ca/buying/complaints/cancelling-an-agreement/",
+    "label": "OMVIC: cancelling an agreement",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-002",
+  "topic": "automotive",
+  "group": "Buying from a dealer",
+  "q": "Can a dealer add an admin fee on top of the advertised price?",
+  "a": "Not under federal law if the fee is fixed and mandatory, because the advertised price is then misleading. Several provinces also ban it directly.",
+  "more": "Federal law allows a price to leave out only amounts the government imposes on the buyer, such as sales tax.\n\n- **Ontario:** only HST and actual licensing costs may be left out, and the ad must say so.\n- **Alberta:** only GST and financing costs may be added.\n- **Quebec:** only GST and QST may be left out.\n\nSave a copy of the ad and complain to the provincial regulator or the Competition Bureau.",
+  "where": "Canada",
+  "tags": [
+   "drip pricing",
+   "admin fee",
+   "all-in price"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-34",
+    "section": "74.01(1.1)",
+    "label": "Competition Act, s. 74.01(1.1)"
+   },
+   {
+    "url": "https://www.omvic.ca/buying/your-rights/all-in-price-advertising/",
+    "label": "OMVIC: all-in price advertising",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.amvic.org/consumer/your-rights/all-inpricingisthelaw/",
+    "label": "AMVIC (Alberta): all-in advertised pricing",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/vehicle/car-purchase/used/advertising",
+    "label": "Office de la protection du consommateur (Quebec): used car advertising",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-003",
+  "topic": "automotive",
+  "group": "Buying from a dealer",
+  "q": "What does an Ontario dealer have to tell me about a used car?",
+  "a": "The dealer must disclose material facts in writing, including past use, branding, accurate distance and incident repairs over $3,000 in total.",
+  "more": "Past use includes taxi, limousine, police, emergency and daily rental use. The distance figure must be right within the lesser of 5% or 1,000 km.\n\nIf some of these facts were left out, you may cancel within 90 days of delivery.",
+  "where": "Ontario",
+  "tags": [
+   "disclosure",
+   "accident",
+   "history"
+  ],
+  "cites": [
+   {
+    "url": "https://www.omvic.ca/selling/dealer-guidelines-and-resources/disclosures-guideline/",
+    "label": "OMVIC: disclosures guideline",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.omvic.ca/buying/complaints/cancelling-an-agreement/",
+    "label": "OMVIC: cancelling an agreement",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-004",
+  "topic": "automotive",
+  "group": "Buying from a dealer",
+  "q": "The dealer went out of business and kept my deposit. What can I do in Ontario?",
+  "a": "If the dealer was registered, you may be able to claim up to $45,000 from the Motor Vehicle Dealers Compensation Fund.",
+  "more": "You have two years to claim. The fund does not cover private sales or business buyers. Try the dealer first and keep your contract, receipts and messages.",
+  "where": "Ontario",
+  "tags": [
+   "compensation fund",
+   "deposit",
+   "bankrupt dealer"
+  ],
+  "cites": [
+   {
+    "url": "https://www.omvic.ca/buying/compensation-fund/",
+    "label": "OMVIC: Compensation Fund",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-005",
+  "topic": "automotive",
+  "group": "Buying from a dealer",
+  "q": "How much can I get from the dealer compensation fund in BC or Alberta?",
+  "a": "In British Columbia, up to $20,000 per eligible loss. In Alberta, up to $31,518.27 for a transaction made in 2026.",
+  "more": "In British Columbia only individuals can claim. You must send the dealer a written demand within four years, then apply within 120 days of that demand.\n\nAlberta's limit changes each year. For 2025 transactions it is $30,870.",
+  "where": "British Columbia and Alberta",
+  "tags": [
+   "compensation fund",
+   "BC",
+   "Alberta"
+  ],
+  "cites": [
+   {
+    "url": "https://vsabc.ca/consumers/find-help-for-your-issue/make-a-compensation-fund-claim/",
+    "label": "Vehicle Sales Authority of British Columbia: compensation fund claims",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.amvic.org/consumer/compensation-fund/",
+    "label": "AMVIC (Alberta): compensation fund",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-006",
+  "topic": "automotive",
+  "group": "Buying from a dealer",
+  "q": "Can I return a car I bought in Quebec within 10 days?",
+  "a": "No. Quebec gives you no 10-day right to return the car itself. The 10 days apply to an optional extended warranty.",
+  "more": "A used car from a merchant does carry a legal warranty of good working order, unless it falls in the oldest category.",
+  "where": "Quebec",
+  "tags": [
+   "cooling off",
+   "extended warranty"
+  ],
+  "cites": [
+   {
+    "url": "https://www.opc.gouv.qc.ca/en/car",
+    "label": "Office de la protection du consommateur (Quebec): cars",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.opc.gouv.qc.ca/commercant/secteur/vehicule/auto-usagee/garantie/fonctionnement/categorie-auto/",
+    "label": "Office de la protection du consommateur (Quebec): used car warranty categories (French)",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-007",
+  "topic": "automotive",
+  "group": "Buying from a dealer",
+  "q": "Can a Quebec dealer refuse to sell me a car because I want to pay cash?",
+  "a": "No. In Quebec a dealer cannot refuse the sale because you decline its financing.",
+  "more": "If it happens, keep the ad and any messages, and complain to the Office de la protection du consommateur.",
+  "where": "Quebec",
+  "tags": [
+   "financing",
+   "cash"
+  ],
+  "cites": [
+   {
+    "url": "https://www.opc.gouv.qc.ca/en/car",
+    "label": "Office de la protection du consommateur (Quebec): cars",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-008",
+  "topic": "automotive",
+  "group": "Buying from a dealer",
+  "q": "Does an Alberta dealer have to have the used car inspected?",
+  "a": "Yes. The dealer must give you a mechanical fitness assessment before you sign the contract.",
+  "more": "The assessment is valid for 120 days. Private sellers do not have to provide one.",
+  "where": "Alberta",
+  "tags": [
+   "inspection",
+   "mechanical fitness assessment"
+  ],
+  "cites": [
+   {
+    "url": "https://www.amvic.org/business/licence-responsibilities-information/mechanical-fitness-assessment/",
+    "label": "AMVIC (Alberta): mechanical fitness assessment",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-009",
+  "topic": "automotive",
+  "group": "Buying from a dealer",
+  "q": "Is there any warranty on a used car from a Saskatchewan dealer?",
+  "a": "Yes, for many vehicles. A dealer's used vehicle with under 200,000 km has a power train warranty of 30 days or 1,000 km.",
+  "more": "The dealer must also give you a written disclosure of material facts.",
+  "where": "Saskatchewan",
+  "tags": [
+   "warranty",
+   "power train"
+  ],
+  "cites": [
+   {
+    "url": "https://www.saskatchewan.ca/government/news-and-media/2016/april/26/minimum-warranties",
+    "label": "Government of Saskatchewan: minimum warranties on used vehicles",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://fcaa.gov.sk.ca/public/CKeditorUpload/CPD/VehicleDealerInformationGuide_20241.pdf",
+    "label": "Financial and Consumer Affairs Authority of Saskatchewan: vehicle dealer information guide",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-010",
+  "topic": "automotive",
+  "group": "Buying from a dealer",
+  "q": "How do I check if a dealer is licensed?",
+  "a": "Search the public register of the regulator in your province before you pay a deposit.",
+  "more": "- **Ontario:** OMVIC\n- **British Columbia:** Vehicle Sales Authority\n- **Alberta:** AMVIC\n- **Saskatchewan:** Financial and Consumer Affairs Authority\n- **Manitoba:** Manitoba Public Insurance\n- **Quebec:** Office de la protection du consommateur\n- **Nova Scotia, New Brunswick, Prince Edward Island, Newfoundland and Labrador:** the motor vehicle registry",
+  "where": "Canada",
+  "tags": [
+   "licence",
+   "regulator",
+   "curbsider"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/laws/statute/02m30",
+    "label": "Motor Vehicle Dealers Act, 2002 (Ontario)",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.amvic.org/wp-content/uploads/2024/01/Licensing-Policy-approved-Jan.-8-2024.pdf",
+    "label": "AMVIC (Alberta): licensing policy",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.mpi.mb.ca/wp-content/uploads/2022/10/dealers-permit-handbook.pdf",
+    "label": "Manitoba Public Insurance: dealer's permit handbook",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://nslegislature.ca/sites/default/files/legc/statutes/traffic%20safety.pdf",
+    "label": "Traffic Safety Act (Nova Scotia), s. 248",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.princeedwardisland.ca/en/information/transportation-infrastructure-and-energy/vehicle-dealers-trade-license",
+    "label": "Government of Prince Edward Island: vehicle dealer's trade licence",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://assembly.nl.ca/Legislation/sr/regulations/rc230036.htm",
+    "label": "Newfoundland and Labrador Regulation 36/23",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-011",
+  "topic": "automotive",
+  "group": "Buying and selling privately",
+  "q": "Do I pay tax when I buy a car from a private seller?",
+  "a": "Usually yes, to the province, when you register it. GST and HST generally do not apply to a private sale.",
+  "more": "- **Ontario:** 13% of the higher of price and wholesale value\n- **British Columbia:** 12% below $125,000, 15% from $125,000 and 20% from $150,000 for a passenger vehicle, on the higher of price and average wholesale value\n- **Quebec:** 9.975% of the higher of price and estimated value\n- **New Brunswick:** 15% of the higher of price and average wholesale value\n- **Saskatchewan:** none if you buy it for personal or farm use at $5,000 or less\n- **Manitoba:** tax is charged at registration, on the higher of price and average wholesale value",
+  "where": "Canada",
+  "tags": [
+   "tax",
+   "private sale",
+   "RST",
+   "PST",
+   "QST"
+  ],
+  "cites": [
+   {
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-specific-situations/motor-vehicles.html",
+    "label": "Canada Revenue Agency: GST/HST and motor vehicles",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/page/buy-or-sell-used-vehicle-ontario",
+    "label": "Government of Ontario: buy or sell a used vehicle",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www2.gov.bc.ca/assets/gov/taxes/sales-taxes/publications/pst-308-vehicles.pdf",
+    "label": "Government of British Columbia, Bulletin PST 308: PST on vehicles",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.revenuquebec.ca/en/citizens/consumption-taxes/taxable-zero-rated-or-tax-exempt-goods-and-services/gst-and-qst/transport-and-road-vehicles/road-vehicles-individuals/purchase-of-a-road-vehicle/purchase-of-a-used-road-vehicle-from-an-individual/",
+    "label": "Revenu Québec: purchase of a used road vehicle from an individual",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www2.gnb.ca/content/dam/gnb/Departments/fin/pdf/Taxes-Impots/pvt-tpv/UsedVehiclesAndTaxesFAQ.pdf",
+    "label": "Government of New Brunswick: used vehicles and taxes",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://sgi.sk.ca/new-and-used-vehicles",
+    "label": "SGI (Saskatchewan): new and used vehicles",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.mpi.mb.ca/Pages/retail-sales-tax.aspx",
+    "label": "Manitoba Public Insurance: retail sales tax",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/12035_03",
+    "label": "Provincial Sales Tax Act (British Columbia), s. 34",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-012",
+  "topic": "automotive",
+  "group": "Buying and selling privately",
+  "q": "What papers do I need to sell my car privately in Ontario?",
+  "a": "You must give the buyer a Used Vehicle Information Package, along with the signed ownership papers and a bill of sale.",
+  "more": "The buyer has six days to transfer the ownership. A safety standards certificate is not needed to sell, but the buyer needs one to put their own plates on the vehicle.",
+  "where": "Ontario",
+  "tags": [
+   "UVIP",
+   "ownership",
+   "bill of sale"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/page/used-vehicle-information-package",
+    "label": "Government of Ontario: Used Vehicle Information Package",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/page/buy-or-sell-used-vehicle-ontario",
+    "label": "Government of Ontario: buy or sell a used vehicle",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-013",
+  "topic": "automotive",
+  "group": "Buying and selling privately",
+  "q": "Can I sell a car as is in Ontario without a safety?",
+  "a": "Yes. A vehicle can be sold and registered without a safety standards certificate, but the buyer cannot put their own plates on it or drive it.",
+  "more": "When the buyer wants plates, the certificate must be based on an inspection completed in the last 36 days.",
+  "where": "Ontario",
+  "tags": [
+   "as is",
+   "safety certificate"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/laws/regulation/900628",
+    "label": "R.R.O. 1990, Reg. 628 (Ontario): Vehicle Permits",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/page/buy-or-sell-used-vehicle-ontario",
+    "label": "Government of Ontario: buy or sell a used vehicle",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-014",
+  "topic": "automotive",
+  "group": "Buying and selling privately",
+  "q": "How many cars can I sell in a year before I need a dealer licence?",
+  "a": "It depends on the province. In Nova Scotia, selling more than four vehicles in any 12 months makes you a dealer.",
+  "more": "We did not confirm a number for every province. In Ontario, the law looks at whether you are trading in vehicles as a business, and the minimum fine for doing so without registration is $5,000. If you buy to resell, ask the regulator first.",
+  "where": "Canada",
+  "tags": [
+   "curbsiding",
+   "licence",
+   "flipping cars"
+  ],
+  "cites": [
+   {
+    "url": "https://nslegislature.ca/sites/default/files/legc/statutes/traffic%20safety.pdf",
+    "label": "Traffic Safety Act (Nova Scotia), s. 248",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/laws/statute/02m30",
+    "label": "Motor Vehicle Dealers Act, 2002 (Ontario), s. 32",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-015",
+  "topic": "automotive",
+  "group": "Buying and selling privately",
+  "q": "What happens if I buy a stolen car without knowing?",
+  "a": "You can lose the vehicle and the money, because you do not become the owner of stolen goods just by paying. You commit a crime only if you know it was obtained by crime.",
+  "more": "A removed or obliterated VIN counts as proof the vehicle was obtained by crime, unless there is evidence to the contrary. Check the number in more than one place and keep records of the sale. If you suspect a problem, call police and do not resell it.",
+  "where": "Canada",
+  "tags": [
+   "stolen",
+   "VIN",
+   "possession"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-46",
+    "section": "354(1)",
+    "label": "Criminal Code, s. 354(1)"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "354(2)",
+    "label": "Criminal Code, s. 354(2)"
+   }
+  ]
+ },
+ {
+  "id": "auto-016",
+  "topic": "automotive",
+  "group": "Buying and selling privately",
+  "q": "How do I check if there is a loan on a used car?",
+  "a": "Search the personal property registry of the province by VIN before you pay.",
+  "more": "In Ontario you can search online. If the vehicle came from another province, search there too. A lender with a registered claim may be able to take the vehicle from you.",
+  "where": "Canada",
+  "tags": [
+   "lien",
+   "loan",
+   "registry"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/page/register-security-interest-or-search-lien-access-now",
+    "label": "Government of Ontario: register a security interest or search for a lien",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-017",
+  "topic": "automotive",
+  "group": "Buying and selling privately",
+  "q": "The seller rolled back the odometer. Is that a crime?",
+  "a": "Yes. Altering an odometer so it shows a false distance is a federal offence for anyone, including a private seller.",
+  "more": "For a first offence the maximum on indictment is a $25,000 fine, two years in prison, or both. On summary conviction it is a $10,000 fine, six months, or both.\n\nYou can also complain to the dealer regulator, or sue the seller.",
+  "where": "Canada",
+  "tags": [
+   "odometer",
+   "rollback",
+   "fraud"
+  ],
+  "cites": [
+   {
+    "doc": "act:W-6",
+    "section": "27(1)",
+    "label": "Weights and Measures Act, s. 27(1)"
+   },
+   {
+    "doc": "act:W-6",
+    "section": "35(1)",
+    "label": "Weights and Measures Act, s. 35(1)"
+   }
+  ]
+ },
+ {
+  "id": "auto-018",
+  "topic": "automotive",
+  "group": "Recalls and safety defects",
+  "q": "How do I find out if my car has a recall?",
+  "a": "Search Transport Canada's recall database, or use the VIN search on your manufacturer's website.",
+  "more": "Companies must post recall information on their Canadian website. Companies the Minister designates must also offer a search by VIN. A dealer of your brand can check too.",
+  "where": "Canada",
+  "tags": [
+   "recall",
+   "VIN lookup"
+  ],
+  "cites": [
+   {
+    "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats/stay-informed-about-recalls-vehicles-tires-child-car-seats",
+    "label": "Transport Canada: stay informed about recalls",
+    "checked": "2026-12-25"
+   },
+   {
+    "doc": "reg:C.R.C.,_c._1038",
+    "section": "15.04",
+    "label": "Motor Vehicle Safety Regulations, s. 15.04"
+   },
+   {
+    "doc": "reg:C.R.C.,_c._1038",
+    "section": "15.05",
+    "label": "Motor Vehicle Safety Regulations, s. 15.05"
+   }
+  ]
+ },
+ {
+  "id": "auto-019",
+  "topic": "automotive",
+  "group": "Recalls and safety defects",
+  "q": "Do I have to pay for a recall repair?",
+  "a": "Almost never. Transport Canada says manufacturers almost always do recall repairs for free.",
+  "more": "The law does not make every repair free by itself. The notice must say whether the company covers the cost or give an estimate of yours. If a company will not pay, the Minister can order it to, except for vehicles made 15 years or more before the order.",
+  "where": "Canada",
+  "tags": [
+   "recall",
+   "free repair"
+  ],
+  "cites": [
+   {
+    "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats/importance-having-recalled-vehicles-repaired",
+    "label": "Transport Canada: the importance of having recalled vehicles repaired",
+    "checked": "2026-12-25"
+   },
+   {
+    "doc": "reg:C.R.C.,_c._1038",
+    "section": "15(6)(m)(iii)",
+    "label": "Motor Vehicle Safety Regulations, s. 15(6)(m)(iii)"
+   },
+   {
+    "doc": "act:M-10.01",
+    "section": "10.6",
+    "label": "Motor Vehicle Safety Act, s. 10.6"
+   }
+  ]
+ },
+ {
+  "id": "auto-020",
+  "topic": "automotive",
+  "group": "Recalls and safety defects",
+  "q": "I already paid to fix something that was later recalled. Can I get my money back?",
+  "a": "Often, yes, but ask the manufacturer first. When the Minister orders a correction, one option the law lists is repaying reasonable repairs done before the notice.",
+  "more": "Send the manufacturer your invoice, the recall number and proof of payment. Your other legal rights are not affected by the recall.",
+  "where": "Canada",
+  "tags": [
+   "reimbursement",
+   "recall"
+  ],
+  "cites": [
+   {
+    "doc": "act:M-10.01",
+    "section": "10.51",
+    "label": "Motor Vehicle Safety Act, s. 10.51"
+   },
+   {
+    "doc": "act:M-10.01",
+    "section": "10.54",
+    "label": "Motor Vehicle Safety Act, s. 10.54"
+   }
+  ]
+ },
+ {
+  "id": "auto-021",
+  "topic": "automotive",
+  "group": "Recalls and safety defects",
+  "q": "Can a dealer sell me a used car with an open recall?",
+  "a": "Federal safety law does not ban it. The Minister's power to stop a sale until a defect is fixed covers only the sale of a vehicle to its first retail buyer.",
+  "more": "Provincial disclosure rules may still require the dealer to tell you. Search the VIN yourself and ask for the repair before you take delivery.",
+  "where": "Canada",
+  "tags": [
+   "open recall",
+   "used car"
+  ],
+  "cites": [
+   {
+    "doc": "act:M-10.01",
+    "section": "10.61(1)",
+    "label": "Motor Vehicle Safety Act, s. 10.61(1)"
+   },
+   {
+    "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats/stay-informed-about-recalls-vehicles-tires-child-car-seats",
+    "label": "Transport Canada: stay informed about recalls",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-022",
+  "topic": "automotive",
+  "group": "Recalls and safety defects",
+  "q": "How do I report a dangerous defect in my car?",
+  "a": "Call Transport Canada at 1-800-333-0510 or use its online defect complaint form.",
+  "more": "You can report even if there is no recall. Your owner's manual must also explain how to contact the department, for manuals since September 1, 2020.",
+  "where": "Canada",
+  "tags": [
+   "defect",
+   "complaint",
+   "Transport Canada"
+  ],
+  "cites": [
+   {
+    "url": "https://tc.canada.ca/en/road-transportation/defects-recalls-vehicles-tires-child-car-seats/stay-informed-about-recalls-vehicles-tires-child-car-seats",
+    "label": "Transport Canada: stay informed about recalls",
+    "checked": "2026-12-25"
+   },
+   {
+    "doc": "reg:C.R.C.,_c._1038",
+    "section": "18(4)",
+    "label": "Motor Vehicle Safety Regulations, s. 18(4)"
+   }
+  ]
+ },
+ {
+  "id": "auto-023",
+  "topic": "automotive",
+  "group": "Recalls and safety defects",
+  "q": "How long does a car company have to tell owners about a defect?",
+  "a": "As soon as feasible, and no later than 60 days after it tells the Minister.",
+  "more": "The envelope must clearly show the words SAFETY and RECALL. If repair details are not ready, the company sends them later.",
+  "where": "Canada",
+  "tags": [
+   "notice of defect",
+   "60 days"
+  ],
+  "cites": [
+   {
+    "doc": "reg:C.R.C.,_c._1038",
+    "section": "15(3)",
+    "label": "Motor Vehicle Safety Regulations, s. 15(3)"
+   },
+   {
+    "doc": "reg:C.R.C.,_c._1038",
+    "section": "15(8)",
+    "label": "Motor Vehicle Safety Regulations, s. 15(8)"
+   },
+   {
+    "doc": "reg:C.R.C.,_c._1038",
+    "section": "15(7)",
+    "label": "Motor Vehicle Safety Regulations, s. 15(7)"
+   }
+  ]
+ },
+ {
+  "id": "auto-024",
+  "topic": "automotive",
+  "group": "Recalls and safety defects",
+  "q": "How can I tell how old a tire is?",
+  "a": "Read the last four characters of the tire identification number. The first two are the week and the last two are the year.",
+  "more": "For example, 1024 means the tenth week of 2024. The federal rules set how the code is built, but they do not set an expiry date for tires.",
+  "where": "Canada",
+  "tags": [
+   "tires",
+   "date code"
+  ],
+  "cites": [
+   {
+    "doc": "reg:SOR-2013-198",
+    "section": "6(4)",
+    "label": "Motor Vehicle Tire Safety Regulations, s. 6(4)"
+   }
+  ]
+ },
+ {
+  "id": "auto-025",
+  "topic": "automotive",
+  "group": "Recalls and safety defects",
+  "q": "Can I bring a child car seat from the United States?",
+  "a": "Avoid it. A company cannot import a child seat without Canada's national safety mark, and a seat made only for the United States market is unlikely to have one.",
+  "more": "The import ban in the child seat rules is written for companies. Provincial seat belt laws decide which seat you may use on the road, so check those before you travel. A seat with the mark meets Canadian standards.",
+  "where": "Canada",
+  "tags": [
+   "car seat",
+   "booster",
+   "national safety mark"
+  ],
+  "cites": [
+   {
+    "doc": "reg:SOR-2010-90",
+    "section": "104",
+    "label": "Motor Vehicle Restraint Systems and Booster Seats Safety Regulations, s. 104"
+   },
+   {
+    "doc": "reg:SOR-2010-90",
+    "section": "101(1)",
+    "label": "Motor Vehicle Restraint Systems and Booster Seats Safety Regulations, s. 101(1)"
+   }
+  ]
+ },
+ {
+  "id": "auto-026",
+  "topic": "automotive",
+  "group": "Importing and exporting",
+  "q": "Can I import a car from the United States?",
+  "a": "Yes, if Transport Canada lists it as admissible and it can be brought up to Canadian standards.",
+  "more": "You declare the vehicle at the border, then fix it and have the Registrar of Imported Vehicles inspect it within 45 days. A salvage and repairable vehicle has one year. Vehicles 15 years or older skip this process.",
+  "where": "Canada",
+  "tags": [
+   "import",
+   "RIV",
+   "United States"
+  ],
+  "cites": [
+   {
+    "doc": "act:M-10.01",
+    "section": "7(2)",
+    "label": "Motor Vehicle Safety Act, s. 7(2)"
+   },
+   {
+    "doc": "reg:C.R.C.,_c._1038",
+    "section": "12.3",
+    "label": "Motor Vehicle Safety Regulations, s. 12.3"
+   },
+   {
+    "url": "https://tc.canada.ca/en/road-transportation/importing-vehicle/importing-vehicle-united-states-mexico",
+    "label": "Transport Canada: importing a vehicle from the United States and Mexico",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://tc.canada.ca/en/road-transportation/importing-vehicle/vehicle-import-compatibility-admissibility-list-vehicles-purchased-united-states",
+    "label": "Transport Canada: vehicle import compatibility list",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-027",
+  "topic": "automotive",
+  "group": "Importing and exporting",
+  "q": "How much does it cost to import a car from the US?",
+  "a": "Plan for GST or HST, the registrar's fee, possible duty, and a surtax if the vehicle was made in the United States.",
+  "more": "- **GST:** 5% of the value, plus provincial tax\n- **Registrar's fee:** $325 plus tax, according to an undated page\n- **Surtax:** 25% on vehicles made in the United States. The border agency says it is charged on 85% of the value for a personal import\n- **Excise tax:** $1,000 to $4,000 on fuel-inefficient cars, and $100 for air conditioning\n- **Luxury tax:** if the value is above $100,000\n\nAsk the border agency for a quote before you buy.",
+  "where": "Canada",
+  "tags": [
+   "duty",
+   "GST",
+   "surtax",
+   "RIV fee"
+  ],
+  "cites": [
+   {
+    "doc": "act:E-15",
+    "section": "212",
+    "label": "Excise Tax Act, s. 212"
+   },
+   {
+    "doc": "reg:SOR-2025-118",
+    "section": "2",
+    "label": "United States Surtax Order (Motor Vehicles 2025), s. 2"
+   },
+   {
+    "url": "https://www.cbsa-asfc.gc.ca/travel-voyage/tariffs-tarifs/index-eng.html",
+    "label": "Canada Border Services Agency: Canadian tariffs on certain US goods, how they apply at the border",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "http://www.riv.ca/paymentandfees.aspx",
+    "label": "Registrar of Imported Vehicles: payment and fees",
+    "checked": "2026-12-25"
+   },
+   {
+    "doc": "act:S-8.35",
+    "section": "20(1)",
+    "label": "Select Luxury Items Tax Act, s. 20(1)"
+   },
+   {
+    "doc": "act:E-15",
+    "section": "SCHEDULE I",
+    "label": "Excise Tax Act, Schedule I"
+   }
+  ]
+ },
+ {
+  "id": "auto-028",
+  "topic": "automotive",
+  "group": "Importing and exporting",
+  "q": "Can I import a 25-year-old Japanese car?",
+  "a": "Yes. Vehicles made 15 years or more before import are outside the federal safety standards and exempt from the used vehicle ban.",
+  "more": "You still report it, pay duty and tax, and pass your province's inspection. Ask the registry about right-hand-drive vehicles before you ship it, because provincial rules differ.",
+  "where": "Canada",
+  "tags": [
+   "JDM",
+   "15 year rule"
+  ],
+  "cites": [
+   {
+    "doc": "reg:C.R.C.,_c._1038",
+    "section": "4(2)(a)",
+    "label": "Motor Vehicle Safety Regulations, s. 4(2)(a)"
+   },
+   {
+    "doc": "reg:SOR-98-42",
+    "section": "1",
+    "label": "Used or Second-hand Motor Vehicles Regulations, s. 1"
+   },
+   {
+    "url": "https://cbsa-asfc.gc.ca/publications/dm-md/d9/d9-1-11-eng.html",
+    "label": "Canada Border Services Agency, Memorandum D9-1-11: importation of used or second-hand motor vehicles",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-029",
+  "topic": "automotive",
+  "group": "Importing and exporting",
+  "q": "Can I import a used car from Europe that is five years old?",
+  "a": "Generally no. Used vehicles from countries other than the United States and Mexico are barred unless an exemption applies.",
+  "more": "It also has to meet Canadian safety standards, which most vehicles built for Europe do not. Exemptions from the used vehicle ban include some people moving to or back to Canada and gifts from a relative or friend abroad. An exemption from the ban does not remove the safety rules.",
+  "where": "Canada",
+  "tags": [
+   "Europe",
+   "used vehicle ban"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-54.011",
+    "section": "136(1)",
+    "label": "Customs Tariff, s. 136(1)"
+   },
+   {
+    "url": "https://cbsa-asfc.gc.ca/publications/dm-md/d9/d9-1-11-eng.html",
+    "label": "Canada Border Services Agency, Memorandum D9-1-11: importation of used or second-hand motor vehicles",
+    "checked": "2026-12-25"
+   },
+   {
+    "doc": "act:M-10.01",
+    "section": "6",
+    "label": "Motor Vehicle Safety Act, s. 6"
+   }
+  ]
+ },
+ {
+  "id": "auto-030",
+  "topic": "automotive",
+  "group": "Importing and exporting",
+  "q": "Can I drive a US rental car into Canada?",
+  "a": "Yes, for personal use. A resident of Canada must take it back out within 30 days.",
+  "more": "You can also return it to a rental business in Canada that agrees to take it. That business must then export it in time. Check that the rental contract allows it.",
+  "where": "Canada",
+  "tags": [
+   "rental",
+   "30 days"
+  ],
+  "cites": [
+   {
+    "doc": "act:M-10.01",
+    "section": "7(1.1)",
+    "label": "Motor Vehicle Safety Act, s. 7(1.1)"
+   },
+   {
+    "doc": "act:M-10.01",
+    "section": "7(1.2)",
+    "label": "Motor Vehicle Safety Act, s. 7(1.2)"
+   },
+   {
+    "doc": "act:M-10.01",
+    "section": "7(1.3)",
+    "label": "Motor Vehicle Safety Act, s. 7(1.3)"
+   }
+  ]
+ },
+ {
+  "id": "auto-031",
+  "topic": "automotive",
+  "group": "Importing and exporting",
+  "q": "I missed the 45-day deadline for my imported car. What now?",
+  "a": "Contact the Registrar of Imported Vehicles right away. Breaking your import declaration can bring a fine or a penalty.",
+  "more": "You should not be able to register the vehicle until it is certified. The maximum administrative penalty for breaching the declaration is $4,000 for an individual and $200,000 for a company.",
+  "where": "Canada",
+  "tags": [
+   "deadline",
+   "RIV",
+   "penalty"
+  ],
+  "cites": [
+   {
+    "doc": "reg:C.R.C.,_c._1038",
+    "section": "12.3",
+    "label": "Motor Vehicle Safety Regulations, s. 12.3"
+   },
+   {
+    "doc": "act:M-10.01",
+    "section": "7(5)",
+    "label": "Motor Vehicle Safety Act, s. 7(5)"
+   },
+   {
+    "doc": "reg:SOR-2023-154",
+    "section": "SCHEDULE",
+    "label": "Administrative Monetary Penalties (Motor Vehicle Safety) Regulations, Schedule"
+   }
+  ]
+ },
+ {
+  "id": "auto-032",
+  "topic": "automotive",
+  "group": "Importing and exporting",
+  "q": "Do I have to report a car I am shipping out of Canada?",
+  "a": "Yes, in most cases. Goods going by ship must be reported in writing at least 48 hours before loading.",
+  "more": "By road, the report is made right before the export. There are exemptions for some personal effects and for commercial goods under $2,000. Officers can examine exports and seize goods if the rules were broken.",
+  "where": "Canada",
+  "tags": [
+   "export",
+   "CBSA",
+   "shipping"
+  ],
+  "cites": [
+   {
+    "doc": "reg:SOR-2005-23",
+    "section": "3(1)",
+    "label": "Reporting of Exported Goods Regulations, s. 3(1)"
+   },
+   {
+    "doc": "reg:SOR-2005-23",
+    "section": "6",
+    "label": "Reporting of Exported Goods Regulations, s. 6"
+   },
+   {
+    "doc": "act:C-52.6",
+    "section": "95(1)",
+    "label": "Customs Act, s. 95(1)"
+   },
+   {
+    "doc": "act:C-52.6",
+    "section": "110",
+    "label": "Customs Act, s. 110"
+   }
+  ]
+ },
+ {
+  "id": "auto-033",
+  "topic": "automotive",
+  "group": "Importing and exporting",
+  "q": "Can I bring in an electric car made in China?",
+  "a": "Only with an import permit, under a yearly quota. The 100% surtax ended on March 1, 2026.",
+  "more": "The quota is 49,000 vehicles a year at a 6.1% duty and grows by 6.5% a year. Vehicles must also meet Canadian safety standards.",
+  "where": "Canada",
+  "tags": [
+   "China",
+   "EV",
+   "quota",
+   "permit"
+  ],
+  "cites": [
+   {
+    "url": "https://www.international.gc.ca/trade-commerce/controls-controles/electric-vehicle-vehicule-electrique/index.aspx?lang=eng",
+    "label": "Global Affairs Canada: electric vehicle imports from China",
+    "checked": "2026-12-25"
+   },
+   {
+    "doc": "reg:SOR-2024-187",
+    "label": "China Surtax Order (2024)"
+   },
+   {
+    "doc": "act:E-19",
+    "section": "14",
+    "label": "Export and Import Permits Act, s. 14"
+   }
+  ]
+ },
+ {
+  "id": "auto-034",
+  "topic": "automotive",
+  "group": "Electric vehicles, emissions and fuel",
+  "q": "Is the gas car ban still happening in 2035?",
+  "a": "The federal targets are being removed. Cabinet made the repeal by order on December 11, 2026.",
+  "more": "The repeal takes effect when it is registered, and we could not confirm that date. The federal rule never banned gas cars already on the road. It set yearly sales shares for manufacturers, up to 100% in 2035.\n\nBritish Columbia lowered its own 2035 target to 75%, and Quebec announced 80%.",
+  "where": "Canada",
+  "tags": [
+   "2035",
+   "EV mandate",
+   "ZEV"
+  ],
+  "cites": [
+   {
+    "url": "https://orders-in-council.canada.ca/attachment.php?attach=49464&amp=&lang=en&amp=&pc-number=2026-1250",
+    "label": "Order in Council P.C. 2026-1250, December 11, 2026",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-08-15/html/reg2-eng.html",
+    "label": "Canada Gazette, Part I, August 15, 2026: proposed repeal of the zero-emission vehicle requirements",
+    "checked": "2026-12-25"
+   },
+   {
+    "doc": "reg:SOR-2010-201",
+    "section": "30.12",
+    "label": "Passenger Automobile and Light Truck Greenhouse Gas Emission Regulations, s. 30.12"
+   },
+   {
+    "url": "https://news.gov.bc.ca/releases/2026ECS0009-000355",
+    "label": "Government of British Columbia news release: updated zero-emission vehicle targets",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.quebec.ca/nouvelles/actualites/details/norme-sur-les-vehicules-electriques-quebec-adopte-une-approche-equilibree-et-pragmatique-71040",
+    "label": "Government of Quebec news release: electric vehicle standard (French)",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-035",
+  "topic": "automotive",
+  "group": "Electric vehicles, emissions and fuel",
+  "q": "Is there a federal rebate for buying an electric car?",
+  "a": "Yes. The Electric Vehicle Affordability Program offers up to $5,000 for a battery electric or fuel cell vehicle and up to $2,500 for a plug-in hybrid.",
+  "more": "The final transaction value must be $50,000 or less, unless the vehicle was made in Canada. It started on February 16, 2026 and runs to March 31, 2031, or until the money runs out. Leases of at least 12 months can get a share.\n\nThese amounts stay the same through 2027. Some older federal pages still show a cut to $4,000 and $2,000 on January 1, 2027, which was cancelled.",
+  "where": "Canada",
+  "tags": [
+   "rebate",
+   "incentive",
+   "EVAP"
+  ],
+  "cites": [
+   {
+    "url": "https://www.canada.ca/en/transport-canada/news/2026/12/federal-government-maintains-electric-vehicle-affordability-program-incentive-amounts-in-2027.html",
+    "label": "Transport Canada news release, December 3, 2026: incentive amounts kept for 2027",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://tc.canada.ca/en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program/overview",
+    "label": "Transport Canada: Electric Vehicle Affordability Program overview",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://tc.canada.ca/en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program/questions-answers",
+    "label": "Transport Canada: Electric Vehicle Affordability Program questions and answers",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-036",
+  "topic": "automotive",
+  "group": "Electric vehicles, emissions and fuel",
+  "q": "Why did the federal gas tax disappear from my bill?",
+  "a": "Parliament set the federal excise tax on gasoline and diesel to zero for tax payable after April 19, 2026 and before February 2027.",
+  "more": "The normal rates are 10 cents a litre on gasoline and 4 cents on diesel. Half rates have been passed for February and March 2027, but the text we hold lists them as not in force. Provincial fuel taxes and sales tax are separate.",
+  "where": "Canada",
+  "tags": [
+   "gas tax",
+   "excise",
+   "fuel"
+  ],
+  "cites": [
+   {
+    "doc": "act:E-15",
+    "section": "SCHEDULE I",
+    "label": "Excise Tax Act, Schedule I, ss. 9 to 9.3"
+   }
+  ]
+ },
+ {
+  "id": "auto-037",
+  "topic": "automotive",
+  "group": "Electric vehicles, emissions and fuel",
+  "q": "Is it legal to remove the emissions equipment from my truck?",
+  "a": "Provincial law usually decides this for a vehicle already on the road, and we did not review those rules here.",
+  "more": "The federal emission law is aimed at companies that make, sell or import vehicles. A company cannot sell a marked vehicle that did not meet the standards when it was built. Ask your province before you change anything, because failing an emissions or safety inspection can take the vehicle off the road.",
+  "where": "Canada",
+  "tags": [
+   "delete kit",
+   "DPF",
+   "emissions"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-15.31",
+    "section": "153(1)",
+    "label": "Canadian Environmental Protection Act, 1999, s. 153(1)"
+   }
+  ]
+ },
+ {
+  "id": "auto-038",
+  "topic": "automotive",
+  "group": "Electric vehicles, emissions and fuel",
+  "q": "Can I use the self-driving feature on my car?",
+  "a": "In most places you may use driver assistance if you stay in control. Vehicles that drive themselves are tightly limited, and British Columbia bans driving Level 3 and higher.",
+  "more": "British Columbia's ban has applied since April 5, 2024. Ontario runs a testing pilot that has been extended to October 13, 2027. The driver remains responsible for assistance features such as lane keeping.",
+  "where": "Canada",
+  "tags": [
+   "self-driving",
+   "autopilot",
+   "Level 3"
+  ],
+  "cites": [
+   {
+    "url": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/road-safety-rules-and-consequences/self-drive",
+    "label": "Government of British Columbia: automated (self-driving) vehicles",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/page/automated-vehicle-pilot-program",
+    "label": "Government of Ontario: Automated Vehicle Pilot Program",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://tc.canada.ca/en/road-transportation/innovative-technologies/connected-automated-vehicles/guidelines-testing-automated-driving-systems-canada",
+    "label": "Transport Canada: guidelines for testing automated driving systems in Canada",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-039",
+  "topic": "automotive",
+  "group": "Impaired and dangerous driving",
+  "q": "What is the penalty for a first DUI in Canada?",
+  "a": "At least a $1,000 fine and a driving ban of one to three years. The maximum on indictment is 10 years in prison.",
+  "more": "The minimum fine is $1,500 at 120 mg or more and $2,000 at 160 mg or more. On summary conviction the maximum is a $5,000 fine, two years less a day, or both. Your province adds its own suspension, costs and programs.",
+  "where": "Canada",
+  "tags": [
+   "DUI",
+   "impaired",
+   "first offence"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-46",
+    "section": "320.19(1)",
+    "label": "Criminal Code, s. 320.19(1)"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "320.19(3)",
+    "label": "Criminal Code, s. 320.19(3)"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "320.24(2)",
+    "label": "Criminal Code, s. 320.24(2)"
+   }
+  ]
+ },
+ {
+  "id": "auto-040",
+  "topic": "automotive",
+  "group": "Impaired and dangerous driving",
+  "q": "Can police make me blow if I did nothing wrong?",
+  "a": "Yes. If you are lawfully stopped and the officer has an approved screening device, the officer can demand a breath sample without suspecting alcohol.",
+  "more": "Refusing without a reasonable excuse is a crime. The minimum fine for a first refusal is $2,000.",
+  "where": "Canada",
+  "tags": [
+   "breathalyzer",
+   "mandatory screening",
+   "refusal"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-46",
+    "section": "320.27(2)",
+    "label": "Criminal Code, s. 320.27(2)"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "320.15(1)",
+    "label": "Criminal Code, s. 320.15(1)"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "320.19(4)",
+    "label": "Criminal Code, s. 320.19(4)"
+   }
+  ]
+ },
+ {
+  "id": "auto-041",
+  "topic": "automotive",
+  "group": "Impaired and dangerous driving",
+  "q": "How much cannabis can I have before driving?",
+  "a": "There is no safe amount to rely on. It is an offence to have 2 ng or more of THC per mL of blood within two hours of driving, and a more serious one at 5 ng.",
+  "more": "Mixing matters. At 50 mg of alcohol per 100 mL and 2.5 ng of THC per mL together, you commit the more serious offence. You can also be convicted of impaired driving at any level if your ability is impaired.",
+  "where": "Canada",
+  "tags": [
+   "cannabis",
+   "THC",
+   "drug driving"
+  ],
+  "cites": [
+   {
+    "doc": "reg:SOR-2018-148",
+    "section": "1",
+    "label": "Blood Drug Concentration Regulations, s. 1"
+   },
+   {
+    "doc": "reg:SOR-2018-148",
+    "section": "2",
+    "label": "Blood Drug Concentration Regulations, s. 2"
+   },
+   {
+    "doc": "reg:SOR-2018-148",
+    "section": "3",
+    "label": "Blood Drug Concentration Regulations, s. 3"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "320.14",
+    "label": "Criminal Code, s. 320.14"
+   }
+  ]
+ },
+ {
+  "id": "auto-042",
+  "topic": "automotive",
+  "group": "Impaired and dangerous driving",
+  "q": "Can I be charged for sleeping in my car drunk?",
+  "a": "Yes, it is possible. To operate a vehicle includes having care or control of it, not only driving.",
+  "more": "A court looks at the facts, including whether you meant to drive. If you were in the driver's seat, the law can presume you were operating the vehicle unless you show you did not intend to drive. Speak to a lawyer quickly.",
+  "where": "Canada",
+  "tags": [
+   "care or control",
+   "parked"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-46",
+    "section": "320.11",
+    "label": "Criminal Code, s. 320.11"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "320.35",
+    "label": "Criminal Code, s. 320.35"
+   }
+  ]
+ },
+ {
+  "id": "auto-043",
+  "topic": "automotive",
+  "group": "Impaired and dangerous driving",
+  "q": "What happens if I drive while banned?",
+  "a": "If the ban comes from a criminal conviction, driving is a separate crime, with up to 10 years on indictment, or a summary conviction.",
+  "more": "You are not guilty if you are registered in your province's ignition interlock program and follow its conditions.",
+  "where": "Canada",
+  "tags": [
+   "prohibited driving",
+   "interlock"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-46",
+    "section": "320.18",
+    "label": "Criminal Code, s. 320.18"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "320.19(5)",
+    "label": "Criminal Code, s. 320.19(5)"
+   }
+  ]
+ },
+ {
+  "id": "auto-044",
+  "topic": "automotive",
+  "group": "Impaired and dangerous driving",
+  "q": "I hit a parked car and left. Is that criminal?",
+  "a": "It can be. The Criminal Code offence covers leaving after an accident with a person or another conveyance, if you knew about it or were reckless about it.",
+  "more": "You must stop, give your name and address, and offer help if someone is hurt. Without injury, the maximum is 10 years on indictment, or summary conviction. Provinces have their own reporting rules and fines. Get legal advice before you make a statement.",
+  "where": "Canada",
+  "tags": [
+   "hit and run",
+   "fail to stop"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-46",
+    "section": "320.16(1)",
+    "label": "Criminal Code, s. 320.16(1)"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "320.19(5)",
+    "label": "Criminal Code, s. 320.19(5)"
+   }
+  ]
+ },
+ {
+  "id": "auto-045",
+  "topic": "automotive",
+  "group": "Impaired and dangerous driving",
+  "q": "What is the sentence for dangerous driving causing death?",
+  "a": "The maximum is life in prison, on indictment.",
+  "more": "The minimum is a $1,000 fine for a first offence, 30 days for a second and 120 days for each later one. The court may also order a driving ban of any length.",
+  "where": "Canada",
+  "tags": [
+   "dangerous driving",
+   "death"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-46",
+    "section": "320.21",
+    "label": "Criminal Code, s. 320.21"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "320.13(3)",
+    "label": "Criminal Code, s. 320.13(3)"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "320.24(5)",
+    "label": "Criminal Code, s. 320.24(5)"
+   }
+  ]
+ },
+ {
+  "id": "auto-046",
+  "topic": "automotive",
+  "group": "Auto theft and VINs",
+  "q": "What is the penalty for stealing a car in Canada?",
+  "a": "Up to 10 years on indictment, or up to two years less a day on summary conviction.",
+  "more": "A third or later offence brings at least six months when prosecuted by indictment. If violence is used, or the theft is for a criminal organization, the maximum is 14 years.",
+  "where": "Canada",
+  "tags": [
+   "car theft",
+   "sentence"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-46",
+    "section": "333.1(1)",
+    "label": "Criminal Code, s. 333.1(1)"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "333.1(3)",
+    "label": "Criminal Code, s. 333.1(3)"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "333.1(4)",
+    "label": "Criminal Code, s. 333.1(4)"
+   }
+  ]
+ },
+ {
+  "id": "auto-047",
+  "topic": "automotive",
+  "group": "Auto theft and VINs",
+  "q": "Is it illegal to own a key fob programmer or relay device?",
+  "a": "Only if you have it for theft. Possessing an electronic device suitable for vehicle theft, for the purpose of stealing vehicles, is a crime.",
+  "more": "Making, selling, importing or exporting one is also a crime if you know it was or will be used for theft and have no lawful excuse. The maximum is 10 years on indictment. A locksmith or repair shop using tools for real work is not the target.",
+  "where": "Canada",
+  "tags": [
+   "key fob",
+   "relay attack",
+   "device"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-46",
+    "section": "333.2",
+    "label": "Criminal Code, s. 333.2"
+   }
+  ]
+ },
+ {
+  "id": "auto-048",
+  "topic": "automotive",
+  "group": "Auto theft and VINs",
+  "q": "What changed for car thieves in 2026?",
+  "a": "Since July 15, 2026, a person charged with violent or organized vehicle theft must show why they should get bail, and some sentences must be served one after another.",
+  "more": "Consecutive sentences apply to break and enter from the same events, and to a second or later offence of violent or organized vehicle theft. The changes came from the Bail and Sentencing Reform Act.",
+  "where": "Canada",
+  "tags": [
+   "bail",
+   "reverse onus",
+   "Bill C-14"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-46",
+    "section": "515(6)",
+    "label": "Criminal Code, s. 515(6)"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "333.11",
+    "label": "Criminal Code, s. 333.11"
+   },
+   {
+    "url": "https://www.justice.gc.ca/eng/csj-sjc/pl/c14/index.html",
+    "label": "Department of Justice: Bail and Sentencing Reform Act",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-049",
+  "topic": "automotive",
+  "group": "Auto theft and VINs",
+  "q": "Can a body shop remove a VIN plate during a repair?",
+  "a": "Yes, if it is part of regular maintenance or legitimate repair or modification.",
+  "more": "Doing it without a lawful excuse carries up to five years on indictment. Photograph the plate, record why it was moved, and keep the work order. A vehicle found with a missing VIN looks stolen in law.",
+  "where": "Canada",
+  "tags": [
+   "VIN",
+   "body shop",
+   "rebuild"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-46",
+    "section": "353.1",
+    "label": "Criminal Code, s. 353.1"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "354(2)",
+    "label": "Criminal Code, s. 354(2)"
+   }
+  ]
+ },
+ {
+  "id": "auto-050",
+  "topic": "automotive",
+  "group": "Auto theft and VINs",
+  "q": "What is re-VINing and what is the penalty in Ontario?",
+  "a": "It means giving a stolen vehicle a false identity. In Ontario, a first conviction for the false VIN offence brings a fine of $50,000 to $75,000.",
+  "more": "Up to six months in jail is also possible, along with licence and permit suspensions. A later conviction brings $75,000 to $100,000. Federal charges for VIN tampering and possession can come on top.",
+  "where": "Ontario",
+  "tags": [
+   "re-VIN",
+   "Ontario",
+   "fraud"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/laws/statute/90h08",
+    "label": "Highway Traffic Act (Ontario), s. 9.1",
+    "checked": "2026-12-25"
+   },
+   {
+    "doc": "act:C-46",
+    "section": "353.1",
+    "label": "Criminal Code, s. 353.1"
+   }
+  ]
+ },
+ {
+  "id": "auto-051",
+  "topic": "automotive",
+  "group": "Repairs and right to repair",
+  "q": "The mechanic charged more than the estimate. Do I have to pay?",
+  "a": "In Ontario, the bill cannot be more than 10% above the written estimate. Other provinces have their own limits.",
+  "more": "- **Alberta and Manitoba:** 10% over, to a maximum of $100\n- **Quebec:** the shop cannot go over its written evaluation\n\nNew work needs your approval. Pay under protest only if you must to get the car back, and say so in writing.",
+  "where": "Canada",
+  "tags": [
+   "estimate",
+   "overcharge"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/page/car-repair-shops-your-rights",
+    "label": "Government of Ontario: car repair shops, your rights",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.amvic.org/repair-estimates-and-authorizations-what-you-need-to-know/",
+    "label": "AMVIC (Alberta): repair estimates and authorizations",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.gov.mb.ca/cp/cpo/info/car_repair.html",
+    "label": "Manitoba Consumer Protection Office: motor vehicle work and repairs",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/vehicle/repairing/advice",
+    "label": "Office de la protection du consommateur (Quebec): having a vehicle repaired",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-052",
+  "topic": "automotive",
+  "group": "Repairs and right to repair",
+  "q": "How long is the warranty on a car repair?",
+  "a": "In Ontario and Manitoba, 90 days or 5,000 km, whichever comes first. In Quebec, three months or 5,000 km for repairs over $50.",
+  "more": "The Ontario and Manitoba warranties cover parts and labour. In Ontario the warranty covers new or reconditioned parts, but not fluids, filters, lights, tires or batteries. We could not confirm a legal minimum in Alberta, so ask the shop to put its warranty in writing.",
+  "where": "Canada",
+  "tags": [
+   "repair warranty"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/page/car-repair-shops-your-rights",
+    "label": "Government of Ontario: car repair shops, your rights",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.gov.mb.ca/cp/cpo/info/car_repair.html",
+    "label": "Manitoba Consumer Protection Office: motor vehicle work and repairs",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/vehicle/repairing/advice",
+    "label": "Office de la protection du consommateur (Quebec): having a vehicle repaired",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/laws/regulation/050017",
+    "label": "O. Reg. 17/05 (Ontario), s. 50",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-053",
+  "topic": "automotive",
+  "group": "Repairs and right to repair",
+  "q": "Can I ask for my old parts back?",
+  "a": "Yes in Ontario. The shop must offer to return replaced parts.",
+  "more": "Ask before the work starts. There are two exceptions: parts that must go back to the maker under a warranty, and parts or work you were not charged for.",
+  "where": "Ontario",
+  "tags": [
+   "old parts",
+   "Ontario"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/page/car-repair-shops-your-rights",
+    "label": "Government of Ontario: car repair shops, your rights",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/laws/statute/02c30",
+    "label": "Consumer Protection Act, 2002 (Ontario), s. 61",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-054",
+  "topic": "automotive",
+  "group": "Repairs and right to repair",
+  "q": "Is it legal to bypass a software lock to fix my own car?",
+  "a": "Yes, since November 7, 2024, if your sole purpose is to diagnose, maintain or repair the vehicle.",
+  "more": "You can also do it for someone else. The exception does not lift the separate ban on services and tools made mainly to break locks, and you lose it if you infringe copyright.",
+  "where": "Canada",
+  "tags": [
+   "digital lock",
+   "DIY",
+   "right to repair"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-42",
+    "section": "41.121",
+    "label": "Copyright Act, s. 41.121"
+   },
+   {
+    "doc": "act:C-42",
+    "section": "41.1(1)",
+    "label": "Copyright Act, s. 41.1(1)"
+   }
+  ]
+ },
+ {
+  "id": "auto-055",
+  "topic": "automotive",
+  "group": "Repairs and right to repair",
+  "q": "Can a manufacturer refuse to give an independent shop its diagnostic tools?",
+  "a": "It can still refuse, but the shop can ask the Competition Tribunal for permission to seek an order.",
+  "more": "Since June 20, 2024, a means of diagnosis or repair is covered by the refusal to deal rules. The shop must show it is substantially affected, that competition is insufficient, that it can meet the usual trade terms and that the refusal harms competition.\n\nQuebec has a direct rule: makers must give owners and their mechanics access to vehicle data for repair.",
+  "where": "Canada",
+  "tags": [
+   "independent shop",
+   "diagnostics",
+   "refusal to deal"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-34",
+    "section": "75(1)",
+    "label": "Competition Act, s. 75(1)"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "103.1(1)",
+    "label": "Competition Act, s. 103.1(1)"
+   },
+   {
+    "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/vehicle/repairing/access-data",
+    "label": "Office de la protection du consommateur (Quebec): access to an automobile's data",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-056",
+  "topic": "automotive",
+  "group": "Repairs and right to repair",
+  "q": "Will using an independent garage void my new car warranty?",
+  "a": "A business cannot promote a warranty that is materially misleading, but no single federal rule decides this question. Read the warranty terms and keep your records.",
+  "more": "In practice, keep proof that you followed the maintenance schedule with suitable parts. If the maker denies a claim, ask for the reason in writing. CAMVAP can rule on how a participating maker applied its new vehicle warranty.",
+  "where": "Canada",
+  "tags": [
+   "warranty",
+   "independent garage"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-34",
+    "section": "74.01(1)(c)",
+    "label": "Competition Act, s. 74.01(1)(c)"
+   },
+   {
+    "url": "https://www.camvap.ca/FAQ/~english",
+    "label": "CAMVAP: frequently asked questions",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-057",
+  "topic": "automotive",
+  "group": "Defects and warranties",
+  "q": "Does Canada have a lemon law?",
+  "a": "There is no federal lemon law. Quebec has its own rule, and most other owners use the CAMVAP arbitration plan or the courts.",
+  "more": "In Quebec, a vehicle can be found seriously defective if, within three years of first sale and 60,000 km, one of these happened: three failed repairs of the same defect, one or two that kept it off the road over 30 days, or 12 for unrelated defects.",
+  "where": "Canada",
+  "tags": [
+   "lemon",
+   "Quebec",
+   "CAMVAP"
+  ],
+  "cites": [
+   {
+    "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1",
+    "label": "Consumer Protection Act (Quebec), s. 53.1",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.camvap.ca/FAQ/~english",
+    "label": "CAMVAP: frequently asked questions",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-058",
+  "topic": "automotive",
+  "group": "Defects and warranties",
+  "q": "What is CAMVAP and does it cost anything?",
+  "a": "It is an arbitration plan for disputes with vehicle makers about defects or new vehicle warranties. It is free for consumers.",
+  "more": "The vehicle must be from the current or previous four model years and have 160,000 km or less at the hearing. Not every brand takes part, and lists we found disagree on some, so check camvap.ca.",
+  "where": "Canada",
+  "tags": [
+   "arbitration",
+   "defect"
+  ],
+  "cites": [
+   {
+    "url": "https://www.camvap.ca/FAQ/~english",
+    "label": "CAMVAP: frequently asked questions",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.camvap.ca/application-guide/~english",
+    "label": "CAMVAP: application guide",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-059",
+  "topic": "automotive",
+  "group": "Defects and warranties",
+  "q": "Can I force the manufacturer to buy back my car?",
+  "a": "Sometimes. A CAMVAP arbitrator can order a buyback if the vehicle has less than 60,000 km and 36 months or less in service at the hearing.",
+  "more": "Outside those limits an arbitrator can still order repairs or repayment. In Quebec, a vehicle that meets the seriously defective test gives you a stronger claim in court.",
+  "where": "Canada",
+  "tags": [
+   "buyback",
+   "refund"
+  ],
+  "cites": [
+   {
+    "url": "https://www.camvap.ca/AA/~english",
+    "label": "CAMVAP: agreement for arbitration",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.opc.gouv.qc.ca/en/consumer/new-protections",
+    "label": "Office de la protection du consommateur (Quebec): new protections",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-060",
+  "topic": "automotive",
+  "group": "Defects and warranties",
+  "q": "What is the legal warranty on a used car in Quebec?",
+  "a": "It depends on age and distance. The best category gives six months or 10,000 km, and the oldest cars have none.",
+  "more": "- up to 4 years and 80,000 km: 6 months or 10,000 km\n- up to 5 years and 100,000 km: 3 months or 5,000 km\n- up to 7 years and 120,000 km: 1 month or 1,700 km\n\nThis applies to contracts made since April 5, 2024 with a merchant, not to private sales.",
+  "where": "Quebec",
+  "tags": [
+   "used car warranty",
+   "Quebec"
+  ],
+  "cites": [
+   {
+    "url": "https://www.opc.gouv.qc.ca/commercant/secteur/vehicule/auto-usagee/garantie/fonctionnement/categorie-auto/",
+    "label": "Office de la protection du consommateur (Quebec): used car warranty categories (French)",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-061",
+  "topic": "automotive",
+  "group": "Loans, liens and towing",
+  "q": "Can the bank take my car if I miss one payment?",
+  "a": "It depends on your contract and province. In Ontario and British Columbia, repossession is limited once you have paid two-thirds.",
+  "more": "In Ontario the seller then needs leave of the Superior Court. In British Columbia the lender needs a court order. Before that point, a missed payment may be enough. Call the lender early and get advice in your province.",
+  "where": "Canada",
+  "tags": [
+   "repossession",
+   "missed payment"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/laws/statute/02c30",
+    "label": "Consumer Protection Act, 2002 (Ontario), s. 25",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96359_01",
+    "label": "Personal Property Security Act (British Columbia), s. 58",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-062",
+  "topic": "automotive",
+  "group": "Loans, liens and towing",
+  "q": "What is the maximum interest rate on a car loan?",
+  "a": "35% a year, measured as an annual percentage rate. Anything above that is a criminal rate.",
+  "more": "Lending above it carries up to five years on indictment. If a contract gives only a daily, weekly or monthly rate with no yearly equivalent, the lender can collect no more than 5% a year.",
+  "where": "Canada",
+  "tags": [
+   "interest rate",
+   "APR",
+   "loan"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-46",
+    "section": "347",
+    "label": "Criminal Code, s. 347"
+   },
+   {
+    "doc": "act:I-15",
+    "section": "4",
+    "label": "Interest Act, s. 4"
+   }
+  ]
+ },
+ {
+  "id": "auto-063",
+  "topic": "automotive",
+  "group": "Loans, liens and towing",
+  "q": "Can a mechanic keep my car until I pay?",
+  "a": "Yes in Ontario, under the Repair and Storage Liens Act. Other provinces have similar laws with their own steps.",
+  "more": "In Ontario the shop may sell the vehicle once the bill is at least 60 days overdue, after at least 15 days of written notice. If you dispute the bill, you can apply to court, pay in the full amount claimed or give security, and get the vehicle back while the dispute is settled.",
+  "where": "Ontario",
+  "tags": [
+   "lien",
+   "repair bill",
+   "storage"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/laws/statute/90r25",
+    "label": "Repair and Storage Liens Act (Ontario)",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-064",
+  "topic": "automotive",
+  "group": "Loans, liens and towing",
+  "q": "A tow truck showed up and wants to take my car. Do I have to agree?",
+  "a": "Not in Ontario, unless police or another authorized official direct the tow, for example if you are parked illegally. You can also choose where the vehicle goes.",
+  "more": "You can usually choose the operator, except in a restricted tow zone. The operator must show you the maximum rates and give an itemized invoice before payment. You can get your belongings free of charge during business hours.",
+  "where": "Ontario",
+  "tags": [
+   "towing",
+   "accident",
+   "consent"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/page/know-your-rights-when-getting-tow",
+    "label": "Government of Ontario: know your rights when getting a tow",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/laws/regulation/230167",
+    "label": "O. Reg. 167/23 (Ontario)",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-065",
+  "topic": "automotive",
+  "group": "Taxes and business use",
+  "q": "Do I save tax by trading in my old car?",
+  "a": "Yes. If you are not required to charge tax on the trade-in, the dealer charges GST or HST only on the difference.",
+  "more": "On a $30,000 vehicle with a $10,000 trade-in, tax applies to $20,000. If you sell privately instead, you lose that saving but may get a higher price.",
+  "where": "Canada",
+  "tags": [
+   "trade-in",
+   "GST",
+   "HST"
+  ],
+  "cites": [
+   {
+    "doc": "act:E-15",
+    "section": "153(4)",
+    "label": "Excise Tax Act, s. 153(4)"
+   }
+  ]
+ },
+ {
+  "id": "auto-066",
+  "topic": "automotive",
+  "group": "Taxes and business use",
+  "q": "How is the luxury tax on cars calculated?",
+  "a": "It is the lesser of 10% of the full price and 20% of the part above $100,000.",
+  "more": "For a $120,000 vehicle, 10% is $12,000 and 20% of the $20,000 above the threshold is $4,000, so the tax is $4,000. It covers vehicles made after 2018 with up to 10 seats and a weight rating of 3,856 kg or less. A vehicle already registered in Canada is generally not taxed again.",
+  "where": "Canada",
+  "tags": [
+   "luxury tax",
+   "100000"
+  ],
+  "cites": [
+   {
+    "doc": "act:S-8.35",
+    "section": "9",
+    "label": "Select Luxury Items Tax Act, s. 9"
+   },
+   {
+    "doc": "act:S-8.35",
+    "section": "34",
+    "label": "Select Luxury Items Tax Act, s. 34"
+   },
+   {
+    "doc": "act:S-8.35",
+    "section": "2(1)",
+    "label": "Select Luxury Items Tax Act, s. 2(1)"
+   },
+   {
+    "doc": "act:S-8.35",
+    "section": "19(2)",
+    "label": "Select Luxury Items Tax Act, s. 19(2)"
+   }
+  ]
+ },
+ {
+  "id": "auto-067",
+  "topic": "automotive",
+  "group": "Taxes and business use",
+  "q": "How much of my car can I write off for my business?",
+  "a": "For 2026, the cost of a passenger vehicle is capped at $39,000 before tax, or $61,000 for an eligible zero-emission passenger vehicle. Lease costs are capped at $1,100 a month.",
+  "more": "The government announced the $39,000 figure, but the regulation text we hold still shows $38,000. Interest is capped at $350 a month. For vehicles acquired on or after January 1, 2027, the government announced a $40,000 ceiling. You can deduct only the business share, so keep a mileage log.",
+  "where": "Canada",
+  "tags": [
+   "write-off",
+   "CCA",
+   "lease limit"
+  ],
+  "cites": [
+   {
+    "url": "https://www.canada.ca/en/department-finance/news/2026/01/government-announces-the-2026-automobile-deduction-limits-and-expense-benefit-rates-for-businesses.html",
+    "label": "Department of Finance: 2026 automobile deduction limits",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.canada.ca/en/department-finance/news/2026/12/government-announces-the-2027-automobile-deduction-limits-and-expense-benefit-rates-for-businesses.html",
+    "label": "Department of Finance: 2027 automobile deduction limits",
+    "checked": "2026-12-25"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "67.2",
+    "label": "Income Tax Act, s. 67.2"
+   },
+   {
+    "doc": "act:I-3.3",
+    "section": "67.3",
+    "label": "Income Tax Act, s. 67.3"
+   }
+  ]
+ },
+ {
+  "id": "auto-068",
+  "topic": "automotive",
+  "group": "Taxes and business use",
+  "q": "Can I claim back the GST on a car for my business?",
+  "a": "Partly. A registrant's credit is limited by the same price ceiling that income tax uses.",
+  "more": "If you are a sole proprietor or in a partnership, you get the full credit only if the vehicle is used exclusively in commercial activities. Otherwise the credit follows the depreciation you claim each year. This test applies to individuals and partnerships, not corporations.",
+  "where": "Canada",
+  "tags": [
+   "input tax credit",
+   "GST",
+   "sole proprietor"
+  ],
+  "cites": [
+   {
+    "doc": "act:E-15",
+    "section": "201",
+    "label": "Excise Tax Act, s. 201"
+   },
+   {
+    "doc": "act:E-15",
+    "section": "202(2)",
+    "label": "Excise Tax Act, s. 202(2)"
+   },
+   {
+    "doc": "act:E-15",
+    "section": "202(4)",
+    "label": "Excise Tax Act, s. 202(4)"
+   }
+  ]
+ },
+ {
+  "id": "auto-069",
+  "topic": "automotive",
+  "group": "Taxes and business use",
+  "q": "What per-kilometre rate can I pay staff tax free in 2026?",
+  "a": "73 cents a kilometre for the first 5,000 km and 67 cents after that. The territories get 4 cents more.",
+  "more": "For 2027 the government announced 77 cents for the first 5,000 km and 71 cents after that. In the territories it is 81 and 75 cents.",
+  "where": "Canada",
+  "tags": [
+   "mileage",
+   "allowance"
+  ],
+  "cites": [
+   {
+    "url": "https://www.canada.ca/en/department-finance/news/2026/01/government-announces-the-2026-automobile-deduction-limits-and-expense-benefit-rates-for-businesses.html",
+    "label": "Department of Finance: 2026 automobile deduction limits",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.canada.ca/en/department-finance/news/2026/12/government-announces-the-2027-automobile-deduction-limits-and-expense-benefit-rates-for-businesses.html",
+    "label": "Department of Finance: 2027 automobile deduction limits",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-070",
+  "topic": "automotive",
+  "group": "Taxes and business use",
+  "q": "Do consumer protections apply when my company buys a car?",
+  "a": "Often not. The Ontario compensation fund, for example, does not cover business buyers.",
+  "more": "Read the contract with more care, because you may have only what it gives you. Federal recall rules and the ban on misleading advertising still protect a business.",
+  "where": "Canada",
+  "tags": [
+   "company car",
+   "business buyer"
+  ],
+  "cites": [
+   {
+    "url": "https://www.omvic.ca/buying/compensation-fund/",
+    "label": "OMVIC: Compensation Fund",
+    "checked": "2026-12-25"
+   },
+   {
+    "doc": "act:M-10.01",
+    "section": "10(1)",
+    "label": "Motor Vehicle Safety Act, s. 10(1)"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "74.01",
+    "label": "Competition Act, s. 74.01"
+   }
+  ]
+ },
+ {
+  "id": "auto-071",
+  "topic": "automotive",
+  "group": "Running a dealership or repair shop",
+  "q": "What fees does an Ontario dealer pay in 2026?",
+  "a": "$699 for a new dealer registration, $401 for a renewal, and $22 for each vehicle transaction.",
+  "more": "The registration fees took effect on May 1, 2026. Continuing education also became a condition for renewals on or after July 1, 2026, with a $99 fee.",
+  "where": "Ontario",
+  "tags": [
+   "OMVIC fees",
+   "registration"
+  ],
+  "cites": [
+   {
+    "url": "https://www.omvic.ca/news/dealer-bulletins/60-day-notice-to-the-profession-2026-inflationary-fee-changes/",
+    "label": "OMVIC: 2026 fee changes",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.omvic.ca/selling/fees/transaction-fees/",
+    "label": "OMVIC: transaction fees",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.omvic.ca/news/dealer-bulletins/60-day-notice-to-the-profession-cpd-fee-effective-april-1-2026/",
+    "label": "OMVIC: continuing professional development fee",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-072",
+  "topic": "automotive",
+  "group": "Running a dealership or repair shop",
+  "q": "What is the fine for selling cars without a licence in Ontario?",
+  "a": "At least $5,000. The maximum for an individual is $50,000, two years less a day in jail, or both. For a corporation it is $250,000.",
+  "more": "The minimum went up from $2,500 through a 2023 Ontario law.",
+  "where": "Ontario",
+  "tags": [
+   "curbsiding",
+   "fine"
+  ],
+  "cites": [
+   {
+    "url": "https://www.ontario.ca/laws/statute/02m30",
+    "label": "Motor Vehicle Dealers Act, 2002 (Ontario), s. 32",
+    "checked": "2026-12-25"
+   },
+   {
+    "url": "https://www.ontario.ca/laws/statute/s23020",
+    "label": "Ontario statute amending the Motor Vehicle Dealers Act, 2002 (2023)",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-073",
+  "topic": "automotive",
+  "group": "Running a dealership or repair shop",
+  "q": "Can we advertise a sale price against the MSRP?",
+  "a": "Only if the comparison is honest. You need to have sold a substantial volume at the regular price, or offered it in good faith for a substantial time.",
+  "more": "Test your claim before the ad runs and keep the records. A corporation faces a civil penalty of up to the greater of $10,000,000 and three times the benefit gained.",
+  "where": "Canada",
+  "tags": [
+   "MSRP",
+   "regular price",
+   "advertising"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-34",
+    "section": "74.01(3)",
+    "label": "Competition Act, s. 74.01(3)"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "74.1(1)(c)",
+    "label": "Competition Act, s. 74.1(1)(c)"
+   }
+  ]
+ },
+ {
+  "id": "auto-074",
+  "topic": "automotive",
+  "group": "Running a dealership or repair shop",
+  "q": "Can our dealership call a car the greenest in its class?",
+  "a": "Only with an adequate and proper test done before you say it. The business has to prove the claim.",
+  "more": "Claims about the business as a whole, such as being carbon neutral, need adequate and proper substantiation.",
+  "where": "Canada",
+  "tags": [
+   "greenwashing",
+   "environmental claims"
+  ],
+  "cites": [
+   {
+    "doc": "act:C-34",
+    "section": "74.01(1)(b.1)",
+    "label": "Competition Act, s. 74.01(1)(b.1)"
+   },
+   {
+    "doc": "act:C-34",
+    "section": "74.01(1)(b.2)",
+    "label": "Competition Act, s. 74.01(1)(b.2)"
+   }
+  ]
+ },
+ {
+  "id": "auto-075",
+  "topic": "automotive",
+  "group": "Running a dealership or repair shop",
+  "q": "What must a dealership do with a copy of a customer's driver's licence?",
+  "a": "Collect it only for a purpose a reasonable person would accept, keep it safe, and tell people about a serious breach.",
+  "more": "You need valid consent. If a breach creates a real risk of significant harm, report it to the Privacy Commissioner and tell the people affected. Keep a record of every breach. Businesses in Quebec, British Columbia and Alberta are generally exempt from the federal law for what they do inside the province, where a provincial privacy law applies instead.",
+  "where": "Canada",
+  "tags": [
+   "privacy",
+   "driver's licence",
+   "breach"
+  ],
+  "cites": [
+   {
+    "doc": "reg:SOR-2003-374",
+    "label": "Organizations in the Province of Quebec Exemption Order"
+   },
+   {
+    "doc": "reg:SOR-2004-220",
+    "label": "Organizations in the Province of British Columbia Exemption Order"
+   },
+   {
+    "doc": "reg:SOR-2004-219",
+    "label": "Organizations in the Province of Alberta Exemption Order"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "5(3)",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 5(3)"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "6.1",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 6.1"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "10.1",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 10.1"
+   },
+   {
+    "doc": "act:P-8.6",
+    "section": "10.3",
+    "label": "Personal Information Protection and Electronic Documents Act, s. 10.3"
+   }
+  ]
+ },
+ {
+  "id": "auto-076",
+  "topic": "automotive",
+  "group": "Trucking and fleets",
+  "q": "How many hours can a truck driver drive in a day in Canada?",
+  "a": "13 hours of driving, inside 14 hours on duty, south of latitude 60. Then 8 hours off in a row.",
+  "more": "The driver also needs 10 hours off in total each day. North of latitude 60, the limits are 15 hours of driving and 18 hours on duty.\n\nThese are the federal rules for carriers that cross a provincial or national border. Provinces set the rules for local carriers.",
+  "where": "Canada",
+  "tags": [
+   "hours of service",
+   "driving time"
+  ],
+  "cites": [
+   {
+    "doc": "reg:SOR-2005-313",
+    "section": "11",
+    "label": "Commercial Vehicle Drivers Hours of Service Regulations, s. 11"
+   },
+   {
+    "doc": "reg:SOR-2005-313",
+    "section": "12",
+    "label": "Commercial Vehicle Drivers Hours of Service Regulations, s. 12"
+   },
+   {
+    "doc": "reg:SOR-2005-313",
+    "section": "13",
+    "label": "Commercial Vehicle Drivers Hours of Service Regulations, s. 13"
+   },
+   {
+    "doc": "reg:SOR-2005-313",
+    "section": "14",
+    "label": "Commercial Vehicle Drivers Hours of Service Regulations, s. 14"
+   },
+   {
+    "doc": "reg:SOR-2005-313",
+    "section": "39",
+    "label": "Commercial Vehicle Drivers Hours of Service Regulations, s. 39"
+   }
+  ]
+ },
+ {
+  "id": "auto-077",
+  "topic": "automotive",
+  "group": "Trucking and fleets",
+  "q": "Do I need an ELD in my truck?",
+  "a": "Yes, if you are under the federal hours of service rules, unless an exception applies.",
+  "more": "The exceptions are vehicles under a permit, carriers with an exemption, rentals of 30 days or less that are not extended or renewed, and vehicles made before model year 2000. You can also skip it if you stay within 160 km of your home terminal, return each day, and the carrier keeps time records for six months.",
+  "where": "Canada",
+  "tags": [
+   "ELD",
+   "logbook"
+  ],
+  "cites": [
+   {
+    "doc": "reg:SOR-2005-313",
+    "section": "77(1)",
+    "label": "Commercial Vehicle Drivers Hours of Service Regulations, s. 77(1)"
+   },
+   {
+    "doc": "reg:SOR-2005-313",
+    "section": "77(3)",
+    "label": "Commercial Vehicle Drivers Hours of Service Regulations, s. 77(3)"
+   },
+   {
+    "url": "https://tc.canada.ca/en/road-transportation/electronic-logging-devices/list-certified-electronic-logging-devices",
+    "label": "Transport Canada: list of certified electronic logging devices",
+    "checked": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "auto-078",
+  "topic": "automotive",
+  "group": "Trucking and fleets",
+  "q": "Does my pickup need a safety fitness certificate?",
+  "a": "Not if its registered gross weight and its actual weight, with any trailer, are both 4,500 kg or less.",
+  "more": "The federal rule covers trucks and trailers over 4,500 kg and buses for more than 10 people, when the business crosses a provincial or national border. Your province may set lower limits.",
+  "where": "Canada",
+  "tags": [
+   "NSC",
+   "CVOR",
+   "pickup"
+  ],
+  "cites": [
+   {
+    "doc": "reg:SOR-2005-180",
+    "section": "3",
+    "label": "Motor Carrier Safety Fitness Certificate Regulations, s. 3"
+   },
+   {
+    "doc": "act:M-12.01",
+    "section": "7(1)",
+    "label": "Motor Vehicle Transport Act, s. 7(1)"
+   }
+  ]
+ },
+ {
+  "id": "auto-079",
+  "topic": "automotive",
+  "group": "Trucking and fleets",
+  "q": "What is the 36-hour reset?",
+  "a": "It is the time off that ends a cycle 1 week and sets the hours back to zero.",
+  "more": "Cycle 1 allows 70 on-duty hours in 7 days. Cycle 2 allows 120 hours in 14 days and needs 72 hours off to reset.",
+  "where": "Canada",
+  "tags": [
+   "reset",
+   "cycle"
+  ],
+  "cites": [
+   {
+    "doc": "reg:SOR-2005-313",
+    "section": "28",
+    "label": "Commercial Vehicle Drivers Hours of Service Regulations, s. 28"
+   },
+   {
+    "doc": "reg:SOR-2005-313",
+    "section": "26",
+    "label": "Commercial Vehicle Drivers Hours of Service Regulations, s. 26"
+   },
+   {
+    "doc": "reg:SOR-2005-313",
+    "section": "27",
+    "label": "Commercial Vehicle Drivers Hours of Service Regulations, s. 27"
+   }
+  ]
+ },
+ {
+  "id": "auto-080",
+  "topic": "automotive",
+  "group": "Trucking and fleets",
+  "q": "What is the fine for a false logbook?",
+  "a": "Up to $5,000 for a driver and $25,000 for a corporation, on summary conviction.",
+  "more": "An inspector can also take the driver out of service. The province may use its own tickets instead. Tampering with an electronic logging device is banned by the same section.",
+  "where": "Canada",
+  "tags": [
+   "logbook",
+   "falsify",
+   "out of service"
+  ],
+  "cites": [
+   {
+    "doc": "reg:SOR-2005-313",
+    "section": "86(2)",
+    "label": "Commercial Vehicle Drivers Hours of Service Regulations, s. 86(2)"
+   },
+   {
+    "doc": "act:M-12.01",
+    "section": "19",
+    "label": "Motor Vehicle Transport Act, s. 19"
+   },
+   {
+    "doc": "reg:SOR-2005-313",
+    "section": "91(1)",
+    "label": "Commercial Vehicle Drivers Hours of Service Regulations, s. 91(1)"
+   }
+  ]
+ },
+ {
+  "id": "auto-081",
+  "topic": "automotive",
+  "group": "Trucking and fleets",
+  "q": "Can my boss make me drive past my hours?",
+  "a": "No. A carrier cannot request, require or allow a driver to drive beyond the limits.",
+  "more": "The carrier must monitor compliance and act when the rules are broken. Keep your own copy of your records. In an emergency, the driver may go on to reach a safe place.",
+  "where": "Canada",
+  "tags": [
+   "employer",
+   "fatigue"
+  ],
+  "cites": [
+   {
+    "doc": "reg:SOR-2005-313",
+    "section": "12",
+    "label": "Commercial Vehicle Drivers Hours of Service Regulations, s. 12"
+   },
+   {
+    "doc": "reg:SOR-2005-313",
+    "section": "87",
+    "label": "Commercial Vehicle Drivers Hours of Service Regulations, s. 87"
+   },
+   {
+    "doc": "reg:SOR-2005-313",
+    "section": "76",
+    "label": "Commercial Vehicle Drivers Hours of Service Regulations, s. 76"
+   }
+  ]
+ }
+]

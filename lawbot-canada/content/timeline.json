@@ -1,0 +1,3990 @@
+{
+ "intro": "Canada's Parliament has been making law since 1867, and this timeline follows it from the first bill to the Acts of December 2026. It is legal information, not legal advice.",
+ "coverage": [
+  {
+   "period": "1867 to 1984",
+   "what": "This app does not hold these Acts as they were first passed. It holds only the old Acts that are still on the books, in their current wording, such as an 1870 Act on works on the Ottawa River and the National Battlefields at Quebec Act. For everything else in this period the app gives you this timeline, not the text.",
+   "where": "The original Acts, the revised statutes, the bills and the debates exist mainly as scanned pages on Canadiana and the Canadian Parliamentary Historical Resources site. Scans can be read, but this app cannot search them.",
+   "cites": [
+    {
+     "url": "https://www.canadiana.ca/view/oocihm.9_02000",
+     "label": "Canadiana, Acts of the Parliament of the Dominion of Canada (scans)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.canadiana.ca/view/oocihm.9_08080",
+     "label": "Canadiana, The revised statutes of Canada (scans)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://parl.canadiana.ca/browse",
+     "label": "Canadian Parliamentary Historical Resources (scans)",
+     "checked": "2026-12-25"
+    },
+    {
+     "doc": "act:O-9.5",
+     "label": "An Act respecting certain Works on the Ottawa River"
+    },
+    {
+     "doc": "act:N-3.4",
+     "label": "National Battlefields at Quebec Act"
+    }
+   ]
+  },
+  {
+   "period": "1985 to 2000",
+   "what": "The app holds the Revised Statutes of Canada, 1985 and later Acts as they read today, with every later change folded in. It does not hold the Acts of these years as first passed.",
+   "where": "Bill texts from 1994 on are on the Parliament of Canada site. Older bills and Acts are in printed volumes and scans held by libraries.",
+   "cites": [
+    {
+     "url": "https://www.parl.ca/legisinfo/en/help",
+     "label": "Parliament of Canada, LEGISinfo help",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://parl.canadiana.ca/browse",
+     "label": "Canadian Parliamentary Historical Resources (scans)",
+     "checked": "2026-12-25"
+    },
+    {
+     "doc": "act:R-7.7",
+     "label": "Revised Statutes of Canada, 1985 Act"
+    }
+   ]
+  },
+  {
+   "period": "2001 to 2025",
+   "what": "The app holds 682 Acts exactly as Parliament passed them, as searchable text, next to today's wording of the laws they changed. Sixty-seven chapters are missing: 64 are appropriation Acts, which approve yearly spending, and the others are 2003 chapter 28 and 2005 chapters 4 and 5.",
+   "where": "The missing chapters are on the Justice Laws site under Annual Statutes, and every bill since 2001 is on LEGISinfo.",
+   "cites": [
+    {
+     "url": "https://www.parl.ca/legisinfo/en/help",
+     "label": "Parliament of Canada, LEGISinfo help",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/",
+     "label": "Justice Canada, Annual Statutes",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "period": "2026",
+   "what": "The app holds current wording that takes in the Acts of 2026 up to chapter 27, assented to on 19 November 2026. The Acts of 2026 are not held separately as passed. The ten Acts of 16 December 2026, chapters 28 to 37, are not in the app yet.",
+   "where": "The full text of the newest Acts is on LEGISinfo and the Justice Laws site.",
+   "cites": [
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/annualstatutes/index2026.html",
+     "label": "Justice Canada, 2026 Annual Statutes",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.parl.ca/legisinfo/en/bills?parlsession=45-1",
+     "label": "Parliament of Canada, LEGISinfo, 45th Parliament, 1st session",
+     "checked": "2026-12-25"
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "date": "1867-03-29",
+   "title": "The British North America Act is passed in London",
+   "detail": "Queen Victoria gives royal assent to the Act that will join Canada, Nova Scotia and New Brunswick. It is now called the Constitution Act, 1867.",
+   "kind": "constitution",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "act:CONST-1867",
+     "label": "Constitution Act, 1867"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/const/page-1.html",
+     "label": "Justice Canada, Constitution Act, 1867",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1867-07-01",
+   "title": "Confederation",
+   "detail": "The Dominion of Canada begins with four provinces: Ontario, Quebec, New Brunswick and Nova Scotia. Its Constitution divides law-making between Parliament and the provinces.",
+   "kind": "constitution",
+   "topics": [
+    "insurance",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:CONST-1867",
+     "label": "Constitution Act, 1867",
+     "section": "3"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/const/page-1.html",
+     "label": "Justice Canada, Constitution Act, 1867",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://lop.parl.ca/about/parliament/senatoreugeneforsey/time_travel/timeline_content-e.html",
+     "label": "Library of Parliament, timeline",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1867-11-06",
+   "title": "The first Parliament opens",
+   "detail": "The House of Commons sits for the first time and chooses its Speaker. The first Speech from the Throne follows on 7 November.",
+   "kind": "institution",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://www.ourcommons.ca/procedure-and-practice-4/ch01-2-e.html",
+     "label": "House of Commons Procedure and Practice, 4th ed., ch. 1",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/const/endNotes.html",
+     "label": "Justice Canada, Constitution endnotes",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1867-11-07",
+   "title": "The first bill, which was never meant to become law",
+   "detail": "By old custom each House begins a session with a pro forma bill, a formality showing it can act on its own before it turns to the Crown's business. After Confederation, Sir John A. Macdonald presented one on the administration of oaths of office, and the House has used that title almost ever since. The exact wording and number of the bills used at this first opening could not be confirmed.",
+   "kind": "bill",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://revparl.ca/english/issue_param_196_art_1353.html",
+     "label": "Canadian Parliamentary Review (2009), study of pro forma bills",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://sencanada.ca/en/sencaplus/how-why/bill-s-1-parliamentary-tradition-and-canada-past/",
+     "label": "Senate of Canada, Bill S-1 and tradition",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.ourcommons.ca/procedure/procedure-and-practice-3/ch_08_2-e.html",
+     "label": "House of Commons Procedure and Practice, 3rd ed., ch. 8",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1867-12-21",
+   "title": "The first Act of Parliament",
+   "detail": "Royal assent is given to 21 Acts. Chapter 1 is An Act respecting the Statutes of Canada, which sets rules for reading other laws. It is the ancestor of today's Interpretation Act.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://en.wikisource.org/wiki/Statutes_of_Canada/1867-68/Volume_1/Statutes",
+     "label": "Wikisource, Statutes of Canada 1867-68, table of Acts",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.justice.gc.ca/eng/rp-pr/csj-sjc/harmonization/hfl-hlf/b6-f6/bf6b.pdf",
+     "label": "Department of Justice, paper on the Interpretation Act",
+     "checked": "2026-12-25"
+    },
+    {
+     "doc": "act:I-21",
+     "label": "Interpretation Act (today's version)"
+    }
+   ]
+  },
+  {
+   "date": "1867-12-21",
+   "title": "A first federal Act on banks",
+   "detail": "Among the 21 Acts of that day is a short law on banks, chapter 11, passed to cover banking until a fuller law could be written.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://en.wikisource.org/wiki/Statutes_of_Canada/1867-68/Volume_1/Statutes",
+     "label": "Wikisource, Statutes of Canada 1867-68, table of Acts",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1868-05-22",
+   "title": "First federal insurance Act",
+   "detail": "An Act respecting Insurance Companies makes insurers get a federal licence and leave a deposit with the government before doing business.",
+   "kind": "act",
+   "topics": [
+    "insurance",
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://en.wikisource.org/wiki/An_Act_respecting_Insurance_Companies",
+     "label": "Wikisource, 31 Victoria, chapter 48",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.canlii.org/en/ca/scc/doc/1880/1880canlii6/1880canlii6.html",
+     "label": "Supreme Court of Canada, Citizens Insurance v. Parsons (1880)",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1868-05-22",
+   "title": "Trade Mark and Design Act",
+   "detail": "Parliament passes the first federal law for registering trademarks and industrial designs, chapter 55 of the session.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://www.canlii.org/en/commentary/doc/1932CanLIIDocs18",
+     "label": "CanLII commentary on trademark law (1932)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://ipic.ca/_uploads/614dfaf3bf699.pdf",
+     "label": "Intellectual Property Institute of Canada, history paper",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1869",
+   "title": "First federal bankruptcy law, patent law and companies law",
+   "detail": "In one year Parliament passes the Insolvent Act, a Patent Act for the whole country and an Act on forming federal companies. The Insolvent Act is replaced in 1875 and repealed in 1880.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://www.justice.gc.ca/eng/rp-pr/csj-sjc/harmonization/bohemier/bankr-failli.html",
+     "label": "Department of Justice, study of bankruptcy law",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://lop.parl.ca/sites/PublicWebsite/default/en_CA/ResearchPublications/202310E",
+     "label": "Library of Parliament, paper 2023-10-E",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/corporate-information/intellectual-property-blog/patent-act-past-present-and-future",
+     "label": "Canadian Intellectual Property Office, Patent Act past, present and future",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://lawjournal.mcgill.ca/article/corporate-law-federalism-in-historical-context-comparing-canada-and-the-united-states/",
+     "label": "McGill Law Journal, history of corporate law",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1869-08-18",
+   "title": "Patent No. 1",
+   "detail": "The first patent under the Patent Act of 1869 goes to William Hamilton of Toronto for a machine that measures liquids.",
+   "kind": "milestone",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=canpat&IdNumber=1&browse=1",
+     "label": "Library and Archives Canada, Canadian patent no. 1",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/corporate-information/intellectual-property-blog/patent-act-past-present-and-future",
+     "label": "Canadian Intellectual Property Office, Patent Act past, present and future",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1870-05-12",
+   "title": "An 1870 Act that is still on the books",
+   "detail": "Parliament passes An Act respecting certain Works on the Ottawa River. It is still in force and is the oldest Act of Parliament in this app.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "act:O-9.5",
+     "label": "An Act respecting certain Works on the Ottawa River"
+    }
+   ]
+  },
+  {
+   "date": "1870-07-15",
+   "title": "Manitoba joins Canada",
+   "detail": "Manitoba becomes the fifth province.",
+   "kind": "constitution",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://lop.parl.ca/about/parliament/senatoreugeneforsey/time_travel/timeline_content-e.html",
+     "label": "Library of Parliament, timeline",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1871-04-14",
+   "title": "First general Bank Act",
+   "detail": "An Act relating to Banks and Banking gives all federal banks one common set of rules, to be reviewed about every ten years.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://publications.gc.ca/collections/collection_2014/bcp-pco/CP32-51-1986-4-eng.pdf",
+     "label": "Government of Canada publication on banking history",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.bankofcanada.ca/wp-content/uploads/2017/02/swp2017-5.pdf",
+     "label": "Bank of Canada staff paper 2017-5",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1871-07-20",
+   "title": "British Columbia joins Canada",
+   "detail": "British Columbia becomes the sixth province.",
+   "kind": "constitution",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://www.bac-lac.gc.ca/eng/discover/politics-government/canadian-confederation/Pages/british-columbia-1871.aspx",
+     "label": "Library and Archives Canada, British Columbia (1871)",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1872-06-14",
+   "title": "Trade Unions Act",
+   "detail": "Parliament declares that a union is not an illegal conspiracy just because it restrains trade. A companion Act keeps many picketing and strike tactics criminal.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/14610/index.do",
+     "label": "Supreme Court of Canada, Saskatchewan Federation of Labour v. Saskatchewan (2015)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/origins-of-labour-day-feature",
+     "label": "The Canadian Encyclopedia, Origins of Labour Day",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.canlii.org/w/canlii/1995CanLIIDocs148.pdf",
+     "label": "CanLII, Labour and the Liberal State",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1873-05-23",
+   "title": "The North-West Mounted Police",
+   "detail": "Parliament passes an Act for a mounted police force in the North-West Territories. The force later becomes the Royal Canadian Mounted Police.",
+   "kind": "institution",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/timeline/the-law",
+     "label": "The Canadian Encyclopedia, timeline: The Law",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/north-west-mounted-police",
+     "label": "The Canadian Encyclopedia, North-West Mounted Police",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1873-07-01",
+   "title": "Prince Edward Island joins Canada",
+   "detail": "The Island becomes the seventh province.",
+   "kind": "constitution",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://lop.parl.ca/about/parliament/senatoreugeneforsey/time_travel/timeline_content-e.html",
+     "label": "Library of Parliament, timeline",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1874-05-26",
+   "title": "Dominion Elections Act: the secret ballot",
+   "detail": "Voters in federal elections will mark their ballots in secret, and a general election will be held on the same day in every riding.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://www.canadiana.ca/view/oocihm.52041",
+     "label": "Canadiana, Dominion Elections Act, 1874 (scan)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.elections.ca/content.aspx?section=vot&dir=bkg&document=mils&lang=e",
+     "label": "Elections Canada, milestones",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1875-04-08",
+   "title": "The Supreme Court of Canada is created",
+   "detail": "Parliament passes the Supreme and Exchequer Courts Act. Appeals to London remain possible until 1933 in criminal cases and 1949 in all others.",
+   "kind": "institution",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://www.scc-csc.ca/150/expo_eng.html",
+     "label": "Supreme Court of Canada, 150th anniversary exhibition",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1875-07-01",
+   "title": "First federal Superintendent of Insurance",
+   "detail": "John Bradford Cherriman takes office as superintendent of insurance, a post Parliament created that year to watch over insurance companies. Today's Superintendent of Financial Institutions carries on that work.",
+   "kind": "institution",
+   "topics": [
+    "insurance",
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://www.biographi.ca/en/bio/cherriman_john_bradford_13E.html",
+     "label": "Dictionary of Canadian Biography, John Bradford Cherriman",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://cbr.cba.org/index.php/cbr/article/download/2048/2048",
+     "label": "Canadian Bar Review, legislation and life insurance in Canada",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1876-04-12",
+   "title": "Indian Act",
+   "detail": "Parliament joins earlier laws about First Nations into one Act that gives the government wide control over their lives, lands and status. It has been changed many times and is still in force.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://publications.gc.ca/collections/collection_2017/aanc-inac/R32-342-1984-eng.pdf",
+     "label": "Government of Canada, history of the Indian Act",
+     "checked": "2026-12-25"
+    },
+    {
+     "doc": "act:I-5",
+     "label": "Indian Act (today's version)"
+    }
+   ]
+  },
+  {
+   "date": "1879-03-14",
+   "title": "The National Policy",
+   "detail": "Finance Minister Leonard Tilley brings in high tariffs in his budget speech to protect Canadian manufacturers.",
+   "kind": "milestone",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://canadacommons.ca/artifacts/3634646/budget-speech/4439615/",
+     "label": "Canada Commons, budget speech of 14 March 1879",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.biographi.ca/en/bio/tilley_samuel_leonard_12E.html",
+     "label": "Dictionary of Canadian Biography, Sir Samuel Leonard Tilley",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1881-02-16",
+   "title": "The Canadian Pacific Railway Company is incorporated",
+   "detail": "The company gets its charter under the first Act of 1881, along with $25 million, 25 million acres of land and tax concessions to build a line to the Pacific.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/canadian-pacific-railway",
+     "label": "The Canadian Encyclopedia, Canadian Pacific Railway",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1882-05-17",
+   "title": "Port Warden Act for Montreal",
+   "detail": "Parliament updates the law on the port warden, who inspects ships and cargo at the Harbour of Montreal. The Act is still in force.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:O-2.6",
+     "label": "Act on the Port Warden for the Harbour of Montreal"
+    }
+   ]
+  },
+  {
+   "date": "1885-07-20",
+   "title": "Chinese head tax",
+   "detail": "The Chinese Immigration Act makes most Chinese people pay $50 to enter Canada. The tax later rises to $500.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://en.wikisource.org/wiki/Chinese_Immigration_Act,_1885",
+     "label": "Wikisource, Chinese Immigration Act, 1885",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/anti-chinese-immigration-policies-in-canada",
+     "label": "The Canadian Encyclopedia, Anti-Chinese Immigration Policies in Canada",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1887-03-01",
+   "title": "First revision of the federal statutes",
+   "detail": "The Revised Statutes of Canada, 1886 take effect. They gather the laws passed since Confederation into one organized set.",
+   "kind": "milestone",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/R.html",
+     "label": "Justice Canada, Table of Public Statutes, R",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.canadiana.ca/view/oocihm.9_08080",
+     "label": "Canadiana, The revised statutes of Canada (scans)",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1889-05",
+   "title": "First competition law",
+   "detail": "Parliament makes it a crime to plot to limit trade or competition unduly. The Competition Bureau says Canada was the first country with a modern law of this kind, a year before the American Sherman Act.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://competition-bureau.canada.ca/en/how-we-foster-competition/promotion-and-advocacy/regulatory-adviceinterventions-competition-bureau/future-competition-policy-canada",
+     "label": "Competition Bureau, The Future of Competition Policy in Canada",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://journal.queenslaw.ca/sites/qljwww/files/Issues/Vol%2039%20i1/6.%20Hoffman.pdf",
+     "label": "Queen's Law Journal, A Reappraisal of the Canadian Anti-Combines Act of 1889",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1890",
+   "title": "Bills of Exchange Act",
+   "detail": "Parliament writes one code for cheques, promissory notes and bills of exchange. The same law, updated, still governs cheques today.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://www.canadiana.ca/view/oocihm.10749",
+     "label": "Canadiana, The Bills of Exchange Act, 1890 (scan)",
+     "checked": "2026-12-25"
+    },
+    {
+     "doc": "act:B-4",
+     "label": "Bills of Exchange Act (today's version)"
+    }
+   ]
+  },
+  {
+   "date": "1892-07-09",
+   "title": "The first Criminal Code",
+   "detail": "Royal assent is given to the Criminal Code, 1892, introduced by Justice Minister John Thompson on 8 March. It takes effect on 1 July 1893.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://lop.parl.ca/sites/PublicWebsite/default/en_CA/About/Spotlight/RareBooks/CriminalCode1892-",
+     "label": "Library of Parliament, Criminal Code, 1892",
+     "checked": "2026-12-25"
+    },
+    {
+     "doc": "act:C-46",
+     "label": "Criminal Code (today's version)"
+    }
+   ]
+  },
+  {
+   "date": "1894-07-23",
+   "title": "Labour Day becomes a national holiday",
+   "detail": "Parliament makes the first Monday of September a legal holiday after years of union parades.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://www.cbc.ca/news/canada/highlights-in-canadian-labour-history-1.850282",
+     "label": "CBC News, highlights in Canadian labour history",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://canadianlabour.ca/labour-day-a-holiday-born-in-canada/",
+     "label": "Canadian Labour Congress, Labour Day",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1898-06-13",
+   "title": "Yukon becomes a territory",
+   "detail": "At the height of the Klondike gold rush, Parliament separates Yukon from the North-West Territories.",
+   "kind": "constitution",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/yukon-and-confederation",
+     "label": "The Canadian Encyclopedia, Yukon and Confederation",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.bac-lac.gc.ca/eng/discover/politics-government/canadian-confederation/Pages/yukon-territory-1898.aspx",
+     "label": "Library and Archives Canada, Yukon Territory (1898)",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1900",
+   "title": "Conciliation Act and the Department of Labour",
+   "detail": "Parliament offers government help to settle strikes and creates a federal Department of Labour.",
+   "kind": "institution",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://www66.statcan.gc.ca/eng/1912/191203720348_Labour.pdf",
+     "label": "Canada Year Book 1912, Labour",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1903",
+   "title": "Ontario starts registering cars",
+   "detail": "Ontario becomes the first province to make owners register their motor vehicles. Driving rules, licences and plates have been mainly provincial ever since.",
+   "kind": "milestone",
+   "topics": [
+    "automotive"
+   ],
+   "cites": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Ontario",
+     "label": "Wikipedia, Vehicle registration plates of Ontario",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.insauga.com/the-speed-limit-was-24-km-h-in-1903-some-of-the-first-road-rules-in-ontario/",
+     "label": "Insauga, first road rules in Ontario",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1905-09-01",
+   "title": "Alberta and Saskatchewan become provinces",
+   "detail": "Two Acts of Parliament create the eighth and ninth provinces out of the North-West Territories.",
+   "kind": "constitution",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://lop.parl.ca/about/parliament/senatoreugeneforsey/time_travel/timeline_content-e.html",
+     "label": "Library of Parliament, timeline",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/A.html",
+     "label": "Justice Canada, Table of Public Statutes, A",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1906-07-13",
+   "title": "Lord's Day Act",
+   "detail": "Parliament bans most business and paid entertainment on Sundays, starting on 1 March 1907. The law lasts until the Supreme Court strikes it down in 1985.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://albertalawreview.com/index.php/ALR/article/download/2375/2364",
+     "label": "Alberta Law Review, Sunday observance legislation",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lord%27s_Day_Act_(Canada)",
+     "label": "Wikipedia, Lord's Day Act (Canada)",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1907-01-31",
+   "title": "Revised Statutes of Canada, 1906",
+   "detail": "The second revision of the federal statutes takes effect.",
+   "kind": "milestone",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/R.html",
+     "label": "Justice Canada, Table of Public Statutes, R",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1907-03-22",
+   "title": "Industrial Disputes Investigation Act",
+   "detail": "Workers and employers in mines and public utilities must go through conciliation before a strike or lockout.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Report_of_the_Department_of_Labour_for_the_fiscal_year_ending_March_31,_1920._(IA_1921v57i9p37_1591).pdf",
+     "label": "Department of Labour, annual report 1919-20 (scan)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://digitalcommons.law.buffalo.edu/cgi/viewcontent.cgi?article=2491&context=buffalolawreview",
+     "label": "Buffalo Law Review, public interest labour disputes in Canada",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1908-03-17",
+   "title": "National Battlefields at Quebec Act",
+   "detail": "Parliament sets up a commission to buy and protect the Plains of Abraham. The Act is still in force.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "act:N-3.4",
+     "label": "National Battlefields at Quebec Act"
+    }
+   ]
+  },
+  {
+   "date": "1909-05-19",
+   "title": "Canadian Red Cross Society Act",
+   "detail": "Parliament incorporates the Canadian Red Cross Society. The Act is still in force.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "act:C-22.4",
+     "label": "Canadian Red Cross Society Act"
+    }
+   ]
+  },
+  {
+   "date": "1910",
+   "title": "Insurance Act and Combines Investigation Act",
+   "detail": "Parliament rewrites the licensing rules for insurers. In the same year it sets up a way to investigate groups of companies suspected of limiting competition.",
+   "kind": "act",
+   "topics": [
+    "insurance",
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://recherche-collection-search.bac-lac.canada.ca/eng/Home/Record?browse=1&app=fonandcol&IdNumber=360",
+     "label": "Library and Archives Canada, competition law records",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://cbr.cba.org/index.php/cbr/article/download/1270/1270",
+     "label": "Canadian Bar Review, The Regulation of Insurance (1946)",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1914-08-22",
+   "title": "War Measures Act",
+   "detail": "Three weeks into the First World War, Parliament gives the government sweeping power to act by order, including power to arrest and detain people.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://en.wikisource.org/wiki/War_Measures_Act,_1914",
+     "label": "Wikisource, War Measures Act, 1914",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://encyclopedia.1914-1918-online.net/article/internment-canada/",
+     "label": "1914-1918 Online, Internment (Canada)",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1916-02-24",
+   "title": "The insurance reference",
+   "detail": "The Privy Council in London rules that key parts of the 1910 federal Insurance Act go beyond Parliament's powers. Parliament answers with a new Insurance Act in 1917, and the split between federal and provincial insurance law takes shape.",
+   "kind": "court",
+   "topics": [
+    "insurance",
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://www.bailii.org/uk/cases/UKPC/1916/1916_12.html",
+     "label": "Privy Council, [1916] UKPC 12",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://cbr.cba.org/index.php/cbr/article/download/1270/1270",
+     "label": "Canadian Bar Review, The Regulation of Insurance (1946)",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1917-09-20",
+   "title": "First federal income tax, and votes for some women",
+   "detail": "The Income War Tax Act gets royal assent as a wartime measure. The same day the Wartime Elections Act gives the vote to female relatives of soldiers and takes it from many citizens born in enemy countries.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/income-tax",
+     "label": "The Canadian Encyclopedia, Income Tax in Canada",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://thecanadianencyclopedia.ca/en/timeline/womens-suffrage",
+     "label": "The Canadian Encyclopedia, timeline: Women's Suffrage",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.elections.ca/content.aspx?section=vot&dir=bkg&document=mils&lang=e",
+     "label": "Elections Canada, milestones",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1918-05-24",
+   "title": "Women win the federal vote",
+   "detail": "Women aged 21 and over may vote in federal elections. Many people are still shut out because of race or because they have status under the Indian Act.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://lop.parl.ca/en/parlinfo/elections/womenvote",
+     "label": "Library of Parliament, Women's Right to Vote in Canada",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/suffrage",
+     "label": "The Canadian Encyclopedia, Women's Suffrage in Canada",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1919",
+   "title": "Canada Highways Act",
+   "detail": "Ottawa offers the provinces $20 million over five years to build and improve main roads, paying up to 40% of the cost.",
+   "kind": "act",
+   "topics": [
+    "automotive"
+   ],
+   "cites": [
+    {
+     "url": "https://publications.gc.ca/collections/Collection-R/LoPBdP/PRB-e/PRB0569-e.pdf",
+     "label": "Library of Parliament, federal participation in highway construction",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "http://www.biographi.ca/en/bio/campbell_archibald_william_15E.html",
+     "label": "Dictionary of Canadian Biography, Archibald William Campbell",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1919-06-06",
+   "title": "Canadian National Railway Company is created",
+   "detail": "Parliament sets up a government-owned company to run railways that had failed. It is sold to private investors in 1995.",
+   "kind": "institution",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Canadian_National_Railway",
+     "label": "Wikipedia, Canadian National Railway",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://albertaonrecord.ca/canadian-national-railway-company-002",
+     "label": "Alberta on Record, Canadian National Railway Company",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1920",
+   "title": "A Chief Electoral Officer",
+   "detail": "The Dominion Elections Act creates an independent officer to run federal elections.",
+   "kind": "institution",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://www.elections.ca/content.aspx?section=vot&dir=bkg&document=mils&lang=e",
+     "label": "Elections Canada, milestones",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1920-07-01",
+   "title": "Bankruptcy Act takes effect",
+   "detail": "Canada has a national bankruptcy law again, 40 years after Parliament repealed the old one. The Act had been passed in 1919.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://www.justice.gc.ca/eng/rp-pr/csj-sjc/harmonization/bohemier/bankr-failli.html",
+     "label": "Department of Justice, study of bankruptcy law",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://lop.parl.ca/sites/PublicWebsite/default/en_CA/ResearchPublications/202310E",
+     "label": "Library of Parliament, paper 2023-10-E",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1920-07-01",
+   "title": "Life insurance for returned soldiers",
+   "detail": "The Returned Soldiers' Insurance Act lets veterans of the First World War and their widows buy life insurance from the federal government.",
+   "kind": "act",
+   "topics": [
+    "insurance"
+   ],
+   "cites": [
+    {
+     "doc": "act:R-7.4",
+     "label": "Returned Soldiers' Insurance Act",
+     "section": "3"
+    }
+   ]
+  },
+  {
+   "date": "1921",
+   "title": "Driving while intoxicated becomes a crime",
+   "detail": "Parliament adds the first drunk driving offence to the Criminal Code, with at least seven days in jail. Drugs are added in 1925.",
+   "kind": "act",
+   "topics": [
+    "automotive"
+   ],
+   "cites": [
+    {
+     "url": "https://www.ourcommons.ca/documentviewer/en/36-1/JURI/report-21/page-31",
+     "label": "House of Commons Justice Committee, report on impaired driving",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://journals.lib.unb.ca/index.php/unblj/article/download/32029/1882527244",
+     "label": "UNB Law Journal, Driving while intoxicated or impaired",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1921-05-03",
+   "title": "Lake of the Woods Control Board Act",
+   "detail": "Canada and Ontario set up a joint board to control water levels in the Lake of the Woods. The Act is still in force.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "act:T-10.4",
+     "label": "The Lake of the Woods Control Board Act, 1921"
+    }
+   ]
+  },
+  {
+   "date": "1923",
+   "title": "A new Combines Investigation Act",
+   "detail": "After an earlier law is struck down, Parliament passes the competition statute that lasts until 1986.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://recherche-collection-search.bac-lac.canada.ca/eng/Home/Record?browse=1&app=fonandcol&IdNumber=360",
+     "label": "Library and Archives Canada, competition law records",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://publications.gc.ca/Pilot/LoPBdP/CIR/913-e.htm",
+     "label": "Library of Parliament, competition policy",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1923-07-01",
+   "title": "Chinese exclusion",
+   "detail": "A new Chinese Immigration Act stops almost all immigration from China. Parliament repeals it on 14 May 1947.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://pier21.ca/before-and-after-1923-chinese-exclusion-context",
+     "label": "Canadian Museum of Immigration at Pier 21, Before and After 1923",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.canada.ca/en/news/archive/2012/05/minister-kenney-issues-statement-marking-anniversary-repeal-chinese-immigration-act.html",
+     "label": "Government of Canada, statement on the anniversary of the repeal",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1924-01",
+   "title": "Copyright Act takes effect",
+   "detail": "Canada's own full copyright law, passed in 1921, replaces the British one. The present Copyright Act grew from it.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://pressbooks.atlanticoer-relatlantique.ca/cdniplaw/chapter/introduction/",
+     "label": "Canadian Intellectual Property Law (open textbook), introduction",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Copyright_Act_(Canada)",
+     "label": "Wikipedia, Copyright Act (Canada)",
+     "checked": "2026-12-25"
+    },
+    {
+     "doc": "act:C-42",
+     "label": "Copyright Act (today's version)"
+    }
+   ]
+  },
+  {
+   "date": "1925-01-20",
+   "title": "The Snider decision on labour law",
+   "detail": "The Privy Council strikes down the 1907 federal strike law because most labour relations belong to the provinces. That is why most workplaces today follow provincial labour law.",
+   "kind": "court",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Toronto_Electric_Commissioners_v_Snider",
+     "label": "Wikipedia, Toronto Electric Commissioners v. Snider",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1927-03-31",
+   "title": "Old Age Pensions Act",
+   "detail": "Parliament sets up a pension of up to $20 a month for poor seniors who pass a means test.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://archivaria.ca/index.php/archivaria/article/download/11987/12950/",
+     "label": "Archivaria, Passing the Means Test",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/old-age-pension",
+     "label": "The Canadian Encyclopedia, Old-Age Pension",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1928-02-01",
+   "title": "Revised Statutes of Canada, 1927",
+   "detail": "The third revision of the federal statutes takes effect.",
+   "kind": "milestone",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/R.html",
+     "label": "Justice Canada, Table of Public Statutes, R",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1930-05-30",
+   "title": "The Prairie provinces get control of their resources",
+   "detail": "Parliament approves agreements that hand public lands, minerals and other natural resources to Alberta, Saskatchewan and Manitoba.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:A-10.6",
+     "label": "Alberta Natural Resources Act"
+    }
+   ]
+  },
+  {
+   "date": "1931-12-11",
+   "title": "Statute of Westminster",
+   "detail": "The British Parliament gives up its power to make law for Canada unless Canada asks. Changes to the main constitutional Acts still have to be made in London until 1982.",
+   "kind": "constitution",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/statute-of-westminster-canadas-declaration-of-independence-feature",
+     "label": "The Canadian Encyclopedia, Statute of Westminster",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/const/page-12.html",
+     "label": "Justice Canada, Constitution Act, 1982",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1932-05-26",
+   "title": "New federal insurance laws",
+   "detail": "After the courts strike down earlier federal rules, three new Acts take effect. They cover the Department of Insurance, Canadian and British insurers, and foreign insurers.",
+   "kind": "act",
+   "topics": [
+    "insurance",
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://cbr.cba.org/index.php/cbr/article/download/1270/1270",
+     "label": "Canadian Bar Review, The Regulation of Insurance (1946)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://cbr.cba.org/index.php/cbr/article/download/2048/2048",
+     "label": "Canadian Bar Review, legislation and life insurance in Canada",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1933",
+   "title": "Companies' Creditors Arrangement Act",
+   "detail": "In the Depression, Parliament gives large companies a way to make a deal with their creditors and avoid being wound up. The Act is still used for the biggest rescues.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:C-36",
+     "label": "Companies' Creditors Arrangement Act (today's version)"
+    },
+    {
+     "url": "https://kar.kent.ac.uk/54477/1/81V.Torrie%20PhD%20Thesis-FINAL.pdf",
+     "label": "V. Torrie, history of the Companies' Creditors Arrangement Act (thesis)",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1934-07-03",
+   "title": "Bank of Canada Act",
+   "detail": "Royal assent is given to the Act creating a central bank. The Bank of Canada opens on 11 March 1935 with private shareholders and becomes fully government-owned in 1938.",
+   "kind": "institution",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://www.bankofcanada.ca/about/our-history/",
+     "label": "Bank of Canada, Our history",
+     "checked": "2026-12-25"
+    },
+    {
+     "doc": "act:B-2",
+     "label": "Bank of Canada Act (today's version)"
+    }
+   ]
+  },
+  {
+   "date": "1936-11-02",
+   "title": "The CBC is created",
+   "detail": "The Canadian Broadcasting Corporation, a Crown corporation, takes over from the radio commission set up in 1932.",
+   "kind": "institution",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/canadian-broadcasting-corporation",
+     "label": "The Canadian Encyclopedia, CBC/Radio-Canada",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://broadcasting-history.ca/radio/radio-networks/the-birth-and-death-of-the-canadian-radio-broadcasting-commission-1932-1936/",
+     "label": "Canadian Communications Foundation, Canadian Radio Broadcasting Commission",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1940-08-07",
+   "title": "Unemployment insurance",
+   "detail": "The Unemployment Insurance Act takes effect after an amendment to the Constitution gave Parliament the power to pass it. A 1935 attempt had been struck down. The first benefits are paid in 1942.",
+   "kind": "act",
+   "topics": [
+    "insurance",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:CONST-1867",
+     "label": "Constitution Act, 1867",
+     "section": "91"
+    },
+    {
+     "url": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/reports/digest/archive/2018-october-authority.html",
+     "label": "Employment and Social Development Canada, authority for the program",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/home/record?idnumber=287&app=FonAndCol",
+     "label": "Library and Archives Canada, Unemployment Insurance Commission",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1944-02-17",
+   "title": "P.C. 1003: employers must bargain",
+   "detail": "A wartime cabinet order makes employers recognize and bargain with the union their workers choose. It becomes the model for later labour laws.",
+   "kind": "milestone",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://en.wikisource.org/wiki/Wartime_Labour_Relations_Regulations",
+     "label": "Wikisource, Wartime Labour Relations Regulations",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?IdNumber=135287&app=FonAndCol",
+     "label": "Library and Archives Canada, Wartime Labour Relations Board",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1944-08",
+   "title": "Family Allowances Act",
+   "detail": "Parliament approves a monthly payment for every child under 16. The first payments go out in July 1945.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://fraser.stlouisfed.org/files/docs/publications/bls/bls_0803_1944.pdf",
+     "label": "U.S. Bureau of Labor Statistics, bulletin 803 (1944)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www66.statcan.gc.ca/eng/1954/195402950243_Public%20Welfare%20and%20Social%20Security.pdf",
+     "label": "Canada Year Book 1954, family allowances",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1947-01-01",
+   "title": "Canadian citizenship",
+   "detail": "The Canadian Citizenship Act takes effect. Until then Canadians were legally British subjects.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://en.wikipedia.org/wiki/1947_in_Canada",
+     "label": "Wikipedia, 1947 in Canada",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://pier21.ca/before-and-after-1923-chinese-exclusion-context",
+     "label": "Canadian Museum of Immigration at Pier 21",
+     "checked": "2026-12-25"
+    },
+    {
+     "doc": "act:C-29",
+     "label": "Citizenship Act (today's version)"
+    }
+   ]
+  },
+  {
+   "date": "1948",
+   "title": "Income Tax Act",
+   "detail": "A peacetime Income Tax Act, chapter 52 of 1948, replaces the wartime law of 1917.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://www.canada.ca/content/dam/cra-arc/serv-info/tax/individuals/edu-prgms/sdnt-wrksht/wrksht_2_mlstns-en.pdf",
+     "label": "Canada Revenue Agency, tax milestones",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/I.html",
+     "label": "Justice Canada, Table of Public Statutes, I",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1949-03-31",
+   "title": "Newfoundland joins Canada",
+   "detail": "Newfoundland, now Newfoundland and Labrador, becomes the tenth province.",
+   "kind": "constitution",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://lop.parl.ca/about/parliament/senatoreugeneforsey/time_travel/timeline_content-e.html",
+     "label": "Library of Parliament, timeline",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/N.html",
+     "label": "Justice Canada, Table of Public Statutes, N",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1949-12-10",
+   "title": "Trans-Canada Highway Act",
+   "detail": "Parliament agrees to share with the provinces the cost of a highway from coast to coast.",
+   "kind": "act",
+   "topics": [
+    "automotive"
+   ],
+   "cites": [
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/trans-canada-highway",
+     "label": "The Canadian Encyclopedia, Trans-Canada Highway",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Saskatchewan_Highway_1",
+     "label": "Wikipedia, Saskatchewan Highway 1 (gives the date and chapter)",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1951",
+   "title": "Impaired driving becomes an offence",
+   "detail": "Parliament adds a crime of driving while impaired, which is easier to prove than intoxication.",
+   "kind": "act",
+   "topics": [
+    "automotive"
+   ],
+   "cites": [
+    {
+     "url": "https://www.ourcommons.ca/documentviewer/en/36-1/JURI/report-21/page-31",
+     "label": "House of Commons Justice Committee, report on impaired driving",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.justice.gc.ca/eng/cj-jp/sidl-rlcfa/c46/p1.html",
+     "label": "Department of Justice, background on impaired driving law",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1953-09-15",
+   "title": "Revised Statutes of Canada, 1952",
+   "detail": "The fourth revision of the federal statutes takes effect. The Criminal Code is left out because a new Code is being written.",
+   "kind": "milestone",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/R.html",
+     "label": "Justice Canada, Table of Public Statutes, R",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1954-02-22",
+   "title": "The Winner decision on interprovincial buses",
+   "detail": "The Judicial Committee of the Privy Council in London rules that a bus line crossing provincial borders falls under federal power. Parliament has to act within months.",
+   "kind": "court",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://www.canlii.org/en/on/onsc/doc/1960/1960canlii120/1960canlii120.pdf",
+     "label": "CanLII, 1960 Ontario decision reviewing the history",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://canlii.org/t/1nlkz",
+     "label": "CanLII, decision on the Motor Vehicle Transport Act",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1954-06-26",
+   "title": "First Motor Vehicle Transport Act",
+   "detail": "Parliament lets provincial boards license trucks and buses that cross provincial borders.",
+   "kind": "act",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://www.canlii.org/en/on/onsc/doc/1960/1960canlii120/1960canlii120.pdf",
+     "label": "CanLII, 1960 Ontario decision reviewing the history",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://canlii.org/t/1nlkz",
+     "label": "CanLII, decision on the Motor Vehicle Transport Act",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1954-07-01",
+   "title": "Trade Marks Act",
+   "detail": "A new Act replaces the Unfair Competition Act and still forms the base of today's trademark law. It had been passed in 1953.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://lawjournal.mcgill.ca/article/trade-mark-expungement-under-canadian-law/",
+     "label": "McGill Law Journal, trademark expungement",
+     "checked": "2026-12-25"
+    },
+    {
+     "doc": "act:T-13",
+     "label": "Trademarks Act (today's version)"
+    }
+   ]
+  },
+  {
+   "date": "1955-04-01",
+   "title": "A new Criminal Code",
+   "detail": "A shorter, reorganized Criminal Code takes effect and ends nearly all crimes that judges had created over the centuries.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://www.canlii.org/en/commentary/doc/1955CanLIIDocs61",
+     "label": "CanLII, The Revision of the Criminal Code (1955)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www66.statcan.gc.ca/eng/1962/196203710353_p.%20353.pdf",
+     "label": "Canada Year Book 1962, criminal law",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1960-07-01",
+   "title": "First Nations people can vote without losing their status",
+   "detail": "First Nations people with status gain the right to vote in federal elections and keep their status and treaty rights.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://thecanadianencyclopedia.ca/en/timeline/voting-rights-in-canada",
+     "label": "The Canadian Encyclopedia, timeline: Voting Rights",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.elections.ca/content.aspx?section=vot&dir=bkg&document=mils&lang=e",
+     "label": "Elections Canada, milestones",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1960-08-10",
+   "title": "Canadian Bill of Rights",
+   "detail": "Parliament passes a bill of rights for federal laws. It is an ordinary Act, not part of the Constitution, and it is still in force.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "act:C-12.3",
+     "label": "Canadian Bill of Rights"
+    }
+   ]
+  },
+  {
+   "date": "1962-09-03",
+   "title": "The Trans-Canada Highway is officially opened",
+   "detail": "Prime Minister John Diefenbaker opens the highway at Rogers Pass, British Columbia. Work to finish it to the promised standard goes on for years.",
+   "kind": "milestone",
+   "topics": [
+    "automotive"
+   ],
+   "cites": [
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/trans-canada-highway",
+     "label": "The Canadian Encyclopedia, Trans-Canada Highway",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://niche-canada.org/2012/09/11/opening-the-trans-canada-highway/",
+     "label": "Network in Canadian History and Environment, Opening the Trans-Canada Highway",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1965-01-16",
+   "title": "The Auto Pact is signed",
+   "detail": "Canada and the United States agree to let cars and parts cross the border duty-free for qualifying manufacturers.",
+   "kind": "milestone",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/canada-us-automotive-products-agreement",
+     "label": "The Canadian Encyclopedia, Canada-US Auto Pact",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.wto.org/english/tratop_e/dispu_e/2823d.pdf",
+     "label": "World Trade Organization, panel report on Canada's auto measures",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1965-04-03",
+   "title": "Canada Pension Plan",
+   "detail": "Royal assent is given to a pension plan paid for by workers and employers. Contributions start on 1 January 1966, and Quebec runs its own plan.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://www.ssa.gov/policy/docs/ssb/v28n11/v28n11p3.pdf",
+     "label": "U.S. Social Security Bulletin, Canada Pension Plan of 1965",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.museedelhistoire.ca/cmc/exhibitions/hist/pensions/cpp-timeline_e.html",
+     "label": "Canadian Museum of History, public pensions timeline",
+     "checked": "2026-12-25"
+    },
+    {
+     "doc": "act:C-8",
+     "label": "Canada Pension Plan (today's version)"
+    }
+   ]
+  },
+  {
+   "date": "1967-02-17",
+   "title": "Deposit insurance",
+   "detail": "Parliament creates the Canada Deposit Insurance Corporation to protect people's savings if a bank or trust company fails.",
+   "kind": "institution",
+   "topics": [
+    "insurance",
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://publications.gc.ca/Collection-R/LoPBdP/BP/bp312-e.htm",
+     "label": "Library of Parliament, deposit protection in Canada",
+     "checked": "2026-12-25"
+    },
+    {
+     "doc": "act:C-3",
+     "label": "Canada Deposit Insurance Corporation Act (today's version)"
+    }
+   ]
+  },
+  {
+   "date": "1968-07-02",
+   "title": "First divorce law for the whole country",
+   "detail": "The Divorce Act, 1968 takes effect and gives every province the same grounds for divorce. Before it, people in Quebec and Newfoundland needed a private Act of Parliament.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://albertalawreview.com/index.php/ALR/article/download/1927/1916/2039",
+     "label": "Alberta Law Review, The Divorce Act (Canada), 1968",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/divorce-in-canada",
+     "label": "The Canadian Encyclopedia, Divorce in Canada",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1969-06-27",
+   "title": "Criminal Law Amendment Act, 1968-69",
+   "detail": "Royal assent is given to a huge criminal law bill. It eases the law on homosexuality, abortion and lotteries and makes it a crime to drive with more than 80 mg of alcohol in 100 mL of blood.",
+   "kind": "act",
+   "topics": [
+    "automotive"
+   ],
+   "cites": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Criminal_Law_Amendment_Act,_1968%E2%80%9369",
+     "label": "Wikipedia, Criminal Law Amendment Act, 1968-69",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/impaired-driving",
+     "label": "The Canadian Encyclopedia, Impaired Driving",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1969-09",
+   "title": "English and French become official languages",
+   "detail": "The first Official Languages Act takes effect. It gives people the right to federal services in either language and creates a Commissioner of Official Languages.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://www.clo-ocol.gc.ca/en/canadas-first-official-languages-act-passed",
+     "label": "Commissioner of Official Languages, Canada's first Official Languages Act",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/official-languages-act-1969",
+     "label": "The Canadian Encyclopedia, Official Languages Act (1969)",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1969-12-01",
+   "title": "The breathalyzer law begins",
+   "detail": "Driving over the 0.08 limit becomes an offence, and so does refusing to give a breath sample. In 1970 the Supreme Court of Canada rules that the law was properly brought into force.",
+   "kind": "milestone",
+   "topics": [
+    "automotive"
+   ],
+   "cites": [
+    {
+     "url": "https://www.canlii.org/en/ca/scc/doc/1970/1970canlii129/1970canlii129.html",
+     "label": "Supreme Court of Canada, 1970 reference on the breathalyzer law",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://lop.parl.ca/staticfiles/PublicWebsite/Home/ResearchPublications/LegislativeSummaries/PDF/42-1/c46-e.pdf",
+     "label": "Library of Parliament, legislative summary of Bill C-46",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1970",
+   "title": "Motor Vehicle Safety Act",
+   "detail": "Parliament gives the federal government power to set safety standards for new vehicles, including seat belts. The House of Commons passes the bill on 11 March.",
+   "kind": "act",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://lipad.ca/members/record/279663fb-c05e-4f76-934e-36da39af24a9/6/",
+     "label": "House of Commons Debates 1973, speech by Barry Mather (Lipad)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://tc.canada.ca/en/road-transportation/publications/motor-vehicle-safety-oversight-program",
+     "label": "Transport Canada, motor vehicle safety oversight program",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1971",
+   "title": "Unemployment insurance is widened",
+   "detail": "A new Unemployment Insurance Act brings almost all employees into the program and adds sickness and maternity benefits.",
+   "kind": "act",
+   "topics": [
+    "insurance",
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://recherche-collection-search.bac-lac.gc.ca/eng/home/record?idnumber=287&app=FonAndCol",
+     "label": "Library and Archives Canada, Unemployment Insurance Commission",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/employment-insurance",
+     "label": "The Canadian Encyclopedia, Employment Insurance",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1971-07-15",
+   "title": "Revised Statutes of Canada, 1970",
+   "detail": "The fifth revision of the federal statutes takes effect.",
+   "kind": "milestone",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/R.html",
+     "label": "Justice Canada, Table of Public Statutes, R",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1975-03-24",
+   "title": "Canada Business Corporations Act",
+   "detail": "Royal assent is given to the modern law for federal companies. It takes effect on 15 December 1975.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:C-44",
+     "label": "Canada Business Corporations Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/C.html",
+     "label": "Justice Canada, Table of Public Statutes, C",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1976-01-01",
+   "title": "Competition law reaches services",
+   "detail": "The first stage of a competition reform extends the Combines Investigation Act from goods to services and tightens the rules on misleading advertising.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://recherche-collection-search.bac-lac.canada.ca/eng/Home/Record?browse=1&app=fonandcol&IdNumber=360",
+     "label": "Library and Archives Canada, competition law records",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://publications.gc.ca/Pilot/LoPBdP/CIR/913-e.htm",
+     "label": "Library of Parliament, competition policy",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1976-07-14",
+   "title": "The death penalty is abolished",
+   "detail": "The House of Commons votes 130 to 124 to end capital punishment for crimes in the Criminal Code. Military law keeps it until 1998.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/capital-punishment",
+     "label": "The Canadian Encyclopedia, Capital Punishment in Canada",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.cbc.ca/news/canada/capital-punishment-in-canada-1.795391",
+     "label": "CBC News, Capital punishment in Canada",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1977-07-14",
+   "title": "James Bay and Northern Quebec settlement becomes law",
+   "detail": "Parliament approves the land claim agreement with the Cree and Inuit of northern Quebec.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "act:J-0.3",
+     "label": "James Bay and Northern Quebec Native Claims Settlement Act"
+    }
+   ]
+  },
+  {
+   "date": "1977-07-14",
+   "title": "Canadian Human Rights Act",
+   "detail": "Parliament bans discrimination by the federal government and by federally regulated businesses such as banks and airlines, and creates a commission to handle complaints.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Canadian_Human_Rights_Act",
+     "label": "Wikipedia, Canadian Human Rights Act",
+     "checked": "2026-12-25"
+    },
+    {
+     "doc": "act:H-6",
+     "label": "Canadian Human Rights Act (today's version)"
+    }
+   ]
+  },
+  {
+   "date": "1979",
+   "title": "Roadside breath screening",
+   "detail": "Police may ask a driver for a breath sample at the roadside with a screening device if they suspect alcohol.",
+   "kind": "act",
+   "topics": [
+    "automotive"
+   ],
+   "cites": [
+    {
+     "url": "https://www.ourcommons.ca/documentviewer/en/36-1/JURI/report-21/page-31",
+     "label": "House of Commons Justice Committee, report on impaired driving",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.justice.gc.ca/eng/cj-jp/sidl-rlcfa/c46/p1.html",
+     "label": "Department of Justice, background on impaired driving law",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1982-04-17",
+   "title": "Constitution Act, 1982 and the Charter",
+   "detail": "Canada takes full control of its Constitution. The Canadian Charter of Rights and Freedoms becomes part of it, and laws that break it can be struck down.",
+   "kind": "constitution",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:CONST-1982",
+     "label": "Constitution Act, 1982"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/const/page-12.html",
+     "label": "Justice Canada, Constitution Act, 1982",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1983-07-01",
+   "title": "Access to Information and Privacy Acts",
+   "detail": "People get a legal right to see federal government records and the personal information that federal bodies hold about them.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://www.canada.ca/en/department-finance/corporate/transparency/access-information-privacy.html",
+     "label": "Department of Finance, About access to information and privacy",
+     "checked": "2026-12-25"
+    },
+    {
+     "doc": "act:A-1",
+     "label": "Access to Information Act (today's version)"
+    },
+    {
+     "doc": "act:P-21",
+     "label": "Privacy Act (today's version)"
+    }
+   ]
+  },
+  {
+   "date": "1984-04",
+   "title": "Canada Health Act",
+   "detail": "A bill passed without opposition sets the conditions provinces must meet to get full federal health money, and it cuts payments where patients are charged extra.",
+   "kind": "act",
+   "topics": [
+    "insurance"
+   ],
+   "cites": [
+    {
+     "url": "https://publications.gc.ca/Collection-R/LoPBdP/CIR/944-e.htm",
+     "label": "Library of Parliament, The Canada Health Act: overview and options",
+     "checked": "2026-12-25"
+    },
+    {
+     "doc": "act:C-6",
+     "label": "Canada Health Act (today's version)"
+    }
+   ]
+  },
+  {
+   "date": "1984-06-14",
+   "title": "Cree and Naskapi local government",
+   "detail": "Parliament passes a law on local government for the Cree and Naskapi communities of northern Quebec.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "act:C-45.7",
+     "label": "Naskapi and the Cree-Naskapi Commission Act"
+    }
+   ]
+  },
+  {
+   "date": "1984-06-28",
+   "title": "Inuvialuit land claim settlement",
+   "detail": "Parliament approves the Western Arctic claim agreement with the Inuvialuit.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "act:W-6.7",
+     "label": "Western Arctic (Inuvialuit) Claims Settlement Act"
+    }
+   ]
+  },
+  {
+   "date": "1985-04-24",
+   "title": "The Sunday closing law falls",
+   "detail": "In R. v. Big M Drug Mart the Supreme Court strikes down the federal Lord's Day Act of 1906 because it breaks the Charter's freedom of religion.",
+   "kind": "court",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:CONST-1982",
+     "label": "Constitution Act, 1982",
+     "section": "2"
+    },
+    {
+     "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/43/index.do",
+     "label": "Supreme Court of Canada, R. v. Big M Drug Mart (1985)",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1985-06-30",
+   "title": "Investment Canada Act",
+   "detail": "A new law for reviewing foreign takeovers takes effect. It is still the main federal check on large foreign purchases of Canadian businesses.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:I-21.8",
+     "label": "Investment Canada Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/I.html",
+     "label": "Justice Canada, Table of Public Statutes, I",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1985-12-04",
+   "title": "Impaired driving law is toughened",
+   "detail": "Most of a major rewrite of the Criminal Code driving offences takes effect. It adds crimes for impaired driving that causes injury or death, with maximum sentences of 10 and 14 years.",
+   "kind": "act",
+   "topics": [
+    "automotive"
+   ],
+   "cites": [
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/C.html",
+     "label": "Justice Canada, Table of Public Statutes, C",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.ourcommons.ca/documentviewer/en/36-1/JURI/report-21/page-31",
+     "label": "House of Commons Justice Committee, report on impaired driving",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1985-12-20",
+   "title": "Payouts after two bank failures",
+   "detail": "Parliament agrees to compensate depositors after the Canadian Commercial Bank and the Northland Bank fail.",
+   "kind": "act",
+   "topics": [
+    "insurance",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:F-11.4",
+     "label": "Financial Institutions Depositors Compensation Act"
+    }
+   ]
+  },
+  {
+   "date": "1986-06-01",
+   "title": "Divorce Act modernized",
+   "detail": "The current Divorce Act takes effect. A breakdown of the marriage, usually shown by one year apart, becomes the single ground for divorce.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "act:D-3.4",
+     "label": "Divorce Act",
+     "section": "8"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/D.html",
+     "label": "Justice Canada, Table of Public Statutes, D",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1986-06-19",
+   "title": "Competition Act",
+   "detail": "The Combines Investigation Act becomes the Competition Act, and a new Competition Tribunal hears cases on mergers and abuse of a dominant position.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:C-34",
+     "label": "Competition Act"
+    },
+    {
+     "doc": "act:C-36.4",
+     "label": "Competition Tribunal Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/C.html",
+     "label": "Justice Canada, Table of Public Statutes, C",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1987-07-02",
+   "title": "One federal supervisor for banks and insurers",
+   "detail": "The Office of the Superintendent of Financial Institutions is created to supervise banks, insurance companies and other federal financial institutions.",
+   "kind": "institution",
+   "topics": [
+    "insurance",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:O-2.7",
+     "label": "Office of the Superintendent of Financial Institutions Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/O.html",
+     "label": "Justice Canada, Table of Public Statutes, O",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1988-01-01",
+   "title": "A new federal trucking law",
+   "detail": "The Motor Vehicle Transport Act, 1987 takes effect and replaces the 1954 law on trucks and buses that cross provincial borders.",
+   "kind": "act",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:M-12.01",
+     "label": "Motor Vehicle Transport Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/M.html",
+     "label": "Justice Canada, Table of Public Statutes, M",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1988-07-21",
+   "title": "Emergencies Act replaces the War Measures Act",
+   "detail": "Parliament gives the government new but limited emergency powers, which Parliament can review and end.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "act:E-4.5",
+     "label": "Emergencies Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/E.html",
+     "label": "Justice Canada, Table of Public Statutes, E",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1988-09-15",
+   "title": "A new Official Languages Act",
+   "detail": "A rewritten Official Languages Act takes effect. It gives stronger language rights in federal services, courts and workplaces.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "act:O-3.01",
+     "label": "Official Languages Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/O.html",
+     "label": "Justice Canada, Table of Public Statutes, O",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1988-12-12",
+   "title": "Revised Statutes of Canada, 1985",
+   "detail": "The sixth and most recent full revision of the federal statutes takes effect. The chapter numbers it gave, such as C-46 for the Criminal Code, are still used.",
+   "kind": "milestone",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "act:R-7.7",
+     "label": "Revised Statutes of Canada, 1985 Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/R.html",
+     "label": "Justice Canada, Table of Public Statutes, R",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1989-01-01",
+   "title": "Free trade with the United States",
+   "detail": "The Canada-United States Free Trade Agreement takes effect. Parliament had passed the law for it on 30 December 1988.",
+   "kind": "milestone",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:C-10.6",
+     "label": "Canada-United States Free Trade Agreement Implementation Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/C.html",
+     "label": "Justice Canada, Table of Public Statutes, C",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1991-01-01",
+   "title": "The GST begins",
+   "detail": "The goods and services tax replaces the hidden federal tax on manufacturers. Parliament had passed it on 17 December 1990.",
+   "kind": "milestone",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:E-15",
+     "label": "Excise Tax Act"
+    },
+    {
+     "url": "https://publications.gc.ca/Collection-R/LoPBdP/BP/prb0003-e.htm",
+     "label": "Library of Parliament, The Goods and Services Tax",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1992-06-01",
+   "title": "New laws for banks, insurers, trust companies and credit unions",
+   "detail": "Four Acts passed on 13 December 1991 take effect together, including the current Bank Act and Insurance Companies Act.",
+   "kind": "act",
+   "topics": [
+    "insurance",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:I-11.8",
+     "label": "Insurance Companies Act"
+    },
+    {
+     "doc": "act:B-1.01",
+     "label": "Bank Act"
+    },
+    {
+     "doc": "act:T-19.8",
+     "label": "Trust and Loan Companies Act"
+    },
+    {
+     "doc": "act:C-41.01",
+     "label": "Cooperative Credit Associations Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/I.html",
+     "label": "Justice Canada, Table of Public Statutes, I",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1992-11-30",
+   "title": "Bankruptcy law starts to favour rescue",
+   "detail": "The main part of a 1992 reform takes effect. It renames the law the Bankruptcy and Insolvency Act and makes it easier for businesses and people to make a proposal to their creditors.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:B-3",
+     "label": "Bankruptcy and Insolvency Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/B.html",
+     "label": "Justice Canada, Table of Public Statutes, B",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1993-05-06",
+   "title": "New Motor Vehicle Safety Act and a marine insurance law",
+   "detail": "Parliament passes the current Motor Vehicle Safety Act, in force from 12 April 1995, and the Marine Insurance Act on the same day.",
+   "kind": "act",
+   "topics": [
+    "automotive",
+    "insurance",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:M-10.01",
+     "label": "Motor Vehicle Safety Act"
+    },
+    {
+     "doc": "act:M-0.6",
+     "label": "Marine Insurance Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/M.html",
+     "label": "Justice Canada, Table of Public Statutes, M",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1993-10-25",
+   "title": "Telecommunications Act",
+   "detail": "A modern law for telephone and data companies takes effect, four months after Parliament passed it.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:T-3.4",
+     "label": "Telecommunications Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/T.html",
+     "label": "Justice Canada, Table of Public Statutes, T",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1994-01-01",
+   "title": "NAFTA takes effect",
+   "detail": "The North American Free Trade Agreement brings Mexico into free trade with Canada and the United States, with detailed rules on where cars and parts are made.",
+   "kind": "milestone",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:N-23.8",
+     "label": "North American Free Trade Agreement Implementation Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/N.html",
+     "label": "Justice Canada, Table of Public Statutes, N",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1995-12-05",
+   "title": "Firearms Act",
+   "detail": "Parliament passes a new licensing and registration system for guns.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "act:F-11.6",
+     "label": "Firearms Act"
+    }
+   ]
+  },
+  {
+   "date": "1996-06-20",
+   "title": "Drug law is consolidated",
+   "detail": "Parliament passes the Controlled Drugs and Substances Act, which replaces the Narcotic Control Act.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "act:C-38.8",
+     "label": "Controlled Drugs and Substances Act"
+    }
+   ]
+  },
+  {
+   "date": "1996-06-30",
+   "title": "Unemployment insurance becomes employment insurance",
+   "detail": "The main part of the Employment Insurance Act takes effect and replaces the unemployment insurance system.",
+   "kind": "act",
+   "topics": [
+    "insurance",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:E-5.6",
+     "label": "Employment Insurance Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/E.html",
+     "label": "Justice Canada, Table of Public Statutes, E",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1996-07-01",
+   "title": "Canada Transportation Act",
+   "detail": "A new law on rail and air transport takes effect, and the federal regulator becomes the Canadian Transportation Agency.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:C-10.4",
+     "label": "Canada Transportation Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/C.html",
+     "label": "Justice Canada, Table of Public Statutes, C",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1997-12-29",
+   "title": "Rules for importing used vehicles",
+   "detail": "Regulations list the used or second-hand motor vehicles that may be brought into Canada despite the general import ban.",
+   "kind": "milestone",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "reg:SOR-98-42",
+     "label": "Used or Second-hand Motor Vehicles Regulations"
+    }
+   ]
+  },
+  {
+   "date": "1998-12-10",
+   "title": "Bribing foreign officials becomes a crime",
+   "detail": "Parliament passes the Corruption of Foreign Public Officials Act.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:C-45.2",
+     "label": "Corruption of Foreign Public Officials Act"
+    }
+   ]
+  },
+  {
+   "date": "1999-04-01",
+   "title": "Nunavut is created",
+   "detail": "The new territory of Nunavut comes into being, under an Act passed in 1993.",
+   "kind": "constitution",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "act:N-28.6",
+     "label": "Nunavut Act"
+    },
+    {
+     "url": "https://lop.parl.ca/about/parliament/senatoreugeneforsey/time_travel/timeline_content-e.html",
+     "label": "Library of Parliament, timeline",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "1999-09-14",
+   "title": "Canadian Environmental Protection Act, 1999",
+   "detail": "Parliament passes the law behind today's pollution rules, including those for vehicle emissions. Most of it takes effect on 31 March 2000.",
+   "kind": "act",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:C-15.31",
+     "label": "Canadian Environmental Protection Act, 1999"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/C.html",
+     "label": "Justice Canada, Table of Public Statutes, C",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2000-04-13",
+   "title": "Privacy law reaches the private sector",
+   "detail": "Parliament passes the Personal Information Protection and Electronic Documents Act. Its privacy part begins on 1 January 2001 and reaches businesses in stages.",
+   "kind": "act",
+   "topics": [
+    "insurance",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:P-8.6",
+     "label": "Personal Information Protection and Electronic Documents Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/P.html",
+     "label": "Justice Canada, Table of Public Statutes, P",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2000-06-29",
+   "title": "Clarity Act and equal benefits for same-sex couples",
+   "detail": "Parliament sets conditions for any talks on a province leaving Canada. The same day it passes a law giving common-law partners, including same-sex partners, the same federal benefits as married couples.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "act:C-31.8",
+     "label": "Clarity Act"
+    },
+    {
+     "doc": "act:M-8.6",
+     "label": "Modernization of Benefits and Obligations Act"
+    }
+   ]
+  },
+  {
+   "date": "2001-02-19",
+   "title": "The Auto Pact ends",
+   "detail": "Canada formally ends the 1965 Auto Pact with the United States. The World Trade Organization had ruled in 2000 that its duty-free treatment for certain car makers broke trade rules.",
+   "kind": "milestone",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://www.thecanadianencyclopedia.ca/en/article/canada-us-automotive-products-agreement",
+     "label": "The Canadian Encyclopedia, Canada-US Auto Pact",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.wto.org/english/res_e/booksp_e/casestudies_e/case9_e.htm",
+     "label": "World Trade Organization, case study on the Auto Pact dispute",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2001-06-14",
+   "title": "Truck and bus safety gets one national system",
+   "detail": "Parliament rewrites the rules for trucking and bus companies that cross provincial or national borders, so that carriers are judged on their safety record. The provinces run the system, and it takes effect on 1 January 2006.",
+   "kind": "act",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2001-c13",
+     "label": "Statutes of Canada 2001, c. 13, as passed"
+    },
+    {
+     "doc": "act:M-12.01",
+     "label": "Motor Vehicle Transport Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/M.html",
+     "label": "Justice Canada, Table of Public Statutes, M",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2001-06-14",
+   "title": "A federal watchdog for bank and insurance customers",
+   "detail": "Parliament creates the Financial Consumer Agency of Canada to enforce the consumer rules that apply to federally regulated financial institutions. The same Act updates the laws for banks and insurance companies.",
+   "kind": "institution",
+   "topics": [
+    "insurance",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2001-c9",
+     "label": "Statutes of Canada 2001, c. 9, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2001-06-14",
+   "title": "First major update of the federal corporations law since 1975",
+   "detail": "Changes to the Canada Business Corporations Act give directors who took reasonable care a clear defence and reform how damages are shared when financial information is wrong.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2001-c14",
+     "label": "Statutes of Canada 2001, c. 14, as passed"
+    },
+    {
+     "doc": "act:C-44",
+     "label": "Canada Business Corporations Act"
+    }
+   ]
+  },
+  {
+   "date": "2001-11-01",
+   "title": "A new immigration and refugee law",
+   "detail": "The Immigration and Refugee Protection Act replaces the old Immigration Act. Most of it takes effect on 28 June 2002.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "enacted:2001-c27",
+     "label": "Statutes of Canada 2001, c. 27, as passed"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/I.html",
+     "label": "Justice Canada, Table of Public Statutes, I",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2001-12-18",
+   "title": "Anti-terrorism Act",
+   "detail": "Three months after the attacks of 11 September 2001, Parliament creates terrorism offences in the Criminal Code and new rules against the financing of terrorism.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "enacted:2001-c41",
+     "label": "Statutes of Canada 2001, c. 41, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2001-12-18",
+   "title": "Ignition interlocks for repeat drinking drivers",
+   "detail": "Courts may let repeat impaired drivers back on the road early if they join a provincial program that fits their vehicle with an alcohol ignition interlock.",
+   "kind": "act",
+   "topics": [
+    "automotive"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2001-c37",
+     "label": "Statutes of Canada 2001, c. 37, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2002-02-19",
+   "title": "Youth Criminal Justice Act",
+   "detail": "Parliament replaces the Young Offenders Act with a new system that uses measures outside court more often and keeps custody for serious cases. It takes effect on 1 April 2003.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "enacted:2002-c1",
+     "label": "Statutes of Canada 2002, c. 1, as passed"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/Y.html",
+     "label": "Justice Canada, Table of Public Statutes, Y",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2002-12-12",
+   "title": "Species at Risk Act",
+   "detail": "Parliament passes a law to protect wildlife from disappearing in Canada and sets up an independent scientific committee to assess which species are at risk.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "enacted:2002-c29",
+     "label": "Statutes of Canada 2002, c. 29, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2003-11-07",
+   "title": "Companies can be held criminally responsible for unsafe work",
+   "detail": "Parliament sets rules for when an organization is guilty of a crime committed by its people. It also puts a legal duty on anyone who directs work to take reasonable steps to keep workers and the public safe.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2003-c21",
+     "label": "Statutes of Canada 2003, c. 21, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2005-07-20",
+   "title": "Same-sex marriage becomes law across Canada",
+   "detail": "The Civil Marriage Act opens civil marriage to same-sex couples everywhere in the country.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "enacted:2005-c33",
+     "label": "Statutes of Canada 2005, c. 33, as passed"
+    },
+    {
+     "doc": "act:C-31.5",
+     "label": "Civil Marriage Act"
+    }
+   ]
+  },
+  {
+   "date": "2005-11-25",
+   "title": "Unpaid wages when an employer goes bankrupt",
+   "detail": "Parliament creates the Wage Earner Protection Program, which pays workers part of the wages they are owed when their employer goes bankrupt or into receivership. It opens on 7 July 2008.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2005-c47",
+     "label": "Statutes of Canada 2005, c. 47, as passed"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/W.html",
+     "label": "Justice Canada, Table of Public Statutes, W",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2006-12-12",
+   "title": "Federal Accountability Act",
+   "detail": "Parliament passes conflict of interest rules for public office holders and tighter limits on political donations.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "enacted:2006-c9",
+     "label": "Statutes of Canada 2006, c. 9, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2006-12-14",
+   "title": "Street racing becomes a separate crime",
+   "detail": "New Criminal Code offences cover street racing, with longer maximum sentences and mandatory driving bans that grow with each conviction.",
+   "kind": "act",
+   "topics": [
+    "automotive"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2006-c14",
+     "label": "Statutes of Canada 2006, c. 14, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2007-05-03",
+   "title": "Payday loans are left to the provinces",
+   "detail": "Parliament exempts small, short-term loans from the criminal interest rate where a province licenses payday lenders and caps what they may charge.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2007-c9",
+     "label": "Statutes of Canada 2007, c. 9, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2008-02-28",
+   "title": "Roadside checks for drug-impaired drivers",
+   "detail": "The Tackling Violent Crime Act gives police new tools to detect drug-impaired driving, raises the penalties for impaired driving and raises the age of consent from 14 to 16. The driving rules take effect on 2 July 2008.",
+   "kind": "act",
+   "topics": [
+    "automotive"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2008-c6",
+     "label": "Statutes of Canada 2008, c. 6, as passed"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/C.html",
+     "label": "Justice Canada, Table of Public Statutes, C",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2009-03-12",
+   "title": "Competition law is overhauled in a budget bill",
+   "detail": "Part 12 of the Budget Implementation Act, 2009 splits deals between competitors into two tracks: a crime for hard-core cartels and a civil review for other agreements that harm competition.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2009-c2",
+     "label": "Statutes of Canada 2009, c. 2, as passed"
+    },
+    {
+     "doc": "act:C-34",
+     "label": "Competition Act"
+    }
+   ]
+  },
+  {
+   "date": "2009-06-23",
+   "title": "A modern law for not-for-profit corporations",
+   "detail": "The Canada Not-for-profit Corporations Act replaces incorporation by letters patent, which needed a minister's review, with incorporation as of right.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2009-c23",
+     "label": "Statutes of Canada 2009, c. 23, as passed"
+    },
+    {
+     "doc": "act:C-7.75",
+     "label": "Canada Not-for-profit Corporations Act"
+    }
+   ]
+  },
+  {
+   "date": "2010-09-23",
+   "title": "Greenhouse gas limits for new cars and light trucks",
+   "detail": "Cabinet registers the Passenger Automobile and Light Truck Greenhouse Gas Emission Regulations, which set emission limits for new cars and light trucks starting with the 2011 model year.",
+   "kind": "milestone",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "reg:SOR-2010-201",
+     "label": "Passenger Automobile and Light Truck Greenhouse Gas Emission Regulations"
+    }
+   ]
+  },
+  {
+   "date": "2010-11-18",
+   "title": "Car theft gets its own offence",
+   "detail": "The Tackling Auto Theft and Property Crime Act makes motor vehicle theft, tampering with a vehicle identification number and trafficking in stolen property separate crimes. The offences take effect on 29 April 2011.",
+   "kind": "act",
+   "topics": [
+    "automotive"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2010-c14",
+     "label": "Statutes of Canada 2010, c. 14, as passed"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/C.html",
+     "label": "Justice Canada, Table of Public Statutes, C",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2010-12-15",
+   "title": "Anti-spam law",
+   "detail": "Parliament passes the law known as CASL, which regulates commercial electronic messages. The main rules take effect on 1 July 2014.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2010-c23",
+     "label": "Statutes of Canada 2010, c. 23, as passed"
+    },
+    {
+     "doc": "act:E-1.6",
+     "label": "Canada's anti-spam legislation"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/E.html",
+     "label": "Justice Canada, Table of Public Statutes, E",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2010-12-15",
+   "title": "Canada Consumer Product Safety Act",
+   "detail": "A new law bans the sale of consumer products that are a danger to health or safety and gives the government more power to act when one is found.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2010-c21",
+     "label": "Statutes of Canada 2010, c. 21, as passed"
+    },
+    {
+     "doc": "act:C-1.68",
+     "label": "Canada Consumer Product Safety Act"
+    }
+   ]
+  },
+  {
+   "date": "2011-03-23",
+   "title": "Fairness at the Pumps Act",
+   "detail": "Stores and gas stations must have measuring devices such as fuel pumps examined regularly, and repeat offenders face higher fines.",
+   "kind": "act",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2011-c3",
+     "label": "Statutes of Canada 2011, c. 3, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2011-06-26",
+   "title": "Rules for private mortgage insurers",
+   "detail": "Parliament passes the Protection of Residential Mortgage or Hypothecary Insurance Act, which sets out how the federal government backs private mortgage insurance. It takes effect on 1 January 2013.",
+   "kind": "act",
+   "topics": [
+    "insurance",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:P-25.7",
+     "label": "Protection of Residential Mortgage or Hypothecary Insurance Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/P.html",
+     "label": "Justice Canada, Table of Public Statutes, P",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2012-04-05",
+   "title": "The long-gun registry ends",
+   "detail": "Parliament removes the duty to register ordinary rifles and shotguns and orders the old records destroyed.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "enacted:2012-c6",
+     "label": "Statutes of Canada 2012, c. 6, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2012-06-29",
+   "title": "Copyright law meets the internet",
+   "detail": "The Copyright Modernization Act updates owners' rights for the internet and gives consumers, schools and businesses more room to use protected works.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2012-c20",
+     "label": "Statutes of Canada 2012, c. 20, as passed"
+    },
+    {
+     "doc": "act:C-42",
+     "label": "Copyright Act"
+    }
+   ]
+  },
+  {
+   "date": "2014-06-19",
+   "title": "Trademark reform and vehicle safety changes in one budget Act",
+   "detail": "The Economic Action Plan 2014 Act, No. 1 rewrites much of the Trade-marks Act, with the new rules in force from 17 June 2019. It also changes the Motor Vehicle Safety Act to line up Canadian and American rules.",
+   "kind": "act",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2014-c20",
+     "label": "Statutes of Canada 2014, c. 20, as passed"
+    },
+    {
+     "doc": "act:T-13",
+     "label": "Trademarks Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/T.html",
+     "label": "Justice Canada, Table of Public Statutes, T",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2014-11-06",
+   "title": "Parliament answers the Bedford decision",
+   "detail": "The Supreme Court struck down key prostitution offences in December 2013. Parliament responds with a law that makes it a crime to buy sexual services, or to profit from or advertise their sale.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "enacted:2014-c25",
+     "label": "Statutes of Canada 2014, c. 25, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2015-06-18",
+   "title": "Businesses must report privacy breaches",
+   "detail": "The Digital Privacy Act updates the private-sector privacy law. It sets out what valid consent means and adds a duty to tell people about serious breaches of their personal information.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2015-c32",
+     "label": "Statutes of Canada 2015, c. 32, as passed"
+    },
+    {
+     "doc": "act:P-8.6",
+     "label": "Personal Information Protection and Electronic Documents Act"
+    }
+   ]
+  },
+  {
+   "date": "2016-06-17",
+   "title": "Medical assistance in dying",
+   "detail": "After the Supreme Court struck down the total ban on assisted death in Carter, Parliament sets out who may ask for medical assistance in dying and which safeguards apply.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "enacted:2016-c3",
+     "label": "Statutes of Canada 2016, c. 3, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2016-12-15",
+   "title": "Canada Pension Plan is enlarged",
+   "detail": "Parliament raises future Canada Pension Plan benefits and the contributions that pay for them, starting in 2019.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2016-c14",
+     "label": "Statutes of Canada 2016, c. 14, as passed"
+    },
+    {
+     "doc": "act:C-8",
+     "label": "Canada Pension Plan"
+    }
+   ]
+  },
+  {
+   "date": "2017-05-04",
+   "title": "Genetic Non-Discrimination Act",
+   "detail": "No one may require a person to take a genetic test, or to reveal the results of one, as a condition of a contract. That includes contracts for insurance.",
+   "kind": "act",
+   "topics": [
+    "insurance",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2017-c3",
+     "label": "Statutes of Canada 2017, c. 3, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2017-05-16",
+   "title": "Free trade with the European Union",
+   "detail": "Parliament passes the law that puts the Comprehensive Economic and Trade Agreement between Canada and the European Union into effect in Canada.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2017-c6",
+     "label": "Statutes of Canada 2017, c. 6, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2017-06-19",
+   "title": "Gender identity is protected",
+   "detail": "Gender identity and gender expression are added to the Canadian Human Rights Act and to the hate crime rules of the Criminal Code.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "enacted:2017-c13",
+     "label": "Statutes of Canada 2017, c. 13, as passed"
+    },
+    {
+     "doc": "act:H-6",
+     "label": "Canadian Human Rights Act"
+    }
+   ]
+  },
+  {
+   "date": "2018-03-01",
+   "title": "The minister can order car makers to fix defects",
+   "detail": "The Strengthening Motor Vehicle Safety for Canadians Act lets the Minister of Transport order a company to correct a defect or a failure to meet a standard, and sets out tiered penalties.",
+   "kind": "act",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2018-c2",
+     "label": "Statutes of Canada 2018, c. 2, as passed"
+    },
+    {
+     "doc": "act:M-10.01",
+     "label": "Motor Vehicle Safety Act"
+    }
+   ]
+  },
+  {
+   "date": "2018-06-21",
+   "title": "Federal carbon pricing",
+   "detail": "The Greenhouse Gas Pollution Pricing Act, part of a budget bill, creates a charge on fuels and a separate system for large emitters.",
+   "kind": "act",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2018-c12",
+     "label": "Statutes of Canada 2018, c. 12, as passed"
+    },
+    {
+     "doc": "act:G-11.55",
+     "label": "Greenhouse Gas Pollution Pricing Act"
+    }
+   ]
+  },
+  {
+   "date": "2018-06-21",
+   "title": "Cannabis is legalized",
+   "detail": "The Cannabis Act allows adults to have cannabis and regulates how it is grown and sold. It takes effect on 17 October 2018.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "enacted:2018-c16",
+     "label": "Statutes of Canada 2018, c. 16, as passed"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/C.html",
+     "label": "Justice Canada, Table of Public Statutes, C",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2018-06-21",
+   "title": "Impaired driving law is rebuilt",
+   "detail": "New offences set limits for drugs in a driver's blood at once. On 18 December 2018 a second part replaces all the driving offences in the Criminal Code and lets police with an approved device demand a breath sample at any lawful stop.",
+   "kind": "act",
+   "topics": [
+    "automotive"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2018-c21",
+     "label": "Statutes of Canada 2018, c. 21, as passed"
+    },
+    {
+     "doc": "act:C-46",
+     "label": "Criminal Code, s. 320.27",
+     "section": "320.27"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/C.html",
+     "label": "Justice Canada, Table of Public Statutes, C",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2019-06-21",
+   "title": "Accessible Canada Act",
+   "detail": "Parliament sets out to make federally regulated workplaces and services free of barriers for people with disabilities.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2019-c10",
+     "label": "Statutes of Canada 2019, c. 10, as passed"
+    },
+    {
+     "doc": "act:A-0.6",
+     "label": "Accessible Canada Act"
+    }
+   ]
+  },
+  {
+   "date": "2019-06-21",
+   "title": "Impact Assessment Act",
+   "detail": "A new system replaces the 2012 law for reviewing big projects, and the Canadian Energy Regulator is created.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2019-c28",
+     "label": "Statutes of Canada 2019, c. 28, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2020-03-13",
+   "title": "The new North American trade deal becomes law",
+   "detail": "Parliament passes the Act that puts the Canada-United States-Mexico Agreement into effect. It replaces NAFTA, including its rules on cars and parts.",
+   "kind": "act",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2020-c1",
+     "label": "Statutes of Canada 2020, c. 1, as passed"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/C.html",
+     "label": "Justice Canada, Table of Public Statutes, C",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2020-03-25",
+   "title": "Emergency COVID-19 law",
+   "detail": "Parliament passes the COVID-19 Emergency Response Act, which creates the Canada Emergency Response Benefit and a temporary wage subsidy.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2020-c5",
+     "label": "Statutes of Canada 2020, c. 5, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2021-06-03",
+   "title": "National Day for Truth and Reconciliation",
+   "detail": "Parliament makes 30 September a holiday for federal and federally regulated workers.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2021-c11",
+     "label": "Statutes of Canada 2021, c. 11, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2021-06-21",
+   "title": "The Declaration on the Rights of Indigenous Peoples",
+   "detail": "The federal government must take all measures necessary to make Canada's laws consistent with the United Nations Declaration on the Rights of Indigenous Peoples.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "enacted:2021-c14",
+     "label": "Statutes of Canada 2021, c. 14, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2021-06-29",
+   "title": "Betting on a single game becomes legal",
+   "detail": "The Safe and Regulated Sports Betting Act lets provinces run or license bets on a single sporting event.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2021-c20",
+     "label": "Statutes of Canada 2021, c. 20, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2022-06-23",
+   "title": "Luxury tax on expensive cars, planes and boats",
+   "detail": "The Select Luxury Items Tax Act puts a tax on certain new vehicles and aircraft priced over $100,000 and boats priced over $250,000. It starts on 1 September 2022.",
+   "kind": "act",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2022-c10",
+     "label": "Statutes of Canada 2022, c. 10, as passed"
+    },
+    {
+     "doc": "act:S-8.35",
+     "label": "Select Luxury Items Tax Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/S.html",
+     "label": "Justice Canada, Table of Public Statutes, S",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2022-12-15",
+   "title": "A one-time tax on banks and life insurers",
+   "detail": "The Fall Economic Statement Implementation Act, 2022 brings in the Canada Recovery Dividend, a one-time 15% tax on groups that include banks and life insurers. It also creates the Tax-Free First Home Savings Account.",
+   "kind": "act",
+   "topics": [
+    "insurance",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2022-c19",
+     "label": "Statutes of Canada 2022, c. 19, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2023-04-27",
+   "title": "Online Streaming Act",
+   "detail": "Streaming services are brought under the Broadcasting Act.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2023-c8",
+     "label": "Statutes of Canada 2023, c. 8, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2023-05-11",
+   "title": "Companies must report on forced labour",
+   "detail": "Larger businesses and government bodies must publish what they do to keep forced labour and child labour out of their supply chains.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2023-c9",
+     "label": "Statutes of Canada 2023, c. 9, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2023-06-22",
+   "title": "The criminal interest rate is cut",
+   "detail": "A budget Act lowers the criminal rate of interest to an annual percentage rate above 35%. The change takes effect on 1 January 2025.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2023-c26",
+     "label": "Statutes of Canada 2023, c. 26, as passed"
+    },
+    {
+     "doc": "act:C-46",
+     "label": "Criminal Code, s. 347",
+     "section": "347"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/C.html",
+     "label": "Justice Canada, Table of Public Statutes, C",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2023-06-23",
+   "title": "Fines for breaking vehicle safety rules",
+   "detail": "New regulations let Transport Canada fine companies that break the Motor Vehicle Safety Act without taking them to court.",
+   "kind": "milestone",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "reg:SOR-2023-154",
+     "label": "Administrative Monetary Penalties (Motor Vehicle Safety) Regulations"
+    }
+   ]
+  },
+  {
+   "date": "2023-11-02",
+   "title": "A public registry of who controls companies",
+   "detail": "Federal corporations must send in the names of the people who really control them, and part of that information is made public. The rules start on 22 January 2024.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2023-c29",
+     "label": "Statutes of Canada 2023, c. 29, as passed"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/C.html",
+     "label": "Justice Canada, Table of Public Statutes, C",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2023-12-15",
+   "title": "The efficiencies defence is abolished",
+   "detail": "The Affordable Housing and Groceries Act removes the rule that let a merger go ahead if its efficiency gains outweighed the harm to competition. It also allows official studies of whole markets.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2023-c31",
+     "label": "Statutes of Canada 2023, c. 31, as passed"
+    },
+    {
+     "doc": "act:C-34",
+     "label": "Competition Act"
+    }
+   ]
+  },
+  {
+   "date": "2023-12-15",
+   "title": "Handgun freeze and new firearms offences",
+   "detail": "Bill C-21 raises the maximum penalties for gun smuggling and trafficking and creates emergency orders to remove guns from people at risk.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "enacted:2023-c32",
+     "label": "Statutes of Canada 2023, c. 32, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2023-12-15",
+   "title": "Sales targets for electric vehicles",
+   "detail": "New rules tell car makers what share of the new light vehicles they supply must be zero-emission: 20% in 2026, rising to 100% in 2035. The government moves to repeal them three years later.",
+   "kind": "milestone",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "reg:SOR-2010-201",
+     "label": "Passenger Automobile and Light Truck Greenhouse Gas Emission Regulations",
+     "section": "2"
+    },
+    {
+     "url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-08-15/html/reg2-eng.html",
+     "label": "Canada Gazette, Part I, 15 August 2026, proposed repeal",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2024-06-20",
+   "title": "New auto theft offences",
+   "detail": "A budget Act creates crimes aimed at motor vehicle theft, including having or handing out an electronic device for stealing vehicles.",
+   "kind": "act",
+   "topics": [
+    "automotive"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2024-c17",
+     "label": "Statutes of Canada 2024, c. 17, as passed"
+    },
+    {
+     "doc": "act:C-46",
+     "label": "Criminal Code"
+    }
+   ]
+  },
+  {
+   "date": "2024-06-20",
+   "title": "Tougher competition law and the anti-replacement worker law",
+   "detail": "On the same day Parliament passes stricter merger rules and bans most use of replacement workers during strikes and lockouts in federally regulated industries. The labour ban starts on 20 June 2025.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2024-c15",
+     "label": "Statutes of Canada 2024, c. 15, as passed"
+    },
+    {
+     "doc": "enacted:2024-c12",
+     "label": "Statutes of Canada 2024, c. 12, as passed"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/L.html",
+     "label": "Justice Canada, Table of Public Statutes, L",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2024-10-01",
+   "title": "A 100% surtax on Chinese electric vehicles",
+   "detail": "Canada puts an extra 100% tariff on electric vehicles made in China. It is lifted in 2026.",
+   "kind": "milestone",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "reg:SOR-2024-187",
+     "label": "China Surtax Order (2024)"
+    },
+    {
+     "url": "https://www.international.gc.ca/news-nouvelles/2026/2026-01-16-china-chine.aspx?lang=eng",
+     "label": "Global Affairs Canada, 16 January 2026",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2024-10-10",
+   "title": "Pharmacare Act",
+   "detail": "Parliament sets out the principles for national drug coverage and allows federal payments for certain medicines.",
+   "kind": "act",
+   "topics": [
+    "insurance"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2024-c24",
+     "label": "Statutes of Canada 2024, c. 24, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2024-11-07",
+   "title": "The right to repair",
+   "detail": "Two private members' bills change the Copyright Act so that people may get around digital locks to diagnose, maintain or repair products, or to make devices work together.",
+   "kind": "act",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2024-c26",
+     "label": "Statutes of Canada 2024, c. 26, as passed"
+    },
+    {
+     "doc": "enacted:2024-c27",
+     "label": "Statutes of Canada 2024, c. 27, as passed"
+    }
+   ]
+  },
+  {
+   "date": "2025-04-09",
+   "title": "Counter-tariff on American vehicles",
+   "detail": "Canada puts a 25% surtax on motor vehicles from the United States that do not qualify under the North American trade agreement, and on the non-Canadian and non-Mexican content of those that do.",
+   "kind": "milestone",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "reg:SOR-2025-118",
+     "label": "United States Surtax Order (Motor Vehicles 2025)"
+    }
+   ]
+  },
+  {
+   "date": "2025-06-26",
+   "title": "One Canadian Economy Act",
+   "detail": "Parliament removes federal barriers to trade and work between provinces and sets up faster approvals for projects declared to be in the national interest.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "enacted:2025-c2",
+     "label": "Statutes of Canada 2025, c. 2, as passed"
+    },
+    {
+     "doc": "act:B-9.89",
+     "label": "Building Canada Act"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-05",
+   "title": "A new federal auto strategy",
+   "detail": "The Prime Minister announces a plan for Canada's car industry, which includes replacing the electric vehicle sales targets.",
+   "kind": "milestone",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://www.pm.gc.ca/en/news/news-releases/2026/02/05/prime-minister-carney-launches-new-strategy-transform-canadas-auto",
+     "label": "Prime Minister of Canada, news release, 5 February 2026",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2026-02-12",
+   "title": "Canada Groceries and Essentials Benefit Act",
+   "detail": "The first Act of 2026 raises the GST credit and gives it a new name.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/annualstatutes/index2026.html",
+     "label": "Justice Canada, 2026 Annual Statutes",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-19",
+     "label": "Parliament of Canada, LEGISinfo, Bill C-19 (45-1)",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-01",
+   "title": "The surtax on Chinese electric cars is lifted",
+   "detail": "Canada ends the 100% surtax it had placed on Chinese electric vehicles in October 2024 and lets in a yearly quota, starting at 49,000 vehicles, at the ordinary 6.1% tariff.",
+   "kind": "milestone",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "reg:SOR-2024-187",
+     "label": "China Surtax Order (2024), s. 3 repealed"
+    },
+    {
+     "url": "https://www.canada.ca/en/global-affairs/news/2026/03/canada-secures-renewed-market-access-with-china-to-boost-exports-and-strengthen-economic-collaboration.html",
+     "label": "Global Affairs Canada, news release, March 2026",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.pm.gc.ca/en/news/news-releases/2026/01/16/prime-minister-carney-forges-new-strategic-partnership-peoples",
+     "label": "Prime Minister of Canada, news release, 16 January 2026",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-12",
+   "title": "Income tax cut, and the consumer carbon charge is repealed",
+   "detail": "The Making Life More Affordable for Canadians Act cuts the lowest income tax rate to 14% from 2026 and gives first-time buyers of new homes a GST rebate. It also repeals the fuel charge that had stopped on 1 April 2025.",
+   "kind": "act",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/annualstatutes/index2026.html",
+     "label": "Justice Canada, 2026 Annual Statutes",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-4/royal-assent",
+     "label": "Parliament of Canada, Bill C-4 (45-1), as passed",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-26",
+   "title": "Budget 2025 Implementation Act, No. 1",
+   "detail": "A large budget Act creates new laws on high-speed rail, consumer-driven banking and stablecoins, ends the digital services tax and changes the Bank Act and the Insurance Companies Act.",
+   "kind": "act",
+   "topics": [
+    "insurance",
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:B-9.8598",
+     "label": "Budget 2025 Implementation Act, No. 1"
+    },
+    {
+     "doc": "act:S-15.9",
+     "label": "Stablecoin Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/annualstatutes/index2026.html",
+     "label": "Justice Canada, 2026 Annual Statutes",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-15",
+   "title": "Bail and Sentencing Reform Act",
+   "detail": "Parliament makes it harder for some people charged with repeat or violent crimes to get bail and changes sentencing rules. Most of it takes effect on 15 July 2026.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "act:B-0.5",
+     "label": "Bail and Sentencing Reform Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/C.html",
+     "label": "Justice Canada, Table of Public Statutes, C",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-15",
+   "title": "Cyber security law for vital systems",
+   "detail": "The Critical Cyber Systems Protection Act sets duties for operators in federally regulated sectors whose computer systems are vital to the country.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:C-47.4",
+     "label": "Critical Cyber Systems Protection Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/annualstatutes/index2026.html",
+     "label": "Justice Canada, 2026 Annual Statutes",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-18",
+   "title": "Combatting Hate Act and Protecting Victims Act",
+   "detail": "Two Acts change the Criminal Code. One creates a hate-motivated crime offence and protects access to places of worship; the other makes femicide first degree murder and creates an offence of coercive control. Most of the changes start on 18 July 2026. The coercive control offence waits for a date set by cabinet, and starts by 18 June 2028 at the latest.",
+   "kind": "act",
+   "topics": [],
+   "cites": [
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/annualstatutes/index2026.html",
+     "label": "Justice Canada, 2026 Annual Statutes",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.parl.ca/documentviewer/en/45-1/bill/C-9/royal-assent",
+     "label": "Parliament of Canada, Bill C-9 (45-1), as passed",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.parl.ca/documentviewer/en/45-1/bill/C-16/royal-assent",
+     "label": "Parliament of Canada, Bill C-16 (45-1), as passed",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/TablePublicStatutes/C.html",
+     "label": "Justice Canada, Table of Public Statutes, C",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.justice.gc.ca/eng/csj-sjc/pl/c16/index.html",
+     "label": "Department of Justice: Protecting Victims Act, start dates",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-18",
+   "title": "Build Canada Homes Act",
+   "detail": "Parliament passes a law setting up Build Canada Homes, the federal body meant to get more housing built.",
+   "kind": "institution",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "doc": "act:B-9.87",
+     "label": "Build Canada Homes Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/annualstatutes/index2026.html",
+     "label": "Justice Canada, 2026 Annual Statutes",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "title": "Canadian Fuel Affordability Act",
+   "detail": "Parliament extends the pause on the federal excise tax on gasoline and diesel to 31 January 2027, then charges half the usual rate until the end of March.",
+   "kind": "act",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/annualstatutes/index2026.html",
+     "label": "Justice Canada, 2026 Annual Statutes",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.canada.ca/en/department-finance/news/2026/10/legislation-passes-to-extend-the-federal-fuel-excise-tax-relief-for-canadians.html",
+     "label": "Department of Finance, news release, October 2026",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "title": "Commissioner for Modern Treaty Implementation",
+   "detail": "Parliament creates an independent commissioner to check whether the federal government keeps its promises under modern treaties with Indigenous peoples. This is chapter 27, the last Act of 2026 whose text is in this app.",
+   "kind": "institution",
+   "topics": [],
+   "cites": [
+    {
+     "doc": "act:C-34.7",
+     "label": "Commissioner for Modern Treaty Implementation Act"
+    },
+    {
+     "url": "https://laws-lois.justice.gc.ca/eng/annualstatutes/index2026.html",
+     "label": "Justice Canada, 2026 Annual Statutes",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Cabinet repeals the electric vehicle sales targets",
+   "detail": "An order in council makes the regulations that end the zero-emission vehicle sales targets. The date they take effect could not be confirmed, and the app's text still shows the old rules.",
+   "kind": "milestone",
+   "topics": [
+    "automotive",
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://orders-in-council.canada.ca/attachment.php?attach=49464&lang=en&pc-number=2026-1250",
+     "label": "Order in Council P.C. 2026-1250",
+     "checked": "2026-12-25"
+    },
+    {
+     "doc": "reg:SOR-2010-201",
+     "label": "Passenger Automobile and Light Truck Greenhouse Gas Emission Regulations",
+     "section": "2"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Ten Acts in one day",
+   "detail": "Chapters 28 to 37 of 2026 receive royal assent on the last assent day of the year. They include the Building Canada Strong Act on major projects, a second Act for Budget 2025 and the Lawful Access Act on police access to information. They are too new to be in this app's text.",
+   "kind": "act",
+   "topics": [
+    "business"
+   ],
+   "cites": [
+    {
+     "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-39",
+     "label": "Parliament of Canada, LEGISinfo, Bill C-39 (45-1)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+     "label": "Parliament of Canada, LEGISinfo, Bill C-31 (45-1)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
+     "label": "Parliament of Canada, LEGISinfo, Bill C-22 (45-1)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://sencanada.ca/en/content/sen/chamber/451/debates/116db_2026-12-16-e?language=e",
+     "label": "Debates of the Senate, 16 December 2026",
+     "checked": "2026-12-25"
+    }
+   ]
+  }
+ ]
+}

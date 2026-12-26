@@ -1,0 +1,28 @@
+{
+ "act:CONST-1867": {
+  "plain": "This is the law that created Canada. It joined Ontario, Quebec, Nova Scotia and New Brunswick into one country on July 1, 1867, and set up Parliament, the courts and the provinces. Its best-known part splits the power to make laws: section 91 lists what Ottawa controls and section 92 lists what the provinces control. That split is why criminal law and banking are federal, while most car, insurance, property and contract rules are provincial. It was called the British North America Act, 1867 until 1982.",
+  "who": "Parliament, the provincial legislatures and the courts, and through them everyone in Canada",
+  "points": [
+   "Parliament makes laws on matters such as trade and commerce, banking, interest, bankruptcy, patents, copyrights and criminal law (s. 91).",
+   "Each province makes laws on matters such as property and civil rights, licences, hospitals, municipalities and the running of its courts (s. 92).",
+   "Provinces control their natural resources, forestry and electricity (s. 92A).",
+   "Education belongs to the provinces, with protection for some religious schools (s. 93).",
+   "English or French may be used in Parliament, the Quebec legislature and their courts (s. 133).",
+   "Seats in the House of Commons are shared out again after each ten-year census (s. 51)."
+  ]
+ },
+ "act:CONST-1982": {
+  "plain": "This is the part of the Constitution that holds the Canadian Charter of Rights and Freedoms (sections 1 to 34). The Charter protects you from government: Parliament, the legislatures, police and other public bodies. It does not directly control private people or businesses, which fall under human rights and other laws. The Act also recognizes Aboriginal and treaty rights, sets out how the Constitution can be changed, and makes the Constitution the supreme law of Canada.",
+  "who": "Everyone in Canada; some rights, such as voting, belong only to citizens. It binds governments.",
+  "points": [
+   "Rights can be limited only by law, and only as far as can be justified in a free and democratic society (s. 1).",
+   "Everyone has freedom of religion, thought, expression, peaceful assembly and association (s. 2).",
+   "Everyone is protected against unreasonable search or seizure (s. 8).",
+   "On arrest or detention you have the right to be told why, to call a lawyer without delay, and to be told of that right (s. 10).",
+   "A person charged with an offence must be tried within a reasonable time and is presumed innocent until proven guilty (s. 11).",
+   "Everyone is equal before the law, without discrimination (s. 15).",
+   "Parliament or a legislature can declare that a law works despite section 2 or sections 7 to 15, for up to five years at a time (s. 33).",
+   "Any law that conflicts with the Constitution has no force to the extent of the conflict (s. 52)."
+  ]
+ }
+}
