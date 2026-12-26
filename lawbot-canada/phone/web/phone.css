@@ -1,0 +1,5 @@
+/* Only in the phone version. The page cannot print there. */
+[data-phone] :is(#print-btn, [data-print], [data-act="print"]) { display: none !important; }
+.boot { position: fixed; inset: 0; z-index: 90; display: grid; place-content: center; justify-items: center; gap: 12px; padding: 32px; text-align: center; background: var(--field); color: var(--on-field); transition: opacity .35s; }
+.boot.gone { opacity: 0; pointer-events: none; } .boot img { border-radius: 18px; } .boot h1 { margin: 6px 0 0; font-size: 2rem; color: inherit; } .boot p { margin: 0; } .boot small { color: var(--on-field-2); font-size: .875rem; min-height: 1.4em; max-width: 30ch; }
+.boot .meter { width: min(260px, 70vw); height: 6px; border-radius: 3px; overflow: hidden; background: rgb(255 255 255 / .18); } .boot .meter i { display: block; height: 100%; background: var(--on-field); transform-origin: left; transform: scaleX(0); transition: transform .3s; }

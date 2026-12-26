@@ -1,0 +1,2997 @@
+[
+ {
+  "code": "on",
+  "name": "Ontario",
+  "lawSite": {
+   "name": "e-Laws",
+   "url": "https://www.ontario.ca/laws"
+  },
+  "snapshot": "Private insurers sell all auto insurance, and since July 1, 2026 a new policy only has to include medical, rehabilitation and attendant care benefits for injuries. FSRA oversees insurers, OMVIC licenses car dealers, and the Employment Standards Act, 2000 sets the basic rules for most workplaces.",
+  "auto": {
+   "system": "private",
+   "insurer": "Private insurers",
+   "regulator": {
+    "name": "Financial Services Regulatory Authority of Ontario (FSRA)",
+    "url": "https://www.fsrao.ca/"
+   },
+   "minimum": {
+    "liability": "$200,000",
+    "benefits": "Medical, rehabilitation and attendant care. Other accident benefits are optional since July 1, 2026.",
+    "other": "Uninsured automobile coverage. Direct compensation for vehicle damage is included unless you decline it in writing."
+   },
+   "fault": "Your own insurer pays accident benefits no matter who caused the crash. You can still sue the driver at fault, but pain and suffering damages need a permanent serious disfigurement or a permanent serious impairment of an important function, and a deductible usually applies.",
+   "uninsured": "A fine of $5,000 to $25,000 on a first conviction and $10,000 to $50,000 on a later one. The court can also suspend your licence for up to one year.",
+   "dealers": {
+    "name": "Ontario Motor Vehicle Industry Council (OMVIC)",
+    "url": "https://www.omvic.ca/"
+   },
+   "inspection": "To put plates on a used vehicle, the buyer needs a safety standards certificate from an inspection done in the last 36 days. A vehicle can be sold and registered without one, but not plated.",
+   "notes": [
+    {
+     "text": "Since July 1, 2026, medical, rehabilitation and attendant care are the only accident benefits every policy must include. Income replacement, non-earner, caregiver, housekeeping, death and funeral benefits are now optional extras.",
+     "cites": [
+      {
+       "url": "https://www.fsrao.ca/industry/auto-insurance/changes-statutory-accident-benefits-coverage-ontario-july-1-2026",
+       "label": "FSRA: Changes in Statutory Accident Benefits coverage in Ontario on July 1, 2026",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/what-standard-auto-insurance-policy",
+       "label": "FSRA: What is in a standard auto insurance policy?",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "If you already had a policy on July 1, 2026, it renews with the old benefits and limits until you agree in writing to change them.",
+     "cites": [
+      {
+       "url": "https://www.fsrao.ca/industry/auto-insurance/changes-statutory-accident-benefits-coverage-ontario-july-1-2026",
+       "label": "FSRA: Changes in Statutory Accident Benefits coverage in Ontario on July 1, 2026",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.fsrao.ca/industry/auto-insurance/changes-statutory-accident-benefits-coverage-ontario-july-1-2026/fsra-auto-reform-accident-benefits-optionality-qa-insurers",
+       "label": "FSRA: Accident benefits optionality Q&A for insurers",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Optional accident benefits only cover the named insured, their spouse, their dependants and drivers listed on the policy.",
+     "cites": [
+      {
+       "url": "https://www.fsrao.ca/industry/auto-insurance/changes-statutory-accident-benefits-coverage-ontario-july-1-2026",
+       "label": "FSRA: Changes in Statutory Accident Benefits coverage in Ontario on July 1, 2026",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.fsrao.ca/industry/auto-insurance/changes-statutory-accident-benefits-coverage-ontario-july-1-2026/fsra-auto-reform-accident-benefits-optionality-qa-insurers",
+       "label": "FSRA: Accident benefits optionality Q&A for insurers",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Your auto insurer now pays for medical and rehabilitation care before a workplace or private health plan does. Medication is the exception: that still goes to the health plan first.",
+     "cites": [
+      {
+       "url": "https://www.fsrao.ca/industry/auto-insurance/webinars/fsras-webinar-filing-submissions-changes-statutory-accident-benefits-options",
+       "label": "FSRA webinar: Changes in Statutory Accident Benefits options",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "When another insured driver is at fault, you claim your vehicle damage from your own insurer. This is called direct compensation property damage. Since January 1, 2024 you can decline it with a form called OPCF 49, but then nobody pays for your vehicle damage, even if you did nothing wrong.",
+     "cites": [
+      {
+       "url": "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/what-standard-auto-insurance-policy",
+       "label": "FSRA: What is in a standard auto insurance policy?",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.fsrao.ca/media/15011/download",
+       "label": "FSRA: OPCF 49 form",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Insurers use the Fault Determination Rules to decide who was at fault. For example, a driver who hits a vehicle from behind in the same lane is 100 per cent at fault if the vehicle in front was stopped or moving forward.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/regulation/900668",
+       "label": "R.R.O. 1990, Reg. 668, Fault Determination Rules, s. 6",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "For 2026, a pain and suffering award is reduced by a deductible of $47,913.01 unless the award is higher than $159,708.71. From January 1, 2027 the deductible is $49,398.31 and the cut-off is $164,659.68.",
+     "cites": [
+      {
+       "url": "https://www.fsrao.ca/industry/auto-insurance/regulatory-framework/guidance-auto-insurance/2026-automobile-insurance-indexation-amounts-guidance",
+       "label": "FSRA: 2026 Automobile Insurance Indexation Amounts",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.ontario.ca/laws/statute/90i08",
+       "label": "Insurance Act (Ontario), s. 267.5",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.fsrao.ca/industry/auto-insurance/automobile-insurance-indexation-amounts",
+       "label": "FSRA: Automobile insurance indexation amounts",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A dealer's advertised price must include every charge the dealer plans to collect. Only HST and the actual cost of licensing can be left out, and the ad must say so clearly.",
+     "cites": [
+      {
+       "url": "https://www.omvic.ca/buying/your-rights/all-in-price-advertising/",
+       "label": "OMVIC: All-in price advertising",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.omvic.ca/selling/dealer-guidelines-and-resources/advertising-guideline/",
+       "label": "OMVIC: Advertising guideline",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A buyer can cancel a purchase from a registered dealer within 90 days of getting the vehicle if the contract left out certain facts, such as a branded title, past use as a taxi, limousine or daily rental, or the true distance driven.",
+     "cites": [
+      {
+       "url": "https://www.omvic.ca/buying/complaints/cancelling-an-agreement/",
+       "label": "OMVIC: Cancelling an agreement",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.ontario.ca/laws/regulation/080333",
+       "label": "O. Reg. 333/08, s. 50",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The Motor Vehicle Dealers Compensation Fund can repay a consumer up to $45,000 for a purchase from a registered dealer. Private sales are not covered.",
+     "cites": [
+      {
+       "url": "https://www.omvic.ca/buying/compensation-fund/",
+       "label": "OMVIC: Compensation Fund",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A repair shop cannot charge more than 10 per cent over its written estimate. New or reconditioned parts and the labour to install them are guaranteed for at least 90 days or 5,000 km, whichever comes first.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/page/car-repair-shops-your-rights",
+       "label": "Ontario.ca: Car repair shops, your rights",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.ontario.ca/laws/regulation/050017",
+       "label": "O. Reg. 17/05, General",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Tow operators, tow truck drivers and vehicle storage operators need a provincial certificate. Drivers have needed one since July 1, 2024.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/statute/21t26",
+       "label": "Towing and Storage Safety and Enforcement Act, 2021",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.ontario.ca/laws/statute/90i08",
+     "label": "Insurance Act (Ontario), s. 251",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/what-standard-auto-insurance-policy",
+     "label": "FSRA: What is in a standard auto insurance policy?",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.ontario.ca/laws/statute/90c25",
+     "label": "Compulsory Automobile Insurance Act (Ontario), s. 2",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.ontario.ca/page/safety-standards-certificate",
+     "label": "Ontario.ca: Safety standards certificate",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "insurance": {
+   "regulator": {
+    "name": "Financial Services Regulatory Authority of Ontario (FSRA)",
+    "url": "https://www.fsrao.ca/"
+   },
+   "act": "Insurance Act",
+   "limitation": "One year from the loss to sue your insurer for damage to your vehicle or its contents. Two years from the insurer's refusal to dispute an accident benefit.",
+   "notes": [
+    {
+     "text": "Disputes over accident benefits go to the Licence Appeal Tribunal, not to court. You must apply within two years of the insurer's refusal to pay.",
+     "cites": [
+      {
+       "url": "https://tribunalsontario.ca/lat-aabs/application-and-hearing-process/",
+       "label": "Tribunals Ontario: Application and hearing process",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.ontario.ca/laws/regulation/100034",
+       "label": "O. Reg. 34/10, Statutory Accident Benefits Schedule, s. 56",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "After a vehicle loss, you give your insurer written notice within seven days, or as soon as possible after that if incapacity, such as an injury, stops you, and a sworn statement of the loss within 90 days.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/regulation/930777",
+       "label": "O. Reg. 777/93, Statutory Conditions, Automobile Insurance",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Insurance brokers must be registered under their own Act and answer to the Registered Insurance Brokers of Ontario, not FSRA.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/statute/90r19",
+       "label": "Registered Insurance Brokers Act, s. 2",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "If someone is hurt by an uninsured or unidentified driver and no policy applies, the Motor Vehicle Accident Claims Fund can pay up to $200,000 per accident. It does not pay for damage to vehicles.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/page/motor-vehicle-accident-claims-fund",
+       "label": "Ontario.ca: Motor Vehicle Accident Claims Fund",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "An agent with a life insurance licence must carry errors and omissions insurance, or another approved guarantee, of at least $1,000,000 for any one occurrence.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/regulation/r04347",
+       "label": "O. Reg. 347/04, Agents, s. 13",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A retail sales tax of 8 per cent applies to many insurance premiums. HST does not apply to them.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/document/retail-sales-tax",
+       "label": "Ontario.ca: Retail sales tax",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.ontario.ca/laws/statute/90i08",
+     "label": "Insurance Act (Ontario), s. 259.1",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.ontario.ca/laws/regulation/100034",
+     "label": "O. Reg. 34/10, Statutory Accident Benefits Schedule, s. 56",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.ontario.ca/laws/statute/16f37",
+     "label": "Financial Services Regulatory Authority of Ontario Act, 2016",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "business": {
+   "registry": {
+    "name": "Ontario Business Registry",
+    "url": "https://www.ontario.ca/page/ontario-business-registry"
+   },
+   "employmentAct": "Employment Standards Act, 2000",
+   "minimumWage": {
+    "value": "$17.95 an hour",
+    "effective": "2026-10-01"
+   },
+   "salesTax": "HST 13%",
+   "consumerAct": "Consumer Protection Act, 2002",
+   "workersComp": {
+    "name": "Workplace Safety and Insurance Board (WSIB)",
+    "url": "https://www.wsib.ca/en"
+   },
+   "limitation": "Two years from the day the claim is discovered, with an outer limit of 15 years.",
+   "notes": [
+    {
+     "text": "The student minimum wage is $16.90 an hour since October 1, 2026. It covers students under 18 who work 28 hours a week or less during school, or who work during school breaks.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/minimum-wage",
+       "label": "Ontario.ca: Minimum wage",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The Consumer Protection Act, 2023 has passed but is not in force. The 2002 Act still applies until the government names a start date.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/statute/23c23",
+       "label": "Consumer Protection Act, 2023, commencement",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.ontario.ca/laws/statute/02c30",
+       "label": "Consumer Protection Act, 2002",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A business name registration costs $60 online and lasts five years. Incorporating under Ontario law costs $300 online.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/page/cost-time-required-to-register-change-search-for-business-name-corporation-not-for-profit",
+       "label": "Ontario.ca: Cost and time required to register",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Ontario's small business income tax rate dropped from 3.2 to 2.2 per cent on July 1, 2026, on the first $500,000 of active business income.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/document/corporations-tax/corporate-income-tax",
+       "label": "Ontario.ca: Corporate income tax",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Employers with 25 or more employees must show expected pay in public job postings and say if artificial intelligence is used to screen applicants. The rule started January 1, 2026.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/requirements-related-publicly-advertised-job",
+       "label": "Ontario.ca: Publicly advertised job postings",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Employers covered by workplace insurance must register with the WSIB within 10 days of hiring their first worker.",
+     "cites": [
+      {
+       "url": "https://www.wsib.ca/en/howtoregister",
+       "label": "WSIB: How to register your business",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.ontario.ca/laws/statute/97w16",
+       "label": "Workplace Safety and Insurance Act, 1997, s. 75",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Businesses with 20 or more employees must file an accessibility compliance report every three years. The current deadline is December 31, 2026.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/page/completing-your-accessibility-compliance-report",
+       "label": "Ontario.ca: Completing your accessibility compliance report",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Payroll tax for health care (the Employer Health Tax) does not apply to the first $1 million of payroll for eligible employers with Ontario payroll of $5 million or less.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/document/employer-health-tax-eht",
+       "label": "Ontario.ca: Employer Health Tax",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A corporation can be fined up to $2,000,000 for each conviction under the Occupational Health and Safety Act.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/document/guide-occupational-health-and-safety-act/part-ix-offences-and-penalties",
+       "label": "Ontario.ca: Guide to the OHSA, Part IX",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A franchisor must give a buyer the disclosure document at least 14 days before signing or payment. Without one, the buyer can cancel for up to two years.",
+     "cites": [
+      {
+       "url": "https://www.ontario.ca/laws/statute/00a03",
+       "label": "Arthur Wishart Act (Franchise Disclosure), 2000, ss. 5 and 6",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/minimum-wage",
+     "label": "Ontario.ca: Minimum wage",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.ontario.ca/document/harmonized-sales-tax-hst",
+     "label": "Ontario.ca: Harmonized Sales Tax",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.ontario.ca/laws/statute/02l24",
+     "label": "Limitations Act, 2002, ss. 4 and 15",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "statutes": [
+   {
+    "topic": "automotive",
+    "title": "Highway Traffic Act",
+    "citation": "R.S.O. 1990, c. H.8",
+    "url": "https://www.ontario.ca/laws/statute/90h08",
+    "what": "Rules of the road, licences, vehicle permits, inspections and driving offences."
+   },
+   {
+    "topic": "automotive",
+    "title": "Compulsory Automobile Insurance Act",
+    "citation": "R.S.O. 1990, c. C.25",
+    "url": "https://www.ontario.ca/laws/statute/90c25",
+    "what": "Makes auto insurance mandatory and sets the fines for driving without it."
+   },
+   {
+    "topic": "automotive",
+    "title": "Motor Vehicle Dealers Act, 2002",
+    "citation": "S.O. 2002, c. 30, Sched. B",
+    "url": "https://www.ontario.ca/laws/statute/02m30",
+    "what": "Requires car dealers and salespeople to register and follow a code of ethics."
+   },
+   {
+    "topic": "automotive",
+    "title": "General (dealer regulation)",
+    "citation": "O. Reg. 333/08",
+    "url": "https://www.ontario.ca/laws/regulation/080333",
+    "what": "Sets what dealers must disclose, how they advertise and when a buyer can cancel."
+   },
+   {
+    "topic": "automotive",
+    "title": "Towing and Storage Safety and Enforcement Act, 2021",
+    "citation": "S.O. 2021, c. 26, Sched. 3",
+    "url": "https://www.ontario.ca/laws/statute/21t26",
+    "what": "Requires certificates for tow operators, tow truck drivers and storage yards."
+   },
+   {
+    "topic": "automotive",
+    "title": "General (towing and storage regulation)",
+    "citation": "O. Reg. 167/23",
+    "url": "https://www.ontario.ca/laws/regulation/230167",
+    "what": "Detailed rules on certificates, consent, records and invoices for tows and storage."
+   },
+   {
+    "topic": "automotive",
+    "title": "Repair and Storage Liens Act",
+    "citation": "R.S.O. 1990, c. R.25",
+    "url": "https://www.ontario.ca/laws/statute/90r25",
+    "what": "Lets an unpaid repairer or storer keep a vehicle, register a claim and, after notice, sell it."
+   },
+   {
+    "topic": "automotive",
+    "title": "Motor Vehicle Accident Claims Act",
+    "citation": "R.S.O. 1990, c. M.41",
+    "url": "https://www.ontario.ca/laws/statute/90m41",
+    "what": "Runs the fund that pays people hurt by uninsured or unidentified drivers."
+   },
+   {
+    "topic": "insurance",
+    "title": "Insurance Act",
+    "citation": "R.S.O. 1990, c. I.8",
+    "url": "https://www.ontario.ca/laws/statute/90i08",
+    "what": "The main insurance statute, including auto policies, fault and the right to sue."
+   },
+   {
+    "topic": "insurance",
+    "title": "Statutory Accident Benefits Schedule",
+    "citation": "O. Reg. 34/10",
+    "url": "https://www.ontario.ca/laws/regulation/100034",
+    "what": "Sets the injury benefits an auto insurer pays, including the July 1, 2026 changes."
+   },
+   {
+    "topic": "insurance",
+    "title": "Fault Determination Rules",
+    "citation": "R.R.O. 1990, Reg. 668",
+    "url": "https://www.ontario.ca/laws/regulation/900668",
+    "what": "Tells insurers how to split fault in common types of collision."
+   },
+   {
+    "topic": "insurance",
+    "title": "Automobile Insurance",
+    "citation": "R.R.O. 1990, Reg. 664",
+    "url": "https://www.ontario.ca/laws/regulation/900664",
+    "what": "General rules for auto policies and claims under the Insurance Act."
+   },
+   {
+    "topic": "insurance",
+    "title": "Uninsured Automobile Coverage",
+    "citation": "R.R.O. 1990, Reg. 676",
+    "url": "https://www.ontario.ca/laws/regulation/900676",
+    "what": "Sets the coverage that pays when the other driver is uninsured or unknown."
+   },
+   {
+    "topic": "insurance",
+    "title": "Statutory Conditions, Automobile Insurance",
+    "citation": "O. Reg. 777/93",
+    "url": "https://www.ontario.ca/laws/regulation/930777",
+    "what": "Terms written into every auto policy, such as notice and proof of loss."
+   },
+   {
+    "topic": "insurance",
+    "title": "Disputes Between Insurers",
+    "citation": "O. Reg. 283/95",
+    "url": "https://www.ontario.ca/laws/regulation/950283",
+    "what": "The first insurer to get an accident benefits claim pays while insurers sort out who owes."
+   },
+   {
+    "topic": "insurance",
+    "title": "Agents",
+    "citation": "O. Reg. 347/04",
+    "url": "https://www.ontario.ca/laws/regulation/r04347",
+    "what": "Licensing rules for insurance agents."
+   },
+   {
+    "topic": "insurance",
+    "title": "Registered Insurance Brokers Act",
+    "citation": "R.S.O. 1990, c. R.19",
+    "url": "https://www.ontario.ca/laws/statute/90r19",
+    "what": "Requires insurance brokers to register and sets their conduct rules."
+   },
+   {
+    "topic": "insurance",
+    "title": "Financial Services Regulatory Authority of Ontario Act, 2016",
+    "citation": "S.O. 2016, c. 37, Sched. 8",
+    "url": "https://www.ontario.ca/laws/statute/16f37",
+    "what": "Creates FSRA, the insurance regulator."
+   },
+   {
+    "topic": "business",
+    "title": "Business Corporations Act",
+    "citation": "R.S.O. 1990, c. B.16",
+    "url": "https://www.ontario.ca/laws/statute/90b16",
+    "what": "How to incorporate and run a business corporation in Ontario."
+   },
+   {
+    "topic": "business",
+    "title": "Corporations Information Act",
+    "citation": "R.S.O. 1990, c. C.39",
+    "url": "https://www.ontario.ca/laws/statute/90c39",
+    "what": "Requires corporations to file returns and report changes."
+   },
+   {
+    "topic": "business",
+    "title": "Partnerships Act",
+    "citation": "R.S.O. 1990, c. P.5",
+    "url": "https://www.ontario.ca/laws/statute/90p05",
+    "what": "Default rules between business partners and their liability to others."
+   },
+   {
+    "topic": "business",
+    "title": "Limited Partnerships Act",
+    "citation": "R.S.O. 1990, c. L.16",
+    "url": "https://www.ontario.ca/laws/statute/90l16",
+    "what": "How to form a partnership with limited partners."
+   },
+   {
+    "topic": "business",
+    "title": "Employment Standards Act, 2000",
+    "citation": "S.O. 2000, c. 41",
+    "url": "https://www.ontario.ca/laws/statute/00e41",
+    "what": "Minimum wage, hours, overtime, vacation, leaves and termination."
+   },
+   {
+    "topic": "business",
+    "title": "Occupational Health and Safety Act",
+    "citation": "R.S.O. 1990, c. O.1",
+    "url": "https://www.ontario.ca/laws/statute/90o01",
+    "what": "Duties of employers, supervisors and workers for safety at work."
+   },
+   {
+    "topic": "business",
+    "title": "Workplace Safety and Insurance Act, 1997",
+    "citation": "S.O. 1997, c. 16, Sched. A",
+    "url": "https://www.ontario.ca/laws/statute/97w16",
+    "what": "Workers' compensation: who must register and what injured workers get."
+   },
+   {
+    "topic": "business",
+    "title": "Consumer Protection Act, 2002",
+    "citation": "S.O. 2002, c. 30, Sched. A",
+    "url": "https://www.ontario.ca/laws/statute/02c30",
+    "what": "Consumer rights on contracts, cooling-off periods, repairs and unfair practices."
+   },
+   {
+    "topic": "business",
+    "title": "General (consumer protection regulation)",
+    "citation": "O. Reg. 17/05",
+    "url": "https://www.ontario.ca/laws/regulation/050017",
+    "what": "Details for the Consumer Protection Act, 2002, including vehicle repair estimates."
+   },
+   {
+    "topic": "business",
+    "title": "Consumer Protection Act, 2023",
+    "citation": "S.O. 2023, c. 23, Sched. 1",
+    "url": "https://www.ontario.ca/laws/statute/23c23",
+    "what": "Passed to replace the 2002 Act. Not in force yet."
+   },
+   {
+    "topic": "business",
+    "title": "Sale of Goods Act",
+    "citation": "R.S.O. 1990, c. S.1",
+    "url": "https://www.ontario.ca/laws/statute/90s01",
+    "what": "Implied promises that goods sold by a business are fit and of good quality."
+   },
+   {
+    "topic": "business",
+    "title": "Personal Property Security Act",
+    "citation": "R.S.O. 1990, c. P.10",
+    "url": "https://www.ontario.ca/laws/statute/90p10",
+    "what": "Liens on personal property, including vehicles, and how to search for them."
+   },
+   {
+    "topic": "business",
+    "title": "Limitations Act, 2002",
+    "citation": "S.O. 2002, c. 24, Sched. B",
+    "url": "https://www.ontario.ca/laws/statute/02l24",
+    "what": "Sets the two-year deadline for most lawsuits."
+   },
+   {
+    "topic": "business",
+    "title": "Arthur Wishart Act (Franchise Disclosure), 2000",
+    "citation": "S.O. 2000, c. 3",
+    "url": "https://www.ontario.ca/laws/statute/00a03",
+    "what": "Franchise disclosure and the right to cancel a franchise agreement."
+   },
+   {
+    "topic": "business",
+    "title": "Construction Act",
+    "citation": "R.S.O. 1990, c. C.30",
+    "url": "https://www.ontario.ca/laws/statute/90c30",
+    "what": "Prompt payment, holdbacks and liens on construction projects."
+   },
+   {
+    "topic": "business",
+    "title": "Employer Health Tax Act",
+    "citation": "R.S.O. 1990, c. E.11",
+    "url": "https://www.ontario.ca/laws/statute/90e11",
+    "what": "Payroll tax paid by larger employers."
+   },
+   {
+    "topic": "business",
+    "title": "Retail Sales Tax Act",
+    "citation": "R.S.O. 1990, c. R.31",
+    "url": "https://www.ontario.ca/laws/statute/90r31",
+    "what": "Tax on privately bought used vehicles and on some insurance."
+   },
+   {
+    "topic": "business",
+    "title": "Human Rights Code",
+    "citation": "R.S.O. 1990, c. H.19",
+    "url": "https://www.ontario.ca/laws/statute/90h19",
+    "what": "Bans discrimination in jobs, housing and services."
+   },
+   {
+    "topic": "business",
+    "title": "Digital Platform Workers' Rights Act, 2022",
+    "citation": "S.O. 2022, c. 7, Sched. 1",
+    "url": "https://www.ontario.ca/laws/statute/22d07",
+    "what": "Pay and information rights for ride share, delivery and courier workers on apps."
+   },
+   {
+    "topic": "business",
+    "title": "Business Names Act",
+    "citation": "R.S.O. 1990, c. B.17",
+    "url": "https://www.ontario.ca/laws/statute/90b17/v8",
+    "what": "Requires a business that uses a trade name to register it, for five years at a time."
+   },
+   {
+    "topic": "automotive",
+    "title": "Code of Ethics (dealer regulation)",
+    "citation": "O. Reg. 332/08",
+    "url": "https://www.omvic.ca/legislation/code-of-ethics/",
+    "what": "Conduct rules for dealers and salespeople. This link is the regulator's own copy."
+   }
+  ]
+ },
+ {
+  "code": "qc",
+  "name": "Quebec",
+  "lawSite": {
+   "name": "LégisQuébec",
+   "url": "https://www.legisquebec.gouv.qc.ca/en/chapters?corpus=statutes"
+  },
+  "snapshot": "A public plan run by the SAAQ pays for injuries from car crashes whoever is at fault, and private insurers cover only vehicle and property damage. Private law follows the Civil Code, consumer rules on cars and repairs are strong, and businesses must operate in French.",
+  "auto": {
+   "system": "mixed",
+   "insurer": "SAAQ public plan for injuries; private insurers for property damage",
+   "regulator": {
+    "name": "Autorité des marchés financiers (AMF)",
+    "url": "https://lautorite.qc.ca/en/general-public"
+   },
+   "minimum": {
+    "liability": "$50,000",
+    "benefits": "Injury benefits come from the SAAQ public plan, not from your policy.",
+    "other": "Owners and operators of heavy vehicles need at least $1,000,000 in liability coverage."
+   },
+   "fault": "You cannot sue anyone for injuries or death from a car crash covered by the public plan. For damage to your vehicle, you claim only from your own insurer, which pays according to your share of the fault.",
+   "uninsured": "A fine of $325 to $2,800 for the owner. A judge can also suspend your licence for up to one year.",
+   "dealers": {
+    "name": "Office de la protection du consommateur (OPC)",
+    "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/vehicle/car-purchase/advice/used-dealer"
+   },
+   "inspection": "The SAAQ requires a mechanical inspection in set cases, such as a used vehicle from outside Quebec, a rebuilt vehicle, or one stored or off the road for more than 12 months.",
+   "notes": [
+    {
+     "text": "The SAAQ plan covers Quebecers hurt in a car crash in Quebec or anywhere else in the world, whether or not they were at fault.",
+     "cites": [
+      {
+       "url": "https://saaq.gouv.qc.ca/en/traffic-accident/public-automobile-insurance-plan/in-brief/",
+       "label": "SAAQ: Québec's public automobile insurance plan in brief",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "If a crash stops you from working, the SAAQ pays 90 per cent of your net income. For 2026 it counts gross income up to $102,500 a year.",
+     "cites": [
+      {
+       "url": "https://saaq.gouv.qc.ca/en/traffic-accident/public-automobile-insurance-plan/covered-how/financial-compensation/income-replacement",
+       "label": "SAAQ: Income replacement",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://saaq.gouv.qc.ca/blob/saaq/documents/publications/death-benefits-table.pdf",
+       "label": "SAAQ: Compensation table for 2026",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "In a collision between two or more identified vehicles, the Direct Compensation Agreement applies. Your own insurer pays the part of the damage you were not at fault for, and you need optional collision coverage for the rest.",
+     "cites": [
+      {
+       "url": "https://lautorite.qc.ca/en/professionals/insurers/automobile-insurance",
+       "label": "AMF: Automobile insurance",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://gaa.qc.ca/en/direct-compensation-agreement/at-a-glance/",
+       "label": "Groupement des assureurs automobiles: Direct Compensation Agreement",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/A-25",
+       "label": "Automobile Insurance Act (Quebec), s. 116",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A court can declare a car seriously defective, the so-called lemon rule. One test is three failed repairs of the same defect under the maker's warranty, for a defect that appears within three years of the first sale or lease and before 60,000 km.",
+     "cites": [
+      {
+       "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/vehicle/leased-automobile/damaged-warranty/anti-lemon/",
+       "label": "OPC: Anti-lemon warranty for recent automobiles",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/p-40.1",
+       "label": "Consumer Protection Act (Quebec), s. 53.1",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A dealer must guarantee a used car. A car four years old or less with at most 80,000 km is covered for 6 months or 10,000 km. Five years or less and 100,000 km: 3 months or 5,000 km. Seven years or less and 120,000 km: 1 month or 1,700 km. Older cars are not covered. These limits apply to contracts signed since April 5, 2024.",
+     "cites": [
+      {
+       "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/vehicle/car-purchase/used/damage-warranty/warranty-fitness",
+       "label": "OPC: Warranty of good working order for used cars",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A garage must give you a written evaluation before repairs that will cost more than $100, and cannot charge more than that total without your approval. Repairs are guaranteed for 3 months or 5,000 km, whichever comes first.",
+     "cites": [
+      {
+       "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/vehicle/repairing/advice/written-evaluation/",
+       "label": "OPC: Written evaluation before a repair",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/vehicle/repairing/advice",
+       "label": "OPC: Vehicle repair",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The price a dealer advertises must include every fee, such as transport, preparation and administration. Sales taxes are extra.",
+     "cites": [
+      {
+       "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/vehicle/car-purchase/new-car/advertising/advertising-price/",
+       "label": "OPC: Advertised price of a new automobile",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.opc.gouv.qc.ca/en/consumer/good-service/vehicle/car-purchase/used/advertising/advertised-price",
+       "label": "OPC: Advertised price of a used automobile",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Dealers and recyclers of road vehicles need a permit from the OPC and must post security. For ordinary cars the security is $100,000 per establishment.",
+     "cites": [
+      {
+       "url": "https://www.opc.gouv.qc.ca/commercant/permis-certificat/commercants-recycleurs/permis/fournir-un-cautionnement",
+       "label": "OPC: Security for road vehicle dealers and recyclers (French)",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Vehicles registered in Quebec must have winter tires from December 1 to March 15. The fine is $200 to $300 plus costs.",
+     "cites": [
+      {
+       "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/c-24.2",
+       "label": "Highway Safety Code, s. 440.1",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.quebec.ca/en/transports/traffic-road-safety/winter-road-safety/requirements-for-winter-tires",
+       "label": "Quebec.ca: Requirements for winter tires",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "On a private sale of a used vehicle, the buyer pays the 9.975 per cent QST when transferring the registration. It is worked out on the price or the vehicle's estimated value, whichever is higher.",
+     "cites": [
+      {
+       "url": "https://www.revenuquebec.ca/en/citizens/consumption-taxes/taxable-zero-rated-or-tax-exempt-goods-and-services/gst-and-qst/transport-and-road-vehicles/road-vehicles-individuals/purchase-of-a-road-vehicle/purchase-of-a-used-road-vehicle-from-an-individual/",
+       "label": "Revenu Québec: Purchase of a used road vehicle from an individual",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/A-25",
+     "label": "Automobile Insurance Act (Quebec), ss. 84, 87, 87.1, 116, 186 and 188",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://saaq.gouv.qc.ca/en/traffic-accident/public-automobile-insurance-plan/in-brief/",
+     "label": "SAAQ: Québec's public automobile insurance plan in brief",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://saaq.gouv.qc.ca/en/vehicle-registration/vehicle-mechanical-inspection/vehicles-required-to-undergo-mechanical-inspections",
+     "label": "SAAQ: Vehicles required to undergo mechanical inspections",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "insurance": {
+   "regulator": {
+    "name": "Autorité des marchés financiers (AMF)",
+    "url": "https://lautorite.qc.ca/en/general-public"
+   },
+   "act": "Insurers Act and Civil Code of Québec",
+   "limitation": "Three years from the day the right to sue arises.",
+   "notes": [
+    {
+     "text": "Insurance contracts are governed by the Civil Code. An insurer must pay a damage claim within 60 days of getting notice of the loss or the documents it asked for.",
+     "cites": [
+      {
+       "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/ccq-1991",
+       "label": "Civil Code of Québec, art. 2473",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "You must tell your insurer about a loss as soon as you become aware of it.",
+     "cites": [
+      {
+       "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/ccq-1991",
+       "label": "Civil Code of Québec, art. 2470",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "When you apply for insurance, you must state every fact you know that could affect the premium or the insurer's decision.",
+     "cites": [
+      {
+       "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/ccq-1991",
+       "label": "Civil Code of Québec, art. 2408",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Agents, brokers and claims adjusters need a certificate from the AMF for the kind of insurance they handle.",
+     "cites": [
+      {
+       "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/d-9.2",
+       "label": "Act respecting the distribution of financial products and services",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "If you are hit by a driver who flees or has no insurance, the SAAQ can pay up to $10,000 for property damage, after a deductible.",
+     "cites": [
+      {
+       "url": "https://saaq.gouv.qc.ca/blob/saaq/documents/formulaires/claim-property-damage-guide.pdf",
+       "label": "SAAQ: Claim for property damage, eligibility criteria",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The $50,000 minimum is low. The AMF says $1,000,000 in civil liability is commonly offered.",
+     "cites": [
+      {
+       "url": "https://lautorite.qc.ca/en/professionals/insurers/automobile-insurance",
+       "label": "AMF: Automobile insurance",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/A-25",
+       "label": "Automobile Insurance Act (Quebec), s. 87",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/ccq-1991",
+     "label": "Civil Code of Québec, art. 2925",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/E-6.1",
+     "label": "Act respecting the regulation of the financial sector",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://legisquebec.gouv.qc.ca/en/showDoc/cs/A-32.1",
+     "label": "Insurers Act",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "business": {
+   "registry": {
+    "name": "Registraire des entreprises",
+    "url": "https://www.registreentreprises.gouv.qc.ca/en/faq/default.aspx"
+   },
+   "employmentAct": "Act respecting labour standards",
+   "minimumWage": {
+    "value": "$16.60 an hour",
+    "effective": "2026-05-01"
+   },
+   "salesTax": "GST 5% + QST 9.975%",
+   "consumerAct": "Consumer Protection Act",
+   "workersComp": {
+    "name": "CNESST",
+    "url": "https://www.cnesst.gouv.qc.ca/en/procedures-and-forms"
+   },
+   "limitation": "Three years for most claims under the Civil Code.",
+   "notes": [
+    {
+     "text": "Workers who earn tips have a lower minimum wage: $13.30 an hour since May 1, 2026.",
+     "cites": [
+      {
+       "url": "https://www.cnesst.gouv.qc.ca/en/working-conditions/wage-and-pay/wages/wages-employees-receiving-tips",
+       "label": "CNESST: Employees receiving tips",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Anyone who must register a business has 60 days to do it. A sole owner who trades under their own first and last name usually does not have to register.",
+     "cites": [
+      {
+       "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/p-44.1",
+       "label": "Act respecting the legal publicity of enterprises",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Registered businesses must tell the registrar who their ultimate beneficiaries are, meaning the people who hold 25 per cent or more of the votes or value, or who are really in control.",
+     "cites": [
+      {
+       "url": "https://www.quebec.ca/en/businesses-and-self-employed-workers/start-entreprise/register-constitute-enterprise/new-obligations-transparency/about",
+       "label": "Quebec.ca: Corporate transparency obligations",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Since June 1, 2025, businesses with 25 to 49 employees must register with the Office québécois de la langue française and start the process of working in French.",
+     "cites": [
+      {
+       "url": "https://www.oqlf.gouv.qc.ca/office/communiques/2024/20240506_entreprises_25_49_personnes.aspx",
+       "label": "OQLF: Businesses with 25 to 49 people (French)",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A business that loses control of personal information must tell the privacy commission and the people affected if there is a risk of serious harm. Fines can reach $25 million or 4 per cent of worldwide sales, whichever is higher.",
+     "cites": [
+      {
+       "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/p-39.1",
+       "label": "Act respecting the protection of personal information in the private sector, ss. 3.5 and 91",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Since October 5, 2025, parts, repair services and repair information for goods that need upkeep must be available for a reasonable time at a reasonable price. A seller can avoid this only by telling the buyer in writing before the sale.",
+     "cites": [
+      {
+       "url": "https://www.opc.gouv.qc.ca/en/consumer/topic/warranties/applying-warranty/parts-services-information",
+       "label": "OPC: Availability warranty",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/p-40.1",
+       "label": "Consumer Protection Act (Quebec), s. 39",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Certain new household appliances and electronic devices bought since October 5, 2026 come with a legal warranty of good working order.",
+     "cites": [
+      {
+       "url": "https://www.opc.gouv.qc.ca/en/consumer/topic/warranties/performance/appliance-electronic",
+       "label": "OPC: Performance warranty on appliances and electronics",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A business must register for the GST and QST once its taxable sales pass $30,000 over four calendar quarters.",
+     "cites": [
+      {
+       "url": "https://www.revenuquebec.ca/en/businesses/consumption-taxes/gsthst-and-qst/registering-for-the-gst-and-qst/",
+       "label": "Revenu Québec: Registering for the GST and QST",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.cnesst.gouv.qc.ca/en/working-conditions/wage-and-pay/wages/minimum-wage",
+     "label": "CNESST: Minimum wage in Québec",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.revenuquebec.ca/en/businesses/consumption-taxes/gsthst-and-qst/basic-rules-for-applying-the-gsthst-and-qst/tables-of-gst-and-qst-rates/",
+     "label": "Revenu Québec: Tables of GST and QST rates",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/ccq-1991",
+     "label": "Civil Code of Québec, art. 2925",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "statutes": [
+   {
+    "topic": "automotive",
+    "title": "Highway Safety Code",
+    "citation": "CQLR, c. C-24.2",
+    "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/c-24.2",
+    "what": "Rules of the road, licences, registration, winter tires and driving offences."
+   },
+   {
+    "topic": "automotive",
+    "title": "Automobile Insurance Act",
+    "citation": "CQLR, c. A-25",
+    "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/A-25",
+    "what": "Creates the public injury plan and makes property damage insurance mandatory."
+   },
+   {
+    "topic": "automotive",
+    "title": "Act respecting owners, operators and drivers of heavy vehicles",
+    "citation": "CQLR, c. P-30.3",
+    "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/P-30.3",
+    "what": "Registration and safety ratings for trucking and other heavy vehicle businesses."
+   },
+   {
+    "topic": "automotive",
+    "title": "Act respecting remunerated passenger transportation by automobile",
+    "citation": "CQLR, c. T-11.2",
+    "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/t-11.2",
+    "what": "Rules for taxis and ride-hailing."
+   },
+   {
+    "topic": "automotive",
+    "title": "Act to increase the number of zero-emission motor vehicles in Québec",
+    "citation": "CQLR, c. A-33.02",
+    "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/A-33.02",
+    "what": "Makes car makers earn credits by selling zero-emission vehicles."
+   },
+   {
+    "topic": "automotive",
+    "title": "Regulation respecting the use of tires specifically designed for winter driving",
+    "citation": "CQLR, c. C-24.2, r. 45",
+    "url": "https://www.legisquebec.gouv.qc.ca/en/document/cr/C-24.2,%20r.%2045",
+    "what": "Defines winter tires and lists the exceptions."
+   },
+   {
+    "topic": "insurance",
+    "title": "Civil Code of Québec",
+    "citation": "CQLR, c. CCQ-1991",
+    "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/ccq-1991",
+    "what": "General private law, including insurance contracts, sales, hidden defects and time limits."
+   },
+   {
+    "topic": "insurance",
+    "title": "Insurers Act",
+    "citation": "CQLR, c. A-32.1",
+    "url": "https://legisquebec.gouv.qc.ca/en/showDoc/cs/A-32.1",
+    "what": "Licenses and supervises insurance companies."
+   },
+   {
+    "topic": "insurance",
+    "title": "Act respecting the distribution of financial products and services",
+    "citation": "CQLR, c. D-9.2",
+    "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/d-9.2",
+    "what": "Certificates and conduct rules for insurance agents, brokers and adjusters."
+   },
+   {
+    "topic": "insurance",
+    "title": "Act respecting the regulation of the financial sector",
+    "citation": "CQLR, c. E-6.1",
+    "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/E-6.1",
+    "what": "Creates the Autorité des marchés financiers and sets its powers."
+   },
+   {
+    "topic": "insurance",
+    "title": "Direct Compensation Agreement for the Settlement of Automobile Claims",
+    "citation": "CQLR, c. A-25, r. 4",
+    "url": "https://legisquebec.gouv.qc.ca/en/document/cr/A-25,%20r.%204",
+    "what": "How insurers settle vehicle damage and split fault after a collision."
+   },
+   {
+    "topic": "insurance",
+    "title": "Regulation respecting damage insurance brokerage",
+    "citation": "CQLR, c. D-9.2, r. 5.1",
+    "url": "https://www.legisquebec.gouv.qc.ca/en/document/cr/D-9.2,%20r.%205.1",
+    "what": "Rules for brokers who sell home, auto and business insurance."
+   },
+   {
+    "topic": "business",
+    "title": "Consumer Protection Act",
+    "citation": "CQLR, c. P-40.1",
+    "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/p-40.1",
+    "what": "Consumer contracts, warranties, car sales, car repairs and misleading advertising."
+   },
+   {
+    "topic": "business",
+    "title": "Regulation respecting the application of the Consumer Protection Act",
+    "citation": "CQLR, c. P-40.1, r. 3",
+    "url": "https://www.legisquebec.gouv.qc.ca/en/document/cr/p-40.1,%20r.%203",
+    "what": "Permits, security and contract details under the consumer law."
+   },
+   {
+    "topic": "business",
+    "title": "Business Corporations Act",
+    "citation": "CQLR, c. S-31.1",
+    "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/s-31.1",
+    "what": "How to incorporate and run a business corporation in Quebec."
+   },
+   {
+    "topic": "business",
+    "title": "Act respecting the legal publicity of enterprises",
+    "citation": "CQLR, c. P-44.1",
+    "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/p-44.1",
+    "what": "Business registration, yearly updates and ultimate beneficiaries."
+   },
+   {
+    "topic": "business",
+    "title": "Act respecting labour standards",
+    "citation": "CQLR, c. N-1.1",
+    "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/N-1.1",
+    "what": "Wages, hours, overtime, vacation, leave and dismissal."
+   },
+   {
+    "topic": "business",
+    "title": "Regulation respecting labour standards",
+    "citation": "CQLR, c. N-1.1, r. 3",
+    "url": "https://www.legisquebec.gouv.qc.ca/en/document/cr/N-1.1,%20r.%203",
+    "what": "Sets the minimum wage rates."
+   },
+   {
+    "topic": "business",
+    "title": "Act respecting occupational health and safety",
+    "citation": "CQLR, c. S-2.1",
+    "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/s-2.1",
+    "what": "Employer and worker duties for preventing injuries at work."
+   },
+   {
+    "topic": "business",
+    "title": "Act respecting industrial accidents and occupational diseases",
+    "citation": "CQLR, c. A-3.001",
+    "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/a-3.001",
+    "what": "Workers' compensation for injuries and illnesses caused by work."
+   },
+   {
+    "topic": "business",
+    "title": "Charter of the French language",
+    "citation": "CQLR, c. C-11",
+    "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/c-11",
+    "what": "French in the workplace, in contracts, on signs and in commerce."
+   },
+   {
+    "topic": "business",
+    "title": "Act respecting the protection of personal information in the private sector",
+    "citation": "CQLR, c. P-39.1",
+    "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/p-39.1",
+    "what": "Privacy duties and penalties for businesses."
+   },
+   {
+    "topic": "business",
+    "title": "Act respecting the Québec sales tax",
+    "citation": "CQLR, c. T-0.1",
+    "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/T-0.1",
+    "what": "Sets the QST and who must collect it."
+   }
+  ]
+ },
+ {
+  "code": "nb",
+  "name": "New Brunswick",
+  "lawSite": {
+   "name": "New Brunswick Acts and Regulations",
+   "url": "https://laws.gnb.ca/en/titles?corpus=statutes&selection=all"
+  },
+  "snapshot": "Private insurers sell all auto insurance, with a $200,000 minimum and a yearly limit on pain and suffering awards for minor injuries. A new Consumer Protection Act has passed but is not in force, so several older consumer laws still apply.",
+  "auto": {
+   "system": "private",
+   "insurer": "Private insurers",
+   "regulator": {
+    "name": "Financial and Consumer Services Commission (FCNB)",
+    "url": "https://fcnb.ca/en/about-the-commission"
+   },
+   "minimum": {
+    "liability": "$200,000",
+    "benefits": "Section B accident benefits: medical, rehabilitation, loss of income, death and funeral benefits, whoever is at fault.",
+    "other": "Direct compensation for damage to your vehicle, and coverage for uninsured or unidentified drivers."
+   },
+   "fault": "Your own insurer pays accident benefits and the vehicle damage you were not at fault for. You can sue the driver at fault for injuries, but pain and suffering for a minor injury is capped.",
+   "uninsured": "A fine of at least $1,000 on conviction.",
+   "dealers": {
+    "name": "Registrar of Motor Vehicles",
+    "url": "https://www.gnb.ca/en/topic/driving-transportation/registration-inspection/mv-dealer-licence.html"
+   },
+   "inspection": "Private passenger vehicles must pass a safety inspection every two years. A vehicle registered before in another place needs a New Brunswick inspection within 14 days of being registered here.",
+   "notes": [
+    {
+     "text": "For accidents on or after January 1, 2026, the most you can get for pain and suffering from a minor injury is $9,926.59. The amount goes up with prices each year and does not limit claims for lost income or care.",
+     "cites": [
+      {
+       "url": "https://fcnb.ca/en/news-alerts/insurance-notice-annual-indexation-2",
+       "label": "FCNB: Annual indexation notice",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://laws.gnb.ca/en/document/cr/2003-20",
+       "label": "Injury Regulation, N.B. Reg. 2003-20",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "If an uninsured driver who can be identified damages your vehicle, your own policy pays, less a $250 deductible.",
+     "cites": [
+      {
+       "url": "https://fcnb.ca/en/insurance/automobile-insurance",
+       "label": "FCNB: Automobile insurance",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Car dealers need a yearly licence from the Registrar of Motor Vehicles and must file a $10,000 bond that can compensate buyers.",
+     "cites": [
+      {
+       "url": "https://www.gnb.ca/en/topic/driving-transportation/registration-inspection/mv-dealer-licence.html",
+       "label": "GNB: Motor vehicle dealer licence",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://laws.gnb.ca/en/document/cr/83-42",
+       "label": "General Regulation, N.B. Reg. 83-42",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "If a policy limit is lower than the legal minimum in the province where you crash, your insurer must cover you up to that province's minimum.",
+     "cites": [
+      {
+       "url": "https://laws.gnb.ca/en/document/cs/I-12",
+       "label": "Insurance Act (New Brunswick), s. 244",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://laws.gnb.ca/en/document/cs/I-12",
+     "label": "Insurance Act (New Brunswick), s. 243",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://fcnb.ca/en/insurance/automobile-insurance",
+     "label": "FCNB: Automobile insurance",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://laws.gnb.ca/en/document/cs/m-17",
+     "label": "Motor Vehicle Act, s. 17.1",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "insurance": {
+   "regulator": {
+    "name": "Financial and Consumer Services Commission (FCNB)",
+    "url": "https://fcnb.ca/en/about-the-commission"
+   },
+   "act": "Insurance Act",
+   "limitation": "Two years from the loss to sue your insurer for damage to your vehicle.",
+   "notes": [
+    {
+     "text": "Auto rates must be just and reasonable. Every insurer must file its rates with the New Brunswick Insurance Board at least once every 12 months, and an average increase of more than 3 per cent goes to a hearing.",
+     "cites": [
+      {
+       "url": "https://www.nbib-canb.org/consumer/understanding_auto_insurance_rates",
+       "label": "New Brunswick Insurance Board: Understanding auto insurance rates",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.nbib-canb.org/faqs",
+       "label": "New Brunswick Insurance Board: FAQs",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Anyone who works as an insurance agent, broker or adjuster needs a licence. The FCNB licenses them and handles complaints about how they or an insurer behave.",
+     "cites": [
+      {
+       "url": "https://fcnb.ca/en/consumer-protection/insurance",
+       "label": "FCNB: Insurance",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The Consumer Advocate for Insurance is a free, bilingual office that helps with policy problems, premiums and trouble getting insured.",
+     "cites": [
+      {
+       "url": "https://www.insurance-assurance.ca/en",
+       "label": "Consumer Advocate for Insurance",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "When two vehicles collide, set rules decide who is at fault for the insurance claim. Weather, road conditions and visibility are not counted.",
+     "cites": [
+      {
+       "url": "https://laws.gnb.ca/en/document/cr/2004-141",
+       "label": "Fault Determination Regulation, N.B. Reg. 2004-141, s. 5",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The standard auto policy pays up to $50,000 for medical and rehabilitation costs within four years, and up to $250 a week for lost income.",
+     "cites": [
+      {
+       "url": "https://fcnb.ca/sites/default/files/2020-05/Standard%20Owners%20Policy.pdf",
+       "label": "FCNB: Standard owner's policy",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://laws.gnb.ca/en/document/cs/I-12",
+     "label": "Insurance Act (New Brunswick), automobile statutory conditions",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "business": {
+   "registry": {
+    "name": "Corporate Registry, Service New Brunswick",
+    "url": "https://www2.snb.ca/content/snb/en/sites/corporate-registry/business-corporations.html"
+   },
+   "employmentAct": "Employment Standards Act",
+   "minimumWage": {
+    "value": "$15.90 an hour",
+    "effective": "2026-04-01"
+   },
+   "salesTax": "HST 15%",
+   "consumerAct": "Consumer Product Warranty and Liability Act",
+   "workersComp": {
+    "name": "WorkSafeNB",
+    "url": "https://www.worksafenb.ca/employers/insurance/accounts-and-coverage/"
+   },
+   "limitation": "Two years from the day the claim is discovered, with an outer limit of 15 years.",
+   "notes": [
+    {
+     "text": "The new Consumer Protection Act received Royal Assent on June 7, 2024 but is not in force. The FCNB published proposed rules for it on February 17, 2026.",
+     "cites": [
+      {
+       "url": "https://fcnb.ca/sites/default/files/2026-09/2025-2026%20Annual%20Report.pdf",
+       "label": "FCNB: 2025-2026 annual report",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://laws.gnb.ca/en/document/cs/2024-C.1",
+       "label": "Consumer Protection Act (New Brunswick)",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Overtime starts after 44 hours in a week and must be paid at no less than one and a half times the minimum wage, which is $23.85 an hour.",
+     "cites": [
+      {
+       "url": "https://www.gnb.ca/en/topic/jobs-workplaces/labour-market-workforce/employment-standards/wage-pay.html",
+       "label": "GNB: Minimum wage and overtime",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "An employer must give two weeks' notice, or pay instead, to end a job that lasted six months to five years. After five years it is four weeks.",
+     "cites": [
+      {
+       "url": "https://www.gnb.ca/en/topic/jobs-workplaces/labour-market-workforce/employment-standards/rights-terminated.html",
+       "label": "GNB: Rights when a job ends",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://laws.gnb.ca/en/document/cs/E-7.2",
+       "label": "Employment Standards Act (New Brunswick)",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A business with three or more workers must register with WorkSafeNB within 15 days.",
+     "cites": [
+      {
+       "url": "https://www.worksafenb.ca/employers/insurance/accounts-and-coverage/",
+       "label": "WorkSafeNB: Accounts and coverage",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Used goods bought from a dealer, including cars, come with implied warranties that the seller cannot sign away. Private sales are not covered.",
+     "cites": [
+      {
+       "url": "https://laws.gnb.ca/en/document/cs/C-18.1",
+       "label": "Consumer Product Warranty and Liability Act",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://fcnb.ca/en/guides/buying-a-vehicle-in-new-brunswick",
+       "label": "FCNB: Buying a vehicle in New Brunswick",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "On a private vehicle sale, the buyer pays a 15 per cent provincial vehicle tax on the price or the average wholesale value, whichever is higher.",
+     "cites": [
+      {
+       "url": "https://www2.gnb.ca/content/gnb/en/services/services_renderer.13435.Taxes_-_Provincial_Vehicle_Tax_(PVT).html",
+       "label": "GNB: Provincial Vehicle Tax",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.gnb.ca/en/news/n-b.2026.02.minimum-wage-to-increase-to-1590-per-hour.html",
+     "label": "GNB: Minimum wage to increase to $15.90 per hour",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html",
+     "label": "Canada Revenue Agency: GST/HST rates",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://laws.gnb.ca/en/document/cs/L-8.5",
+     "label": "Limitation of Actions Act (New Brunswick), s. 5",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "statutes": [
+   {
+    "topic": "automotive",
+    "title": "Motor Vehicle Act",
+    "citation": "R.S.N.B. 1973, c. M-17",
+    "url": "https://laws.gnb.ca/en/document/cs/m-17",
+    "what": "Licences, registration, insurance, inspections, dealers and driving offences."
+   },
+   {
+    "topic": "insurance",
+    "title": "Insurance Act",
+    "citation": "R.S.N.B. 1973, c. I-12",
+    "url": "https://laws.gnb.ca/en/document/cs/I-12",
+    "what": "The main insurance statute, including auto policies and minimum limits."
+   },
+   {
+    "topic": "insurance",
+    "title": "Injury Regulation",
+    "citation": "N.B. Reg. 2003-20",
+    "url": "https://laws.gnb.ca/en/document/cr/2003-20",
+    "what": "Sets the yearly limit on pain and suffering awards for minor injuries."
+   },
+   {
+    "topic": "insurance",
+    "title": "Uninsured Automobile and Unidentified Automobile Coverage Regulation",
+    "citation": "N.B. Reg. 90-6",
+    "url": "https://laws.gnb.ca/en/document/cr/90-6",
+    "what": "Sets the coverage that pays when the other driver is uninsured or unknown."
+   },
+   {
+    "topic": "automotive",
+    "title": "General Regulation, Motor Vehicle Act",
+    "citation": "N.B. Reg. 83-42",
+    "url": "https://laws.gnb.ca/en/document/cr/83-42",
+    "what": "Dealer licences and bonds, insurance cards and other details."
+   },
+   {
+    "topic": "business",
+    "title": "Business Corporations Act",
+    "citation": "S.N.B. 1981, c. B-9.1",
+    "url": "https://laws.gnb.ca/en/document/cs/B-9.1",
+    "what": "How to incorporate and run a business corporation in New Brunswick."
+   },
+   {
+    "topic": "business",
+    "title": "Consumer Protection Act",
+    "citation": "S.N.B. 2024, c. 1",
+    "url": "https://laws.gnb.ca/en/document/cs/2024-C.1",
+    "what": "New consumer law that has passed but is not in force."
+   },
+   {
+    "topic": "business",
+    "title": "Limitation of Actions Act",
+    "citation": "S.N.B. 2009, c. L-8.5",
+    "url": "https://laws.gnb.ca/en/document/cs/L-8.5",
+    "what": "Sets the time limits for starting a lawsuit."
+   },
+   {
+    "topic": "automotive",
+    "title": "Vehicle Inspections Regulation",
+    "citation": "N.B. Reg. 83-185",
+    "url": "https://laws.gnb.ca/en/showpdf/cr/83-185.pdf",
+    "what": "Safety inspections, stickers and inspection stations."
+   },
+   {
+    "topic": "insurance",
+    "title": "Fault Determination Regulation",
+    "citation": "N.B. Reg. 2004-141",
+    "url": "https://laws.gnb.ca/en/document/cr/2004-141",
+    "what": "Standard rules for who is at fault in a vehicle insurance claim."
+   },
+   {
+    "topic": "insurance",
+    "title": "Financial and Consumer Services Commission Act",
+    "citation": "S.N.B. 2013, c. 30",
+    "url": "https://laws.gnb.ca/en/document/cs/2013-C.30",
+    "what": "Creates the FCNB, which regulates insurance and consumer matters."
+   },
+   {
+    "topic": "automotive",
+    "title": "Liens on Goods and Chattels Act",
+    "citation": "R.S.N.B. 2014, c. 117",
+    "url": "https://laws.gnb.ca/en/document/cs/2014-C.117",
+    "what": "Lets a repairer keep, and later sell, goods when the bill is not paid."
+   },
+   {
+    "topic": "automotive",
+    "title": "Consumer Product Warranty and Liability Act",
+    "citation": "S.N.B. 1978, c. C-18.1",
+    "url": "https://laws.gnb.ca/en/document/cs/C-18.1",
+    "what": "Implied warranties on goods from a dealer, including used cars."
+   },
+   {
+    "topic": "automotive",
+    "title": "Personal Property Security Act",
+    "citation": "S.N.B. 1993, c. P-7.1",
+    "url": "https://laws.gnb.ca/en/document/cs/p-7.1",
+    "what": "Liens on personal property, including vehicles, and how to search for them."
+   },
+   {
+    "topic": "business",
+    "title": "Employment Standards Act",
+    "citation": "S.N.B. 1982, c. E-7.2",
+    "url": "https://laws.gnb.ca/en/document/cs/E-7.2",
+    "what": "Minimum wage, hours, vacation, leaves and termination."
+   },
+   {
+    "topic": "business",
+    "title": "Occupational Health and Safety Act",
+    "citation": "S.N.B. 1983, c. O-0.2",
+    "url": "https://laws.gnb.ca/en/showdoc/cs/O-0.2",
+    "what": "Employer and worker duties for safety at work."
+   },
+   {
+    "topic": "business",
+    "title": "Workers' Compensation Act",
+    "citation": "R.S.N.B. 1973, c. W-13",
+    "url": "https://laws.gnb.ca/en/pdf/cs/W-13.pdf",
+    "what": "Pays injured workers and requires employers to carry coverage."
+   },
+   {
+    "topic": "business",
+    "title": "Partnerships and Business Names Registration Act",
+    "citation": "R.S.N.B. 1973, c. P-5",
+    "url": "https://laws.gnb.ca/en/document/cs/P-5",
+    "what": "Requires partnerships and business names to be registered."
+   },
+   {
+    "topic": "business",
+    "title": "Sale of Goods Act",
+    "citation": "R.S.N.B. 2016, c. 110",
+    "url": "https://laws.gnb.ca/en/document/cs/2016,%20c.110",
+    "what": "Default rules for contracts that sell goods."
+   },
+   {
+    "topic": "business",
+    "title": "Franchises Act",
+    "citation": "R.S.N.B. 2014, c. 111",
+    "url": "https://laws.gnb.ca/en/tdm/cs/2014,%20c.111",
+    "what": "What a franchisor must disclose, and when a buyer can cancel."
+   }
+  ]
+ },
+ {
+  "code": "ns",
+  "name": "Nova Scotia",
+  "lawSite": {
+   "name": "Nova Scotia Legislature, consolidated statutes",
+   "url": "https://nslegislature.ca/legislative-business/bills-statutes/consolidated-public-statutes"
+  },
+  "snapshot": "Private insurers sell all auto insurance, with the highest minimum liability in Atlantic Canada at $500,000 and a yearly limit on minor injury awards. A new Traffic Safety Act replaced the old Motor Vehicle Act on October 19, 2026, and the sales tax is 14 per cent.",
+  "auto": {
+   "system": "private",
+   "insurer": "Private insurers",
+   "regulator": {
+    "name": "Office of the Superintendent of Insurance",
+    "url": "https://www.novascotia.ca/superintendent-insurance-bulletins-and-notices"
+   },
+   "minimum": {
+    "liability": "$500,000",
+    "benefits": "Section B accident benefits, whoever is at fault: up to $50,000 for medical costs and up to $250 a week for lost income.",
+    "other": "Direct compensation for damage to your vehicle, and coverage for uninsured or unidentified drivers."
+   },
+   "fault": "Your own insurer pays accident benefits and the vehicle damage you were not at fault for. You can sue the driver at fault for injuries, but pain and suffering for a minor injury is capped.",
+   "uninsured": "A fine of up to $5,000 on conviction, and your licence is suspended.",
+   "dealers": {
+    "name": "Registry of Motor Vehicles",
+    "url": "https://novascotia.ca/sns/paal/rmv/paal276.asp"
+   },
+   "inspection": "Passenger vehicles must pass a safety inspection every two years. A new vehicle's first periodic inspection is due after three years. A used vehicle also needs an inspection done no more than 30 days before it is transferred to a buyer. The rules changed in October 2026, so check the details with the Registry of Motor Vehicles.",
+   "notes": [
+    {
+     "text": "For accidents in 2026, the most you can get for pain and suffering from a minor injury is $10,862. It was $10,642 in 2025.",
+     "cites": [
+      {
+       "url": "https://notices.novascotia.ca/files/superindendent-insurance-bulletin/si-bulletin-2026-01.pdf",
+       "label": "Superintendent of Insurance: Bulletin 2026-01",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://novascotia.ca/just/regulations/regs/iminor.htm",
+       "label": "Automobile Accident Minor Injury Regulations",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The Traffic Safety Act took effect on October 19, 2026. It replaced the Motor Vehicle Act, so older guides may quote old section numbers and fines.",
+     "cites": [
+      {
+       "url": "https://novascotia.ca/changes-to-traffic-safety-legislation/",
+       "label": "Nova Scotia: Changes to traffic safety legislation",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://nslegislature.ca/sites/default/files/legc/statutes/traffic%20safety.pdf",
+       "label": "Traffic Safety Act (Nova Scotia)",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Anyone who sells or trades four or more motor vehicles in 12 months needs a dealer licence.",
+     "cites": [
+      {
+       "url": "https://novascotia.ca/sns/paal/rmv/paal276.asp",
+       "label": "Nova Scotia Permits Directory: Dealer licence",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://nslegislature.ca/sites/default/files/legc/statutes/traffic%20safety.pdf",
+       "label": "Traffic Safety Act (Nova Scotia), s. 248",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "On a private sale, the buyer pays 14 per cent tax when registering the vehicle. It is worked out on the price or the Canadian Red Book value, whichever is higher.",
+     "cites": [
+      {
+       "url": "https://www.novascotia.ca/sites/default/files/documents/1-1872/tax-privately-purchased-vehicles-what-you-need-know-en.pdf",
+       "label": "Service Nova Scotia: Tax on privately purchased vehicles",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Driving or owning an uninsured vehicle is an offence under sections 149 and 150 of the Traffic Safety Act, and $5,000 is the most the court can fine. The length of the suspension could not be confirmed from an official page, so ask the Registry of Motor Vehicles.",
+     "cites": [
+      {
+       "url": "https://novascotia.ca/just/regulations/regs/2026-223.pdf",
+       "label": "N.S. Reg. 223/2026, Schedule B",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://nslegislature.ca/sites/default/files/legc/statutes/traffic%20safety.pdf",
+       "label": "Traffic Safety Act (Nova Scotia), ss. 149 and 150",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://novascotia.ca/sns/rmv/licence/suspend.asp",
+       "label": "Service Nova Scotia: Licence suspensions",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Vehicle registration does not show whether money is still owed on a car. Search for a lien before you buy.",
+     "cites": [
+      {
+       "url": "https://www.novascotia.ca/lien-check-find-security-interest-lien-personal-property",
+       "label": "Service Nova Scotia: Lien Check",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://novascotia.ca/automobile-insurance-review-engagement/docs/auto-insurance-discussion-paper-en.pdf",
+     "label": "Office of the Superintendent of Insurance: auto insurance discussion paper",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.novascotia.ca/sites/default/files/documents/1-4388/nova-scotia-drivers-handbook-en.pdf",
+     "label": "Nova Scotia Driver's Handbook",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://novascotia.ca/just/regulations/regs/2026-245.pdf",
+     "label": "N.S. Reg. 245/2026",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://nslegislature.ca/sites/default/files/legc/statutes/insurance.pdf",
+     "label": "Insurance Act (Nova Scotia)",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://novascotia.ca/sns/rmv/registration/safeinsp.asp",
+     "label": "Service Nova Scotia: Vehicle safety inspections",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "insurance": {
+   "regulator": {
+    "name": "Office of the Superintendent of Insurance",
+    "url": "https://www.novascotia.ca/superintendent-insurance-bulletins-and-notices"
+   },
+   "act": "Insurance Act",
+   "limitation": "Two years from the loss to sue your insurer for damage to your vehicle.",
+   "notes": [
+    {
+     "text": "Auto rates must be approved by the Nova Scotia Regulatory and Appeals Board. Insurers must file rates for private passenger vehicles at least every two years.",
+     "cites": [
+      {
+       "url": "https://nserbt.ca/nsrab/mandates/auto-insurance/rate-filing-requirements",
+       "label": "Nova Scotia Regulatory and Appeals Board: Rate filing requirements",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Take a complaint to the insurance company first. The Superintendent can look into how an agent, broker or adjuster acted, but cannot settle a claim.",
+     "cites": [
+      {
+       "url": "https://www.novascotia.ca/insurance-enquiries-and-complaints",
+       "label": "Nova Scotia: Insurance enquiries and complaints",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Agents, agencies and adjusters must be licensed, and you can look up a licence online.",
+     "cites": [
+      {
+       "url": "https://acp.novascotia.ca/novascotia/site/fionlinelookup/landing-page",
+       "label": "Nova Scotia: Insurance agent, agency or adjuster search",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The conditions in every auto policy were updated by a regulation made on September 22, 2026, with a further change on January 1, 2027. The Superintendent's 2026 bulletins cover electronic notices and ending a policy.",
+     "cites": [
+      {
+       "url": "https://novascotia.ca/just/regulations/regs/imandcon.htm",
+       "label": "Automobile Insurance Contract Mandatory Conditions Regulations",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.novascotia.ca/superintendent-insurance-bulletins-and-notices",
+       "label": "Superintendent of Insurance: Bulletins and notices",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Set rules decide who is at fault for a vehicle damage claim, based on how the crash happened.",
+     "cites": [
+      {
+       "url": "https://novascotia.ca/just/regulations/regs/insfault.htm",
+       "label": "Automobile Insurance Fault Determination Regulations",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://novascotia.ca/just/regulations/regs/imandcon.htm",
+     "label": "Automobile Insurance Contract Mandatory Conditions Regulations",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://nslegislature.ca/sites/default/files/legc/statutes/insurance.pdf",
+     "label": "Insurance Act (Nova Scotia)",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "business": {
+   "registry": {
+    "name": "Registry of Joint Stock Companies",
+    "url": "https://www.novascotia.ca/company-registry-joint-stock-companies-requirements"
+   },
+   "employmentAct": "Labour Standards Code",
+   "minimumWage": {
+    "value": "$17.00 an hour",
+    "effective": "2026-10-01"
+   },
+   "salesTax": "HST 14%",
+   "consumerAct": "Consumer Protection Act",
+   "workersComp": {
+    "name": "Workers' Compensation Board of Nova Scotia (WCB)",
+    "url": "https://www.wcb.ns.ca/"
+   },
+   "limitation": "Two years from the day the claim is discovered, with an outer limit of 15 years.",
+   "notes": [
+    {
+     "text": "Changes to the Labour Standards Code take effect on April 1, 2027. Overtime will start after 44 hours a week instead of 48, and tips will have to go to the workers who earn them.",
+     "cites": [
+      {
+       "url": "https://news.novascotia.ca/en/2026/09/08/changes-labour-standards-code-will-strengthen-protections-workers",
+       "label": "Nova Scotia news release, September 8, 2026",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://nslegislature.ca/legislative-business/bills-statutes/bills/assembly-65-session-1/bill-256",
+       "label": "Nova Scotia Legislature: Bill 256",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "The harmonized sales tax dropped from 15 to 14 per cent on April 1, 2025.",
+     "cites": [
+      {
+       "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/notice342/nova-scotia-hst-rate-decrease-questions-answers-general-transitional-rules-personal-property-services.html",
+       "label": "Canada Revenue Agency: Nova Scotia HST rate decrease",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Incorporating a limited company costs $200, plus a yearly renewal fee of $118.35. Registering a business name costs $68.55 a year.",
+     "cites": [
+      {
+       "url": "https://www.novascotia.ca/incorporate-limited-company",
+       "label": "Nova Scotia: Incorporate a limited company",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.novascotia.ca/register-business-name-operating-name-behalf-business-or-non-profit",
+       "label": "Nova Scotia: Register a business name",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Businesses in covered industries with three or more workers must register with the WCB within 10 days.",
+     "cites": [
+      {
+       "url": "https://www.wcb.ns.ca/employers/workplace-injury-insurance/do-you-need-coverage",
+       "label": "WCB Nova Scotia: Do you need coverage?",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "If a warranty appears in an ad, it counts as part of the contract. A warranty on a used car can pass to the new owner at no charge.",
+     "cites": [
+      {
+       "url": "https://www.novascotia.ca/consumer-rights",
+       "label": "Nova Scotia: Consumer rights",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://novascotia.ca/lae/employmentrights/minimumwage.asp",
+     "label": "Nova Scotia Labour Standards: Minimum wage",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://news.novascotia.ca/en/2026/10/01/minimum-wage-rises-17",
+     "label": "Nova Scotia news release, October 1, 2026",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://nslegislature.ca/sites/default/files/legc/statutes/limitation%20of%20actions.pdf",
+     "label": "Limitation of Actions Act (Nova Scotia), s. 8",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "statutes": [
+   {
+    "topic": "automotive",
+    "title": "Traffic Safety Act",
+    "citation": "S.N.S. 2025, c. 20",
+    "url": "https://nslegislature.ca/sites/default/files/legc/statutes/traffic%20safety.pdf",
+    "what": "Rules of the road, licences, insurance, inspections and dealers since October 19, 2026."
+   },
+   {
+    "topic": "insurance",
+    "title": "Insurance Act",
+    "citation": "R.S.N.S. 1989, c. 231",
+    "url": "https://nslegislature.ca/sites/default/files/legc/statutes/insurance.pdf",
+    "what": "The main insurance statute, including auto policies and the minimum limits."
+   },
+   {
+    "topic": "business",
+    "title": "Companies Act",
+    "citation": "R.S.N.S. 1989, c. 81",
+    "url": "https://www.nslegislature.ca/sites/default/files/legc/statutes/companies.pdf",
+    "what": "How to incorporate and run a company in Nova Scotia."
+   },
+   {
+    "topic": "business",
+    "title": "Labour Standards Code",
+    "citation": "R.S.N.S. 1989, c. 246",
+    "url": "https://www.nslegislature.ca/sites/default/files/legc/statutes/labour%20standards%20code.pdf",
+    "what": "Minimum wage, hours, overtime, vacation, leaves and termination."
+   },
+   {
+    "topic": "business",
+    "title": "Limitation of Actions Act",
+    "citation": "S.N.S. 2014, c. 35",
+    "url": "https://nslegislature.ca/sites/default/files/legc/statutes/limitation%20of%20actions.pdf",
+    "what": "Sets the two-year deadline for most lawsuits."
+   },
+   {
+    "topic": "automotive",
+    "title": "Vehicle Equipment, Safety and Inspection Regulations",
+    "citation": "N.S. Reg. 245/2026",
+    "url": "https://novascotia.ca/just/regulations/regs/2026-245.pdf",
+    "what": "Equipment and safety inspection rules since October 19, 2026."
+   },
+   {
+    "topic": "automotive",
+    "title": "Offences, Penalties and Mandatory Suspension Periods Regulations",
+    "citation": "N.S. Reg. 223/2026",
+    "url": "https://novascotia.ca/just/regulations/regs/2026-223.pdf",
+    "what": "Fines and licence suspensions under the Traffic Safety Act."
+   },
+   {
+    "topic": "automotive",
+    "title": "Personal Property Security Act",
+    "citation": "S.N.S. 1995-96, c. 13",
+    "url": "https://nslegislature.ca/sites/default/files/legc/statutes/personal%20property%20security.pdf",
+    "what": "Liens on personal property, including vehicles, and how to search for them."
+   },
+   {
+    "topic": "insurance",
+    "title": "Automobile Accident Minor Injury Regulations",
+    "citation": "N.S. Reg. 94/2010",
+    "url": "https://novascotia.ca/just/regulations/regs/iminor.htm",
+    "what": "Defines a minor injury and sets the yearly limit on awards."
+   },
+   {
+    "topic": "insurance",
+    "title": "Automobile Insurance Fault Determination Regulations",
+    "citation": "N.S. Reg. 106/2012",
+    "url": "https://novascotia.ca/just/regulations/regs/insfault.htm",
+    "what": "Standard rules for who is at fault in a vehicle insurance claim."
+   },
+   {
+    "topic": "insurance",
+    "title": "Automobile Insurance Contract Mandatory Conditions Regulations",
+    "citation": "N.S. Reg. 181/2003",
+    "url": "https://novascotia.ca/just/regulations/regs/imandcon.htm",
+    "what": "Conditions that must be in every auto policy."
+   },
+   {
+    "topic": "business",
+    "title": "Consumer Protection Act",
+    "citation": "R.S.N.S. 1989, c. 92",
+    "url": "https://nslegislature.ca/sites/default/files/legc/statutes/consumer%20protection.pdf",
+    "what": "Implied promises in consumer sales, credit rules and online contracts."
+   },
+   {
+    "topic": "business",
+    "title": "Sale of Goods Act",
+    "citation": "R.S.N.S. 1989, c. 408",
+    "url": "https://nslegislature.ca/sites/default/files/legc/statutes/sale%20of%20goods.pdf",
+    "what": "Default rules for contracts that sell goods."
+   },
+   {
+    "topic": "business",
+    "title": "Occupational Health and Safety Act",
+    "citation": "S.N.S. 1996, c. 7",
+    "url": "https://nslegislature.ca/sites/default/files/legc/statutes/occupational%20health%20and%20safety.pdf",
+    "what": "Employer and worker duties for safety at work."
+   },
+   {
+    "topic": "business",
+    "title": "Workers' Compensation Act",
+    "citation": "S.N.S. 1994-95, c. 10",
+    "url": "https://nslegislature.ca/sites/default/files/legc/statutes/workers'%20compensation.pdf",
+    "what": "Pays injured workers and requires many employers to carry coverage."
+   },
+   {
+    "topic": "business",
+    "title": "Partnerships and Business Names Registration Act",
+    "citation": "R.S.N.S. 1989, c. 335",
+    "url": "https://nslegislature.ca/sites/default/files/legc/statutes/partnrbs.htm",
+    "what": "Requires partnerships and business names to be registered."
+   },
+   {
+    "topic": "business",
+    "title": "Partnership Act",
+    "citation": "R.S.N.S. 1989, c. 334",
+    "url": "https://nslegislature.ca/sites/default/files/legc/statutes/partnership.pdf",
+    "what": "Default rules between business partners and their liability to others."
+   }
+  ]
+ },
+ {
+  "code": "pe",
+  "name": "Prince Edward Island",
+  "lawSite": {
+   "name": "PEI Statutes and Regulations",
+   "url": "https://www.princeedwardisland.ca/en/legislation"
+  },
+  "snapshot": "Private insurers sell all auto insurance, with a $200,000 minimum and a yearly limit on minor injury awards, and most vehicles need a safety inspection every year. A new Employment Standards Act took effect on June 30, 2026.",
+  "auto": {
+   "system": "private",
+   "insurer": "Private insurers",
+   "regulator": {
+    "name": "Superintendent of Insurance; rates by the Island Regulatory and Appeals Commission (IRAC)",
+    "url": "https://www.princeedwardisland.ca/en/information/justice-and-public-safety/insurance-regulation"
+   },
+   "minimum": {
+    "liability": "$200,000",
+    "benefits": "Accident benefits, whoever is at fault, with up to $50,000 for medical and rehabilitation costs within four years.",
+    "other": "Direct compensation for damage to your vehicle, and coverage for uninsured or unidentified drivers."
+   },
+   "fault": "Your own insurer pays accident benefits and the vehicle damage you were not at fault for. You can sue the driver at fault for injuries, but pain and suffering for a minor injury is capped.",
+   "uninsured": null,
+   "dealers": {
+    "name": "Highway Safety Division",
+    "url": "https://www.princeedwardisland.ca/en/information/transportation-infrastructure-and-energy/vehicle-dealers-trade-license"
+   },
+   "inspection": "Passenger vehicles need a motor vehicle inspection every year.",
+   "notes": [
+    {
+     "text": "For accidents in 2026, the most you can get for pain and suffering from a minor injury is $9,659. The amount goes up with prices each January.",
+     "cites": [
+      {
+       "url": "https://www.princeedwardisland.ca/sites/default/files/4750/Bulletin%202026-01-Minor%20Injury%20Cap%20index%202026.pdf",
+       "label": "PEI Superintendent of Insurance: Bulletin 2026-01",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Since October 1, 2015, you settle vehicle damage with your own insurer. It pays for the part you were not at fault for.",
+     "cites": [
+      {
+       "url": "https://www.princeedwardisland.ca/en/information/justice-and-public-safety/direct-compensation-property-damage-dcpd",
+       "label": "Government of PEI: Direct Compensation, Property Damage",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Dealers need a trade licence and must post a $15,000 bond.",
+     "cites": [
+      {
+       "url": "https://www.princeedwardisland.ca/en/information/transportation-infrastructure-and-energy/vehicle-dealers-trade-license",
+       "label": "Government of PEI: Vehicle dealer's trade license",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A dealer must inspect each vehicle it sells, or take off the sticker and write \"sold not inspected\" on the registration permit.",
+     "cites": [
+      {
+       "url": "https://www.princeedwardisland.ca/en/information/transportation-infrastructure-and-energy/vehicle-dealers-trade-license",
+       "label": "Government of PEI: Vehicle dealer's trade license",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "On a private sale, the buyer pays 15 per cent tax on the highest of the Red Book value, the bill of sale or an appraisal.",
+     "cites": [
+      {
+       "url": "https://www.princeedwardisland.ca/en/information/transportation-and-infrastructure/vehicle-registration-ownership-transfers",
+       "label": "Government of PEI: Vehicle ownership transfers",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.princeedwardisland.ca/en/information/finance/retail-sales-tax",
+       "label": "Government of PEI: Retail sales tax",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Driving without insurance is an offence under the Highway Traffic Act. The size of the fine could not be confirmed from an official page, so check with the province (Highway Safety Division) before relying on any figure.",
+     "cites": [
+      {
+       "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/h-05-highway_traffic_act.pdf",
+       "label": "Highway Traffic Act (Prince Edward Island), s. 324",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/i-04-insurance_act.pdf",
+     "label": "Insurance Act (Prince Edward Island), s. 234 and Schedule B",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.princeedwardisland.ca/en/information/justice-and-public-safety/automobile-insurance",
+     "label": "Government of PEI: Automobile insurance",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.princeedwardisland.ca/en/information/justice-and-public-safety/direct-compensation-property-damage-dcpd",
+     "label": "Government of PEI: Direct Compensation, Property Damage",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.princeedwardisland.ca/en/information/transportation-and-infrastructure/motor-vehicle-inspection-mvi-program",
+     "label": "Government of PEI: Motor Vehicle Inspection program",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "insurance": {
+   "regulator": {
+    "name": "Superintendent of Insurance",
+    "url": "https://www.princeedwardisland.ca/en/information/justice-and-public-safety/insurance-regulation"
+   },
+   "act": "Insurance Act",
+   "limitation": "Two years from the loss to sue your insurer for damage to your vehicle.",
+   "notes": [
+    {
+     "text": "Auto insurance is the only kind of insurance with regulated rates in PEI. Insurers must file their rates with IRAC at least once every 12 months.",
+     "cites": [
+      {
+       "url": "https://irac.pe.ca/insurance/auto-insurance/auto-insurance-faqs/",
+       "label": "IRAC: Auto insurance FAQs",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Insurance companies, agents and adjusters must all be licensed. An agent's licence lasts two years.",
+     "cites": [
+      {
+       "url": "https://www.princeedwardisland.ca/en/service/insurance-agent",
+       "label": "Government of PEI: Insurance agent licence",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.princeedwardisland.ca/en/information/justice-and-public-safety/insurance-regulation",
+       "label": "Government of PEI: Insurance regulation",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "If you have a complaint, start with your agent, then the insurance company. If that fails, write to the Superintendent of Insurance.",
+     "cites": [
+      {
+       "url": "https://www.princeedwardisland.ca/en/information/justice-and-public-safety/insurance-complaints-and-inquiries",
+       "label": "Government of PEI: Insurance complaints and inquiries",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Set rules decide who is at fault for a vehicle damage claim, and your own insurer applies them.",
+     "cites": [
+      {
+       "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/I&04-1-Insurance%20Act%20Automobile%20Insurance%20Fault%20Determination%20Regulations.pdf",
+       "label": "Automobile Insurance Fault Determination Regulations",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.princeedwardisland.ca/en/information/justice-and-public-safety/direct-compensation-property-damage-dcpd",
+       "label": "Government of PEI: Direct Compensation, Property Damage",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/i-04-insurance_act.pdf",
+     "label": "Insurance Act (Prince Edward Island), automobile statutory conditions",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "business": {
+   "registry": {
+    "name": "PEI Business and Corporate Registry",
+    "url": "https://www.princeedwardisland.ca/en/information/justice-and-public-safety/types-of-businesses"
+   },
+   "employmentAct": "Employment Standards Act",
+   "minimumWage": {
+    "value": "$17.30 an hour",
+    "effective": "2026-10-01"
+   },
+   "salesTax": "HST 15%",
+   "consumerAct": "Consumer Protection Act and Business Practices Act",
+   "workersComp": {
+    "name": "Workers Compensation Board of PEI",
+    "url": "https://www.wcb.pe.ca/"
+   },
+   "limitation": "Six years for most claims, including contracts. Two years for personal injury.",
+   "notes": [
+    {
+     "text": "The minimum wage goes up again on April 1, 2027, to $17.60 an hour.",
+     "cites": [
+      {
+       "url": "https://www.princeedwardisland.ca/sites/default/files/89b2/20260331truwww_0.pdf",
+       "label": "PEI Executive Council order EC2026-379",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A new Employment Standards Act took effect on June 30, 2026. The maximum standard work week dropped from 48 to 44 hours, and workers now get three weeks of vacation after five years instead of eight.",
+     "cites": [
+      {
+       "url": "https://www.princeedwardisland.ca/en/information/workforce-and-advanced-learning/changes-to-the-employment-standards-act",
+       "label": "Government of PEI: Changes to the Employment Standards Act",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Corporations must keep a register of the people who own or control 25 per cent or more.",
+     "cites": [
+      {
+       "url": "https://www.princeedwardisland.ca/en/information/justice-and-public-safety/corporate-transparency-requirements",
+       "label": "Government of PEI: Corporate transparency requirements",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Any business with one or more workers must register with the Workers Compensation Board, unless its industry is excluded.",
+     "cites": [
+      {
+       "url": "https://www.wcb.pe.ca/DocumentManagement/Document/pub_informationforemployers.pdf",
+       "label": "WCB of PEI: Information for employers",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A partnership, or a sole owner using a business name, must register the name. The registration lasts three years.",
+     "cites": [
+      {
+       "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/P-01-Partnership%20Act.pdf",
+       "label": "Partnership Act (Prince Edward Island)",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "A franchisor must give its disclosure document at least 14 days before you sign or pay. You can cancel within 60 days if it came late.",
+     "cites": [
+      {
+       "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/F-14-1-Franchises%20Act.pdf",
+       "label": "Franchises Act (Prince Edward Island)",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.princeedwardisland.ca/en/information/workforce-advanced-learning-and-population/minimum-wage-order-board-and-lodging",
+     "label": "Government of PEI: Minimum wage",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.princeedwardisland.ca/en/information/finance/harmonized-sales-tax-hst",
+     "label": "Government of PEI: Harmonized Sales Tax",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/s-07-statute_of_limitations.pdf",
+     "label": "Statute of Limitations (Prince Edward Island), s. 2",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "statutes": [
+   {
+    "topic": "automotive",
+    "title": "Highway Traffic Act",
+    "citation": "R.S.P.E.I. 1988, Cap. H-5",
+    "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/h-05-highway_traffic_act.pdf",
+    "what": "Licences, registration, insurance, inspections, dealers and driving offences."
+   },
+   {
+    "topic": "insurance",
+    "title": "Insurance Act",
+    "citation": "R.S.P.E.I. 1988, Cap. I-4",
+    "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/i-04-insurance_act.pdf",
+    "what": "The main insurance statute, including auto policies and accident benefits."
+   },
+   {
+    "topic": "business",
+    "title": "Business Corporations Act",
+    "citation": "R.S.P.E.I. 1988, Cap. B-6.01",
+    "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/b-06-01-business_corporations_act.pdf",
+    "what": "How to incorporate and run a business corporation in PEI."
+   },
+   {
+    "topic": "business",
+    "title": "Employment Standards Act",
+    "citation": "R.S.P.E.I. 1988, Cap. E-6.3",
+    "url": "https://www.princeedwardisland.ca/sites/default/files/b281/E-6.3-Employment%20Standards%20Act.pdf",
+    "what": "Wages, hours, vacation, leaves and termination since June 30, 2026."
+   },
+   {
+    "topic": "business",
+    "title": "Statute of Limitations",
+    "citation": "R.S.P.E.I. 1988, Cap. S-7",
+    "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/s-07-statute_of_limitations.pdf",
+    "what": "Sets the time limits for starting a lawsuit."
+   },
+   {
+    "topic": "automotive",
+    "title": "Dealer's Trade License Regulations",
+    "citation": "P.E.I. Reg. EC317/92",
+    "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/H&05-12-Dealer's%20Trade%20License%20Regulations.pdf",
+    "what": "Licences, bonds and records for vehicle dealers."
+   },
+   {
+    "topic": "automotive",
+    "title": "Motor Vehicle Inspection Regulations",
+    "citation": "P.E.I. Reg. EC441/91",
+    "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/h05-24-highway_traffic_act_motor_vehicle_inspection_regulations.pdf",
+    "what": "Yearly inspections, stickers and inspection stations."
+   },
+   {
+    "topic": "automotive",
+    "title": "Garage Keepers' Lien Act",
+    "citation": "R.S.P.E.I. 1988, Cap. G-1",
+    "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/G-01-Garage%20Keepers%20Lien%20Act.pdf",
+    "what": "Lets a garage claim a vehicle when the bill is not paid."
+   },
+   {
+    "topic": "automotive",
+    "title": "Personal Property Security Act",
+    "citation": "R.S.P.E.I. 1988, Cap. P-3.1",
+    "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/p-03-1-personal_property_security_act.pdf",
+    "what": "Liens on personal property, including vehicles, and how to search for them."
+   },
+   {
+    "topic": "insurance",
+    "title": "Automobile Insurance Fault Determination Regulations",
+    "citation": "Insurance Act regulation",
+    "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/I&04-1-Insurance%20Act%20Automobile%20Insurance%20Fault%20Determination%20Regulations.pdf",
+    "what": "Standard rules for who is at fault in a vehicle insurance claim."
+   },
+   {
+    "topic": "insurance",
+    "title": "Insurance Agents Regulations",
+    "citation": "Insurance Act regulation",
+    "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/I&04-5-Insurance%20Act%20Insurance%20Agents%20Regulations.pdf",
+    "what": "Licensing rules for people who sell insurance."
+   },
+   {
+    "topic": "insurance",
+    "title": "Insurance Adjusters Regulations",
+    "citation": "Insurance Act regulation",
+    "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/I&04-4-Insurance%20Act%20Insurance%20Adjusters%20Regulations.pdf",
+    "what": "Licensing rules for people who handle claims."
+   },
+   {
+    "topic": "business",
+    "title": "Partnership Act",
+    "citation": "R.S.P.E.I. 1988, Cap. P-1",
+    "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/P-01-Partnership%20Act.pdf",
+    "what": "Rules for partners, and registration of partnerships and business names."
+   },
+   {
+    "topic": "business",
+    "title": "Consumer Protection Act",
+    "citation": "R.S.P.E.I. 1988, Cap. C-19",
+    "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/C-19-Consumer%20Protection%20Act.pdf",
+    "what": "Mainly the rules for buying on credit."
+   },
+   {
+    "topic": "business",
+    "title": "Business Practices Act",
+    "citation": "R.S.P.E.I. 1988, Cap. B-7",
+    "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/B-07-Business%20Practices%20Act.pdf",
+    "what": "Bans false, misleading and unfair sales practices."
+   },
+   {
+    "topic": "business",
+    "title": "Sale of Goods Act",
+    "citation": "R.S.P.E.I. 1988, Cap. S-1",
+    "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/S-01-Sale%20Of%20Goods%20Act.pdf",
+    "what": "Default rules for contracts that sell goods."
+   },
+   {
+    "topic": "business",
+    "title": "Franchises Act",
+    "citation": "R.S.P.E.I. 1988, Cap. F-14.1",
+    "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/F-14-1-Franchises%20Act.pdf",
+    "what": "What a franchisor must disclose, and when a buyer can cancel."
+   },
+   {
+    "topic": "business",
+    "title": "Occupational Health and Safety Act",
+    "citation": "R.S.P.E.I. 1988, Cap. O-1.01",
+    "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/o-1-01-occupational_health_and_safety_act.pdf",
+    "what": "Employer and worker duties for safety at work."
+   },
+   {
+    "topic": "business",
+    "title": "Workers Compensation Act",
+    "citation": "R.S.P.E.I. 1988, Cap. W-7.1",
+    "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/w-07-1-workers_compensation_act.pdf",
+    "what": "Pays injured workers and requires employers to carry coverage."
+   }
+  ]
+ },
+ {
+  "code": "nl",
+  "name": "Newfoundland and Labrador",
+  "lawSite": {
+   "name": "House of Assembly, statutes and regulations",
+   "url": "https://www.assembly.nl.ca/legislation/sr/titleindex.htm"
+  },
+  "snapshot": "Private insurers sell all auto insurance, and accident benefits are optional here, unlike the other provinces. Pain and suffering awards from car accidents are reduced by a $5,000 deductible, and there is no registry for business names.",
+  "auto": {
+   "system": "private",
+   "insurer": "Private insurers",
+   "regulator": {
+    "name": "Superintendent of Insurance; rates by the Board of Commissioners of Public Utilities",
+    "url": "https://www.gov.nl.ca/gs/insurance/automobile-insurance-changes-2020/"
+   },
+   "minimum": {
+    "liability": "$200,000",
+    "benefits": "Accident benefits are optional.",
+    "other": "Uninsured automobile coverage, and direct compensation for damage to your vehicle."
+   },
+   "fault": "Your own insurer pays for the vehicle damage you were not at fault for. You can sue the driver at fault for injuries, but a $5,000 deductible comes off any pain and suffering award.",
+   "uninsured": "A fine of up to $4,000 on a first offence and at least 24 hours of vehicle impoundment. A vehicle owner who is convicted also loses their licence for three months.",
+   "dealers": {
+    "name": "Motor Registration Division",
+    "url": "https://www.gov.nl.ca/motorregistration/automobile-dealers-web/about_approved_dealers/"
+   },
+   "inspection": "A used vehicle must pass a safety inspection before it is transferred to a new owner. The certificate is good for 30 days.",
+   "notes": [
+    {
+     "text": "The $5,000 deductible applies to every pain and suffering claim from accidents on or after January 1, 2020, not only minor injuries. It does not reduce claims for lost income or medical costs.",
+     "cites": [
+      {
+       "url": "https://www.gov.nl.ca/gs/insurance/automobile-insurance-changes-2020/",
+       "label": "Government of NL: Automobile insurance changes 2020",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.assembly.nl.ca/Legislation/sr/regulations/rc190056.htm",
+       "label": "NLR 56/19, Automobile Insurance Regulations, 2019",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "If you plan to sue for an injury, you must give notice within 120 days of the accident and apply for accident benefits first if you have them.",
+     "cites": [
+      {
+       "url": "https://www.gov.nl.ca/gs/insurance/automobile-insurance-changes-2020/",
+       "label": "Government of NL: Automobile insurance changes 2020",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.assembly.nl.ca/legislation/sr/annualstatutes/2019/1914.chp.htm",
+       "label": "S.N.L. 2019, c. 14",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "After a private sale, the buyer must transfer the vehicle within 10 days and pay 15 per cent tax at Motor Registration.",
+     "cites": [
+      {
+       "url": "https://www.gov.nl.ca/motorregistration/vehicle-ownership/vehicle-transfer/",
+       "label": "Government of NL: Vehicle transfer",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.gov.nl.ca/motorregistration/vehicle-ownership/sales-tax-private-sale-hst/",
+       "label": "Government of NL: Sales tax on vehicles",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Dealers must be approved by the Motor Registration Division and post a bond of $5,000 to $75,000, depending on how many vehicles they register.",
+     "cites": [
+      {
+       "url": "https://www.gov.nl.ca/motorregistration/automobile-dealers-web/become-auto-dealer/",
+       "label": "Government of NL: Become an approved automobile dealer",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://assembly.nl.ca/legislation/sr/statutes/a22.htm",
+     "label": "Automobile Insurance Act (Newfoundland and Labrador), s. 21",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.gov.nl.ca/dgsnl/insurance/non-profit/faq/",
+     "label": "Government of NL: Insurance FAQ",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.gov.nl.ca/gs/files/insurance-pdf-auto-ins-review-01-29-2019.pdf",
+     "label": "Public Utilities Board: 2019 automobile insurance review",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.gov.nl.ca/motorregistration/vehicle-ownership/insurance-requirements/",
+     "label": "Government of NL: Insurance requirements",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.gov.nl.ca/releases/2022/dgsnl/1206n03/",
+     "label": "Government of NL news release, December 6, 2022",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.gov.nl.ca/motorregistration/vehicle-ownership/inspection-requirements/",
+     "label": "Government of NL: Inspection requirements",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "insurance": {
+   "regulator": {
+    "name": "Superintendent of Insurance",
+    "url": "https://www.gov.nl.ca/gs/insurance/automobile-insurance-changes-2020/"
+   },
+   "act": "Automobile Insurance Act, Insurance Contracts Act and Insurance Companies Act",
+   "limitation": "Two years from the loss to sue your insurer for damage to your vehicle.",
+   "notes": [
+    {
+     "text": "Agents, brokers and adjusters need a licence from the Superintendent of Insurance.",
+     "cites": [
+      {
+       "url": "https://assembly.nl.ca/Legislation/sr/statutes/i09.htm",
+       "label": "Insurance Adjusters, Agents and Brokers Act",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Insurers must file their auto rates with the Board of Commissioners of Public Utilities, which can approve, change or refuse them. Private passenger rates must be filed again at least every three years.",
+     "cites": [
+      {
+       "url": "https://www.assembly.nl.ca/Legislation/sr/regulations/rc190056.htm",
+       "label": "Automobile Insurance Regulations, 2019",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.assembly.nl.ca/business/electronicdocuments/PUBAnnualReport2024-25.pdf",
+       "label": "Public Utilities Board: 2024-25 annual report",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "If a claim is more than the $200,000 minimum, up to $180,000 goes first to injuries and deaths and $20,000 to property damage.",
+     "cites": [
+      {
+       "url": "https://assembly.nl.ca/legislation/sr/statutes/a22.htm",
+       "label": "Automobile Insurance Act (Newfoundland and Labrador), s. 21",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Uninsured automobile coverage pays when the driver at fault has no insurance or cannot be found. You have two years to sue your insurer under it.",
+     "cites": [
+      {
+       "url": "https://assembly.nl.ca/legislation/sr/regulations/rc960985.htm",
+       "label": "Uninsured Automobile and Unidentified Automobile Coverage Regulations",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Since December 2, 2024, set treatment protocols let people with sprains, strains and whiplash get treatment faster after a car accident.",
+     "cites": [
+      {
+       "url": "https://www.gov.nl.ca/releases/2024/dgsnl/0625n01/",
+       "label": "Government of NL news release, June 25, 2024",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://assembly.nl.ca/legislation/sr/statutes/a22.htm",
+     "label": "Automobile Insurance Act (Newfoundland and Labrador), statutory conditions",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "business": {
+   "registry": {
+    "name": "Registry of Companies",
+    "url": "https://www.gov.nl.ca/gs/registries/companies/corp-about/"
+   },
+   "employmentAct": "Labour Standards Act",
+   "minimumWage": {
+    "value": "$16.35 an hour",
+    "effective": "2026-04-01"
+   },
+   "salesTax": "HST 15%",
+   "consumerAct": "Consumer Protection and Business Practices Act",
+   "workersComp": {
+    "name": "WorkplaceNL",
+    "url": "https://workplacenl.ca/"
+   },
+   "limitation": "Two years for injury or damage to property. Six years for claims with no other set limit.",
+   "notes": [
+    {
+     "text": "There is no registry for business names. A sole owner or partnership does not register a trade name with the province.",
+     "cites": [
+      {
+       "url": "https://www.gov.nl.ca/gs/faq/commercial-registration/",
+       "label": "Government of NL: Commercial registration FAQ",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Overtime starts after 40 hours a week. The lowest overtime rate is $24.53 an hour.",
+     "cites": [
+      {
+       "url": "https://www.gov.nl.ca/gs/files/Your-Rights-At-Work.pdf",
+       "label": "Government of NL: Your Rights at Work",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Every incorporated business must register with WorkplaceNL, even if the owner is the only worker.",
+     "cites": [
+      {
+       "url": "https://workplacenl.ca/employer-registration-application-instructions/",
+       "label": "WorkplaceNL: Employer registration",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "You can cancel a contract signed with a door-to-door seller within 10 days of getting your copy. The seller must refund you within 15 days.",
+     "cites": [
+      {
+       "url": "https://www.gov.nl.ca/gs/consumer/direct-sellers/",
+       "label": "Government of NL: Direct sellers consumer guide",
+       "checked": "2026-12-25"
+      },
+      {
+       "url": "https://www.assembly.nl.ca/legislation/sr/statutes/c31-1.htm",
+       "label": "Consumer Protection and Business Practices Act",
+       "checked": "2026-12-25"
+      }
+     ]
+    },
+    {
+     "text": "Telling a customer that a repair is needed when it is not is an unfair business practice.",
+     "cites": [
+      {
+       "url": "https://www.assembly.nl.ca/legislation/sr/statutes/c31-1.htm",
+       "label": "Consumer Protection and Business Practices Act",
+       "checked": "2026-12-25"
+      }
+     ]
+    }
+   ],
+   "cites": [
+    {
+     "url": "https://www.gov.nl.ca/releases/2026/government-services/0226n02/",
+     "label": "Government of NL news release, February 26, 2026",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://www.gov.nl.ca/fin/tax-programs-incentives/personal/hst/",
+     "label": "Government of NL: Harmonized Sales Tax",
+     "checked": "2026-12-25"
+    },
+    {
+     "url": "https://assembly.nl.ca/Legislation/sr/statutes/l16-1.htm",
+     "label": "Limitations Act (Newfoundland and Labrador), ss. 5 and 9",
+     "checked": "2026-12-25"
+    }
+   ]
+  },
+  "statutes": [
+   {
+    "topic": "automotive",
+    "title": "Highway Traffic Act",
+    "citation": "R.S.N.L. 1990, c. H-3",
+    "url": "https://www.assembly.nl.ca/legislation/sr/statutes/h03.htm",
+    "what": "Licences, registration, inspections, insurance and driving offences."
+   },
+   {
+    "topic": "insurance",
+    "title": "Automobile Insurance Act",
+    "citation": "R.S.N.L. 1990, c. A-22",
+    "url": "https://assembly.nl.ca/legislation/sr/statutes/a22.htm",
+    "what": "Auto policies, minimum limits, direct compensation and rate approval."
+   },
+   {
+    "topic": "insurance",
+    "title": "Automobile Insurance Regulations, 2019",
+    "citation": "N.L.R. 56/19",
+    "url": "https://www.assembly.nl.ca/Legislation/sr/regulations/rc190056.htm",
+    "what": "Sets the $5,000 deductible on pain and suffering awards."
+   },
+   {
+    "topic": "insurance",
+    "title": "Uninsured Automobile and Unidentified Automobile Coverage Regulations",
+    "citation": "C.N.L.R. 985/96",
+    "url": "https://assembly.nl.ca/legislation/sr/regulations/rc960985.htm",
+    "what": "Sets the coverage that pays when the other driver is uninsured or unknown."
+   },
+   {
+    "topic": "insurance",
+    "title": "Insurance Contracts Act",
+    "citation": "R.S.N.L. 1990, c. I-12",
+    "url": "https://www.assembly.nl.ca/legislation/sr/statutes/i12.htm",
+    "what": "General rules for insurance policies and claims."
+   },
+   {
+    "topic": "insurance",
+    "title": "Insurance Companies Act",
+    "citation": "R.S.N.L. 1990, c. I-10",
+    "url": "https://assembly.nl.ca/legislation/sr/statutes/i10.htm",
+    "what": "Licenses and supervises insurance companies."
+   },
+   {
+    "topic": "insurance",
+    "title": "Insurance Adjusters, Agents and Brokers Act",
+    "citation": "R.S.N.L. 1990, c. I-9",
+    "url": "https://assembly.nl.ca/Legislation/sr/statutes/i09.htm",
+    "what": "Licenses the people who sell insurance and handle claims."
+   },
+   {
+    "topic": "business",
+    "title": "Corporations Act",
+    "citation": "R.S.N.L. 1990, c. C-36",
+    "url": "https://www.assembly.nl.ca/legislation/sr/statutes/c36.htm",
+    "what": "How to incorporate and run a corporation in the province."
+   },
+   {
+    "topic": "business",
+    "title": "Partnership Act",
+    "citation": "R.S.N.L. 1990, c. P-3",
+    "url": "https://assembly.nl.ca/legislation/sr/statutes/p03.htm",
+    "what": "Default rules between business partners and their liability to others."
+   },
+   {
+    "topic": "business",
+    "title": "Labour Standards Act",
+    "citation": "R.S.N.L. 1990, c. L-2",
+    "url": "https://www.assembly.nl.ca/Legislation/sr/statutes/l02.htm",
+    "what": "Minimum wage, hours, vacation, leaves and termination."
+   },
+   {
+    "topic": "business",
+    "title": "Occupational Health and Safety Act",
+    "citation": "R.S.N.L. 1990, c. O-3",
+    "url": "https://www.assembly.nl.ca/legislation/sr/statutes/o03.htm",
+    "what": "Employer and worker duties for safety at work."
+   },
+   {
+    "topic": "business",
+    "title": "Consumer Protection and Business Practices Act",
+    "citation": "S.N.L. 2009, c. C-31.1",
+    "url": "https://www.assembly.nl.ca/legislation/sr/statutes/c31-1.htm",
+    "what": "Unfair practices, warranties, direct sales, distance sales and credit."
+   },
+   {
+    "topic": "business",
+    "title": "Sale of Goods Act",
+    "citation": "R.S.N.L. 1990, c. S-6",
+    "url": "https://assembly.nl.ca/Legislation/sr/statutes/s06.htm",
+    "what": "Implied promises that goods are fit and of good quality."
+   },
+   {
+    "topic": "business",
+    "title": "Personal Property Security Act",
+    "citation": "S.N.L. 1998, c. P-7.1",
+    "url": "https://www.assembly.nl.ca/Legislation/sr/statutes/p07-1.htm",
+    "what": "Liens on personal property, including vehicles, and how to search for them."
+   },
+   {
+    "topic": "business",
+    "title": "Limitations Act",
+    "citation": "S.N.L. 1995, c. L-16.1",
+    "url": "https://assembly.nl.ca/Legislation/sr/statutes/l16-1.htm",
+    "what": "Sets the time limits for starting a lawsuit."
+   },
+   {
+    "topic": "business",
+    "title": "Mechanics' Lien Act",
+    "citation": "R.S.N.L. 1990, c. M-3",
+    "url": "https://www.assembly.nl.ca/Legislation/sr/statutes/m03.htm",
+    "what": "Liens and holdbacks for unpaid work on land and buildings."
+   },
+   {
+    "topic": "automotive",
+    "title": "Vehicles Regulations, 2001",
+    "citation": "N.L.R. 81/01",
+    "url": "https://www.assembly.nl.ca/legislation/sr/regulations/rc010081.htm",
+    "what": "Size, weight and equipment rules for vehicles."
+   },
+   {
+    "topic": "automotive",
+    "title": "Highway Traffic Driver Regulations, 1999",
+    "citation": "N.L.R. 110/98",
+    "url": "https://www.assembly.nl.ca/legislation/sr/regulations/rc980110.htm",
+    "what": "Driver's licence classes, tests and suspensions."
+   },
+   {
+    "topic": "automotive",
+    "title": "Official Inspection Station Regulations",
+    "citation": "C.N.L.R. 1002/96",
+    "url": "https://www.assembly.nl.ca/Legislation/sr/Regulations/rc961002.htm",
+    "what": "Rules for the garages that do safety inspections."
+   },
+   {
+    "topic": "insurance",
+    "title": "Fault Determination Regulations",
+    "citation": "N.L.R. 57/19",
+    "url": "https://www.assembly.nl.ca/Legislation/sr/regulations/rc190057.htm",
+    "what": "Standard rules for who is at fault in a vehicle insurance claim."
+   }
+  ]
+ }
+]

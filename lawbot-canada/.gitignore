@@ -1,0 +1,6 @@
+dist/
+rsrc_windows_*.syso
+*.db
+*.db-*
+!content/constitution/*.xml
+dist-phone/

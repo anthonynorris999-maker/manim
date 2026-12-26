@@ -1,0 +1,12 @@
+{
+  "name": "LawBot Canada",
+  "short_name": "LawBot",
+  "description": "Every federal law of Canada on your own computer, with plain-language summaries.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#113c34",
+  "theme_color": "#113c34",
+  "icons": [
+    { "src": "img/icon.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any" }
+  ]
+}

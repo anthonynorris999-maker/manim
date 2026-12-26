@@ -1,0 +1,943 @@
+[
+ {
+  "doc": "act:M-10.01",
+  "tier": "core",
+  "group": "Vehicle safety and recalls",
+  "why": "The main federal law on vehicle safety standards, imports, defects and recalls.",
+  "aka": [
+   "MVSA",
+   "recall law"
+  ]
+ },
+ {
+  "doc": "reg:C.R.C.,_c._1038",
+  "tier": "core",
+  "group": "Vehicle safety and recalls",
+  "why": "Sets the numbered safety standards, labels, import steps and recall notice rules.",
+  "aka": [
+   "MVSR",
+   "CMVSS"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2013-198",
+  "tier": "core",
+  "group": "Vehicle safety and recalls",
+  "why": "Safety standards, marking and recall rules for tires.",
+  "aka": [
+   "tire regulations"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2010-90",
+  "tier": "core",
+  "group": "Vehicle safety and recalls",
+  "why": "Safety standards for child seats, booster seats and restraints for disabled persons.",
+  "aka": [
+   "RSSR",
+   "car seat rules"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2016-191",
+  "tier": "related",
+  "group": "Vehicle safety and recalls",
+  "why": "Consumer product rules for car seats and booster seats sold in Canada."
+ },
+ {
+  "doc": "act:C-1.68",
+  "tier": "related",
+  "group": "Vehicle safety and recalls",
+  "why": "General safety law for consumer products, including accessories the vehicle safety law does not cover.",
+  "aka": [
+   "CCPSA"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2023-154",
+  "tier": "core",
+  "group": "Vehicle safety and recalls",
+  "why": "Sets which vehicle safety breaches can bring an administrative penalty, and the maximums.",
+  "aka": [
+   "AMPs"
+  ]
+ },
+ {
+  "doc": "act:T-18.5",
+  "tier": "related",
+  "group": "Vehicle safety and recalls",
+  "why": "Creates the tribunal that reviews vehicle safety administrative penalties.",
+  "aka": [
+   "TATC"
+  ]
+ },
+ {
+  "doc": "reg:SOR-86-594",
+  "tier": "related",
+  "group": "Vehicle safety and recalls",
+  "why": "Procedure for hearings at the Transportation Appeal Tribunal."
+ },
+ {
+  "doc": "enacted:2018-c2",
+  "tier": "core",
+  "group": "Vehicle safety and recalls",
+  "why": "Gave the Minister power to order recalls, repairs and payment of costs. One part is still not in force.",
+  "aka": [
+   "Bill S-2"
+  ]
+ },
+ {
+  "doc": "enacted:2011-c1",
+  "tier": "related",
+  "group": "Vehicle safety and recalls",
+  "why": "Set the rules for importing vehicles from Mexico."
+ },
+ {
+  "doc": "enacted:2001-c29",
+  "tier": "related",
+  "group": "Vehicle safety and recalls",
+  "why": "The Act that created the Transportation Appeal Tribunal."
+ },
+ {
+  "doc": "enacted:2010-c21",
+  "tier": "related",
+  "group": "Vehicle safety and recalls",
+  "why": "The Act that created the consumer product safety law."
+ },
+ {
+  "doc": "reg:SOR-99-4",
+  "tier": "related",
+  "group": "Vehicle safety and recalls",
+  "why": "Protects pension rights of staff moved from the federal vehicle test centre at Blainville, Quebec."
+ },
+ {
+  "doc": "act:M-12.01",
+  "tier": "core",
+  "group": "Trucking and commercial drivers",
+  "why": "Federal law on bus and truck carriers that cross provincial or national borders.",
+  "aka": [
+   "MVTA"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2005-313",
+  "tier": "core",
+  "group": "Trucking and commercial drivers",
+  "why": "Driving limits, rest, cycles and electronic logging devices for commercial drivers.",
+  "aka": [
+   "hours of service",
+   "HOS",
+   "ELD rules"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2005-180",
+  "tier": "core",
+  "group": "Trucking and commercial drivers",
+  "why": "Who needs a safety fitness certificate and how provinces issue it.",
+  "aka": [
+   "safety fitness"
+  ]
+ },
+ {
+  "doc": "reg:C.R.C.,_c._990",
+  "tier": "core",
+  "group": "Trucking and commercial drivers",
+  "why": "Work hours and overtime for truck and bus drivers under federal labour law."
+ },
+ {
+  "doc": "act:L-2",
+  "tier": "related",
+  "group": "Trucking and commercial drivers",
+  "why": "Labour standards and workplace safety for federally regulated carriers."
+ },
+ {
+  "doc": "reg:SOR-86-304",
+  "tier": "related",
+  "group": "Trucking and commercial drivers",
+  "why": "Workplace safety rules that cover vehicles and equipment at federally regulated employers.",
+  "aka": [
+   "COHSR"
+  ]
+ },
+ {
+  "doc": "act:T-19.01",
+  "tier": "core",
+  "group": "Trucking and commercial drivers",
+  "why": "Safety rules for shipping dangerous goods, including by road.",
+  "aka": [
+   "TDG Act"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2001-286",
+  "tier": "core",
+  "group": "Trucking and commercial drivers",
+  "why": "The detailed documents, placards, containers and training rules for dangerous goods.",
+  "aka": [
+   "TDGR"
+  ]
+ },
+ {
+  "doc": "act:C-10.4",
+  "tier": "related",
+  "group": "Trucking and commercial drivers",
+  "why": "The general federal transportation law, including the Canadian Transportation Agency.",
+  "aka": [
+   "CTA"
+  ]
+ },
+ {
+  "doc": "enacted:2001-c13",
+  "tier": "related",
+  "group": "Trucking and commercial drivers",
+  "why": "Updated the federal trucking law and brought in safety fitness certificates."
+ },
+ {
+  "doc": "enacted:2009-c9",
+  "tier": "related",
+  "group": "Trucking and commercial drivers",
+  "why": "Updated dangerous goods law, including security rules."
+ },
+ {
+  "doc": "reg:SOR-2014-275",
+  "tier": "related",
+  "group": "Trucking and commercial drivers",
+  "why": "Rules for road and rail crossings, including sight lines and warning systems."
+ },
+ {
+  "doc": "act:C-46",
+  "tier": "core",
+  "group": "Driving offences and road rules",
+  "why": "Contains dangerous and impaired driving, vehicle theft, VIN tampering and fraud.",
+  "aka": [
+   "Criminal Code"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2018-148",
+  "tier": "core",
+  "group": "Driving offences and road rules",
+  "why": "Sets the blood limits for THC and other drugs.",
+  "aka": [
+   "THC limits"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2024-66",
+  "tier": "core",
+  "group": "Driving offences and road rules",
+  "why": "Lists the roadside breath screening devices police may use."
+ },
+ {
+  "doc": "reg:SOR-2018-179",
+  "tier": "core",
+  "group": "Driving offences and road rules",
+  "why": "Lists the roadside drug screening equipment police may use."
+ },
+ {
+  "doc": "reg:SI-85-201",
+  "tier": "core",
+  "group": "Driving offences and road rules",
+  "why": "Lists the breath analysis instruments used for evidence."
+ },
+ {
+  "doc": "reg:SOR-2008-196",
+  "tier": "related",
+  "group": "Driving offences and road rules",
+  "why": "Sets the physical and drug tests an evaluating officer may use."
+ },
+ {
+  "doc": "act:C-24.5",
+  "tier": "related",
+  "group": "Driving offences and road rules",
+  "why": "The federal cannabis law, useful alongside the drug driving limits."
+ },
+ {
+  "doc": "enacted:2018-c21",
+  "tier": "core",
+  "group": "Driving offences and road rules",
+  "why": "Rewrote the criminal driving offences and brought in mandatory alcohol screening.",
+  "aka": [
+   "Bill C-46"
+  ]
+ },
+ {
+  "doc": "enacted:2008-c6",
+  "tier": "related",
+  "group": "Driving offences and road rules",
+  "why": "An earlier reform that included drug-impaired driving."
+ },
+ {
+  "doc": "enacted:2006-c14",
+  "tier": "related",
+  "group": "Driving offences and road rules",
+  "why": "Created a street racing offence in 2006. The driving offences were rewritten in 2018."
+ },
+ {
+  "doc": "enacted:2001-c37",
+  "tier": "related",
+  "group": "Driving offences and road rules",
+  "why": "Opened the way for alcohol ignition interlock programs."
+ },
+ {
+  "doc": "act:C-38.7",
+  "tier": "related",
+  "group": "Driving offences and road rules",
+  "why": "Lets some federal offences be ticketed instead of prosecuted."
+ },
+ {
+  "doc": "reg:SOR-96-313",
+  "tier": "related",
+  "group": "Driving offences and road rules",
+  "why": "Lists the ticketable federal offences and the fines."
+ },
+ {
+  "doc": "act:G-6",
+  "tier": "related",
+  "group": "Driving offences and road rules",
+  "why": "Traffic law for federal government property."
+ },
+ {
+  "doc": "reg:C.R.C.,_c._887",
+  "tier": "related",
+  "group": "Driving offences and road rules",
+  "why": "Speed, parking and traffic rules on federal government property."
+ },
+ {
+  "doc": "reg:C.R.C.,_c._959",
+  "tier": "related",
+  "group": "Driving offences and road rules",
+  "why": "Traffic rules on reserves."
+ },
+ {
+  "doc": "reg:C.R.C.,_c._1126",
+  "tier": "related",
+  "group": "Driving offences and road rules",
+  "why": "Driving, speed and parking rules in national parks."
+ },
+ {
+  "doc": "reg:C.R.C.,_c._1044",
+  "tier": "related",
+  "group": "Driving offences and road rules",
+  "why": "Traffic and parking rules on National Capital Commission land."
+ },
+ {
+  "doc": "reg:C.R.C.,_c._886",
+  "tier": "related",
+  "group": "Driving offences and road rules",
+  "why": "Vehicle and parking rules at airports."
+ },
+ {
+  "doc": "reg:SOR-2006-102",
+  "tier": "related",
+  "group": "Driving offences and road rules",
+  "why": "Traffic rules on the public side of airports."
+ },
+ {
+  "doc": "reg:C.R.C.,_c._1384",
+  "tier": "related",
+  "group": "Driving offences and road rules",
+  "why": "Traffic by-law for the Victoria Jubilee Bridge in Montreal."
+ },
+ {
+  "doc": "enacted:2010-c14",
+  "tier": "core",
+  "group": "Auto theft and stolen vehicles",
+  "why": "Created the vehicle theft and VIN tampering offences.",
+  "aka": [
+   "Bill S-9"
+  ]
+ },
+ {
+  "doc": "enacted:2024-c17",
+  "tier": "core",
+  "group": "Auto theft and stolen vehicles",
+  "why": "Added the violent and organized theft offences and the ban on electronic theft devices.",
+  "aka": [
+   "Bill C-69 (2024)"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2005-23",
+  "tier": "core",
+  "group": "Auto theft and stolen vehicles",
+  "why": "How and when goods, including vehicles, must be reported before export."
+ },
+ {
+  "doc": "act:C-52.6",
+  "tier": "core",
+  "group": "Importing, tariffs and trade",
+  "why": "Border reporting, inspection, seizure and penalties for imports and exports."
+ },
+ {
+  "doc": "act:C-54.011",
+  "tier": "core",
+  "group": "Importing, tariffs and trade",
+  "why": "Sets duty rates, the used vehicle ban and the power to impose surtaxes."
+ },
+ {
+  "doc": "reg:SOR-98-42",
+  "tier": "core",
+  "group": "Importing, tariffs and trade",
+  "why": "Lists the exemptions from the ban on importing used vehicles.",
+  "aka": [
+   "used vehicle ban",
+   "15-year rule"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2025-118",
+  "tier": "core",
+  "group": "Importing, tariffs and trade",
+  "why": "The 25% surtax on vehicles made in the United States.",
+  "aka": [
+   "auto counter-tariff"
+  ]
+ },
+ {
+  "doc": "reg:SI-2026-13",
+  "tier": "core",
+  "group": "Importing, tariffs and trade",
+  "why": "Relief from the United States vehicle surtax for importers on an unpublished list, April 2026 to April 2027."
+ },
+ {
+  "doc": "reg:SI-2025-60",
+  "tier": "core",
+  "group": "Importing, tariffs and trade",
+  "why": "Relief from the United States vehicle surtax for importers on an unpublished list, April 2025 to April 2026."
+ },
+ {
+  "doc": "reg:SOR-2025-122",
+  "tier": "core",
+  "group": "Importing, tariffs and trade",
+  "why": "General relief from the United States surtaxes, including some vehicles."
+ },
+ {
+  "doc": "reg:SOR-2026-186",
+  "tier": "core",
+  "group": "Importing, tariffs and trade",
+  "why": "The 2026 surtax on listed United States goods, including some trailers and motorcycles."
+ },
+ {
+  "doc": "reg:SOR-2025-95",
+  "tier": "related",
+  "group": "Importing, tariffs and trade",
+  "why": "Surtax on United States steel and aluminum, which affects parts and body work."
+ },
+ {
+  "doc": "reg:SOR-2024-187",
+  "tier": "core",
+  "group": "Importing, tariffs and trade",
+  "why": "Surtax on goods from China. The part on electric vehicles ended on March 1, 2026.",
+  "aka": [
+   "China EV surtax"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2025-12",
+  "tier": "related",
+  "group": "Importing, tariffs and trade",
+  "why": "Relief from the China surtax for some goods."
+ },
+ {
+  "doc": "reg:SOR-2025-267",
+  "tier": "related",
+  "group": "Importing, tariffs and trade",
+  "why": "A 25% surtax on listed goods made with steel, with some exceptions."
+ },
+ {
+  "doc": "reg:SOR-2026-34",
+  "tier": "related",
+  "group": "Importing, tariffs and trade",
+  "why": "Relief from the surtax on steel derivative goods."
+ },
+ {
+  "doc": "reg:SOR-2026-146",
+  "tier": "related",
+  "group": "Importing, tariffs and trade",
+  "why": "Refunds customs duties to Honda Canada for certain 2020 imports."
+ },
+ {
+  "doc": "act:E-19",
+  "tier": "core",
+  "group": "Importing, tariffs and trade",
+  "why": "The permit law behind the quota on electric vehicles from China."
+ },
+ {
+  "doc": "act:C-10.65",
+  "tier": "related",
+  "group": "Importing, tariffs and trade",
+  "why": "Puts the trade agreement with the United States and Mexico into Canadian law.",
+  "aka": [
+   "CUSMA",
+   "USMCA"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2020-155",
+  "tier": "core",
+  "group": "Importing, tariffs and trade",
+  "why": "Decides whether a vehicle or part counts as North American.",
+  "aka": [
+   "rules of origin"
+  ]
+ },
+ {
+  "doc": "enacted:2020-c1",
+  "tier": "related",
+  "group": "Importing, tariffs and trade",
+  "why": "The Act that put the new North American trade agreement in place."
+ },
+ {
+  "doc": "reg:SOR-86-873",
+  "tier": "related",
+  "group": "Importing, tariffs and trade",
+  "why": "How goods must be reported when they enter Canada."
+ },
+ {
+  "doc": "reg:SOR-96-34",
+  "tier": "related",
+  "group": "Importing, tariffs and trade",
+  "why": "Duty refunds on motor vehicles that are exported."
+ },
+ {
+  "doc": "reg:SOR-82-710",
+  "tier": "related",
+  "group": "Importing, tariffs and trade",
+  "why": "Duty refunds on new motor vehicles that are exported."
+ },
+ {
+  "doc": "reg:SOR-96-42",
+  "tier": "related",
+  "group": "Importing, tariffs and trade",
+  "why": "General rules for getting duty back on goods that are exported."
+ },
+ {
+  "doc": "reg:SOR-97-480",
+  "tier": "related",
+  "group": "Importing, tariffs and trade",
+  "why": "Relief from anti-dumping duty on steel sheet used to make vehicle parts."
+ },
+ {
+  "doc": "reg:SOR-99-148",
+  "tier": "related",
+  "group": "Importing, tariffs and trade",
+  "why": "Relief from anti-dumping duty on automotive galvannealed steel."
+ },
+ {
+  "doc": "reg:SI-78-162",
+  "tier": "related",
+  "group": "Importing, tariffs and trade",
+  "why": "Tax and duty rules when a diplomat's vehicle is sold or diverted."
+ },
+ {
+  "doc": "reg:C.R.C.,_c._966",
+  "tier": "related",
+  "group": "Importing, tariffs and trade",
+  "why": "Older federal assistance program for automotive manufacturing."
+ },
+ {
+  "doc": "act:I-17.05",
+  "tier": "related",
+  "group": "Importing, tariffs and trade",
+  "why": "Law on international bridges and tunnels used by border traffic."
+ },
+ {
+  "doc": "act:E-15",
+  "tier": "core",
+  "group": "Vehicle and fuel taxes",
+  "why": "GST and HST, the fuel excise tax, and the tax on fuel-inefficient cars.",
+  "aka": [
+   "GST",
+   "HST",
+   "green levy"
+  ]
+ },
+ {
+  "doc": "act:S-8.35",
+  "tier": "core",
+  "group": "Vehicle and fuel taxes",
+  "why": "The luxury tax on vehicles priced above $100,000.",
+  "aka": [
+   "luxury tax"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2026-3175",
+  "tier": "core",
+  "group": "Vehicle and fuel taxes",
+  "why": "Detailed rules and returns for the luxury tax."
+ },
+ {
+  "doc": "enacted:2022-c10",
+  "tier": "related",
+  "group": "Vehicle and fuel taxes",
+  "why": "The budget Act that created the luxury tax."
+ },
+ {
+  "doc": "act:I-3.3",
+  "tier": "core",
+  "group": "Vehicle and fuel taxes",
+  "why": "Limits on deducting vehicle costs, leases and interest, and taxable benefits for company cars.",
+  "aka": [
+   "ITA"
+  ]
+ },
+ {
+  "doc": "reg:C.R.C.,_c._945",
+  "tier": "core",
+  "group": "Vehicle and fuel taxes",
+  "why": "Sets the vehicle price ceilings, lease and interest limits and mileage rates.",
+  "aka": [
+   "CCA classes"
+  ]
+ },
+ {
+  "doc": "reg:SOR-99-176",
+  "tier": "related",
+  "group": "Vehicle and fuel taxes",
+  "why": "GST and HST on the benefit of a company car's operating costs."
+ },
+ {
+  "doc": "reg:SOR-2010-151",
+  "tier": "related",
+  "group": "Vehicle and fuel taxes",
+  "why": "HST rules that include vehicles brought into a province."
+ },
+ {
+  "doc": "reg:SOR-2000-253",
+  "tier": "related",
+  "group": "Vehicle and fuel taxes",
+  "why": "How some gasoline excise tax refunds are calculated."
+ },
+ {
+  "doc": "reg:SI-2001-69",
+  "tier": "related",
+  "group": "Vehicle and fuel taxes",
+  "why": "GST relief on certain road vehicles supplied to First Nations people."
+ },
+ {
+  "doc": "enacted:2001-c15",
+  "tier": "related",
+  "group": "Vehicle and fuel taxes",
+  "why": "Changed several sales tax and excise tax rules in 2001."
+ },
+ {
+  "doc": "act:C-15.31",
+  "tier": "core",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "The law behind vehicle emission standards, the national emissions mark and fuel rules.",
+  "aka": [
+   "CEPA"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2010-201",
+  "tier": "core",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "Greenhouse gas standards for cars and light trucks, and the electric vehicle sales targets being repealed.",
+  "aka": [
+   "ZEV mandate",
+   "Electric Vehicle Availability Standard"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2003-2",
+  "tier": "core",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "Tailpipe emission standards for road vehicles and engines."
+ },
+ {
+  "doc": "reg:SOR-2013-24",
+  "tier": "core",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "Greenhouse gas standards for heavy trucks, engines and trailers."
+ },
+ {
+  "doc": "reg:SOR-2020-258",
+  "tier": "related",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "Emission standards for off-road diesel and large spark-ignition engines."
+ },
+ {
+  "doc": "reg:SOR-2011-10",
+  "tier": "related",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "Emission standards for off-road recreational vehicles, snowmobiles and boats."
+ },
+ {
+  "doc": "reg:SOR-2003-355",
+  "tier": "related",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "Emission standards for small engines such as lawn equipment."
+ },
+ {
+  "doc": "reg:SOR-2022-140",
+  "tier": "core",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "Makes fuel suppliers lower the carbon intensity of gasoline and diesel.",
+  "aka": [
+   "Clean Fuel Standard"
+  ]
+ },
+ {
+  "doc": "reg:SOR-90-247",
+  "tier": "related",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "Rules on lead in gasoline, with special treatment for competition vehicles."
+ },
+ {
+  "doc": "reg:SOR-97-493",
+  "tier": "related",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "Limits on benzene in gasoline."
+ },
+ {
+  "doc": "reg:SOR-99-236",
+  "tier": "related",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "Limits on sulphur in gasoline."
+ },
+ {
+  "doc": "reg:SOR-2002-254",
+  "tier": "related",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "Limits on sulphur in diesel fuel."
+ },
+ {
+  "doc": "reg:SOR-2000-43",
+  "tier": "related",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "Limits how fast a gas pump may dispense fuel."
+ },
+ {
+  "doc": "reg:SOR-91-486",
+  "tier": "related",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "Controls on importing and exporting contaminated fuel."
+ },
+ {
+  "doc": "reg:C.R.C.,_c._407",
+  "tier": "related",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "Information fuel makers and importers must report."
+ },
+ {
+  "doc": "reg:SOR-2009-197",
+  "tier": "core",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "Limits on solvents in automotive paint and refinishing products, which body shops use.",
+  "aka": [
+   "VOC rules"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2016-137",
+  "tier": "related",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "Rules on refrigerants, including a limit on imported cars' air conditioning from the 2021 model year."
+ },
+ {
+  "doc": "reg:SOR-2017-109",
+  "tier": "related",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "Administrative penalties for environmental violations."
+ },
+ {
+  "doc": "reg:SOR-2012-134",
+  "tier": "related",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "Lists the environmental rules that carry the highest fines."
+ },
+ {
+  "doc": "act:M-9",
+  "tier": "related",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "Older fuel consumption law for new vehicles."
+ },
+ {
+  "doc": "act:A-10.7",
+  "tier": "related",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "Pushes federal departments to use vehicles that run on alternative fuels."
+ },
+ {
+  "doc": "reg:SOR-96-453",
+  "tier": "related",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "Defines alternative fuels for the federal fleet law."
+ },
+ {
+  "doc": "act:M-0.5",
+  "tier": "related",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "Controls trade in manganese-based fuel additives.",
+  "aka": [
+   "MMT"
+  ]
+ },
+ {
+  "doc": "act:G-11.55",
+  "tier": "related",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "The federal carbon pricing law, which includes the fuel charge.",
+  "aka": [
+   "carbon tax"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2018-12187",
+  "tier": "related",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "Detailed rules for the federal fuel charge."
+ },
+ {
+  "doc": "act:C-19.3",
+  "tier": "related",
+  "group": "Emissions, fuel and electric vehicles",
+  "why": "The law that sets national emission targets and reporting."
+ },
+ {
+  "doc": "act:C-34",
+  "tier": "core",
+  "group": "Sales, advertising, repair and measurement",
+  "why": "Bans misleading ads and drip pricing, and covers access to means of diagnosis and repair.",
+  "aka": [
+   "drip pricing",
+   "right to repair"
+  ]
+ },
+ {
+  "doc": "act:C-36.4",
+  "tier": "related",
+  "group": "Sales, advertising, repair and measurement",
+  "why": "Creates the tribunal that decides competition cases."
+ },
+ {
+  "doc": "reg:SOR-2008-141",
+  "tier": "related",
+  "group": "Sales, advertising, repair and measurement",
+  "why": "Procedure at the Competition Tribunal."
+ },
+ {
+  "doc": "enacted:2024-c15",
+  "tier": "core",
+  "group": "Sales, advertising, repair and measurement",
+  "why": "Added diagnosis and repair to competition law and opened it to more private cases.",
+  "aka": [
+   "Bill C-59"
+  ]
+ },
+ {
+  "doc": "act:C-42",
+  "tier": "core",
+  "group": "Sales, advertising, repair and measurement",
+  "why": "Allows breaking a digital lock to diagnose, maintain or repair a product.",
+  "aka": [
+   "right to repair"
+  ]
+ },
+ {
+  "doc": "enacted:2024-c26",
+  "tier": "core",
+  "group": "Sales, advertising, repair and measurement",
+  "why": "Created the repair exception for digital locks.",
+  "aka": [
+   "Bill C-244"
+  ]
+ },
+ {
+  "doc": "enacted:2024-c27",
+  "tier": "core",
+  "group": "Sales, advertising, repair and measurement",
+  "why": "Created the interoperability exception for digital locks.",
+  "aka": [
+   "Bill C-294"
+  ]
+ },
+ {
+  "doc": "act:W-6",
+  "tier": "core",
+  "group": "Sales, advertising, repair and measurement",
+  "why": "Makes odometer tampering an offence and covers fuel pump and charger accuracy.",
+  "aka": [
+   "odometer law"
+  ]
+ },
+ {
+  "doc": "reg:C.R.C.,_c._1605",
+  "tier": "related",
+  "group": "Sales, advertising, repair and measurement",
+  "why": "Detailed rules for measuring devices, including fuel dispensers."
+ },
+ {
+  "doc": "act:I-15",
+  "tier": "core",
+  "group": "Loans, privacy and insolvency",
+  "why": "Caps interest at 5% if a contract gives no yearly rate."
+ },
+ {
+  "doc": "reg:SOR-2024-114",
+  "tier": "core",
+  "group": "Loans, privacy and insolvency",
+  "why": "Exceptions to the criminal interest rate, including larger business loans.",
+  "aka": [
+   "35% rate"
+  ]
+ },
+ {
+  "doc": "act:B-1.01",
+  "tier": "related",
+  "group": "Loans, privacy and insolvency",
+  "why": "Governs banks, including the disclosure of the cost of borrowing on car loans."
+ },
+ {
+  "doc": "act:B-3",
+  "tier": "related",
+  "group": "Loans, privacy and insolvency",
+  "why": "Covers debts, seizure notices to businesses, and what happens to a vehicle in bankruptcy.",
+  "aka": [
+   "BIA"
+  ]
+ },
+ {
+  "doc": "act:P-8.6",
+  "tier": "core",
+  "group": "Loans, privacy and insolvency",
+  "why": "Federal privacy rules for dealers, lenders and connected car data.",
+  "aka": [
+   "PIPEDA"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2018-64",
+  "tier": "related",
+  "group": "Loans, privacy and insolvency",
+  "why": "What a privacy breach report must contain and how long to keep records."
+ },
+ {
+  "doc": "reg:SOR-2003-374",
+  "tier": "related",
+  "group": "Loans, privacy and insolvency",
+  "why": "Exempts Quebec businesses from much of the federal privacy law, because Quebec has its own."
+ },
+ {
+  "doc": "reg:SOR-2004-219",
+  "tier": "related",
+  "group": "Loans, privacy and insolvency",
+  "why": "Exempts Alberta businesses from much of the federal privacy law, because Alberta has its own."
+ },
+ {
+  "doc": "reg:SOR-2004-220",
+  "tier": "related",
+  "group": "Loans, privacy and insolvency",
+  "why": "Exempts British Columbia businesses from much of the federal privacy law, because it has its own."
+ },
+ {
+  "doc": "enacted:2015-c32",
+  "tier": "related",
+  "group": "Loans, privacy and insolvency",
+  "why": "Added breach reporting and the current consent rule to federal privacy law."
+ }
+]

@@ -1,0 +1,2349 @@
+[
+ {
+  "doc": "act:C-44",
+  "tier": "core",
+  "group": "Companies and organizations",
+  "why": "The main law for federal corporations: starting one, directors, shareholders, records and closing.",
+  "aka": [
+   "CBCA",
+   "Business Corporations Act"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2001-512",
+  "tier": "core",
+  "group": "Companies and organizations",
+  "why": "Sets federal incorporation fees, name rules, meeting notice periods and annual return details.",
+  "aka": [
+   "CBCA Regulations"
+  ]
+ },
+ {
+  "doc": "act:C-7.75",
+  "tier": "core",
+  "group": "Companies and organizations",
+  "why": "How to start and run a federal not-for-profit corporation.",
+  "aka": [
+   "CNCA",
+   "NFP Act",
+   "not-for-profit act"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2011-223",
+  "tier": "related",
+  "group": "Companies and organizations",
+  "why": "Fees, financial review levels and member meeting rules for federal not-for-profits.",
+  "aka": [
+   "CNCA Regulations"
+  ]
+ },
+ {
+  "doc": "act:C-1.7",
+  "tier": "related",
+  "group": "Companies and organizations",
+  "why": "How to form and run a federal cooperative with members in more than one province.",
+  "aka": [
+   "Co-op Act"
+  ]
+ },
+ {
+  "doc": "reg:SOR-99-256",
+  "tier": "related",
+  "group": "Companies and organizations",
+  "why": "Names, forms, fees and records for federal cooperatives."
+ },
+ {
+  "doc": "act:B-6",
+  "tier": "related",
+  "group": "Companies and organizations",
+  "why": "Older law that lets local business groups form a board of trade or chamber of commerce.",
+  "aka": [
+   "chamber of commerce"
+  ]
+ },
+ {
+  "doc": "act:C-43",
+  "tier": "related",
+  "group": "Companies and organizations",
+  "why": "Requires certain corporations to report ownership and financial information to Statistics Canada.",
+  "aka": [
+   "CRA return to StatCan"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2014-13",
+  "tier": "related",
+  "group": "Companies and organizations",
+  "why": "Says which corporations must file ownership and financial returns, and what goes in them."
+ },
+ {
+  "doc": "act:S-19",
+  "tier": "related",
+  "group": "Companies and organizations",
+  "why": "Makes answering mandatory Statistics Canada business surveys a legal duty.",
+  "aka": [
+   "business survey"
+  ]
+ },
+ {
+  "doc": "enacted:2018-c8",
+  "tier": "related",
+  "group": "Companies and organizations",
+  "why": "Brought in diversity disclosure, new director election rules and ownership records for federal corporations."
+ },
+ {
+  "doc": "enacted:2023-c29",
+  "tier": "related",
+  "group": "Companies and organizations",
+  "why": "Created the public registry of people who control federal corporations.",
+  "aka": [
+   "beneficial ownership registry"
+  ]
+ },
+ {
+  "doc": "act:I-3.3",
+  "tier": "core",
+  "group": "Taxes",
+  "why": "Business income, deductions, corporate rates, payroll tax and penalties.",
+  "aka": [
+   "ITA"
+  ]
+ },
+ {
+  "doc": "reg:C.R.C.,_c._945",
+  "tier": "core",
+  "group": "Taxes",
+  "why": "Payroll due dates, T4 rules, depreciation classes and other tax details.",
+  "aka": [
+   "Income Tax Regulations",
+   "CCA classes"
+  ]
+ },
+ {
+  "doc": "act:E-15",
+  "tier": "core",
+  "group": "Taxes",
+  "why": "The GST/HST law, plus federal excise taxes on fuel and some goods.",
+  "aka": [
+   "GST Act",
+   "HST",
+   "ETA"
+  ]
+ },
+ {
+  "doc": "reg:SOR-91-45",
+  "tier": "related",
+  "group": "Taxes",
+  "why": "Says what a receipt must show before you can claim back GST/HST.",
+  "aka": [
+   "ITC information"
+  ]
+ },
+ {
+  "doc": "reg:SOR-91-38",
+  "tier": "related",
+  "group": "Taxes",
+  "why": "How to show GST/HST on invoices and signs."
+ },
+ {
+  "doc": "reg:SOR-2010-117",
+  "tier": "related",
+  "group": "Taxes",
+  "why": "Sets which provinces have HST, the rates and rules for moving between them.",
+  "aka": [
+   "New Harmonized Value-added Tax System Regulations",
+   "HST rates"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2010-150",
+  "tier": "related",
+  "group": "Taxes",
+  "why": "Says which businesses must file GST/HST returns electronically."
+ },
+ {
+  "doc": "reg:SOR-91-44",
+  "tier": "related",
+  "group": "Taxes",
+  "why": "What credit and debit notes must show when you adjust GST/HST after a sale.",
+  "aka": [
+   "refund invoice"
+  ]
+ },
+ {
+  "doc": "reg:SOR-91-21",
+  "tier": "related",
+  "group": "Taxes",
+  "why": "Which related corporations can skip GST/HST on sales to each other."
+ },
+ {
+  "doc": "reg:SOR-91-37",
+  "tier": "related",
+  "group": "Taxes",
+  "why": "GST/HST rebates for charities, non-profits and public bodies.",
+  "aka": [
+   "charity rebate"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2024-157",
+  "tier": "related",
+  "group": "Taxes",
+  "why": "GST/HST rules on real property, including rental housing rebates.",
+  "aka": [
+   "purpose-built rental rebate"
+  ]
+ },
+ {
+  "doc": "act:S-8.35",
+  "tier": "related",
+  "group": "Taxes",
+  "why": "The luxury tax on vehicles over $100,000. Aircraft and boats dropped out in November 2025.",
+  "aka": [
+   "luxury tax"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2026-3175",
+  "tier": "related",
+  "group": "Taxes",
+  "why": "Details for the luxury tax."
+ },
+ {
+  "doc": "act:D-1.65",
+  "tier": "related",
+  "group": "Taxes",
+  "why": "The digital services tax on large digital companies, repealed on March 26, 2026.",
+  "aka": [
+   "DST"
+  ],
+  "historical": true
+ },
+ {
+  "doc": "act:U-0.5",
+  "tier": "related",
+  "group": "Taxes",
+  "why": "The 1% tax on some vacant homes. It does not apply for 2025 and later years.",
+  "aka": [
+   "UHT"
+  ]
+ },
+ {
+  "doc": "act:G-3.3",
+  "tier": "related",
+  "group": "Taxes",
+  "why": "A 15% minimum tax on very large multinational groups.",
+  "aka": [
+   "Pillar Two"
+  ]
+ },
+ {
+  "doc": "act:E-14.1",
+  "tier": "related",
+  "group": "Taxes",
+  "why": "Duty and licence rules for spirits, wine, tobacco, cannabis and vaping products.",
+  "aka": [
+   "excise duty"
+  ]
+ },
+ {
+  "doc": "act:E-14",
+  "tier": "related",
+  "group": "Taxes",
+  "why": "Duty and licensing for beer makers.",
+  "aka": [
+   "beer duty"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2019-78",
+  "tier": "related",
+  "group": "Taxes",
+  "why": "Excise duty details for cannabis producers.",
+  "aka": [
+   "cannabis stamps"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2024-70",
+  "tier": "related",
+  "group": "Taxes",
+  "why": "Excise duty details for vaping products.",
+  "aka": [
+   "vape stamps"
+  ]
+ },
+ {
+  "doc": "act:G-11.55",
+  "tier": "related",
+  "group": "Taxes",
+  "why": "Carbon pricing law. The consumer fuel charge ended in 2025, but industrial pricing remains.",
+  "aka": [
+   "carbon tax"
+  ]
+ },
+ {
+  "doc": "act:F-11.7",
+  "tier": "related",
+  "group": "Taxes",
+  "why": "Lets First Nations charge a GST-style tax on their lands.",
+  "aka": [
+   "FNGST"
+  ]
+ },
+ {
+  "doc": "act:T-2",
+  "tier": "related",
+  "group": "Taxes",
+  "why": "Sets up the court that hears tax disputes.",
+  "aka": [
+   "tax appeal"
+  ]
+ },
+ {
+  "doc": "act:T-3",
+  "tier": "related",
+  "group": "Taxes",
+  "why": "Limits what tax preparers can charge when they buy a client's refund.",
+  "aka": [
+   "tax discounter"
+  ]
+ },
+ {
+  "doc": "act:C-10.11",
+  "tier": "related",
+  "group": "Taxes",
+  "why": "Creates the Canada Revenue Agency and its powers.",
+  "aka": [
+   "CRA"
+  ]
+ },
+ {
+  "doc": "act:L-2",
+  "tier": "core",
+  "group": "Employees and workplaces",
+  "why": "Hours, pay, leave, unions, safety and dismissal in federally regulated workplaces.",
+  "aka": [
+   "CLC",
+   "Labour Code",
+   "Canada Labour Code"
+  ]
+ },
+ {
+  "doc": "reg:C.R.C.,_c._986",
+  "tier": "core",
+  "group": "Employees and workplaces",
+  "why": "Details on hours, holidays, layoffs and records under the Labour Code."
+ },
+ {
+  "doc": "reg:SOR-86-304",
+  "tier": "related",
+  "group": "Employees and workplaces",
+  "why": "Safety standards for federally regulated workplaces.",
+  "aka": [
+   "COHS",
+   "OHS regulations"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2020-130",
+  "tier": "related",
+  "group": "Employees and workplaces",
+  "why": "Duty to prevent and respond to harassment and violence at federally regulated workplaces.",
+  "aka": [
+   "workplace harassment"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2015-164",
+  "tier": "related",
+  "group": "Employees and workplaces",
+  "why": "How safety committees and representatives work in federal workplaces."
+ },
+ {
+  "doc": "reg:SOR-2020-260",
+  "tier": "related",
+  "group": "Employees and workplaces",
+  "why": "Fines for breaking federal labour and safety rules.",
+  "aka": [
+   "AMPs"
+  ]
+ },
+ {
+  "doc": "act:C-8",
+  "tier": "core",
+  "group": "Employees and workplaces",
+  "why": "Employer and employee pension contributions and director liability.",
+  "aka": [
+   "CPP"
+  ]
+ },
+ {
+  "doc": "reg:C.R.C.,_c._385",
+  "tier": "related",
+  "group": "Employees and workplaces",
+  "why": "Payroll details for Canada Pension Plan contributions.",
+  "aka": [
+   "CPP Regulations"
+  ]
+ },
+ {
+  "doc": "act:E-5.6",
+  "tier": "core",
+  "group": "Employees and workplaces",
+  "why": "EI premiums, benefits and employer duties, including records of employment.",
+  "aka": [
+   "EI"
+  ]
+ },
+ {
+  "doc": "reg:SOR-96-332",
+  "tier": "related",
+  "group": "Employees and workplaces",
+  "why": "Rules on EI claims and when to issue a record of employment.",
+  "aka": [
+   "EI Regulations",
+   "ROE"
+  ]
+ },
+ {
+  "doc": "reg:SOR-97-33",
+  "tier": "related",
+  "group": "Employees and workplaces",
+  "why": "What pay counts for EI and how to send in premiums.",
+  "aka": [
+   "insurable earnings"
+  ]
+ },
+ {
+  "doc": "act:H-6",
+  "tier": "core",
+  "group": "Employees and workplaces",
+  "why": "Bans discrimination by federally regulated employers and service providers.",
+  "aka": [
+   "CHRA",
+   "human rights"
+  ]
+ },
+ {
+  "doc": "act:G-2.5",
+  "tier": "related",
+  "group": "Employees and workplaces",
+  "why": "Makes it a crime to require a genetic test as a condition of a contract or service.",
+  "aka": [
+   "genetic testing"
+  ]
+ },
+ {
+  "doc": "act:P-4.2",
+  "tier": "core",
+  "group": "Employees and workplaces",
+  "why": "Equal pay for work of equal value in federal workplaces with 10 or more staff.",
+  "aka": [
+   "pay equity"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2021-161",
+  "tier": "related",
+  "group": "Employees and workplaces",
+  "why": "How to build and update a pay equity plan."
+ },
+ {
+  "doc": "act:E-5.401",
+  "tier": "related",
+  "group": "Employees and workplaces",
+  "why": "Fair representation duties for federally regulated employers with 100 or more staff.",
+  "aka": [
+   "employment equity"
+  ]
+ },
+ {
+  "doc": "reg:SOR-96-470",
+  "tier": "related",
+  "group": "Employees and workplaces",
+  "why": "Forms and reports for employment equity."
+ },
+ {
+  "doc": "act:P-7.01",
+  "tier": "related",
+  "group": "Employees and workplaces",
+  "why": "Rules for workplace pension plans in federal workplaces.",
+  "aka": [
+   "PBSA"
+  ]
+ },
+ {
+  "doc": "reg:SOR-87-19",
+  "tier": "related",
+  "group": "Employees and workplaces",
+  "why": "Funding and disclosure rules for federal pension plans."
+ },
+ {
+  "doc": "act:P-15.3",
+  "tier": "related",
+  "group": "Employees and workplaces",
+  "why": "A simple pension plan option for small employers and self-employed people under federal rules.",
+  "aka": [
+   "PRPP"
+  ]
+ },
+ {
+  "doc": "act:I-2.5",
+  "tier": "related",
+  "group": "Employees and workplaces",
+  "why": "Rules on hiring foreign workers and penalties for illegal employment.",
+  "aka": [
+   "IRPA",
+   "work permit",
+   "LMIA"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2002-227",
+  "tier": "related",
+  "group": "Employees and workplaces",
+  "why": "Work permit rules and employer compliance checks.",
+  "aka": [
+   "LMIA",
+   "temporary foreign worker"
+  ]
+ },
+ {
+  "doc": "act:W-0.8",
+  "tier": "related",
+  "group": "Employees and workplaces",
+  "why": "Pays workers part of what they are owed when an employer goes bankrupt.",
+  "aka": [
+   "WEPP"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2008-222",
+  "tier": "related",
+  "group": "Employees and workplaces",
+  "why": "Details on payments to workers of insolvent employers.",
+  "aka": [
+   "WEPP Regulations"
+  ]
+ },
+ {
+  "doc": "act:H-5",
+  "tier": "related",
+  "group": "Employees and workplaces",
+  "why": "Names some federal holidays.",
+  "aka": [
+   "statutory holidays"
+  ]
+ },
+ {
+  "doc": "enacted:2024-c12",
+  "tier": "core",
+  "group": "Employees and workplaces",
+  "why": "Banned most replacement workers in federal strikes and lockouts from June 20, 2025.",
+  "aka": [
+   "anti-scab law"
+  ]
+ },
+ {
+  "doc": "enacted:2018-c27",
+  "tier": "related",
+  "group": "Employees and workplaces",
+  "why": "Source of the federal pay equity law and equal treatment rules, some of which only started in 2026."
+ },
+ {
+  "doc": "enacted:2007-c36",
+  "tier": "related",
+  "group": "Employees and workplaces",
+  "why": "Updated the bankruptcy and worker protection rules."
+ },
+ {
+  "doc": "act:I-15",
+  "tier": "core",
+  "group": "Contracts, banking and borrowing",
+  "why": "How interest must be stated in a contract, and the 5% default rate.",
+  "aka": [
+   "interest rate law"
+  ]
+ },
+ {
+  "doc": "act:B-4",
+  "tier": "core",
+  "group": "Contracts, banking and borrowing",
+  "why": "Rules for cheques, promissory notes and other payment instruments.",
+  "aka": [
+   "cheque law"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2024-114",
+  "tier": "core",
+  "group": "Contracts, banking and borrowing",
+  "why": "Exceptions to the 35% interest limit, including larger business loans.",
+  "aka": [
+   "criminal interest rate"
+  ]
+ },
+ {
+  "doc": "act:C-10.2",
+  "tier": "core",
+  "group": "Contracts, banking and borrowing",
+  "why": "The federal loan program that shares lenders' risk on small business loans.",
+  "aka": [
+   "CSBFA",
+   "CSBFP"
+  ]
+ },
+ {
+  "doc": "reg:SOR-99-141",
+  "tier": "core",
+  "group": "Contracts, banking and borrowing",
+  "why": "Loan limits, fees, interest caps and eligible uses under the small business loan program.",
+  "aka": [
+   "CSBFP rules"
+  ]
+ },
+ {
+  "doc": "act:B-1.01",
+  "tier": "related",
+  "group": "Contracts, banking and borrowing",
+  "why": "How banks operate, including special security over business goods.",
+  "aka": [
+   "section 427"
+  ]
+ },
+ {
+  "doc": "reg:SOR-92-301",
+  "tier": "related",
+  "group": "Contracts, banking and borrowing",
+  "why": "How a bank registers special security over your goods."
+ },
+ {
+  "doc": "act:B-9.9",
+  "tier": "related",
+  "group": "Contracts, banking and borrowing",
+  "why": "Creates the federal development bank for small and medium-sized firms.",
+  "aka": [
+   "BDC"
+  ]
+ },
+ {
+  "doc": "act:E-20",
+  "tier": "related",
+  "group": "Contracts, banking and borrowing",
+  "why": "Creates the federal export credit agency.",
+  "aka": [
+   "EDC"
+  ]
+ },
+ {
+  "doc": "act:F-2.2",
+  "tier": "related",
+  "group": "Contracts, banking and borrowing",
+  "why": "Creates the federal farm lender.",
+  "aka": [
+   "FCC"
+  ]
+ },
+ {
+  "doc": "act:F-2.7",
+  "tier": "related",
+  "group": "Contracts, banking and borrowing",
+  "why": "Government-backed loans for farmers and farm co-ops.",
+  "aka": [
+   "CALA"
+  ]
+ },
+ {
+  "doc": "act:C-14",
+  "tier": "related",
+  "group": "Contracts, banking and borrowing",
+  "why": "Creates the agency that helps Canadian firms sell to foreign governments.",
+  "aka": [
+   "CCC"
+  ]
+ },
+ {
+  "doc": "act:C-21",
+  "tier": "related",
+  "group": "Contracts, banking and borrowing",
+  "why": "Runs the national payment clearing system.",
+  "aka": [
+   "Payments Canada"
+  ]
+ },
+ {
+  "doc": "act:P-4.3",
+  "tier": "related",
+  "group": "Contracts, banking and borrowing",
+  "why": "Lets the government regulate credit and debit card networks and their merchant rules.",
+  "aka": [
+   "interchange fees",
+   "card fees"
+  ]
+ },
+ {
+  "doc": "act:R-7.36",
+  "tier": "related",
+  "group": "Contracts, banking and borrowing",
+  "why": "Registration and safety rules for payment processors and wallets.",
+  "aka": [
+   "RPAA"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2023-229",
+  "tier": "related",
+  "group": "Contracts, banking and borrowing",
+  "why": "Risk, safeguarding and reporting details for payment providers.",
+  "aka": [
+   "RPAA Regulations"
+  ]
+ },
+ {
+  "doc": "act:S-15.9",
+  "tier": "related",
+  "group": "Contracts, banking and borrowing",
+  "why": "New rules for companies that issue stablecoins. Passed in March 2026 but mostly not in force yet.",
+  "aka": [
+   "crypto"
+  ]
+ },
+ {
+  "doc": "act:C-36.78",
+  "tier": "related",
+  "group": "Contracts, banking and borrowing",
+  "why": "Framework for customers to share banking data safely with apps.",
+  "aka": [
+   "open banking"
+  ]
+ },
+ {
+  "doc": "act:F-11.1",
+  "tier": "related",
+  "group": "Contracts, banking and borrowing",
+  "why": "Creates the federal watchdog for bank customers.",
+  "aka": [
+   "FCAC"
+  ]
+ },
+ {
+  "doc": "act:B-5",
+  "tier": "related",
+  "group": "Contracts, banking and borrowing",
+  "why": "Rights under a bill of lading when goods are shipped.",
+  "aka": [
+   "shipping document"
+  ]
+ },
+ {
+  "doc": "act:C-34.6",
+  "tier": "related",
+  "group": "Contracts, banking and borrowing",
+  "why": "Puts an international model law on arbitration into force for federal matters.",
+  "aka": [
+   "arbitration"
+  ]
+ },
+ {
+  "doc": "act:I-20.4",
+  "tier": "related",
+  "group": "Contracts, banking and borrowing",
+  "why": "Applies the UN sales convention to many cross-border sales of goods.",
+  "aka": [
+   "CISG",
+   "Vienna Convention"
+  ]
+ },
+ {
+  "doc": "act:U-2.4",
+  "tier": "related",
+  "group": "Contracts, banking and borrowing",
+  "why": "Lets foreign arbitration awards be enforced in Canada.",
+  "aka": [
+   "New York Convention"
+  ]
+ },
+ {
+  "doc": "act:C-50",
+  "tier": "related",
+  "group": "Contracts, banking and borrowing",
+  "why": "How to sue the federal government.",
+  "aka": [
+   "sue the Crown"
+  ]
+ },
+ {
+  "doc": "act:F-7",
+  "tier": "related",
+  "group": "Contracts, banking and borrowing",
+  "why": "Sets up the Federal Court, which hears many business cases such as patents and federal decisions."
+ },
+ {
+  "doc": "act:C-5",
+  "tier": "related",
+  "group": "Contracts, banking and borrowing",
+  "why": "Rules for using business records and electronic documents as evidence.",
+  "aka": [
+   "business records"
+  ]
+ },
+ {
+  "doc": "act:I-21",
+  "tier": "related",
+  "group": "Contracts, banking and borrowing",
+  "why": "How to count days and read federal laws.",
+  "aka": [
+   "counting days"
+  ]
+ },
+ {
+  "doc": "enacted:2023-c26",
+  "tier": "related",
+  "group": "Contracts, banking and borrowing",
+  "why": "Set the 35% criminal rate of interest, among other changes."
+ },
+ {
+  "doc": "act:C-34",
+  "tier": "core",
+  "group": "Competition and advertising",
+  "why": "Price fixing, misleading ads, drip pricing, mergers and dominance.",
+  "aka": [
+   "Competition Act",
+   "drip pricing",
+   "greenwashing"
+  ]
+ },
+ {
+  "doc": "act:C-36.4",
+  "tier": "related",
+  "group": "Competition and advertising",
+  "why": "Sets up the tribunal that hears competition cases."
+ },
+ {
+  "doc": "reg:SOR-87-348",
+  "tier": "related",
+  "group": "Competition and advertising",
+  "why": "What to file when a merger is big enough to need notice.",
+  "aka": [
+   "merger notification"
+  ]
+ },
+ {
+  "doc": "enacted:2024-c15",
+  "tier": "core",
+  "group": "Competition and advertising",
+  "why": "The 2024 changes on greenwashing, private cases, mergers and dominance.",
+  "aka": [
+   "Bill C-59"
+  ]
+ },
+ {
+  "doc": "enacted:2023-c31",
+  "tier": "core",
+  "group": "Competition and advertising",
+  "why": "Ended the efficiencies defence for mergers and toughened dominance rules.",
+  "aka": [
+   "Bill C-56"
+  ]
+ },
+ {
+  "doc": "enacted:2022-c10",
+  "tier": "related",
+  "group": "Competition and advertising",
+  "why": "Made wage fixing and no-poach deals crimes and named drip pricing."
+ },
+ {
+  "doc": "enacted:2009-c2",
+  "tier": "related",
+  "group": "Competition and advertising",
+  "why": "The 2009 overhaul of price fixing and merger review."
+ },
+ {
+  "doc": "act:P-8.6",
+  "tier": "core",
+  "group": "Privacy, email and digital",
+  "why": "How private businesses may collect, use and protect personal information.",
+  "aka": [
+   "PIPEDA",
+   "privacy act"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2018-64",
+  "tier": "core",
+  "group": "Privacy, email and digital",
+  "why": "What to report and record after a data breach.",
+  "aka": [
+   "breach notification"
+  ]
+ },
+ {
+  "doc": "act:E-1.6",
+  "tier": "core",
+  "group": "Privacy, email and digital",
+  "why": "Consent, identification and unsubscribe rules for marketing email and texts.",
+  "aka": [
+   "CASL",
+   "anti-spam",
+   "spam law"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2012-36",
+  "tier": "core",
+  "group": "Privacy, email and digital",
+  "why": "What a marketing message and a consent request must include.",
+  "aka": [
+   "CASL Regulations"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2013-221",
+  "tier": "core",
+  "group": "Privacy, email and digital",
+  "why": "Messages that are exempt from the anti-spam law.",
+  "aka": [
+   "CASL exemptions"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2004-219",
+  "tier": "related",
+  "group": "Privacy, email and digital",
+  "why": "Alberta businesses under Alberta's privacy law are exempt from parts of the federal one.",
+  "aka": [
+   "Alberta PIPA"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2004-220",
+  "tier": "related",
+  "group": "Privacy, email and digital",
+  "why": "British Columbia businesses under that province's privacy law are exempt from parts of the federal one.",
+  "aka": [
+   "BC PIPA"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2003-374",
+  "tier": "related",
+  "group": "Privacy, email and digital",
+  "why": "Quebec businesses under Quebec's privacy law are exempt from parts of the federal one.",
+  "aka": [
+   "Law 25"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2005-30",
+  "tier": "related",
+  "group": "Privacy, email and digital",
+  "why": "What makes an electronic signature secure under federal law.",
+  "aka": [
+   "e-signature"
+  ]
+ },
+ {
+  "doc": "act:T-3.4",
+  "tier": "related",
+  "group": "Privacy, email and digital",
+  "why": "Telecom rules, including telemarketing and the Do Not Call List.",
+  "aka": [
+   "DNCL",
+   "telemarketing"
+  ]
+ },
+ {
+  "doc": "act:R-2",
+  "tier": "related",
+  "group": "Privacy, email and digital",
+  "why": "Radio equipment and spectrum licences."
+ },
+ {
+  "doc": "reg:SOR-96-484",
+  "tier": "related",
+  "group": "Privacy, email and digital",
+  "why": "Certification and licence rules for wireless and radio equipment.",
+  "aka": [
+   "wireless device"
+  ]
+ },
+ {
+  "doc": "act:B-9.01",
+  "tier": "related",
+  "group": "Privacy, email and digital",
+  "why": "Rules for broadcasters and large streaming services."
+ },
+ {
+  "doc": "act:O-9.3",
+  "tier": "related",
+  "group": "Privacy, email and digital",
+  "why": "Makes large platforms bargain with news outlets.",
+  "aka": [
+   "Bill C-18"
+  ]
+ },
+ {
+  "doc": "act:C-55.5",
+  "tier": "related",
+  "group": "Privacy, email and digital",
+  "why": "The 2026 cyber security law that changed telecom rules and enacted new duties for critical systems.",
+  "aka": [
+   "cyber security"
+  ]
+ },
+ {
+  "doc": "act:C-47.4",
+  "tier": "related",
+  "group": "Privacy, email and digital",
+  "why": "Cyber security duties for operators of critical systems such as telecom, banking and energy. Passed in June 2026 but not in force yet.",
+  "aka": [
+   "CCSPA"
+  ]
+ },
+ {
+  "doc": "act:A-1",
+  "tier": "related",
+  "group": "Privacy, email and digital",
+  "why": "Lets others ask for government records, which can include information your business sent in.",
+  "aka": [
+   "ATIP"
+  ]
+ },
+ {
+  "doc": "enacted:2015-c32",
+  "tier": "related",
+  "group": "Privacy, email and digital",
+  "why": "Added breach reporting to the federal privacy law."
+ },
+ {
+  "doc": "enacted:2010-c23",
+  "tier": "related",
+  "group": "Privacy, email and digital",
+  "why": "The original anti-spam Act."
+ },
+ {
+  "doc": "enacted:2023-c8",
+  "tier": "related",
+  "group": "Privacy, email and digital",
+  "why": "Brought online streaming services under broadcasting law."
+ },
+ {
+  "doc": "enacted:2023-c23",
+  "tier": "related",
+  "group": "Privacy, email and digital",
+  "why": "The original online news law."
+ },
+ {
+  "doc": "act:T-13",
+  "tier": "core",
+  "group": "Trademarks, patents and copyright",
+  "why": "Registering and protecting brand names and logos.",
+  "aka": [
+   "trademark"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2018-227",
+  "tier": "core",
+  "group": "Trademarks, patents and copyright",
+  "why": "How to file and renew a trademark.",
+  "aka": [
+   "Trademarks Regulations"
+  ]
+ },
+ {
+  "doc": "act:P-4",
+  "tier": "core",
+  "group": "Trademarks, patents and copyright",
+  "why": "Protecting inventions for 20 years from filing.",
+  "aka": [
+   "patent"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2019-251",
+  "tier": "related",
+  "group": "Trademarks, patents and copyright",
+  "why": "Filing steps, deadlines and fees for patents.",
+  "aka": [
+   "Patent Rules"
+  ]
+ },
+ {
+  "doc": "act:C-42",
+  "tier": "core",
+  "group": "Trademarks, patents and copyright",
+  "why": "Who owns creative work and what counts as copying.",
+  "aka": [
+   "copyright"
+  ]
+ },
+ {
+  "doc": "reg:SOR-97-457",
+  "tier": "related",
+  "group": "Trademarks, patents and copyright",
+  "why": "Forms and fees for registering copyright."
+ },
+ {
+  "doc": "act:I-9",
+  "tier": "related",
+  "group": "Trademarks, patents and copyright",
+  "why": "Protects how a product looks.",
+  "aka": [
+   "industrial design"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2018-120",
+  "tier": "related",
+  "group": "Trademarks, patents and copyright",
+  "why": "How to register a design."
+ },
+ {
+  "doc": "act:I-14.6",
+  "tier": "related",
+  "group": "Trademarks, patents and copyright",
+  "why": "Protects computer chip layouts."
+ },
+ {
+  "doc": "act:P-14.6",
+  "tier": "related",
+  "group": "Trademarks, patents and copyright",
+  "why": "Rights in new plant varieties.",
+  "aka": [
+   "PBR"
+  ]
+ },
+ {
+  "doc": "act:C-33.7",
+  "tier": "related",
+  "group": "Trademarks, patents and copyright",
+  "why": "Licensing of patent and trademark agents.",
+  "aka": [
+   "CPATA"
+  ]
+ },
+ {
+  "doc": "act:O-9.2",
+  "tier": "related",
+  "group": "Trademarks, patents and copyright",
+  "why": "Bans using Olympic and Paralympic marks without permission.",
+  "aka": [
+   "Olympic rings"
+  ]
+ },
+ {
+  "doc": "enacted:2012-c20",
+  "tier": "related",
+  "group": "Trademarks, patents and copyright",
+  "why": "The 2012 copyright overhaul, including notice and notice."
+ },
+ {
+  "doc": "enacted:2024-c26",
+  "tier": "related",
+  "group": "Trademarks, patents and copyright",
+  "why": "Lets people bypass digital locks to diagnose, maintain and repair products.",
+  "aka": [
+   "right to repair"
+  ]
+ },
+ {
+  "doc": "enacted:2024-c27",
+  "tier": "related",
+  "group": "Trademarks, patents and copyright",
+  "why": "Lets people bypass digital locks to make products work together.",
+  "aka": [
+   "interoperability"
+  ]
+ },
+ {
+  "doc": "act:C-1.68",
+  "tier": "core",
+  "group": "Product safety and labelling",
+  "why": "Bans unsafe consumer products and requires incident reports and records.",
+  "aka": [
+   "CCPSA",
+   "product recall"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2013-101",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Fines for breaking recall orders."
+ },
+ {
+  "doc": "reg:SOR-2011-17",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Safety rules for toys."
+ },
+ {
+  "doc": "reg:SOR-2018-83",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Lead limits in products for children and items that touch the mouth."
+ },
+ {
+  "doc": "reg:SOR-2018-82",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Lead and cadmium limits in children's jewellery."
+ },
+ {
+  "doc": "reg:SOR-2016-169",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Flammability rules for children's sleepwear."
+ },
+ {
+  "doc": "reg:SOR-2016-188",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Limits on phthalates in soft vinyl toys and child care items."
+ },
+ {
+  "doc": "reg:SOR-2001-269",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Labels and safety packaging for household chemicals.",
+  "aka": [
+   "CCCR"
+  ]
+ },
+ {
+  "doc": "act:C-38",
+  "tier": "core",
+  "group": "Product safety and labelling",
+  "why": "Labels and net quantity on packaged goods.",
+  "aka": [
+   "packaging"
+  ]
+ },
+ {
+  "doc": "reg:C.R.C.,_c._417",
+  "tier": "core",
+  "group": "Product safety and labelling",
+  "why": "Bilingual labels, type size and quantity details for packaged goods.",
+  "aka": [
+   "bilingual labels"
+  ]
+ },
+ {
+  "doc": "act:T-10",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Fibre content labels on clothing and fabric.",
+  "aka": [
+   "clothing labels"
+  ]
+ },
+ {
+  "doc": "reg:C.R.C.,_c._1551",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "How to word and attach textile labels.",
+  "aka": [
+   "CA number"
+  ]
+ },
+ {
+  "doc": "act:P-19",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Truthful marks on gold, silver and platinum.",
+  "aka": [
+   "jewellery"
+  ]
+ },
+ {
+  "doc": "reg:C.R.C.,_c._1303",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Which quality marks are allowed on precious metal.",
+  "aka": [
+   "karat marks"
+  ]
+ },
+ {
+  "doc": "act:H-3",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Safety data sheets and labels for hazardous workplace products.",
+  "aka": [
+   "WHMIS"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2015-17",
+  "tier": "core",
+  "group": "Product safety and labelling",
+  "why": "Hazard classes and what goes on a safety data sheet.",
+  "aka": [
+   "WHMIS 2015",
+   "SDS"
+  ]
+ },
+ {
+  "doc": "act:H-2.7",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Protects trade secrets on safety data sheets."
+ },
+ {
+  "doc": "act:W-6",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Accurate scales, pumps and quantities.",
+  "aka": [
+   "scales"
+  ]
+ },
+ {
+  "doc": "reg:C.R.C.,_c._1605",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Technical rules for trade scales and measures."
+ },
+ {
+  "doc": "act:E-4",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Accuracy of electricity and gas meters, including those used to charge customers.",
+  "aka": [
+   "EV charger meters"
+  ]
+ },
+ {
+  "doc": "reg:SOR-86-131",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Details on electricity and gas meters."
+ },
+ {
+  "doc": "act:E-6.4",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Energy standards for appliances and equipment.",
+  "aka": [
+   "EnerGuide"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2016-311",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Which products need energy efficiency reports and labels."
+ },
+ {
+  "doc": "act:F-27",
+  "tier": "core",
+  "group": "Product safety and labelling",
+  "why": "Safety and honest labelling of food, drugs, cosmetics and medical devices.",
+  "aka": [
+   "FDA",
+   "health claims"
+  ]
+ },
+ {
+  "doc": "reg:C.R.C.,_c._870",
+  "tier": "core",
+  "group": "Product safety and labelling",
+  "why": "Ingredient lists, nutrition tables, allergens and food standards.",
+  "aka": [
+   "FDR",
+   "nutrition label"
+  ]
+ },
+ {
+  "doc": "reg:C.R.C.,_c._869",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Notification and labels for cosmetics.",
+  "aka": [
+   "makeup"
+  ]
+ },
+ {
+  "doc": "reg:SOR-98-282",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Licensing and safety of medical devices."
+ },
+ {
+  "doc": "reg:SOR-2003-196",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Licences and labels for vitamins, supplements and natural remedies.",
+  "aka": [
+   "NHP"
+  ]
+ },
+ {
+  "doc": "act:S-1.1",
+  "tier": "core",
+  "group": "Product safety and labelling",
+  "why": "Food safety, licences and tracing for food sold across provinces or imported.",
+  "aka": [
+   "SFCA"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2018-108",
+  "tier": "core",
+  "group": "Product safety and labelling",
+  "why": "Who needs a food licence, plus preventive controls and traceability.",
+  "aka": [
+   "SFCR"
+  ]
+ },
+ {
+  "doc": "act:A-8.8",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Fines for food, plant and animal rule breaches."
+ },
+ {
+  "doc": "act:C-16.5",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Creates the food inspection agency.",
+  "aka": [
+   "CFIA"
+  ]
+ },
+ {
+  "doc": "act:T-11.5",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Rules for selling and promoting tobacco and vapes.",
+  "aka": [
+   "TVPA"
+  ]
+ },
+ {
+  "doc": "act:C-24.5",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Licences and limits for selling and promoting cannabis."
+ },
+ {
+  "doc": "reg:SOR-2018-144",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Licence classes, packaging and security for cannabis."
+ },
+ {
+  "doc": "act:P-9.01",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Registration of pesticides and disinfecting devices.",
+  "aka": [
+   "PMRA"
+  ]
+ },
+ {
+  "doc": "act:F-10",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Registration and labels for fertilizers."
+ },
+ {
+  "doc": "act:E-17",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Licences for explosives and fireworks.",
+  "aka": [
+   "fireworks"
+  ]
+ },
+ {
+  "doc": "act:S-16",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Creates the national standards body.",
+  "aka": [
+   "SCC"
+  ]
+ },
+ {
+  "doc": "act:C-15.31",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Controls toxic substances and new chemicals in products.",
+  "aka": [
+   "CEPA"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2022-138",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Bans on some single-use plastic bags, cutlery and foodware.",
+  "aka": [
+   "plastics ban"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2025-36",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Limits on certain toxic substances in products, including PFAS chemicals.",
+  "aka": [
+   "PFAS"
+  ]
+ },
+ {
+  "doc": "act:T-19.01",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Rules for shipping dangerous goods.",
+  "aka": [
+   "TDG"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2001-286",
+  "tier": "related",
+  "group": "Product safety and labelling",
+  "why": "Classes, labels, documents and training for shipping dangerous goods.",
+  "aka": [
+   "TDG Regulations"
+  ]
+ },
+ {
+  "doc": "act:C-52.6",
+  "tier": "core",
+  "group": "Importing, exporting and trade",
+  "why": "Reporting, records, duties and penalties at the border.",
+  "aka": [
+   "customs"
+  ]
+ },
+ {
+  "doc": "act:C-54.011",
+  "tier": "core",
+  "group": "Importing, exporting and trade",
+  "why": "Duty rates, tariff codes and banned imports such as goods made with forced labour.",
+  "aka": [
+   "tariffs",
+   "HS codes"
+  ]
+ },
+ {
+  "doc": "reg:SOR-86-1062",
+  "tier": "core",
+  "group": "Importing, exporting and trade",
+  "why": "How importers account for goods and pay duties.",
+  "aka": [
+   "CARM"
+  ]
+ },
+ {
+  "doc": "reg:SOR-86-873",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "When and how to report goods arriving in Canada."
+ },
+ {
+  "doc": "reg:SOR-86-1011",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "What records importers must keep and for how long."
+ },
+ {
+  "doc": "reg:SOR-2005-23",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "How to report goods you export.",
+  "aka": [
+   "export declaration"
+  ]
+ },
+ {
+  "doc": "reg:SOR-86-1067",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Licences and duties of customs brokers.",
+  "aka": [
+   "customs broker"
+  ]
+ },
+ {
+  "doc": "reg:SOR-98-52",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Proof of origin you need to claim a lower duty rate.",
+  "aka": [
+   "certificate of origin"
+  ]
+ },
+ {
+  "doc": "reg:SOR-94-10",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Which imported goods must show their country of origin.",
+  "aka": [
+   "Made in"
+  ]
+ },
+ {
+  "doc": "reg:SOR-96-42",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Getting duties back on goods you re-export.",
+  "aka": [
+   "drawback"
+  ]
+ },
+ {
+  "doc": "reg:SOR-96-44",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Importing goods without duty if they will be re-exported."
+ },
+ {
+  "doc": "reg:SOR-98-48",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "How to ask for a refund of duty."
+ },
+ {
+  "doc": "reg:SI-85-182",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Duty and tax relief on low-value courier shipments.",
+  "aka": [
+   "de minimis"
+  ]
+ },
+ {
+  "doc": "act:E-19",
+  "tier": "core",
+  "group": "Importing, exporting and trade",
+  "why": "Permits for controlled exports and imports.",
+  "aka": [
+   "EIPA",
+   "import permit",
+   "export permit"
+  ]
+ },
+ {
+  "doc": "reg:SOR-97-204",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "How to apply for an export permit."
+ },
+ {
+  "doc": "reg:SOR-89-202",
+  "tier": "core",
+  "group": "Importing, exporting and trade",
+  "why": "Goods and technology that need an export permit.",
+  "aka": [
+   "ECL",
+   "controlled goods"
+  ]
+ },
+ {
+  "doc": "act:S-15",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Extra duties on dumped or subsidized imports.",
+  "aka": [
+   "SIMA",
+   "anti-dumping"
+  ]
+ },
+ {
+  "doc": "reg:SOR-84-927",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "How dumping and subsidy amounts are worked out."
+ },
+ {
+  "doc": "act:C-18.3",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Sets up the tribunal for trade injury, customs appeals and procurement complaints.",
+  "aka": [
+   "CITT"
+  ]
+ },
+ {
+  "doc": "reg:SOR-93-602",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "How to complain about a federal contract award.",
+  "aka": [
+   "bid protest"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2025-95",
+  "tier": "core",
+  "group": "Importing, exporting and trade",
+  "why": "Surtax on certain United States steel and aluminum goods.",
+  "aka": [
+   "counter-tariffs"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2026-186",
+  "tier": "core",
+  "group": "Importing, exporting and trade",
+  "why": "Surtax on listed goods from the United States, in force since September 2026.",
+  "aka": [
+   "counter-tariffs"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2025-118",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Surtax on some vehicles from the United States.",
+  "aka": [
+   "counter-tariffs"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2025-122",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Relief from the United States surtaxes for certain goods and uses.",
+  "aka": [
+   "tariff relief"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2024-187",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Surtax on listed goods from China.",
+  "aka": [
+   "EV tariff"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2025-12",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Relief from the China surtax for certain goods."
+ },
+ {
+  "doc": "reg:SOR-2025-148",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Surtax on steel imports above set quotas.",
+  "aka": [
+   "steel quota"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2025-154",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Surtax on steel and aluminum goods with metal made in China."
+ },
+ {
+  "doc": "reg:SOR-2025-267",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "A 25% surtax on listed products made from steel.",
+  "aka": [
+   "steel derivatives"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2026-34",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Relief from the steel products surtax."
+ },
+ {
+  "doc": "reg:SOR-2026-169",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "A 25% surtax on certain imported wood cabinets and vanities.",
+  "aka": [
+   "kitchen cabinets"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2026-135",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Surtax on certain canned vegetables."
+ },
+ {
+  "doc": "act:S-14.5",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Lets Canada sanction foreign states and people. It binds every business.",
+  "aka": [
+   "SEMA",
+   "sanctions"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2014-58",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "The Russia sanctions, the widest set in force.",
+  "aka": [
+   "Russia sanctions"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2010-165",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "The Iran sanctions."
+ },
+ {
+  "doc": "act:J-2.3",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Sanctions on corrupt foreign officials and rights abusers.",
+  "aka": [
+   "Magnitsky Law"
+  ]
+ },
+ {
+  "doc": "act:U-2",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Puts United Nations sanctions into force."
+ },
+ {
+  "doc": "act:F-29",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Blocks the effect of some foreign laws in Canada.",
+  "aka": [
+   "Helms-Burton",
+   "Cuba"
+  ]
+ },
+ {
+  "doc": "act:F-10.6",
+  "tier": "core",
+  "group": "Importing, exporting and trade",
+  "why": "Yearly public report on forced and child labour for larger companies.",
+  "aka": [
+   "Bill S-211",
+   "modern slavery"
+  ]
+ },
+ {
+  "doc": "act:C-10.65",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Puts the North American trade deal into force.",
+  "aka": [
+   "CUSMA",
+   "USMCA",
+   "NAFTA"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2020-155",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Tests for when goods count as North American.",
+  "aka": [
+   "CUSMA origin"
+  ]
+ },
+ {
+  "doc": "act:C-4.8",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Puts the trade deal with the European Union into force.",
+  "aka": [
+   "CETA"
+  ]
+ },
+ {
+  "doc": "act:C-36.45",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Puts the Pacific trade deal into force.",
+  "aka": [
+   "CPTPP"
+  ]
+ },
+ {
+  "doc": "act:C-10.541",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Puts the updated trade deal with Ukraine into force.",
+  "aka": [
+   "CUFTA"
+  ]
+ },
+ {
+  "doc": "act:C-10.56",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Puts the trade deal with the United Kingdom into force."
+ },
+ {
+  "doc": "act:C-6.48",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Puts the trade deal with South Korea into force.",
+  "aka": [
+   "CKFTA"
+  ]
+ },
+ {
+  "doc": "act:C-6.16",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Puts the 2026 trade deal with Indonesia into force.",
+  "aka": [
+   "CEPA Indonesia"
+  ]
+ },
+ {
+  "doc": "act:W-11.8",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Puts World Trade Organization rules into force.",
+  "aka": [
+   "WTO"
+  ]
+ },
+ {
+  "doc": "act:E-22.7",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "Yearly payment reports by oil, gas and mining companies.",
+  "aka": [
+   "ESTMA"
+  ]
+ },
+ {
+  "doc": "enacted:2020-c1",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "The original Act for the North American trade deal."
+ },
+ {
+  "doc": "enacted:2018-c23",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "The original Act for the Pacific trade deal."
+ },
+ {
+  "doc": "enacted:2023-c9",
+  "tier": "related",
+  "group": "Importing, exporting and trade",
+  "why": "The original forced labour reporting Act."
+ },
+ {
+  "doc": "act:I-21.8",
+  "tier": "core",
+  "group": "Buying, selling and foreign investment",
+  "why": "Notice, review and national security rules when a foreign investor buys or starts a business.",
+  "aka": [
+   "ICA",
+   "foreign investment"
+  ]
+ },
+ {
+  "doc": "reg:SOR-85-611",
+  "tier": "related",
+  "group": "Buying, selling and foreign investment",
+  "why": "What foreign investors must file."
+ },
+ {
+  "doc": "reg:SOR-2009-271",
+  "tier": "related",
+  "group": "Buying, selling and foreign investment",
+  "why": "Time limits for national security reviews."
+ },
+ {
+  "doc": "act:I-21.5",
+  "tier": "related",
+  "group": "Buying, selling and foreign investment",
+  "why": "Creates the agency that promotes foreign investment."
+ },
+ {
+  "doc": "enacted:2024-c4",
+  "tier": "related",
+  "group": "Buying, selling and foreign investment",
+  "why": "The 2024 update to national security reviews. Check which parts are in force.",
+  "aka": [
+   "Bill C-34"
+  ]
+ },
+ {
+  "doc": "act:P-24.501",
+  "tier": "core",
+  "group": "Government rules and special duties",
+  "why": "Client checks, reports and records for businesses at risk of money laundering.",
+  "aka": [
+   "PCMLTFA",
+   "AML"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2002-184",
+  "tier": "core",
+  "group": "Government rules and special duties",
+  "why": "Which transactions to report and what identification to check.",
+  "aka": [
+   "PCMLTFR"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2001-317",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "How to report a suspicious transaction.",
+  "aka": [
+   "STR"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2007-292",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "Fines for breaking the money laundering rules."
+ },
+ {
+  "doc": "reg:SOR-2007-121",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "Registration of money services businesses.",
+  "aka": [
+   "MSB"
+  ]
+ },
+ {
+  "doc": "act:C-46",
+  "tier": "core",
+  "group": "Government rules and special duties",
+  "why": "Fraud, bribery, secret commissions, trade secrets and when a company itself is guilty.",
+  "aka": [
+   "Criminal Code"
+  ]
+ },
+ {
+  "doc": "act:C-45.2",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "Makes bribing a foreign official a crime.",
+  "aka": [
+   "CFPOA",
+   "bribery"
+  ]
+ },
+ {
+  "doc": "act:L-12.4",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "Registration for people paid to lobby the federal government.",
+  "aka": [
+   "lobbyist"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2008-116",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "Forms and time limits for lobbying returns."
+ },
+ {
+  "doc": "act:F-29.2",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "A registry of people acting for foreign governments.",
+  "aka": [
+   "foreign agent registry",
+   "FITAA"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2026-152",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "Details for the foreign influence registry."
+ },
+ {
+  "doc": "act:F-11",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "How the federal government spends and contracts.",
+  "aka": [
+   "FAA"
+  ]
+ },
+ {
+  "doc": "reg:SOR-87-402",
+  "tier": "core",
+  "group": "Government rules and special duties",
+  "why": "When federal contracts must go to open bidding.",
+  "aka": [
+   "government tenders"
+  ]
+ },
+ {
+  "doc": "act:P-38.2",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "Creates the federal purchasing department and the procurement ombud.",
+  "aka": [
+   "PSPC"
+  ]
+ },
+ {
+  "doc": "act:D-1",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "Defence purchasing and access to controlled goods.",
+  "aka": [
+   "controlled goods program"
+  ]
+ },
+ {
+  "doc": "act:F-7.7",
+  "tier": "core",
+  "group": "Government rules and special duties",
+  "why": "28-day payment rule on federal construction projects.",
+  "aka": [
+   "prompt payment"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2023-269",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "Interest and time limits for prompt payment."
+ },
+ {
+  "doc": "reg:SOR-2023-271",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "How payment disputes on federal projects are decided."
+ },
+ {
+  "doc": "reg:SOR-2023-270",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "Names provinces whose own prompt payment law applies instead."
+ },
+ {
+  "doc": "act:A-0.6",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "Accessibility plans and feedback for federally regulated organizations.",
+  "aka": [
+   "ACA"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2021-241",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "Dates, contents and fines for accessibility plans."
+ },
+ {
+  "doc": "act:O-3.01",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "Bilingual service duties for federal bodies and some companies.",
+  "aka": [
+   "OLA"
+  ]
+ },
+ {
+  "doc": "act:U-3.5",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "French at work and in service for federal private businesses in Quebec. Passed in 2023 but not in force yet.",
+  "aka": [
+   "Bill C-13"
+  ]
+ },
+ {
+  "doc": "act:F-31.55",
+  "tier": "core",
+  "group": "Government rules and special duties",
+  "why": "Accepts provincial goods, services and job standards for federal rules.",
+  "aka": [
+   "internal trade"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2025-225",
+  "tier": "core",
+  "group": "Government rules and special duties",
+  "why": "Details on recognizing provincial standards and licences."
+ },
+ {
+  "doc": "act:C-17.15",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "Supports the trade agreement between Canadian governments.",
+  "aka": [
+   "CFTA"
+  ]
+ },
+ {
+  "doc": "act:B-9.89",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "Fast approval for projects named in the national interest.",
+  "aka": [
+   "major projects"
+  ]
+ },
+ {
+  "doc": "act:R-4.5",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "The one-for-one rule that limits new red tape on business.",
+  "aka": [
+   "one-for-one rule"
+  ]
+ },
+ {
+  "doc": "act:F-11.67",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "Lets First Nations tax, borrow and support business on their lands."
+ },
+ {
+  "doc": "act:M-12.01",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "Licensing of trucking and bus companies that cross borders.",
+  "aka": [
+   "trucking"
+  ]
+ },
+ {
+  "doc": "act:C-10.4",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "Rules for air, rail and some transport companies.",
+  "aka": [
+   "CTA"
+  ]
+ },
+ {
+  "doc": "enacted:2025-c2",
+  "tier": "core",
+  "group": "Government rules and special duties",
+  "why": "The 2025 Act behind internal trade and major projects laws.",
+  "aka": [
+   "One Canadian Economy Act",
+   "Bill C-5"
+  ]
+ },
+ {
+  "doc": "act:B-9.8598",
+  "tier": "core",
+  "group": "Government rules and special duties",
+  "why": "The March 2026 budget Act that changed over 60 laws.",
+  "aka": [
+   "Budget 2025 Act"
+  ]
+ },
+ {
+  "doc": "enacted:2003-c21",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "Set today's test for when an organization is criminally liable.",
+  "aka": [
+   "Westray law"
+  ]
+ },
+ {
+  "doc": "enacted:2024-c16",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "Created the foreign influence registry law."
+ },
+ {
+  "doc": "enacted:2024-c17",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "The 2024 budget Act, with the right to disconnect and contractor rules."
+ },
+ {
+  "doc": "enacted:2023-c15",
+  "tier": "related",
+  "group": "Government rules and special duties",
+  "why": "Updated official languages law and passed a French at work law for federal businesses, which is not in force yet."
+ },
+ {
+  "doc": "act:B-3",
+  "tier": "core",
+  "group": "Insolvency and closing",
+  "why": "Bankruptcy, proposals, receivers and the order in which creditors are paid.",
+  "aka": [
+   "BIA",
+   "bankruptcy"
+  ]
+ },
+ {
+  "doc": "reg:C.R.C.,_c._368",
+  "tier": "related",
+  "group": "Insolvency and closing",
+  "why": "Procedures and forms for bankruptcy.",
+  "aka": [
+   "BIA Rules"
+  ]
+ },
+ {
+  "doc": "act:C-36",
+  "tier": "core",
+  "group": "Insolvency and closing",
+  "why": "Court-supervised restructuring for companies that owe more than $5 million.",
+  "aka": [
+   "CCAA",
+   "creditor protection"
+  ]
+ },
+ {
+  "doc": "reg:SOR-2009-219",
+  "tier": "related",
+  "group": "Insolvency and closing",
+  "why": "Forms for restructuring filings."
+ },
+ {
+  "doc": "act:W-11",
+  "tier": "related",
+  "group": "Insolvency and closing",
+  "why": "Winding up banks, insurers and some federal companies.",
+  "aka": [
+   "WURA"
+  ]
+ },
+ {
+  "doc": "act:F-2.27",
+  "tier": "related",
+  "group": "Insolvency and closing",
+  "why": "Lets farmers in trouble pause creditors and get mediation.",
+  "aka": [
+   "farm debt"
+  ]
+ },
+ {
+  "doc": "enacted:2023-c6",
+  "tier": "related",
+  "group": "Insolvency and closing",
+  "why": "Gave pension shortfalls priority in insolvency from April 2025."
+ },
+ {
+  "doc": "enacted:2024-c31",
+  "tier": "related",
+  "group": "Insolvency and closing",
+  "why": "Protects fresh fruit and vegetable growers when a buyer goes broke."
+ }
+]

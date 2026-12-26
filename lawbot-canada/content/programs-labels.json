@@ -1,0 +1,6126 @@
+{
+"Aboriginal Business Financing Program - Private Project | Native Commercial Credit Corporation": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": [
+"indigenous"
+]
+},
+"Aboriginal Business Financing Program — Community project | Native Commercial Credit Corporation": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": [
+"indigenous"
+]
+},
+"Aboriginal Entrepreneurship Program — Access to Capital | National Aboriginal Capital Corporation Association (NACCA)": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": [
+"indigenous"
+]
+},
+"AC:Incubate | The Accelerator Centre": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Acadia University | Cognit.ca | Acadia University": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Accelerate Fund | Government of Alberta, Accelerate Fund": {
+"where": [
+"ab"
+],
+"national": false,
+"kinds": [
+"other"
+],
+"for": []
+},
+"Accelerated Growth Program | ventureLAB": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"AccelerateIP | Government of British Columbia, New Ventures BC": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"Accelerator 360° | Aéro Montreal": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"Access to Talent Program | Natural Products Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"Achievement Incentive and Group Sponsorship Grant | Government of Ontario, Ministry of Labour, Immigration, Training and Skills Development": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"ACOA — Business Development Program — Non-commercial component | Atlantic Canada Opportunities Agency": {
+"where": [
+"nb",
+"nl",
+"ns",
+"pe"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"ACOA — Business Information Services | Atlantic Canada Opportunities Agency": {
+"where": [
+"nb",
+"nl",
+"ns",
+"pe"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"ACOA — Innovative Communities Fund | Atlantic Canada Opportunities Agency": {
+"where": [
+"nb",
+"nl",
+"ns",
+"pe"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Advance Payments Program (Agriculture) | Agriculture and Agri-Food Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"loan"
+],
+"for": []
+},
+"Agribusiness Financing | Farm Credit Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"loan",
+"advice"
+],
+"for": []
+},
+"AgriCompetitiveness Program | Agriculture and Agri-Food Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Agricultural Climate Solutions | Agriculture and Agri-Food Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Agriculture Awareness Program | Government of Prince Edward Island, Department of Agriculture and Land": {
+"where": [
+"pe"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Agriculture Wildlife Program | Government of British Columbia, Ministry of Agriculture": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"AI-Powered Supply Chains Cluster (Scale AI) | GIC - Global Innovation Clusters, Scale AI Cluster": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Alberta Foundation for the Arts Grants | Government of Alberta, Alberta Foundation for the Arts": {
+"where": [
+"ab"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Alberta Innovates — Commercialization Associates Program | Government of Alberta, Alberta Innovates": {
+"where": [
+"ab"
+],
+"national": false,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"Alberta Innovates — International Technology Partnership Program | Government of Alberta, Alberta Innovates": {
+"where": [
+"ab"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"Alberta Innovates — Methane Emissions Reduction Program | Government of Alberta, Alberta Innovates": {
+"where": [
+"ab"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Alberta Innovates — R&D Associates Program | Government of Alberta, Alberta Innovates": {
+"where": [
+"ab"
+],
+"national": false,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"Alberta Innovates — Technology Development Advisors | Government of Alberta, Alberta Innovates": {
+"where": [
+"ab"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Alberta Media Fund — Post-Production, Visual Effects and Digital Animation Grant | Government of Alberta, Ministry of Culture": {
+"where": [
+"ab"
+],
+"national": false,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Algoma University | Cognit.ca | Algoma University": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Ambrose University College | Cognit.ca | Ambrose University College": {
+"where": [
+"ab"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Amplified Voices Development Fund | Government of Nova Scotia, Screen Nova Scotia": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"Anges Québec Capital Fund | Anges Québec": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"other"
+],
+"for": []
+},
+"Aquaculture Capital Equity Program | Government of Newfoundland and Labrador, Department of Fisheries and Land Resources": {
+"where": [
+"nl"
+],
+"national": false,
+"kinds": [
+"other"
+],
+"for": []
+},
+"Artificial Intelligence Management Systems (AIMS) accreditation program | Standards Council of Canada (SCC)": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Arts Across Canada — Translation | Canada Council for the Arts": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Arts Program | First Peoples' Cultural Council": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": [
+"indigenous"
+]
+},
+"Athabasca University | Cognit.ca | Athabasca University": {
+"where": [
+"ab"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Atuqtuarvik Corporation Financing | Atuqtuarvik Corporation": {
+"where": [
+"nu"
+],
+"national": false,
+"kinds": [
+"loan",
+"other"
+],
+"for": [
+"indigenous"
+]
+},
+"Aurora College | Cognit.ca | Aurora College": {
+"where": [
+"nt"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"B.C. Youth in Manufacturing Initiative | EMC - Excellence in Manufacturing Consortium": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Baycrest Health Sciences | Cognit.ca | Baycrest Health Sciences": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"BC book publishing tax credit | Government of British Columbia, Ministry of Finance": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"tax"
+],
+"for": []
+},
+"BC Women's Hospital & Health Centre | Cognit.ca | B.C. Women's Hospital": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"BDC Advisory Services — Trade resilience | Business Development Bank of Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"BDC Capital — Growth & Transition Capital — Buying a business | Business Development Bank of Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"loan",
+"advice"
+],
+"for": []
+},
+"BDC Capital — Growth Equity Partner | Business Development Bank of Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"other",
+"advice"
+],
+"for": []
+},
+"BDC Capital — Intellectual Property-Backed Financing | Business Development Bank of Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"loan",
+"advice"
+],
+"for": []
+},
+"BDC Capital — Venture Capital | Business Development Bank of Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"other",
+"advice"
+],
+"for": []
+},
+"BDC Financing — Certified green building loan | Business Development Bank of Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"loan"
+],
+"for": []
+},
+"BDC Financing — Indigenous Entrepreneur Loan | Business Development Bank of Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"loan",
+"advice"
+],
+"for": [
+"indigenous"
+]
+},
+"BDC Financing — Newcomer Entrepreneur Loan | Business Development Bank of Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"loan",
+"advice"
+],
+"for": [
+"newcomer"
+]
+},
+"BDC — Support for Canadian importers and exporters | Business Development Bank of Canada BDC": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Bee BC Program | Government of British Columbia, Investment Agriculture Foundation": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"BHER — Find Your WIL | Business + Higher Education Roundtable": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"BioCreate Program | Ontario Genomics": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"Bioindustrial Innovation Canada | Bioindustrial Innovation Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"other",
+"advice"
+],
+"for": []
+},
+"Bioindustrial Innovation Canada (BIC) | Bioindustrial Innovation Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"other",
+"advice"
+],
+"for": []
+},
+"BioTalent — Career Starter Program | BioTalent Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"BioTalent — Digital Skills for Youth Program | BioTalent Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"BioTalent — Science Horizons Youth Internship | BioTalent Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"BioTalent — Student Work Placement Program | BioTalent Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Bioénergies — Analysis | Gouvernement du Québec, Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Bioénergies — Implementation | Gouvernement du Québec, Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Bishop's University | Cognit.ca | Bishop's University": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Bow Valley College | Cognit.ca | Bow Valley College": {
+"where": [
+"ab"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Brescia University College | Cognit.ca | Brescia University College": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Brock University | Cognit.ca | Brock University": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Bruyère Research Institute | Cognit.ca | Bruyère Research Institute": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Business and Community Services | Patricia Area Community Endeavours": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"loan",
+"advice"
+],
+"for": []
+},
+"Business Coaching & Advisory Services | TechAlliance": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Business Growth Program | Government of Newfoundland and Labrador, NL Department of Industry, Energy and Technology": {
+"where": [
+"nl"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Business Investment Program — Equity Investment | Government of Newfoundland and Labrador, Department of Industry, Energy and Technology": {
+"where": [
+"nl"
+],
+"national": false,
+"kinds": [
+"other"
+],
+"for": []
+},
+"Business Link — One-on-one advice | Government of Alberta, Business Link": {
+"where": [
+"ab"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"CAN Health Network | CAN Health Network": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Canada Book Fund Publishers Business Development — Business Planning — Aboriginal or Official Language Minority Firms | Canadian Heritage": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": [
+"indigenous",
+"language"
+]
+},
+"Canada Book Fund Publishers Business Development — Technology Internships | Canadian Heritage": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Canada Council for the Arts — Prizes | Canada Council for the Arts": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Canada Feature Film Fund | Telefilm Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Canada Media Fund | Canada Media Fund": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Canada Media Fund — Conceptualization Program | Canada Media Fund": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Canada Summer Jobs Program | Employment and Social Development Canada, Service Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Canada — Manitoba Job Grant | Government of Manitoba": {
+"where": [
+"mb"
+],
+"national": false,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Canada's Smartest Kitchen | Holland College": {
+"where": [
+"pe"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Canada-Ontario Job Grant | Ministry of Labour, Immigration, Training and Skills Development": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Canadian Agricultural Strategic Priorities Program | Agriculture and Agri-Food Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Canadian Food Innovation Network | Canadian Food Innovation Network": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Canadian Importers Database | Innovation, Science et Développement économique Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Canadian Industry Statistics | Innovation, Science et Développement économique Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Canadian Mennonite University | Cognit.ca | Canadian Mennonite University": {
+"where": [
+"mb"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"CanCode | Innovation, Science and Economic Development Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Capilano University | Cognit.ca | Capilano University": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Capital Investment Program | ventureLAB": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Career launcher — Clean Tech Internships | Colleges and Institutes Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Career launcher — Natural Resources Internships | Colleges and Institutes Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Career-Ready with CTMA — Expanding Opportunities | Canadian Tooling & Machining Association": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Carleton University | Cognit.ca | Carleton University": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"CBDC Chaleur Future Entrepreneur Loan | Community Business Development Corporations": {
+"where": [
+"nb"
+],
+"national": false,
+"kinds": [
+"loan"
+],
+"for": [
+"youth"
+]
+},
+"CBDC Entrepreneurial Opportunities Program (EOP) | Community Business Development Corporations": {
+"where": [
+"nl"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"CBDC Hire for Talent | Community Business Development Corporations": {
+"where": [
+"nb",
+"nl",
+"ns",
+"pe"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"CBDC Immigrant Loan program — Pilot Project | Community Business Development Corporations": {
+"where": [
+"nb",
+"nl",
+"ns",
+"pe"
+],
+"national": false,
+"kinds": [
+"loan",
+"advice"
+],
+"for": [
+"newcomer"
+]
+},
+"CBDC Kick$tart | Community Business Development Corporations": {
+"where": [
+"nl"
+],
+"national": false,
+"kinds": [
+"loan"
+],
+"for": [
+"youth"
+]
+},
+"CBDC Micro-Loan Program | Community Business Development Corporations": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"loan"
+],
+"for": []
+},
+"CBDC Self Employment Assistance (Atlantic Region) | Community Business Development Corporations": {
+"where": [
+"nb",
+"nl",
+"ns",
+"pe"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"CBDC Self Employment Benefit Program | Community Business Development Corporations": {
+"where": [
+"nb",
+"nl",
+"ns",
+"pe"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"CBDC Women in Business New Brunswick | Community Business Development Corporations": {
+"where": [
+"nb"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": [
+"women"
+]
+},
+"CBDC Youth Entrepreneurship Development Initiative | Community Business Development Corporations": {
+"where": [
+"nb"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": [
+"youth"
+]
+},
+"CCAA — Student Work Placement Program | Canadian Council for Aviation & Aerospace - CCAA": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"CDEM — Financing | Economic Development Council for Manitoba Bilingual Municipalities": {
+"where": [
+"mb"
+],
+"national": false,
+"kinds": [
+"loan"
+],
+"for": [
+"language"
+]
+},
+"CDEM — Self-Employment Benefit Program | Economic Development Council for Manitoba Bilingual Municipalities": {
+"where": [
+"mb"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": [
+"language"
+]
+},
+"CED — Business Scale-up and Productivity — REGI - Not-for-profit | Canada Economic Development for Quebec Regions": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"CED — Diversify your economy (QEPD) | Canada Economic Development for Quebec Regions": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"CED — Economic Development Initiative — Official Languages — Not-for-profit | Canada Economic Development for Quebec Regions": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": [
+"language"
+]
+},
+"CENGN — Centre of Excellence in Next Generation Networks | CENGN — Centre of Excellence in Next Generation Networks": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Centennial College | Cognit.ca | Centennial College": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Centre for Addiction and Mental Health | Cognit.ca | Centre for Addiction and Mental Health": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Centre hospitalier universitaire Sainte-Justine | Cognit.ca | Centre hospitalier universitaire Sainte-Justine": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"CFIN Innovation Booster | Canadian Food Innovation Network": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"CGLCC — Tourism | Canadian LGBT+ Chamber of Commerce ( CGLCC )": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"CHEO | Cognit.ca | CHEO": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"CHEO Research Institute | Cognit.ca | CHEO Research Institute": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Child Care Early Childhood Educator Wage Enhancement | Government of British Columbia": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"Children's & Women's Health Centre of British Columbia | Cognit.ca | Children's & Women's Health Centre of British Columbia": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"CHOICES Workplace Safety Incentive Program | Yukon Workers' Compensation Health and Safety Board": {
+"where": [
+"yt"
+],
+"national": false,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"CHRC — Student Work Placement Program | Cultural Human Resources Council": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"City of Saskatoon Business Development Incentives Program | Saskatoon Regional Economic Development Authority": {
+"where": [
+"sk"
+],
+"national": false,
+"kinds": [
+"tax"
+],
+"for": []
+},
+"Clarence Campeau Development Fund | Government of Saskatchewan, Clarence Campeau Development Fund": {
+"where": [
+"sk"
+],
+"national": false,
+"kinds": [
+"loan",
+"grant",
+"other"
+],
+"for": [
+"indigenous"
+]
+},
+"Clean Foundation — Green Jobs | Clean Foundation": {
+"where": [],
+"national": true,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"Clean Foundation — Science Horizons Internship Program | Clean Foundation": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Clean Growth Hub | Clean Growth Hub": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Cleantech Export Venture Program | Foresight Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Co-op Graduates Hiring Incentive | Government of Manitoba": {
+"where": [
+"mb"
+],
+"national": false,
+"kinds": [
+"tax",
+"wage"
+],
+"for": []
+},
+"Co-op Students Hiring Incentive | Government of Manitoba": {
+"where": [
+"mb"
+],
+"national": false,
+"kinds": [
+"tax",
+"wage"
+],
+"for": []
+},
+"Co-operative Education Tax Credit | Government of Ontario, Ministry of Finance": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"tax",
+"wage"
+],
+"for": []
+},
+"Coast Funds Economic Development Fund | Coast Funds": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": [
+"indigenous"
+]
+},
+"Cognit.ca — partnerships, research and licensing | U15 – Group of Canadian Research Universities": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"College of the Rockies | Cognit.ca | College of the Rockies": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Collège de Maisonneuve | Cognit.ca | Collège de Maisonneuve": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Communitech Startup Programming | Communitech": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Community Capacity Fund | Central Development Corporation": {
+"where": [
+"pe"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Community Enterprise Development Tax Credit Program | Government of Manitoba, Department of Agriculture": {
+"where": [
+"mb"
+],
+"national": false,
+"kinds": [
+"tax",
+"loan"
+],
+"for": []
+},
+"Community Future Saskatchewan — Entrepreneurs with Disabilities Program | Community Futures Saskatchewan": {
+"where": [
+"sk"
+],
+"national": false,
+"kinds": [
+"loan",
+"advice"
+],
+"for": [
+"disability"
+]
+},
+"Community Futures British Columbia | Community Futures British Columbia": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"loan",
+"advice"
+],
+"for": []
+},
+"Community Futures Manitoba — Entrepreneurs with Disabilities Program | Community Futures Manitoba": {
+"where": [
+"mb"
+],
+"national": false,
+"kinds": [
+"loan",
+"advice"
+],
+"for": [
+"disability"
+]
+},
+"Community Futures Manitoba — Indigenous Business Development Services | Community Futures Manitoba": {
+"where": [
+"mb"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": [
+"indigenous"
+]
+},
+"Community Futures Network of Canada | Community Futures Development Corporations": {
+"where": [],
+"national": true,
+"kinds": [
+"loan",
+"advice"
+],
+"for": []
+},
+"Community Futures Program Northwest Territories | Northwest Territories Community Futures Association (NWTCFA)": {
+"where": [
+"nt"
+],
+"national": false,
+"kinds": [
+"loan",
+"wage",
+"grant",
+"advice"
+],
+"for": []
+},
+"Community Futures Saskatchewan — Business Loans, Advice and Training | Community Futures Saskatchewan": {
+"where": [
+"sk"
+],
+"national": false,
+"kinds": [
+"loan",
+"advice"
+],
+"for": []
+},
+"Community Investment Fund | Government of New Brunswick, Regional Development Corporation": {
+"where": [
+"nb"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Community Tourism Destination Development Fund | Government of Yukon": {
+"where": [
+"yt"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Community Workforce Response Grant | Government of British Columbia, WorkBC": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Concordia University | Cognit.ca | Concordia University": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Conestoga College Institute of Technology and Advanced Learning | Cognit.ca | Conestoga College Institute of Technology and Advanced Learning": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Cooperative Education Incentive | Government of Nova Scotia, Labour and Advanced Education": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"Creation of a human resources department | Gouvernement du Québec, Ministère de l'emploi et de la solidarité sociale": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Creative Entrepreneurship Program | Cape Breton Centre for Craft and Design": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"Credit Valley Hospital | Cognit.ca | Credit Valley Hospital": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Critical Minerals Infrastructure Fund — Shovel ready | Natural Resources Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"CRTC — Broadband Fund | Communications Security Establishment Canada, Canadian Radio-television and Telecommunications Commission": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Cégep André-Laurendeau | Cognit.ca | Cégep André-Laurendeau": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"CÉGEP de Jonquière | Cognit.ca | CÉGEP de Jonquière": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Cégep de l'Abitibi-Témiscamingue | Cognit.ca | Cégep de l'Abitibi-Témiscamingue": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Cégep de l'Outaouais | Cognit.ca | Cégep de l'Outaouais": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Cégep de la Gaspésie et des Îles | Cognit.ca | Cégep de la Gaspésie et des Îles": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Cégep de La Pocatière | Cognit.ca | Cégep de La Pocatière": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Cégep de Lévis | Cognit.ca | Cégep de Lévis": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Cégep de Matane | Cognit.ca | Cégep de Matane": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Cégep de Saint-Laurent | Cognit.ca | Cégep de Saint-Laurent": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Cégep de Sept-Îles | Cognit.ca | Cégep de Sept-Îles": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Cégep de Trois-Rivières | Cognit.ca | Cégep de Trois-Rivières": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Cégep de Victoriaville | Cognit.ca | Cégep de Victoriaville": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Cégep Edouard-Montpetit | Cognit.ca | Cégep Edouard-Montpetit": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Dairy Direct Payment Program | Canadian Dairy Commission": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Dairy Innovation Program (DIP) | Canadian Dairy Commission": {
+"where": [],
+"national": true,
+"kinds": [
+"other"
+],
+"for": []
+},
+"Dalhousie University | Cognit.ca | Dalhousie University": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Dalhousie's Faculty of Agriculture | Cognit.ca | Dalhousie's Faculty of Agriculture": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Dawson College | Cognit.ca | Dawson College": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Development Capital — Equity financing | Gouvernement du Québec, Investissement Québec": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"other"
+],
+"for": []
+},
+"Development program — General stream | Telefilm Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"loan"
+],
+"for": []
+},
+"Developmental Licence Playbook | Innovation, Science and Economic Development Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"other"
+],
+"for": []
+},
+"Digital and Quantum Innovation Platform — PINQ² | Plateforme d'Innovation Numérique et Quantique": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Digital Skills for Youth Program | Innovation, Science and Economic Development Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Digital Technology Cluster | Canada's Digital Technology Cluster": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Douglas College | Cognit.ca | Douglas College": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Douglas Mental Health University Institute | Cognit.ca | Douglas Mental Health University Institute": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Early Stage Startups | Parkdale Centre for Innovation": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"ECO Canada — Digital Skills for Youth | ECO Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"ECO Canada — Environmental Employability Pathways | ECO Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"ECO Canada — Foreign Talent Development | ECO Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"ECO Canada — Science Horizons Youth Internship (SHI) | ECO Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"ECO Canada — Student Work Placement Program | ECO Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"ECO Canada — Youth Employment in Natural Resources YNR | ECO Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"Economic development program for the revitalization of territories — DÉPART | Gouvernement du Québec, Investissement Québec": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"EDC — Account Performance Security Guarantee | Export Development Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"loan"
+],
+"for": []
+},
+"EDC — Export Help Hub | Export Development Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"EDC — Foreign Exchange Facility Guarantee | Export Development Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"loan"
+],
+"for": []
+},
+"EDC — Inclusive Trade Investments Program | Export Development Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"other"
+],
+"for": [
+"black",
+"indigenous",
+"women"
+]
+},
+"EDC — Indigenous Business | Export Development Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"loan",
+"advice"
+],
+"for": [
+"indigenous"
+]
+},
+"EDC — Performance Security Insurance | Export Development Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"EI fishing benefits | Employment and Social Development Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"EI Premium Reduction Program | Employment and Social Development Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"tax"
+],
+"for": []
+},
+"ElevateIP | Innovation, Science and Economic Development Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"ElevateIP — Communitech | Communitech": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"ELLA Ascend | York University": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": [
+"women"
+]
+},
+"ELLA Express | York University": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": [
+"women"
+]
+},
+"eLog Initiative | eLog": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Emily Carr University of Art + Design | Cognit.ca | Emily Carr University of Art + Design": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Employee Training Program | Government of the Northwest Territories, Industry, Tourism and Investment": {
+"where": [
+"nt"
+],
+"national": false,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"Employment Incentives Program | Government of Nova Scotia, Workers' Compensation Board of Nova Scotia": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"wage",
+"loan"
+],
+"for": []
+},
+"Empowering Futures — Student Work Placement Program | Electricity Human Resources Canada (EHRC)": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Enabling Accessibility Fund — Small projects | Employment and Social Development Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Enriched Investment Tax Credit | Government of Prince Edward Island, Innovation PEI": {
+"where": [
+"pe"
+],
+"national": false,
+"kinds": [
+"tax"
+],
+"for": []
+},
+"Entrepreneurial Outreach and Navigation Program — #BeTheDrum | Native Women’s Association of Canada (NWAC)": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": [
+"indigenous",
+"women"
+]
+},
+"Eureka | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"Evol — Consulting Brigade | Evol": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"FACTOR funding for the sound recording industry | Foundation Assisting Canadian Talent on Recordings": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Fanshawe College of Applied Arts & Technology | Cognit.ca | Fanshawe College of Applied Arts & Technology": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Farm Transfer Transition Loans | Farm Credit Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"loan"
+],
+"for": []
+},
+"Fast-Track to Financing Program | Natural Products Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"FCC Women Entrepreneur Program | Farm Credit Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"loan",
+"advice"
+],
+"for": [
+"women"
+]
+},
+"FedDev Ontario — Economic Development Initiative (Southern Ontario) — Not-For-Profit | Federal Economic Development Agency for Southern Ontario": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": [
+"language"
+]
+},
+"FIJE Fund | Centre d'Aide aux Entreprises Haute-Yamaska et région": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"loan"
+],
+"for": [
+"women",
+"youth",
+"newcomer"
+]
+},
+"Filmmaker Assistance Program | National Film Board of Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Financial Performance Data | Innovation, Science et Développement économique Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Financing of Refundable Tax Credits | Gouvernement du Québec, Investissement Québec": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"loan"
+],
+"for": []
+},
+"FinDev Canada Financing and Investment | FinDev Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"loan",
+"other"
+],
+"for": []
+},
+"First Nations and Inuit Employment Integration Program | Gouvernement du Québec, Ministère de l'emploi et de la solidarité sociale": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"First Nations and Inuit Skills Link Program (Not-for-Profit Sector) | Indigenous Services Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": [
+"indigenous"
+]
+},
+"First Nations and Inuit Skills Link Program (Private Sector) | Indigenous Services Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": [
+"indigenous"
+]
+},
+"First Nations and Inuit Summer Work Experience Program | Indigenous Services Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": [
+"indigenous"
+]
+},
+"First Nations University of Canada | Cognit.ca | First Nations University of Canada": {
+"where": [
+"sk"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"First Peoples Economic Growth Fund — Business Contribution Fund | First Peoples Economic Growth Fund Inc.": {
+"where": [
+"mb"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": [
+"indigenous"
+]
+},
+"First Peoples Economic Growth Fund — Business Plan Assistance | First Peoples Economic Growth Fund Inc.": {
+"where": [
+"mb"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": [
+"indigenous"
+]
+},
+"Food and Beverage Financing | Farm Credit Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"loan",
+"advice"
+],
+"for": []
+},
+"FoodTech Next | Canadian Food Innovation Network": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Foothills Medical Centre | Cognit.ca | Foothills Medical Centre": {
+"where": [
+"ab"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Fuel Competition Assistance Program | Government of Saskatchewan, Ministry of Finance": {
+"where": [
+"sk"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Future Fisher Program | Government of Prince Edward Island, Department of Fisheries, Tourism, Sports and Culture": {
+"where": [
+"pe"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"Futurpreneur Canada Black Entrepreneur Startup Program | Futurpreneur Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"loan",
+"advice"
+],
+"for": [
+"black",
+"youth"
+]
+},
+"Futurpreneur Canada Core Entrepreneur Startup Program for Students | Futurpreneur Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"loan",
+"advice"
+],
+"for": [
+"youth"
+]
+},
+"Futurpreneur Canada Core Start-Up Program | Futurpreneur Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"loan",
+"advice"
+],
+"for": [
+"youth"
+]
+},
+"Futurpreneur Canada Indigenous Startup Program (IESP) | Futurpreneur Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"loan",
+"advice"
+],
+"for": [
+"indigenous",
+"youth"
+]
+},
+"Futurpreneur Canada Newcomer Program | Futurpreneur Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"loan",
+"advice"
+],
+"for": [
+"newcomer",
+"youth"
+]
+},
+"Futurpreneur Canada Side Hustle | Futurpreneur Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"loan",
+"advice"
+],
+"for": [
+"youth"
+]
+},
+"Gearing Up — Student Work Placement Program | Mining Industry Human Resources Council": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"General Business Loans | Two Rivers Community Development Centre": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"loan"
+],
+"for": [
+"indigenous"
+]
+},
+"Genome Canada | Genome Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Genomic Applications Partnership Program | Genome Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"George Brown College | Cognit.ca | George Brown College": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Get Youth Working Program | Bowman Employment Services": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"GO Talent | Information and Communications Technology Council": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"GradWorks — Employer Incentive Program | Nova Scotia Community College": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"Grant for Nunavut Employers | Government of Nunavut, Department of Family Services": {
+"where": [
+"nu"
+],
+"national": false,
+"kinds": [
+"grant",
+"wage"
+],
+"for": []
+},
+"Greenhouse Technology Network | Greenhouse Technology Network": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Health Sciences North | Cognit.ca | Health Sciences North": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Horizon Europe | European Commission (EC)": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Horizon Europe — Pillar 2 | Innovation, Science and Economic Development Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"Horticulture Diversification Program | Government of Prince Edward Island, Department of Agriculture": {
+"where": [
+"pe"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Hospital for Sick Children (SickKids) | Cognit.ca | Hospital for Sick Children (SickKids)": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Housing Internship Initiative for First Nations and Inuit Youth | Canada Mortgage and Housing Corporation": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": [
+"indigenous"
+]
+},
+"Humber College Institute of Technology & Advanced Learning | Cognit.ca | Humber College Institute of Technology & Advanced Learning": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Humber River Regional Hospital | Cognit.ca | Humber River Regional Hospital": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Huron University College | Cognit.ca | Huron University College": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Hôpital du Saint-Sacrement | Cognit.ca | Hôpital du Saint-Sacrement": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Hôpital Maisonneuve-Rosemont | Cognit.ca | Hôpital Maisonneuve-Rosemont": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"i.d.e.a. Fund | Innovate Niagara, WEtech Alliance, Innovation Factory, Haltech, TechAlliance, Boundless Accelerator": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"IAC IP Education and Strategy | Innovation Asset Collective (IAC)": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"ICTC — Work Integrated Learning (WIL) Digital | Information and Communications Technology Council": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Impact Canada Challenge Hub | Impact Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Impact Your Business — Start-Up Loans | Impact Atlantic": {
+"where": [
+"nb",
+"nl",
+"ns",
+"pe"
+],
+"national": false,
+"kinds": [
+"loan",
+"advice"
+],
+"for": []
+},
+"Impulsion SME | Gouvernement du Québec, Investissement Québec": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"other"
+],
+"for": []
+},
+"Incentives for medium and heavy-duty zero-emission vehicles Program | Transport Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Indigenous Cannabis Business Fund — Business Planning, Design, and Capital | New Relationship Trust": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": [
+"indigenous"
+]
+},
+"Indigenous Cannabis Business Fund — Community Planning & Engagement | New Relationship Trust": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": [
+"indigenous"
+]
+},
+"Indigenous Employment Training Partnerships Program | Government of Alberta": {
+"where": [
+"ab"
+],
+"national": false,
+"kinds": [
+"grant",
+"wage"
+],
+"for": [
+"indigenous"
+]
+},
+"Indigenous Innovation Initiative | Grand Challenges Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": [
+"indigenous"
+]
+},
+"Indigenous Languages and Cultures Program — Northern Aboriginal Broadcasting | Canadian Heritage": {
+"where": [
+"ab",
+"bc",
+"mb",
+"nl",
+"nt",
+"nu",
+"on",
+"qc",
+"sk",
+"yt"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": [
+"indigenous"
+]
+},
+"Indigenous Wage Subsidy Initiative | Clean Foundation": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Industry Expansion Program | Government of Manitoba": {
+"where": [
+"mb"
+],
+"national": false,
+"kinds": [
+"grant",
+"wage"
+],
+"for": []
+},
+"Innovation and Business Development Fund | Government of Newfoundland and Labrador, Department of Natural Resources and Energy Development": {
+"where": [
+"nl"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Innovation Employment Grant | Government of Alberta, Ministry of Treasury Board and Finance": {
+"where": [
+"ab"
+],
+"national": false,
+"kinds": [
+"tax"
+],
+"for": []
+},
+"Innovation Factory — Support for Startups | Innovation Factory": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Innovation Fund | Government of Prince Edward Island, Innovation PEI": {
+"where": [
+"pe"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Innovative Solutions Canada — Testing stream | Innovation, Science and Economic Development Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"INSAT — Initiative for Sustainable Aviation Technology | Strix": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Institut national de la recherche scientifique | Cognit.ca | Institut national de la recherche scientifique": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"INVEST North Program — Investment — Grow Stream | Government of Ontario, Northern Ontario Heritage Fund Corporation": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"loan",
+"grant"
+],
+"for": []
+},
+"Invest Nova Scotia — Acceleration Initiatives | Government of Nova Scotia, Invest Nova Scotia": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"Invest Nova Scotia — Greenshoots | Government of Nova Scotia, Invest Nova Scotia": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"Invest Nova Scotia — Investment | Government of Nova Scotia, Invest Nova Scotia": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"other"
+],
+"for": []
+},
+"Invest Nova Scotia — Payroll Rebate | Government of Nova Scotia, Invest Nova Scotia": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Invest Ontario | Invest Ontario": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"tax",
+"loan",
+"grant",
+"advice"
+],
+"for": []
+},
+"Invest Ottawa Accelerator Program | Invest Ottawa": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Invest Ottawa — ElevateIP program for Women-owned and Indigenous-owned businesses | Invest Ottawa": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": [
+"indigenous",
+"women"
+]
+},
+"Investment Accelerator Fund | MaRS Discovery District": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"other"
+],
+"for": []
+},
+"Investment Banking — Corporate Finance | Gouvernement du Québec, Société de développement des entreprises culturelles (SODEC)": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"loan",
+"other"
+],
+"for": []
+},
+"IP funding — IAC Grant Program | Innovation Asset Collective (IAC)": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"IPF Pre-Application Training Program for Northern Producers | Whistler Film Festival": {
+"where": [],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"ISC — Acoustic Detection/Classification/Localization/Tracking (DCLT) in a harbour environment | Innovation, Science and Economic Development Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"JACOBB Center for Applied Artificial Intelligence | JACOBB Center for Applied Artificial Intelligence": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"Janeway Children's Health and Rehabilitation Centre | Cognit.ca | Janeway Children's Health and Rehabilitation Centre": {
+"where": [
+"nl"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"JEDI — Indigenous Internship Program | JEDI - Joint Economic Development Initiative": {
+"where": [
+"nb"
+],
+"national": false,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"Jewish General Hospital | Cognit.ca | Jewish General Hospital": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Job integration contract | Gouvernement du Québec, Ministère de l'emploi et de la solidarité sociale": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Jobs for Youth Program | Government of Prince Edward Island": {
+"where": [
+"pe"
+],
+"national": false,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Kakivak Association — Economic Opportunity Fund | Kakivak Association": {
+"where": [
+"nu"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": [
+"indigenous"
+]
+},
+"Kakivak Association — Sivummut Grants to Small Businesses | Kakivak Association": {
+"where": [
+"nu"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": [
+"indigenous"
+]
+},
+"Kenora and Rainy River District Business Accelerator Fund | Northwestern Ontario Innovation Centre": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"King's University College at Western University | Cognit.ca | King's University College at Western University": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Kitikmeot Community Futures | Kitikmeot Community Futures Incorporated": {
+"where": [
+"nu"
+],
+"national": false,
+"kinds": [
+"loan",
+"advice"
+],
+"for": []
+},
+"Kivalliq Business Development Centre | Kivalliq Business Development Centre": {
+"where": [
+"nu"
+],
+"national": false,
+"kinds": [
+"loan",
+"advice"
+],
+"for": []
+},
+"Kwantlen Polytechnic University | Cognit.ca | Kwantlen Polytechnic University": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"La Cité | Cognit.ca | La Cité": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Lab2Market Validate | Lab2Market": {
+"where": [],
+"national": true,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"Labour Force Training | Government of New Brunswick, Working NB": {
+"where": [
+"nb"
+],
+"national": false,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Lakehead University | Cognit.ca | Lakehead University": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Laurentian University | Cognit.ca | Laurentian University": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Lawson Health Research Institute | Cognit.ca | Lawson Health Research Institute": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Livestock Tax Deferral Provision | Agriculture and Agri-Food Canada": {
+"where": [
+"nb",
+"ns",
+"pe",
+"qc"
+],
+"national": false,
+"kinds": [
+"tax"
+],
+"for": []
+},
+"Local Food Infrastructure Fund — Large Scale Projects | Agriculture and Agri-food Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"MacEwan University | Cognit.ca | MacEwan University": {
+"where": [
+"ab"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Magnet — Export Business Portal | Magnet": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Magnet — Outcome Campus Connect | Magnet": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Magnet — Student Work Placement Program | Magnet": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Market Opportunities and Diversification Program | Government of Nova Scotia, Department of Agriculture": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"MaRS Growth Acceleration Program | MaRS Discovery District": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"MaRS Momentum | MaRS Discovery District": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Matching Investment Fund | Canadian Dairy Commission": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"McGill University | Cognit.ca | McGill University": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"McGill University Health Centre | Cognit.ca | McGill University Health Centre": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"McMaster University | Cognit.ca | McMaster University": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"MEDTEQ+ – Femtech | MEDTEQ+ Consortium de recherche et d’innovation en technologies médicales du Québec": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Member directories | Réseau des SADC et CAE": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"Micro Lending Program | UlnooweG Development Group": {
+"where": [
+"nb",
+"nl",
+"ns",
+"pe"
+],
+"national": false,
+"kinds": [
+"loan",
+"advice"
+],
+"for": [
+"indigenous"
+]
+},
+"MicroEntreprendre | MicroEntreprendre": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"loan",
+"advice"
+],
+"for": []
+},
+"Ministerial Initiative Agri-Environmental Compensation | La Financière agricole": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Mitacs Accelerate | Mitacs": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant",
+"advice"
+],
+"for": []
+},
+"Mitacs — Accelerate Entrepreneur | Mitacs": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Mitacs — Business Strategy Internship | Mitacs": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Mohawk College of Applied Arts and Technology | Cognit.ca | Mohawk College of Applied Arts and Technology": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Montfort Hospital | Cognit.ca | Montfort Hospital": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Mount Allison University | Cognit.ca | Mount Allison University": {
+"where": [
+"nb"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Mount Royal University | Cognit.ca | Mount Royal University": {
+"where": [
+"ab"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Mount Saint Vincent University | Cognit.ca | Mount Saint Vincent University": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Mozzarella cheese used in pizza sold in restaurants | Canadian Dairy Commission": {
+"where": [],
+"national": true,
+"kinds": [
+"other"
+],
+"for": []
+},
+"Multi-Species Research and Development Fund | Department of Fisheries, Forestry and Agriculture": {
+"where": [
+"nl"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Music PEI — Microgrants | Music PEI": {
+"where": [
+"pe"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"MUSICACTION | Musicaction": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": [
+"language"
+]
+},
+"Métis Employment Services | Rupertsland Institute": {
+"where": [
+"ab"
+],
+"national": false,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Métis-Dene Development Fund | Métis-Dene Development Fund": {
+"where": [
+"nt"
+],
+"national": false,
+"kinds": [
+"loan",
+"advice"
+],
+"for": []
+},
+"NADF Indigenous Women in Business Program | Nishnawbe Aski Development Fund": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"loan",
+"grant",
+"advice"
+],
+"for": [
+"indigenous",
+"women"
+]
+},
+"NBIF Startup Investment Fund | New Brunswick Innovation Foundation": {
+"where": [
+"nb"
+],
+"national": false,
+"kinds": [
+"other"
+],
+"for": []
+},
+"NBIF Venture Capital Fund | New Brunswick Innovation Foundation": {
+"where": [
+"nb"
+],
+"national": false,
+"kinds": [
+"other"
+],
+"for": []
+},
+"New Ventures BC Competition | Government of British Columbia, New Ventures BC": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"NGen — AI for Manufacturing Challenge | GIC - Global Innovation Clusters, NGen Cluster - Next Generation": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"NGO Stabilization Fund | Government of Northwest Territories": {
+"where": [
+"nt"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Nipissing University | Cognit.ca | Nipissing University": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NorQuest College | Cognit.ca | NorQuest College": {
+"where": [
+"ab"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"North York General Hospital | Cognit.ca | North York General Hospital": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Northern Ontario Development Program — Youth Internships — Not-for-Profit | Federal Economic Development Agency for Northern Ontario": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"Northwest Territories Nominee Program — Employer Support | Government of the Northwest Territories": {
+"where": [
+"nt"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Northwest Territories Tourism Training Fund | Northwest Territories, Tourism and Parks": {
+"where": [
+"nt"
+],
+"national": false,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Nova Scotia Seafood Innovation and Technology Adoption Program — Infrastructure | Perennia Food and Agriculture Inc.": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Nova Scotia Seafood Innovation and Technology Adoption Program — Innovation | Perennia Food and Agriculture Inc.": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"NRC IRAP Advisory Services | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC IRAP Clean Technology program | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"NRC IRAP Financial Assistance | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"NRC IRAP Support for Intellectual Property | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"NRC IRAP Youth Employment Program | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"NRC — Advanced Electronics and Photonics Research Centre | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Advanced, non-linear optical imaging and microscopy (CARSLab) | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Aerospace Manufacturing Technologies Centre | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Aerospace Research Centre | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Aluminium Technology Centre | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Aquatic and Crop Resource Development Research Centre | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Automotive and Surface Transportation | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Canadian Astronomy Data Centre - Research Facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Canadian Centre for Housing Technology | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Canadian Photonics Fabrication Centre | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Cell Culture Pilot Plant | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Challenge programs | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"NRC — Civil infrastructure and related structures testing facilities | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Climatic testing facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Coastal Wave Basin - Research Facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Compression and tension testing facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Construction Research Centre | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Data Analytics Centre research facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Energy, Mining and Environment Research Centre | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Fire safety testing facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Heavy structural dynamics lab research facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Heavy vehicle tilt research facilities | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — High-discharge Flume - Research Facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Human Health Therapeutics Research Centre | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Hygrothermal performance of buildings testing facilities | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Ice Tank - 21 m Research Facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Ice Tank - 90 m Research Facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Imaging, fluorescence and microscopy | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Indoor environment testing research facilities | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Large Area Basin - Research Facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Large Wave Flume - Research Facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Laser processing and surface modification facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Manufacturing and Automotive Innovation Hub research facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Marine research station | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Material emissions testing facilities | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Medical device facilities | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Medical Devices Research Centre | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Metrology Research Centre | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Microbial fermentation pilot plant facility research facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Multidirectional Wave Basin - Research Facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Nanotubes production research facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Ocean, Coastal and River Engineering Research Centre | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Offshore Engineering Basin — Research Facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Plant growth research facilities | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Preclinical in vivo facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Printable Electronics - Ottawa research facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Quantum and Nanotechnologies Research Centre | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Rail vehicle impact ramp | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Refrigerated material test laboratory (Cold test labs) Research Facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Research Aircraft Fleet | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Reverberant Acoustic Chamber - Research Facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Steel Wave Flume - Research Facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Structural Full-scale Aerospace - Testing Facilities | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Towing tank research facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Wheel bearing and brake testing facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Wind tunnel testing facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NRC — Zebrafish research facility | National Research Council Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"NSCAD University | Cognit.ca | NSCAD University": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Nunavummi Nangminiqaqtunik Ikajuuti Procurement | Government of Nunavut, Department of Economic Development and Transportation": {
+"where": [
+"nu"
+],
+"national": false,
+"kinds": [
+"other"
+],
+"for": []
+},
+"Nunavut Filmmakers Funding — Short Film Fund | Nunavut Film Development Corporation": {
+"where": [
+"nu"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"Nunavut Mine Training Fund | Government of Nunavut": {
+"where": [
+"nu"
+],
+"national": false,
+"kinds": [
+"grant",
+"wage"
+],
+"for": []
+},
+"Nutrition North Canada retail subsidy program | Crown-Indigenous Relations and Northern Affairs Canada": {
+"where": [
+"ab",
+"bc",
+"mb",
+"nl",
+"nt",
+"nu",
+"on",
+"qc",
+"sk",
+"yt"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"NWT Business Incentive Policy | Government of the Northwest Territories, Department of Industry, Tourism and Investment": {
+"where": [
+"nt"
+],
+"national": false,
+"kinds": [
+"other"
+],
+"for": []
+},
+"OCAD University | Cognit.ca | OCAD University": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Ocean Supercluster | Canada's Ocean Supercluster": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Ontario Arts Council (OAC) | Ontario Arts Council (OAC)": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Ontario Creates Magazine Fund — Diversity Enhancement Stream | Ontario Creates, Government of Ontario": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": [
+"black",
+"language"
+]
+},
+"Ontario Job Creation Partnerships | Government of Ontario, Ministry of Labour, Training and Skills Development": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"grant",
+"wage"
+],
+"for": []
+},
+"Ontario Junior Exploration Program | Government of Ontario, Ministry of Northern Development, Mines, Natural Resources and Forestry": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"OVIN — TalentEdge Fellowship | Ontario Vehicle Innovation Network (OVIN)": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"OVIN — TalentEdge Internship | Ontario Vehicle Innovation Network (OVIN)": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"PacifiCan — Economic Development Initiative | Pacific Economic Development Canada": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": [
+"language"
+]
+},
+"PacifiCan — Francophone economic development in British Columbia | Pacific Economic Development Canada": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": [
+"language"
+]
+},
+"PacifiCan — Regional Economic Growth through Innovation — Business Scale-Up and Productivity | Pacific Economic Development Canada": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"loan"
+],
+"for": []
+},
+"Paid Sick Leave Rebate | Government of Yukon, Department of Economic Development": {
+"where": [
+"yt"
+],
+"national": false,
+"kinds": [
+"grant",
+"wage"
+],
+"for": []
+},
+"Parkdale Centre for Innovation — Women Founders Stream | Parkdale Centre for Innovation": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": [
+"women"
+]
+},
+"PARO BIZCamps | PARO Centre for Women’s Enterprise": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": [
+"women"
+]
+},
+"PARO Services | PARO Centre for Women's Enterprise": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": [
+"women"
+]
+},
+"Pathway Job matching | Government of Newfoundland and Labrador, Department of Immigration, Population Growth and Skills": {
+"where": [
+"nl"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"People & Talent Program — Indigenous Workforce Development Stream | Government of Ontario, Northern Ontario Heritage Fund Corporation": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"grant",
+"wage"
+],
+"for": []
+},
+"People & Talent Program — Workforce Development Stream | Government of Ontario, Northern Ontario Heritage Fund Corporation": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"Planning New Opportunities Program | Government of Nova Scotia, Department of Agriculture": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"PME MTL – Subsidies to support social economy initiatives | PME MTL": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"PME MTL – Young Business | PME MTL": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"PME MTL — Funds for Retail businesses | PME MTL": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Poultry and Egg On-Farm Investment Program — Stream 1 | Agriculture and Agri-Food Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Poultry and Egg On-Farm Investment Program — Stream 2 | Agriculture and Agri-Food Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": [
+"youth"
+]
+},
+"PrairiesCan — Economic Development Initiative | Prairies Economic Development Canada": {
+"where": [
+"ab",
+"mb",
+"sk"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": [
+"language"
+]
+},
+"PrairiesCan — Entrepreneurs with Disabilities | Prairies Economic Development Canada": {
+"where": [
+"ab",
+"mb",
+"sk"
+],
+"national": false,
+"kinds": [
+"loan",
+"advice"
+],
+"for": [
+"disability"
+]
+},
+"PrairiesCan — Francophone economic development in the Prairie provinces | Prairies Economic Development Canada": {
+"where": [
+"ab",
+"mb",
+"sk"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": [
+"language"
+]
+},
+"PrairiesCan — Regional Economic Growth through Innovation — Business Scale-Up and Productivity | Prairies Economic Development Canada": {
+"where": [
+"ab",
+"mb",
+"sk"
+],
+"national": false,
+"kinds": [
+"loan"
+],
+"for": []
+},
+"Private Sector Inuktut Support Program | Government of Nunavut": {
+"where": [
+"nu"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Production program — English market budgets of $3.5M+ | Telefilm Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"loan",
+"other"
+],
+"for": []
+},
+"Production program — English market budgets under $3.5M | Telefilm Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant",
+"other"
+],
+"for": []
+},
+"Production program — French market budgets $3.5M+ | Telefilm Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"loan",
+"other"
+],
+"for": []
+},
+"Production program — French market budgets under $3.5M | Telefilm Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant",
+"other"
+],
+"for": []
+},
+"Production program — Indigenous stream | Telefilm Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant",
+"other"
+],
+"for": [
+"indigenous"
+]
+},
+"Program Supporting the Development of Tourist Attractions — Stream 2 | Gouvernement du Québec, Investissement Québec": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"loan"
+],
+"for": []
+},
+"Project Financing | Gouvernement du Québec, Investissement Québec": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"loan",
+"other"
+],
+"for": []
+},
+"Proof-of-Concept Program | Natural Products Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Prosper NWT — Standby Letters of Credit | Government of the Northwest Territories, Prosper NWT": {
+"where": [
+"nt"
+],
+"national": false,
+"kinds": [
+"loan"
+],
+"for": []
+},
+"Protein Industries Canada — Technology projects | Protein Industries Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"PSO Large companies | CRTIM Metal Transformation Research and Innovation Consortium": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"PSO SME | CRITM Metal Transformation Research and Innovation Consortium": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Quebec Fisheries Fund — Science partnerships | Fisheries and Oceans Canada": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Quebec International — International recruiting | Québec International": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Queen's University | Cognit.ca | Queen's University": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Racialized and Indigenous Supports for Entrepreneurs (RAISE) | Government of Ontario": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": [
+"black",
+"indigenous"
+]
+},
+"Redeemer University | Cognit.ca | Redeemer University": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"REGI — Regional Innovation Ecosystems | Federal Economic Development Agency for Northern Ontario": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": [
+"women"
+]
+},
+"Regional Development Fund — Community Capacity Building | Government of Newfoundland and Labrador, Department of Industry, Energy and Technology": {
+"where": [
+"nl"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Regional Development Fund — Regional Development Program | Government of Newfoundland and Labrador, Department of Industry, Energy and Technology": {
+"where": [
+"nl"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Regional Economic Growth Through Innovation & Southern Ontario Prosperity Program — Indigenous | Federal Economic Development Agency for Southern Ontario": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": [
+"indigenous"
+]
+},
+"Regional Economic Growth Through Innovation & Southern Ontario Prosperity Program — Not-for-profit organizations | Federal Economic Development Agency for Southern Ontario": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Renison University College | Cognit.ca | Renison University College": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Research Facilities Navigator | Canada Foundation for Innovation": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Rhyze Up! | Boundless Accelerator": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": [
+"women"
+]
+},
+"Riipen — Future Path | Riipen": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Riipen — Level UP | Riipen": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Rise — Small Business Lending | Rise": {
+"where": [],
+"national": false,
+"kinds": [
+"loan"
+],
+"for": [
+"disability"
+]
+},
+"Rise — Youth Small Business Program | Rise": {
+"where": [],
+"national": false,
+"kinds": [
+"loan",
+"advice"
+],
+"for": [
+"youth"
+]
+},
+"Royal Alexandra Hospital | Cognit.ca | Royal Alexandra Hospital": {
+"where": [
+"ab"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Royal Jubilee Hospital | Cognit.ca | Royal Jubilee Hospital": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Royal Military College | Cognit.ca | Royal Military College": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Royal Roads University | Cognit.ca | Royal Roads University": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Royal Victoria Hospital | Cognit.ca | McGill University Health Centre": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Rural Innovation Fund | Northwestern Ontario Innovation Centre": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Rural Transit Solutions Fund — Planning and Design Projects Stream | Infrastructure Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Ryerson University | Cognit.ca | Ryerson University": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"SADC + CAE Services | Réseau des SADC et CAE": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"loan",
+"advice"
+],
+"for": []
+},
+"Saint Mary's University | Cognit.ca | Saint Mary's University": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Saint Paul University | Cognit.ca | Saint Paul University": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Saskatchewan Value-added Agriculture Incentive | Government of Saskatchewan": {
+"where": [
+"sk"
+],
+"national": false,
+"kinds": [
+"tax"
+],
+"for": []
+},
+"Sector Council Program | Government of Manitoba": {
+"where": [
+"mb"
+],
+"national": false,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"Self-Employ PEI | Government of Prince Edward Island, SkillsPEI": {
+"where": [
+"pe"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Self-Employment Benefit — Workforce Expansion | Government of New Brunswick, Department of Post-Secondary Education, Training and Labour": {
+"where": [
+"nb"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"Self-Employment Program | Government of the Northwest Territories, Department of Education, Culture and Employment": {
+"where": [
+"nt"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"Self-Employment Program (Nova Scotia) | Government of Nova Scotia, Employment Nova Scotia": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"Selkirk College | Cognit.ca | Selkirk College": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Seneca College of Applied Arts and Technology | Cognit.ca | Seneca College of Applied Arts and Technology": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Sheridan College Institute of Technology and Advanced Learning | Cognit.ca | Sheridan College Institute of Technology and Advanced Learning": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Shriners Hospital for Children | Cognit.ca | Shriners Hospital for Children": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Simon Fraser University | Cognit.ca | Simon Fraser University": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Sinai Health System | Cognit.ca | Sinai Health System": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"SOCCA — Support and coaching | Native Commercial Credit Corporation": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"loan",
+"advice"
+],
+"for": [
+"indigenous"
+]
+},
+"SOCCA — Term loan for Indigenous businesses | Native Commercial Credit Corporation": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"loan"
+],
+"for": [
+"indigenous"
+]
+},
+"Société de Développement économique de la Colombie-Britanique | Government of British Columbia, Société de développement économique de la Colombie-Britannique": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": [
+"language"
+]
+},
+"Solutions for Small Business — Direct Mail Savings | Canada Post": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Solutions for Small Business — Shipping Discounts | Canada Post": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Southwestern Ontario Development Fund — Business project grants | Government of Ontario, Ministry of Economic Development, Job Creation and Trade": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"Southwestern Ontario Development Fund — Business project loans | Government of Ontario, Ministry of Economic Development, Job Creation and Trade": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"loan",
+"advice"
+],
+"for": []
+},
+"Space Technology Development Program | Canadian Space Agency": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Special Milk Class Permit Program | Canadian Dairy Commission": {
+"where": [],
+"national": true,
+"kinds": [
+"other"
+],
+"for": []
+},
+"St. Boniface Hospital | Cognit.ca | St. Boniface Hospital": {
+"where": [
+"mb"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"St. Francis Xavier University | Cognit.ca | St. Francis Xavier University": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"St. Jerome's University | Cognit.ca | St. Jerome's University": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"St. Joseph's Health Centre | Cognit.ca | St. Joseph's Health Centre": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"St. Mary's Hospital Center | Cognit.ca | St. Mary's Hospital Center": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"St. Michael's Hospital | Cognit.ca | St. Michael's Hospital": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"St. Thomas More College | Cognit.ca | St. Thomas More College": {
+"where": [
+"sk"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"St. Thomas University | Cognit.ca | St. Thomas University": {
+"where": [
+"nb"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Staffing UP | Government of Yukon": {
+"where": [
+"yt"
+],
+"national": false,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"START Program | Government of Nova Scotia, Employment Nova Scotia": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"StartAéro 360° | Aéro Montreal": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"Starter Company Plus | Government of Ontario, Ministry of Economic Development, Job Creation and Trade": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"Strategic Energy Management for Industry (SEMI) | Government of Alberta, Emissions Reduction Alberta": {
+"where": [
+"ab"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"Student Entrepreneurship | Government of New Brunswick, Department of Post-Secondary Education, Training and Labour": {
+"where": [
+"nb"
+],
+"national": false,
+"kinds": [
+"loan"
+],
+"for": [
+"youth"
+]
+},
+"Student Work Placement Program | Employment and Social Development Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Summer Company | Government of Ontario, Ministry of Economic Development, Job Creation and Trade": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": [
+"youth"
+]
+},
+"Sunnybrook Health Sciences Centre | Cognit.ca | Sunnybrook Health Sciences Centre": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Support for Entrepreneurs and Economic Development (SEED) — Sector Support Capital Expansion Incentive | Government of the Northwest Territories, Department of Industry, Tourism and Investment": {
+"where": [
+"nt"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Supported Employment | Government of Ontario, Ontario Ministry of Colleges and University": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"Sustainable New Agri-Food Products & Productivity Program — Clean Tech in Agri-Food | Rural Agri-Innovation Network (RAIN)": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Sustainable New Agri-Food Products & Productivity Program — New Products | Rural Agri-Innovation Network (RAIN)": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Sustainable New Agri-Food Products & Productivity Program — Productivity Enhancement | Rural Agri-Innovation Network (RAIN)": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"TACC Business Equity Program | Tale'awtxw Aboriginal Capital Corporation": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": [
+"indigenous"
+]
+},
+"TACC Conventional Loan | Tale'awtxw Aboriginal Capital Corporation": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"loan"
+],
+"for": [
+"indigenous"
+]
+},
+"TACC First Citizens Fund (FCF) Loan | Tale'awtxw Aboriginal Capital Corporation": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"loan"
+],
+"for": [
+"indigenous"
+]
+},
+"TACC New Relationship Trust (NRT) Community Equity Match Grant | Tale'awtxw Aboriginal Capital Corporation": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": [
+"indigenous"
+]
+},
+"TACC New Relationship Trust (NRT) Entrepreneur Equity Match Grant | Tale'awtxw Aboriginal Capital Corporation": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": [
+"indigenous"
+]
+},
+"Talent to Watch program | Telefilm Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Targeted Labour Market Program | Government of Nunavut": {
+"where": [
+"nu"
+],
+"national": false,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"Tax credit for an on-the-job training period | Gouvernement du Québec, Revenu Québec": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"tax",
+"wage"
+],
+"for": []
+},
+"Tax credit for design in Quebec — External consultant | Gouvernement du Québec, Revenu Québec": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"tax"
+],
+"for": []
+},
+"TECHNATION — Career Ready Program | TECHNATION": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Technology Access Centres (TAC) | Tech-Access Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Tecumseh — Loan Program | Tecumseh Community Development Corporation": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"loan",
+"other"
+],
+"for": [
+"indigenous"
+]
+},
+"Telefilm Canada — Marketing program | Telefilm Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"loan"
+],
+"for": []
+},
+"The King's University | Cognit.ca | The King's University": {
+"where": [
+"ab"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"The Learning Fund — Nunavut | Nunavut Film Development Corporation": {
+"where": [
+"nu"
+],
+"national": false,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"The Research Institute of the McGill University Health Centre | Cognit.ca | Research Institute of the McGill University Health Centre": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Thompson Rivers University | Cognit.ca | Thompson Rivers University": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Tom Baker Cancer Centre | Cognit.ca | Tom Baker Cancer Centre": {
+"where": [
+"ab"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Tourism Digital Assistance Program | Government of Nova Scotia, Tourism Nova Scotia": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"grant",
+"advice"
+],
+"for": []
+},
+"Trade Commissioner Service | Global Affairs Canada, Trade Commissioner Service": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Trade Data Online | Innovation, Science et Développement économique Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Training-on-the-job program | Government of Alberta, Workers' Compensation Board": {
+"where": [
+"ab"
+],
+"national": false,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"Trent University | Cognit.ca | Trent University": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Trinity Western University | Cognit.ca | Trinity Western University": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"University College of the North | Cognit.ca | University College of the North": {
+"where": [
+"mb"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"University Health Network | Cognit.ca | University Health Network": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"University of Guelph | Cognit.ca | University of Guelph": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"University of King's College | Cognit.ca | University of King's College": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"University of St. Michael's College | Cognit.ca | University of St. Michael's College": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Université de Saint-Boniface | Cognit.ca | Université de Saint-Boniface": {
+"where": [
+"mb"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Université Sainte-Anne | Cognit.ca | Université Sainte-Anne": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Université TÉLUQ | Cognit.ca | Université TÉLUQ": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Vanier College | Cognit.ca | Vanier College": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Venture for Canada — Internship Program | Venture for Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Victoria University, Toronto | Cognit.ca | Victoria University, Toronto": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Waste Heat Recovery — Stream 2: Infrastructure implementation | Gouvernement du Québec, Ministère de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Waubetek — Aboriginal Business Financing Program | Waubetek Business Development Corporation": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": [
+"indigenous"
+]
+},
+"Web Presence Assistance | Government of Prince Edward Island, Innovation PEI": {
+"where": [
+"pe"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"WeBC — Business Loans for Women | WeBC": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"loan",
+"advice"
+],
+"for": [
+"women"
+]
+},
+"WeBC — Business Loans for Youth | WeBC": {
+"where": [
+"bc"
+],
+"national": false,
+"kinds": [
+"loan",
+"advice"
+],
+"for": [
+"women",
+"youth"
+]
+},
+"WeMB — Advice | WeMB": {
+"where": [
+"mb"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": [
+"women"
+]
+},
+"WeMB — WeMicro Loans | WeMB": {
+"where": [
+"mb"
+],
+"national": false,
+"kinds": [
+"loan"
+],
+"for": [
+"women"
+]
+},
+"WeMB — WeTech Loans | WeMB": {
+"where": [
+"mb"
+],
+"national": false,
+"kinds": [
+"loan",
+"advice"
+],
+"for": [
+"women"
+]
+},
+"WeMB — WeWork Loans | WeMB": {
+"where": [
+"mb"
+],
+"national": false,
+"kinds": [
+"loan"
+],
+"for": [
+"women"
+]
+},
+"WESK — Learn | Government of Saskatchewan, Women Entrepreneurs Saskatchewan": {
+"where": [
+"sk"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": [
+"women"
+]
+},
+"Western University | Cognit.ca | Western University": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Wildlife Damage Compensation Program | Government of New Brunswick, Department of Agriculture, Aquaculture and Fisheries": {
+"where": [
+"nb"
+],
+"national": false,
+"kinds": [
+"grant"
+],
+"for": []
+},
+"Wilfrid Laurier University | Cognit.ca | Wilfrid Laurier University": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"William Osler Health System | Cognit.ca | William Osler Health System": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"WILWorks program — Student Work Placement Program | EMC - Excellence in Manufacturing Consortium": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"WILWorks program — Youth in Manufacturing | EMC - Excellence in Manufacturing Consortium": {
+"where": [
+"nb",
+"nl",
+"ns",
+"pe"
+],
+"national": false,
+"kinds": [
+"wage",
+"grant",
+"advice"
+],
+"for": []
+},
+"Women Entrepreneurship Knowledge Hub | Women Entrepreneurship Knowledge Hub": {
+"where": [],
+"national": true,
+"kinds": [
+"advice"
+],
+"for": [
+"women"
+]
+},
+"Women's College Hospital | Cognit.ca | Women's College Hospital": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Women's College Research Institute | Cognit.ca | Women's College Research Institute": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Work-Sharing program | Employment and Social Development Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"Workforce Training and Employment — Employment Assistance Services | Government of Manitoba, Economic Development, Investment, Trade and Natural Resources": {
+"where": [
+"mb"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Workforce Training and Employment — Employment Partnerships | Government of Manitoba, Economic Development, Investment, Trade and Natural Resources": {
+"where": [
+"mb"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Workforce Training and Employment — Labour Market Partnerships | Government of Manitoba, Economic Development, Investment, Trade and Natural Resources": {
+"where": [
+"mb"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Workforce Training and Employment — Research and Innovation | Government of Manitoba, Economic Development, Investment, Trade and Natural Resources": {
+"where": [
+"mb"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Workforce training measure | Gouvernement du Québec, Ministère de l'emploi et de la solidarité sociale": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Workplace Education Initiative | Government of Nova Scotia, Labour and Advanced Education": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Workplace Innovation and Productivity Skills Incentive | Government of Nova Scotia, Labour and Advanced Education": {
+"where": [
+"ns"
+],
+"national": false,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"York University | Cognit.ca | York University": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Young Canada Works at Building Careers in English and French | Fédération de la jeunesse canadienne-française": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Youth Employment and Skills Program | Agriculture and Agri-Food Canada": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Youth Employment and Skills Strategy | Employment and Social Development Canad": {
+"where": [],
+"national": true,
+"kinds": [
+"wage",
+"grant"
+],
+"for": []
+},
+"Yukon Youth Conservation Corps | Government of Yukon": {
+"where": [
+"yt"
+],
+"national": false,
+"kinds": [
+"wage"
+],
+"for": []
+},
+"YWCA Hamilton | YWCA Hamilton": {
+"where": [
+"on"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": [
+"women"
+]
+},
+"École de technologie supérieure | Cognit.ca | École de technologie supérieure": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"École nationale d'administration publique | Cognit.ca | École nationale d'administration publique": {
+"where": [
+"qc"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": []
+},
+"Êtes-vous business? | Employment and Social Development Canada, Conseil économique et coopératif de la Saskatchewan": {
+"where": [
+"sk"
+],
+"national": false,
+"kinds": [
+"advice"
+],
+"for": [
+"language"
+]
+}
+}

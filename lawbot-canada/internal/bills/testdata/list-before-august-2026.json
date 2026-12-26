@@ -1,0 +1,15 @@
+[
+ {
+  "_source": "The list as it was before August 2026. BillNumberFormatted and CurrentStatusEn are reported (github.com/nolandruid/billwatch pull 38); the other names are from memory and not confirmed.",
+  "BillId": 1,
+  "BillNumberFormatted": "C-1",
+  "ParlSessionCode": "44-1",
+  "LongTitleEn": "An Act respecting the administration of oaths of office",
+  "ShortTitleEn": "",
+  "CurrentStatusEn": "Introduced as pro forma bill",
+  "SponsorEn": "Right Hon. Justin Trudeau",
+  "BillTypeEn": "House Government Bill",
+  "PassedHouseFirstReadingDateTime": "2021-11-23T10:05:12.437",
+  "LatestActivityDateTime": "2021-11-23T10:05:12.437"
+ }
+]

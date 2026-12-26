@@ -1,0 +1,956 @@
+{
+ "act:A-10.6": {
+  "plain": "Approves a 1929 agreement that handed control of Crown lands, mines, minerals and water resources to Alberta, so the province would stand on equal footing with the original provinces. This is a historical Act from 1930.",
+  "who": "Alberta and the federal government",
+  "points": [
+   "Parliament approved the agreement set out in the schedule (s. 2).",
+   "Alberta also gets any further rights needed to match those later given to Saskatchewan on a similar subject (s. 2)."
+  ]
+ },
+ "act:A-11.7": {
+  "plain": "Changed several federal laws in 2001 to fight terrorism. It amended the Criminal Code, the Official Secrets Act, the Canada Evidence Act, the money laundering law and others, and set up measures on the registration of charities. Its preamble describes terrorism as a serious threat to security, political institutions and the economy.",
+  "who": "People suspected of terrorism links, registered charities, police, security agencies and courts",
+  "points": [
+   "A committee of Parliament had to undertake a full review of the Act within three years after royal assent (s. 145).",
+   "Parts of the Act amended other statutes, including the Criminal Code (s. 2 to 23)."
+  ]
+ },
+ "act:A-11.9": {
+  "plain": "Lets the federal government lend money to apprentices registered in eligible trades, to help them while they complete their training. It covers how loans are agreed to, when interest and payments stop or pause, what happens if a borrower dies or becomes severely disabled, and penalties for lying on applications.",
+  "who": "Registered apprentices, training providers, provinces and loan service providers",
+  "points": [
+   "The Minister of Employment and Social Development may make loan agreements with eligible apprentices in eligible trades (s. 4).",
+   "No interest is payable on apprentice loans beginning on April 1, 2023 (s. 8).",
+   "The borrower's obligations end on death (s. 9) or on severe permanent disability that prevents repayment for good (s. 10).",
+   "Knowingly making a false statement is an offence with a fine of up to $1,000 on summary conviction (s. 19)."
+  ]
+ },
+ "act:A-14": {
+  "plain": "Lets the federal government invest in and financially help Atlantic fishing businesses so they can be reorganized. The goal is fisheries that are viable, competitive and privately owned. It covers Quebec and the four Atlantic provinces, including the harvesting, processing and marketing of fish. It includes loans, guarantees and share investments.",
+  "who": "Fishing and fish processing businesses in Quebec and Atlantic Canada",
+  "points": [
+   "The Minister may acquire, hold or sell shares and other securities of a fishery enterprise (s. 4).",
+   "The Minister may give contributions or loans to fishery enterprises (s. 5).",
+   "Loan guarantees outstanding at any one time cannot exceed one hundred million dollars (s. 6).",
+   "A yearly report on the Act must be tabled in Parliament (s. 8)."
+  ]
+ },
+ "act:A-17": {
+  "plain": "Sets up the office of the Auditor General of Canada, who checks the federal government's accounts and reports to the House of Commons. It also creates a Commissioner of the Environment and Sustainable Development, who monitors how federal bodies are progressing toward sustainable development goals.",
+  "who": "Federal departments, designated entities, Crown corporations, Parliament and taxpayers",
+  "points": [
+   "The Auditor General is appointed for a 10-year term after consultation and approval by the Senate and House of Commons (s. 3).",
+   "The Auditor General reports yearly to the House of Commons and may make up to three additional reports (s. 7).",
+   "The office is generally entitled to free access to information needed for its work (s. 13).",
+   "A Commissioner of the Environment and Sustainable Development reports directly to the Auditor General (s. 15.1)."
+  ]
+ },
+ "act:A-2": {
+  "plain": "Controls aviation in Canada. It makes the Minister responsible for developing and regulating aeronautics, and covers licences and other aviation documents, airport security and screening, airspace restrictions, offences and penalties. It applies to people and aircraft in Canada, and to some Canadian aircraft and document holders abroad.",
+  "who": "Pilots, airlines, airport operators, passengers and anyone using Canadian airspace",
+  "points": [
+   "The Minister is responsible for the development and regulation of aeronautics (s. 4.2).",
+   "Flights can be banned or restricted over any area for aviation safety, security or public protection (s. 5.1).",
+   "A person who must be screened cannot board or enter restricted areas without allowing the screening (s. 4.85).",
+   "Regulations can set maximum violation penalties of up to $150,000 for individuals and $1,500,000 for corporations (s. 7.6)."
+  ]
+ },
+ "act:B-1.5": {
+  "plain": "Protects the Bank for International Settlements in Canada. The Bank and property held for it are shielded from certain government measures and from civil lawsuits, although the federal cabinet can lift that protection in some cases. It is narrow in scope.",
+  "who": "The Bank for International Settlements and anyone seeking to sue it",
+  "points": [
+   "The Bank and its property are exempt from measures listed in the Protocol ratified by Canada in 1938 (s. 2).",
+   "Courts have no jurisdiction over the Bank in civil proceedings, and its property cannot be attached or seized (s. 3).",
+   "Cabinet may remove these protections for national security, international affairs or international obligations (s. 4)."
+  ]
+ },
+ "act:B-9.856": {
+  "plain": "Put parts of the March 19, 2007 federal budget into law. It changed income tax, excise, goods and services tax and fiscal arrangement rules, enacted the Tax-back Guarantee Act, and authorized many one-time payments to provinces, trusts and other recipients. The Act is a mix of tax changes and spending measures from that year, so most of its effect is found in the laws it amended.",
+  "who": "Taxpayers, provinces, territories and recipients of the listed payments",
+  "points": [
+   "Ontario could receive $250,000,000 to help move to a single corporate tax administration (s. 58).",
+   "Enacts the Tax-back Guarantee Act (s. 60).",
+   "Authorizes up to $1,519,000,000 to a trust for provincial and territorial projects reducing greenhouse gases and air pollutants (s. 125).",
+   "Authorizes up to $300,000,000 to a trust supporting human papillomavirus immunization (s. 127)."
+  ]
+ },
+ "act:C-10.1": {
+  "plain": "Gives Canada a prize court and prize law, the wartime rules for deciding what happens to captured ships, aircraft and goods. The Federal Court hears these cases. This is a narrow Act that carries over older law.",
+  "who": "Owners of captured ships, aircraft or goods, and the Federal Court",
+  "points": [
+   "The Federal Court has jurisdiction over all matters of prize in Canada (s. 3).",
+   "The Court decides on captures and seizures made under Canada's authority and can condemn enemy property (s. 5).",
+   "Claims for retaking property from an enemy need the Attorney General's consent (s. 6)."
+  ]
+ },
+ "act:C-10.14": {
+  "plain": "Gives the force of law to a tax convention between Canada and Serbia, with its protocol. The convention aims to avoid double taxation of income and capital. It entered into force on October 31, 2013. Where Canadian law conflicts with the convention, the convention usually prevails, with one exception for tax convention interpretation rules.",
+  "who": "Residents of Canada or Serbia with income or capital taxable in both",
+  "points": [
+   "The convention is approved and has the force of law while it remains in force (s. 3).",
+   "The Act and convention generally override other laws, but the Income Tax Conventions Interpretation Act prevails over the convention (s. 4).",
+   "The Minister of National Revenue may make regulations to carry out the convention (s. 5)."
+  ]
+ },
+ "act:C-11": {
+  "plain": "Provides for managing Canada's water resources, including research, planning and programs with the provinces. It also deals with water pollution by allowing water quality management areas where dumping waste is restricted. Its preamble says demands on water and pollution are growing concerns. Much of the work is meant to happen through federal-provincial agreements.",
+  "who": "Federal and provincial governments, and anyone discharging waste into designated waters",
+  "points": [
+   "The Minister may sign agreements with provinces to manage waters of significant national interest (s. 5).",
+   "The Minister may conduct research, collect data and keep inventories on water resources (s. 7).",
+   "In designated water quality management areas, depositing waste is banned except under prescribed conditions (s. 9).",
+   "Breaking that ban carries a fine of up to five thousand dollars per offence on summary conviction (s. 30)."
+  ]
+ },
+ "act:C-11.1": {
+  "plain": "Carried out the 1993 Canada-Yukon Oil and Gas Accord, which moved administration and control of oil and gas to Yukon. It amended related federal laws and set rules to protect existing interests and pending applications during the transfer. Yukon laws apply to existing federal interests from the transfer date, and the two governments share responsibility for certain claims.",
+  "who": "Yukon, the federal government and holders of oil and gas rights in Yukon",
+  "points": [
+   "Existing federal oil and gas interests stay in effect after the transfer date until they expire, are cancelled or surrendered (s. 20).",
+   "Yukon laws giving access rights must send surface disputes to access orders of the Yukon Surface Rights Board (s. 21).",
+   "Yukon and Canada must indemnify each other for certain damage claims about operating Yukon oil and gas laws (s. 25)."
+  ]
+ },
+ "act:C-12.3": {
+  "plain": "Declares basic human rights and freedoms in Canada, such as life, liberty, security of the person and enjoyment of property, without discrimination by race, national origin, colour, religion or sex. Federal laws must be read so they do not take those rights away, unless Parliament expressly says otherwise.",
+  "who": "Everyone in Canada, in matters under federal law",
+  "points": [
+   "Recognizes rights and freedoms including due process of law for life, liberty, security and property (s. 1).",
+   "Federal laws apply subject to these rights unless an Act says it operates despite the Bill of Rights (s. 2).",
+   "The Minister of Justice must examine government bills and regulations for inconsistencies with these rights (s. 3).",
+   "Rights not listed in the Bill are not taken away by it (s. 5)."
+  ]
+ },
+ "act:C-13": {
+  "plain": "Creates the Canadian Centre for Occupational Health and Safety, a national body that studies and promotes workplace health and safety. Its governing council brings together federal, provincial and territorial governments with worker and employer representatives. The Centre gathers and shares information, supports research and gives advice to help improve workplaces.",
+  "who": "Workers, employers, unions and governments",
+  "points": [
+   "The Centre is a corporation governed by a Council appointed by the Governor in Council (s. 4).",
+   "Its objects include promoting workplace health and safety and the physical and mental health of working people (s. 5).",
+   "The Centre may sponsor research, collect and share information and give advice (s. 6).",
+   "An executive board includes the President and at least six governors elected by the Council's governors (s. 14)."
+  ]
+ },
+ "act:C-19.3": {
+  "plain": "Requires Canada to set national targets for cutting greenhouse gas emissions, with a goal of net-zero emissions by 2050. The government must publish plans and progress reports and explain any missed target. The aim is transparency, accountability and prompt action on climate change. An independent advisory body and the environment commissioner help keep the government accountable.",
+  "who": "The federal government, and indirectly industries and the public",
+  "points": [
+   "The national target for 2050 is net-zero emissions (s. 6).",
+   "The Minister must set a target for each milestone year, each one going further than the last (s. 7).",
+   "An emissions reduction plan is required for each target (s. 9), and missed targets must be explained (s. 16).",
+   "A Net-Zero Advisory Body gives the Minister independent advice (s. 20).",
+   "The environment commissioner reports at least once every five years on climate measures (s. 24)."
+  ]
+ },
+ "act:C-23": {
+  "plain": "Creates the Canadian Security Intelligence Service (CSIS), Canada's civilian intelligence agency. It sets out what CSIS may do, such as investigating and reducing threats to national security and collecting datasets, what it must not do, and how courts and others oversee it. It also covers warrants and disclosure of information.",
+  "who": "CSIS, people under investigation, and Canadians whose information may be collected",
+  "points": [
+   "CSIS collects, analyses and keeps intelligence on suspected security threats, only as far as strictly necessary, and advises the government (s. 12).",
+   "It may take reasonable and proportional measures to reduce a threat (s. 12.1).",
+   "Those measures cannot cause death or bodily harm, obstruct justice, violate sexual integrity or involve torture (s. 12.2).",
+   "A judge's warrant can be sought, with the Minister's approval, to investigate threats (s. 21)."
+  ]
+ },
+ "act:C-23.25": {
+  "plain": "Sets up a framework for creating sustainable jobs and supporting workers and communities as Canada moves to a net-zero economy. It requires regular action plans, progress reports, an advisory council and a secretariat. A ministry is named to lead the work, and the whole framework is reviewed on a set schedule.",
+  "who": "Workers, communities, employers and federal departments",
+  "points": [
+   "A Sustainable Jobs Partnership Council gives the government independent advice through social dialogue (s. 6).",
+   "A Sustainable Jobs Action Plan was due by December 31, 2025, then every fifth year (s. 16).",
+   "The Minister must establish a Sustainable Jobs Secretariat to support implementation (s. 20).",
+   "The Act must be reviewed within 10 years of royal assent and every 10 years after (s. 21)."
+  ]
+ },
+ "act:C-25.2": {
+  "plain": "Allowed the Cape Breton Development Corporation to sell its assets, close its affairs and be dissolved. It also amended related laws. This is a narrow Act about one Crown corporation.",
+  "who": "The corporation, its creditors and people with claims against it",
+  "points": [
+   "The Corporation may sell all or substantially all of its assets (s. 2).",
+   "Lawsuits over obligations from the wind-up may be brought against the federal Crown (s. 3).",
+   "The Corporation is dissolved on a date set by cabinet order (s. 4)."
+  ]
+ },
+ "act:C-27.7": {
+  "plain": "Names November 20 of each year as Child Day across Canada. The date marks the adoption of the United Nations Convention on the Rights of the Child in 1989, and the Act aims to promote awareness of it.",
+  "who": "All Canadians, especially children",
+  "points": [
+   "November 20 is known as Child Day throughout Canada every year (s. 2)."
+  ]
+ },
+ "act:C-28": {
+  "plain": "Helps pay for higher education for children of certain members of the armed forces and others who have died. Veterans Affairs can pay monthly allowances and some or all tuition costs, with limits based on age and academic progress. Support is provided only for approved schools, universities and colleges in Canada.",
+  "who": "Eligible children of certain deceased service members and others, and approved schools",
+  "points": [
+   "The Minister may pay allowances and all or part of education costs (s. 3).",
+   "The monthly allowance for full-time study includes $300.00, with an added amount if no listed pension is paid for the student (s. 4).",
+   "Payments generally stop at age 25, or 30 where the period has been extended (s. 5).",
+   "Support generally ends if the student fails to advance to the next level, with exceptions (s. 7)."
+  ]
+ },
+ "act:C-3.4": {
+  "plain": "Reorganized the Canada Development Corporation, letting the federal government sell its securities and moving the company under the Canada Business Corporations Act. This is a narrow, historical Act from 1985.",
+  "who": "The Canada Development Corporation and its shareholders",
+  "points": [
+   "The Minister may, with cabinet approval, sell the government's securities in the Corporation (s. 3).",
+   "The Minister had to apply to continue the Corporation under the Canada Business Corporations Act (s. 4).",
+   "Its articles had to limit how large a share any one resident, with associates, could hold (s. 5)."
+  ]
+ },
+ "act:C-3.45": {
+  "plain": "Creates the Canada Disability Benefit, a payment meant to reduce poverty and support the financial security of working-age people with disabilities. Regulations set who qualifies, the conditions and the amount. The benefit is run by the federal government, with applications, appeals and protections for payments set out in the Act and its regulations.",
+  "who": "Working-age people with disabilities and their representatives",
+  "points": [
+   "The Minister must pay the benefit to eligible people who apply and meet the conditions in the regulations (s. 5).",
+   "The benefit cannot be assigned or seized in bankruptcy, though it can be garnished for family support enforcement (s. 9).",
+   "Decisions on eligibility and amounts can be appealed, subject to regulations (s. 10.1).",
+   "Regulations set eligibility rules, amounts and indexing to inflation (s. 11)."
+  ]
+ },
+ "act:C-3.75": {
+  "plain": "Created the Canada Emergency Student Benefit, a temporary payment for post-secondary students and 2020 high school graduates who could not find work or had reduced pay because of COVID-19. It set out who could apply, for which four-week periods, and repayment of amounts paid in error. The Minister of Employment and Social Development ran the program.",
+  "who": "Eligible students and 2020 high school graduates affected by the COVID-19 pandemic",
+  "points": [
+   "Students apply for four-week periods within the period set by regulation (s. 5).",
+   "Eligibility required being unable to work, unable to find work or earning less than a set amount because of COVID-19 (s. 6).",
+   "Regulations set the weekly amount (s. 7) and the maximum number of weeks (s. 8).",
+   "Payments a person was not entitled to must be repaid as soon as feasible (s. 13)."
+  ]
+ },
+ "act:C-33.7": {
+  "plain": "Creates a College to license and discipline patent agents and trademark agents in the public interest. It sets up a register, a code of professional conduct, complaint and investigation processes, and rules on who may represent others before the Patent Office and trademark authorities. The College is run by a board, with committees for investigations and discipline.",
+  "who": "Patent agents, trademark agents, agents in training and their clients",
+  "points": [
+   "The College regulates patent and trademark agents in the public interest (s. 6).",
+   "The Registrar issues patent agent licences (s. 26) and trademark agent licences (s. 29) to people who meet the requirements.",
+   "A code of professional conduct for licensees is set by regulation (s. 33).",
+   "A Discipline Committee decides whether a licensee committed professional misconduct or was incompetent (s. 57).",
+   "Generally only licensed patent agents and legal counsel may represent others before the Patent Office, with exemptions (s. 70)."
+  ]
+ },
+ "act:C-34.6": {
+  "plain": "Gives legal force to a Commercial Arbitration Code based on a United Nations model law. It applies only where a party is the federal government or a federal Crown corporation, or in maritime and admiralty matters. The Code gives rules for arbitration agreements and awards, and courts interpret it in good faith using the United Nations background materials.",
+  "who": "Parties in federal government or maritime arbitrations, and the courts",
+  "points": [
+   "The Code has the force of law in Canada, but only for the covered types of matters (s. 5).",
+   "In the Code, court generally means a superior, county or district court (s. 6).",
+   "Cabinet may set the terms on which the federal government or Crown corporations enter arbitration agreements (s. 8)."
+  ]
+ },
+ "act:C-36.65": {
+  "plain": "Sets conflict of interest and post-employment rules for federal public office holders. They must arrange their private affairs to avoid conflicts, recuse themselves when one arises, and follow limits on gifts, outside work and jobs after leaving office. An ethics commissioner oversees compliance. It also creates a public registry and allows some administrative penalties for breaking disclosure duties.",
+  "who": "Federal ministers, other public office holders, former office holders and their families",
+  "points": [
+   "Office holders must arrange their private affairs to avoid conflicts of interest (s. 5) and recuse themselves when in one (s. 21).",
+   "Gifts that might reasonably be seen as meant to influence them cannot be accepted (s. 11).",
+   "Reporting office holders generally cannot hold outside jobs, run businesses or serve as directors (s. 15).",
+   "Former reporting office holders cannot join entities they had direct and significant dealings with in their last year (s. 35).",
+   "Certain disclosure violations carry administrative penalties of up to $500 (s. 52)."
+  ]
+ },
+ "act:C-38.7": {
+  "plain": "Creates a simpler ticket-based way to prosecute minor federal offences, called contraventions, separate from the criminal process. A conviction entered this way is not a criminal offence, so people avoid many of the consequences of a criminal record. Tickets can also cover parking, and there are rules for disputes, fines and young persons.",
+  "who": "People ticketed under federal laws, police, enforcement officers and courts",
+  "points": [
+   "Cabinet may designate federal offences as contraventions and set ticket fines, but not offences prosecutable only by indictment (s. 8).",
+   "A person convicted of a contravention has not been convicted of a criminal offence, except after trial on indictment (s. 63).",
+   "Certain job application forms cannot require disclosure of contravention convictions (s. 64).",
+   "Unpaid fines or fees can lead to action on related licences or permits after thirty days (s. 59)."
+  ]
+ },
+ "act:C-41.5": {
+  "plain": "Incorporated two companies, the Cooperative Energy Corporation and the Cooperative Energy Development Corporation, and allowed the federal government to invest in the first. This is a narrow Act from 1982.",
+  "who": "The two corporations, their shareholders and the federal government",
+  "points": [
+   "Creates the Cooperative Energy Corporation (s. 3) and the Development Corporation (s. 12).",
+   "Neither the Corporation (s. 11) nor the Development Corporation (s. 21) is a federal agent or Crown corporation.",
+   "The government may invest up to one hundred million dollars in the Cooperative Energy Corporation (s. 24)."
+  ]
+ },
+ "act:C-44": {
+  "plain": "Governs business corporations incorporated under federal law. It covers how to set up a corporation, shares and securities, records, the duties and liabilities of directors and officers, shareholder rights, insider trading, proxies and financial disclosure. It aims to update business corporation law and encourage uniformity across Canada.",
+  "who": "Federal corporations, their directors, officers, shareholders, creditors and employees",
+  "points": [
+   "Individuals or corporations may incorporate by signing articles; an individual must be 18 or older, not bankrupt and not incapable (s. 5).",
+   "Directors manage or supervise the business, subject to any unanimous shareholder agreement (s. 102).",
+   "Directors and officers must act honestly, in good faith and with reasonable care (s. 122).",
+   "Directors can be liable to employees for up to six months of unpaid wages, subject to conditions (s. 119).",
+   "Corporations must keep a register of individuals with significant control (s. 21.1)."
+  ]
+ },
+ "act:C-47": {
+  "plain": "Lets people convicted of federal offences apply for a record suspension once they have served their sentence and waited the required time. A suspension keeps the record apart from other criminal records and removes many disqualifications. The Parole Board of Canada decides. Certain offences cannot be suspended at all, and a suspension can later be revoked.",
+  "who": "People with federal convictions, employers and police",
+  "points": [
+   "The wait after the sentence is generally 10 years for indictable offences and five years for summary ones (s. 4).",
+   "Some offences make a person ineligible to apply (s. 4).",
+   "The Board may order a suspension if the applicant has been of good conduct, with extra tests for more serious offences (s. 4.1).",
+   "Covered job applications cannot ask applicants to disclose a suspended conviction (s. 8)."
+  ]
+ },
+ "act:C-49.6": {
+  "plain": "Authorized the government to sell, transfer or dissolve several Crown corporations, including Canada Harbour Place, the Canadian Livestock Feed Board, Harbourfront Corporation and Mingan Associates, and made related changes. This is a historical wind-up Act from 1991. Lawsuits over some of their obligations can be brought against the federal government instead.",
+  "who": "The listed corporations and people with claims against them",
+  "points": [
+   "The Minister of Transport may sell shares of Canada Harbour Place Corporation (s. 2).",
+   "The Canadian Livestock Feed Board is dissolved (s. 10).",
+   "Dissolution of Canadian Patents and Development Limited (s. 33), Harbourfront Corporation (s. 40) and Mingan Associates (s. 45) is authorized.",
+   "Harbourfront Corporation's obligations become those of the federal Crown (s. 42)."
+  ]
+ },
+ "act:C-6.19": {
+  "plain": "Continues the Canada Innovation Corporation under its own Act. The Corporation's job is to increase business investment in research and development across all sectors and regions, to support economic growth driven by innovation. It has its own board and chief executive officer and takes over the Industrial Research Assistance Program.",
+  "who": "Businesses doing research and development, and the National Research Council",
+  "points": [
+   "The Corporation is continued under this Act (s. 5) and is not a Crown agent (s. 7).",
+   "Its purpose is to maximize business investment in research and development (s. 9).",
+   "Rights, property and obligations tied to the Industrial Research Assistance Program are transferred from the National Research Council (s. 32)."
+  ]
+ },
+ "act:C-8": {
+  "plain": "Sets up the Canada Pension Plan. Workers, employers and self-employed people pay contributions, and the Plan pays retirement pensions, disability pensions and other benefits. It also allows former spouses to divide pension credits and does not apply its employee contribution rules where a province runs its own comprehensive plan.",
+  "who": "Employees, employers, self-employed people, retirees, people with disabilities and their families",
+  "points": [
+   "Employees (s. 8), employers (s. 9) and self-employed residents (s. 10) must make contributions.",
+   "A retirement pension is payable to a contributor who has reached 60; disability pensions have their own conditions (s. 44).",
+   "Unpaid contributions, interest and penalties are debts to the Crown that can be recovered in court (s. 23).",
+   "Former spouses can apply to divide pensionable earnings (s. 55)."
+  ]
+ },
+ "act:E-0.93": {
+  "plain": "Put into law parts of the December 14, 2021 economic and fiscal update and other measures. It changed income tax rules, enacted the Underused Housing Tax Act, set a time limit for recovering emergency business loans, and funded COVID-19 related measures. Several parts amend existing laws.",
+  "who": "Taxpayers, some property owners, emergency loan borrowers, provinces and territories",
+  "points": [
+   "Lawsuits to recover Canada Emergency Business Account loans must generally start within six years of default (s. 42).",
+   "Authorizes payments to provinces and territories for school ventilation projects (s. 44).",
+   "Allows up to $300 million for provincial and territorial proof-of-vaccination initiatives (s. 45)."
+  ]
+ },
+ "act:E-12.5": {
+  "plain": "Creates a system of money penalties for breaking certain federal environmental laws, as an alternative to prosecution and an added enforcement tool. It applies to violations of laws covering parks, wildlife, water, environmental protection and others. Notices of violation can be reviewed, and unpaid penalties can be collected as debts.",
+  "who": "People, companies, ships and their officers covered by federal environmental laws",
+  "points": [
+   "Cabinet may designate which breaches of environmental laws, regulations or orders count as violations (s. 5).",
+   "Due diligence and reasonable honest mistake of fact are not defences (s. 11).",
+   "Each day a violation continues counts as a separate violation (s. 12).",
+   "A person served with a notice of violation has 30 days, or longer if allowed, to request a review (s. 15).",
+   "Debt recovery proceedings cannot start more than five years after the penalty becomes payable (s. 27)."
+  ]
+ },
+ "act:E-13.5": {
+  "plain": "Approves Canada's membership in the European Bank for Reconstruction and Development and authorizes what is needed to join and take part, including paying for Canada's shares. Money comes from the Consolidated Revenue Fund, and the government reports on the activity each year to Parliament. It also names where the Bank's Canadian assets are held.",
+  "who": "The federal government and the Bank",
+  "points": [
+   "Cabinet may authorize acceptance of the Agreement and carry out Canada's obligations (s. 4).",
+   "The Bank of Canada holds the Bank's assets in Canada (s. 5).",
+   "Up to one hundred and twenty million American dollars may be paid for Canada's initial share subscription (s. 6).",
+   "A yearly report on operations must be tabled in Parliament (s. 7)."
+  ]
+ },
+ "act:E-18.5": {
+  "plain": "Controls the export, import and transit of rough diamonds. It puts a certification scheme in place so Canada meets its Kimberley Process obligations, which aim to break the link between armed conflict and the rough diamond trade. Inspectors can check shipments, and goods can be seized or forfeited.",
+  "who": "Diamond exporters, importers, shippers and inspectors",
+  "points": [
+   "Exports must be in a proper container with a Canadian Certificate (s. 8).",
+   "Imports must come with a valid Kimberley Process Certificate issued by a participant (s. 14).",
+   "Owners and people found at inspected places must give inspectors reasonable help and information (s. 22).",
+   "The Minister may disclose application or inspection information in the public interest (s. 4)."
+  ]
+ },
+ "act:E-19": {
+  "plain": "Lets the federal government control what goods and technology leave the country, and what goods enter it. It creates control lists and a permit system, including controls on arms and on brokering, and penalties for breaking the rules. It also deals with softwood lumber export access and textile import measures.",
+  "who": "Exporters, importers, brokers and manufacturers of controlled goods",
+  "points": [
+   "Cabinet may create an Export Control List for purposes such as controlling arms and munitions (s. 3).",
+   "The Minister may issue export permits (s. 7) and import permits (s. 8).",
+   "Exporting listed goods, or to listed countries, without a permit is prohibited (s. 13).",
+   "Offences can bring fines up to $250,000 or 12 months on summary conviction, or up to ten years on indictment (s. 19)."
+  ]
+ },
+ "act:E-22.7": {
+  "plain": "Requires certain oil, gas and mining companies to report payments they make to governments and other payees. The goal is to deter and detect corruption and meet Canada's international commitments on transparency in the extractive sector. Companies must publish these reports, keep records and can face fines.",
+  "who": "Larger or listed oil, gas and mining businesses, and their officers",
+  "points": [
+   "Covers entities listed on a Canadian stock exchange, or with Canadian links that meet set size tests (s. 8).",
+   "Reports are due within 150 days after the financial year, generally for payment categories totalling at least $100,000 (s. 9).",
+   "Payment records must be kept for a prescribed period, or seven years if none is set (s. 13).",
+   "Failing to report is punishable by a fine of up to $250,000 (s. 24).",
+   "Officers and directors who authorized or took part in an offence are also guilty (s. 25)."
+  ]
+ },
+ "act:E-23.01": {
+  "plain": "Sets out how Canada surrenders people to other countries or entities to be prosecuted or to serve a sentence, under extradition agreements. It lays out the Minister's role, court hearings and grounds for refusing surrender. It also amends related laws on evidence and criminal matters.",
+  "who": "People sought by foreign states or entities, courts and the Minister",
+  "points": [
+   "A person may be extradited only under this Act and a relevant agreement, for qualifying offences (s. 3).",
+   "The Minister may authorize the Attorney General to seek a court order for committal (s. 15).",
+   "A judge orders committal if the evidence and identity requirements are met (s. 29).",
+   "Surrender must be refused if unjust or oppressive, or if the request is for discriminatory persecution (s. 44)."
+  ]
+ },
+ "act:E-3": {
+  "plain": "Provides for redrawing federal electoral districts after each ten-year census. Independent three-member commissions for each province propose new boundaries, hear the public, consider MPs' objections and produce the final report. The result is a representation order that takes effect for a later general election, after a set delay.",
+  "who": "Voters, members of Parliament and electoral boundaries commissions",
+  "points": [
+   "A commission is set up for each province after every decennial census (s. 3).",
+   "Each commission has a chairperson and two other members (s. 4), and sitting legislators cannot serve (s. 10).",
+   "Districts must come as close as reasonably possible to the provincial electoral quota (s. 15).",
+   "Commissions must hold at least one public sitting before finishing their report (s. 19).",
+   "A new representation order takes effect at the first dissolution of Parliament at least seven months after proclamation (s. 25)."
+  ]
+ },
+ "act:E-4": {
+  "plain": "Sets rules so electricity and gas are measured accurately when sold. It sets units of measurement and requires sellers to register, and meters to be verified, sealed and re-checked. It also provides for disputes, penalties and offences. Inspectors can test meters and supplies. Gas and electricity sellers must follow these rules.",
+  "who": "Electricity and gas suppliers, meter verifiers and customers",
+  "points": [
+   "Sets the legal units for selling electricity and gas (s. 3).",
+   "Sellers who bill by measurement need a certificate of registration (s. 6).",
+   "A billing meter generally cannot be used until verified and sealed (s. 9).",
+   "Offences without another stated punishment carry fines up to $10,000 for a first offence and $20,000 after that (s. 34)."
+  ]
+ },
+ "act:F-2.2": {
+  "plain": "Continues Farm Credit Canada, a federal corporation that provides financial and business services to farms, including family farms, and to rural businesses related to farming. It sets out the Corporation's purpose, organization and borrowing powers. It operates as an agent of the federal government. The focus is rural Canada.",
+  "who": "Farmers, family farms and rural businesses related to farming",
+  "points": [
+   "The Corporation is continued as Farm Credit Canada, with its head office at Regina unless cabinet chooses elsewhere (s. 3).",
+   "Its main focus must be farming operations, including family farms (s. 4).",
+   "It may borrow money, and the Minister of Finance may lend to it (s. 12)."
+  ]
+ },
+ "act:F-2.7": {
+  "plain": "Encourages lenders to lend to farmers and farm marketing cooperatives by having the federal government cover most of their losses on eligible loans. The loans are for setting up, improving and developing farms and for processing, distributing or marketing farm products. The government's liability has limits, and borrowers who lie or misuse money can be fined.",
+  "who": "Farmers, farm products marketing cooperatives and lenders",
+  "points": [
+   "The government pays lenders up to 95 per cent of losses on eligible loans to farmers (s. 4).",
+   "Similar coverage applies to loans to farm products marketing cooperatives (s. 6).",
+   "A rolling five-year cap on covered lending applies, set at $3 billion unless regulations fix another amount (s. 7).",
+   "False statements in an application or misusing loan money is an offence with a fine up to two thousand dollars (s. 17)."
+  ]
+ },
+ "act:F-26": {
+  "plain": "Approves the constitution of the Food and Agriculture Organization of the United Nations and lets the government do what is needed to take part. This is a narrow Act.",
+  "who": "The federal government",
+  "points": [
+   "The Organization's Constitution is approved (s. 2).",
+   "Cabinet may make appointments, offices and orders to carry it out (s. 3).",
+   "The Minister of Foreign Affairs reports to Parliament each year (s. 4)."
+  ]
+ },
+ "act:F-7": {
+  "plain": "Sets up the Federal Court of Appeal and the Federal Court. It covers the judges, what cases each court can hear, including claims against the federal government and reviews of federal decisions, and how appeals and procedure work. It also explains who can be appointed as a judge and how court orders apply across Canada.",
+  "who": "People challenging federal decisions or suing the federal government, lawyers and judges",
+  "points": [
+   "Continues the Federal Court of Appeal (s. 3) and the Federal Court (s. 4) as superior courts of record.",
+   "The Federal Court generally shares jurisdiction over claims against the Crown (s. 17).",
+   "Applications for judicial review of federal tribunal decisions generally must be made within 30 days (s. 18.1).",
+   "Federal Court judgments can be appealed to the Federal Court of Appeal (s. 27)."
+  ]
+ },
+ "act:F-9": {
+  "plain": "Regulates animal feed. Feeds made, sold or imported must meet approval or registration, standards, and labelling rules. Inspectors can check places, seize feed and enforce the law. It also covers export certificates, licences and registered establishments. It covers feed in interprovincial trade, imports and exports, and it sets penalties for breaking the rules.",
+  "who": "Feed manufacturers, sellers, importers and farmers",
+  "points": [
+   "Feed generally cannot be made, sold or imported unless approved or registered, meeting standards and properly labelled (s. 3).",
+   "Certain activities with traded or imported feed must happen in a registered establishment (s. 3.2).",
+   "Inspectors may enter places, open packages and take samples (s. 7).",
+   "Offences carry up to $50,000 or six months on summary conviction, and up to $250,000 on indictment (s. 10)."
+  ]
+ },
+ "act:G-3": {
+  "plain": "Approves the 1949 Geneva Conventions and their additional protocols, which protect victims of war. It makes grave breaches crimes in Canada, even when committed abroad, and protects the trial rights of prisoners of war and civilian internees. It also allows regulations about prisoners of war.",
+  "who": "Military personnel, prisoners of war, civilian internees and anyone who commits war breaches",
+  "points": [
+   "Grave breaches, inside or outside Canada, are indictable offences, with life imprisonment if a death results (s. 3).",
+   "Trials of protected persons cannot proceed until required written notice is proven (s. 5).",
+   "Prisoners of war are subject to the military Code of Service Discipline (s. 7).",
+   "A foreign affairs certificate is proof that a state of war or armed conflict existed (s. 9)."
+  ]
+ },
+ "act:I-16": {
+  "plain": "Supports the International Boundary Commission, which marks and maintains the Canada-United States border. It lets Commission staff enter private land for boundary work and restricts building near the line or disturbing boundary monuments. Breaking these rules is an offence. The Commission may also remove unauthorized structures near the line.",
+  "who": "Landowners and builders along the Canada-United States border",
+  "points": [
+   "Commission staff may enter land, erect monuments and clear trees to keep the boundary effective (s. 3).",
+   "Building within ten feet of the boundary needs the Commission's permission (s. 5).",
+   "Removing or defacing boundary monuments without permission is banned (s. 6).",
+   "Contraventions carry a fine up to five hundred dollars, up to six months in jail, or both (s. 8)."
+  ]
+ },
+ "act:I-20.6": {
+  "plain": "Lets people convicted abroad serve their sentences in their own country, under treaties and administrative arrangements. Canadians can return to serve sentences here and foreign nationals can go home, to support rehabilitation and public safety. Transfers need agreement from the offender and both countries, and rules cover young offenders and parole.",
+  "who": "Offenders serving sentences outside their home country, and their families",
+  "points": [
+   "A transfer generally requires that the Canadian offender's conduct would have been a crime in Canada (s. 4).",
+   "The offender, the foreign entity and Canada must all consent (s. 8).",
+   "A transferred Canadian's sentence continues under Canadian law (s. 13).",
+   "Full parole eligibility is generally the lesser of seven years or one third of the sentence (s. 23)."
+  ]
+ },
+ "act:I-5": {
+  "plain": "The main federal law about First Nations people registered as Indians, their bands and reserves. It covers who can be registered, band membership lists, reserve land, band councils, property, wills, money and tax exemptions. It does not apply to Inuit. It also governs how reserve land is held and used.",
+  "who": "Registered Indians, First Nations bands and reserve communities",
+  "points": [
+   "Sets out who is entitled to be registered (s. 6).",
+   "Reserves are held by the Crown for the use and benefit of the bands (s. 18).",
+   "Possession of reserve land generally requires allotment by the band council and ministerial approval (s. 20).",
+   "Reserve land interests and personal property of Indians or bands on reserve are exempt from taxation, subject to limits (s. 87).",
+   "Reserve lands cannot be seized under legal process (s. 29)."
+  ]
+ },
+ "act:I-7.7": {
+  "plain": "Applies parts of the Soldier Settlement Act to First Nations veterans, with federal Indian Affairs officials in charge. It allows land to be set apart for them, including from band common lands. This is a historical Act from 1927.",
+  "who": "First Nations veterans who were settlers, and their bands",
+  "points": [
+   "Indian Affairs officials administer the Soldier Settlement Act for these settlers, with some sections excluded (s. 187).",
+   "Band common land could be set apart for a settler without the band council's consent (s. 188).",
+   "Cabinet may resolve doubts about powers and procedure (s. 190)."
+  ]
+ },
+ "act:L-10": {
+  "plain": "Helps livestock producers in Eastern Canada, British Columbia and the North get feed grain. It aims for steady supply, enough storage, stable prices and fair price equalization, with federal payments for storage and transport. An advisory committee supports the work. The federal government can also buy and sell feed grain.",
+  "who": "Livestock feeders in Eastern Canada, British Columbia and the territories",
+  "points": [
+   "The Minister may pay costs of feed grain storage in Eastern Canada and transportation for livestock feeders (s. 6).",
+   "With cabinet authority, the Minister may buy, import, store and sell feed grain (s. 7).",
+   "The Minister must keep studying feed grain needs and supply (s. 8).",
+   "False statements or obtaining payments by false pretences are offences (s. 20)."
+  ]
+ },
+ "act:L-7.5": {
+  "plain": "Fixes federal regulations and similar instruments that were originally made in only one official language. They are re-enacted in both English and French, so they are valid and both versions carry equal weight. Instruments that were already repealed or had lapsed are not brought back.",
+  "who": "Anyone relying on older federal regulations and instruments",
+  "points": [
+   "Instruments published in both languages at the time are re-enacted as published, with retroactive effect (s. 3).",
+   "Cabinet may repeal and re-enact others in both languages by regulation (s. 4).",
+   "The English and French versions are equally authoritative (s. 6).",
+   "Instruments already repealed are not revived (s. 7)."
+  ]
+ },
+ "act:M-0.54": {
+  "plain": "Keeps a few historical provisions about Manitoba, including a land endowment for the University of Manitoba and the date from which the laws of England applied. Most of the Act has been repealed.",
+  "who": "Manitoba and the University of Manitoba",
+  "points": [
+   "Grants up to one hundred and fifty thousand acres of land as an endowment for the University of Manitoba (s. 3).",
+   "Laws of England on federal matters, as they stood on July 15, 1870, apply in Manitoba unless since changed (s. 4)."
+  ]
+ },
+ "act:M-0.7": {
+  "plain": "Sets out who is liable, and for how much, when people are hurt or killed or damage happens on the water. It covers claims by family members, shared fault, caps on maritime claims, passenger rights, oil pollution and foreign judgments. It also sets time limits for bringing claims.",
+  "who": "Ship owners, operators, passengers, injured people, families and those harmed by marine pollution",
+  "points": [
+   "Dependants can sue for their loss when a person is injured or killed through another's fault or neglect (s. 6).",
+   "Claims from ship collisions generally must start within two years of the loss or injury (s. 23).",
+   "Smaller ships under 300 gross tonnage have set liability caps, such as $1,500,000 for some death or injury claims (s. 29).",
+   "Ships covered by the Civil Liability Convention need a certificate to enter or leave Canadian ports (s. 55)."
+  ]
+ },
+ "act:M-13": {
+  "plain": "Lets the federal government make payments to municipalities, provinces and other local taxing bodies in place of property taxes on federal property. The aim is fair and equitable treatment, since these are payments, not a legal right. It also covers payments by Crown corporations and sets how amounts are calculated.",
+  "who": "Municipalities and other local taxing authorities, federal departments and Crown corporations",
+  "points": [
+   "The Minister may pay a taxing authority that applies, for real property tax and frontage or area tax (s. 3).",
+   "The payment generally cannot exceed the effective tax rate times the property value (s. 4).",
+   "An advisory panel with members from each province and territory is appointed (s. 11.1).",
+   "The Act gives no right to a payment (s. 15)."
+  ]
+ },
+ "act:M-8.6": {
+  "plain": "Updated many federal laws in 2000 about benefits and obligations. It amended statutes covering pensions, taxation, banking, insolvency, elections, criminal law, citizenship and more. The details of each change appear in the amended laws. It mainly consists of amendments, so it is rarely read on its own.",
+  "who": "People affected by the many federal benefit and obligation laws it amended",
+  "points": [
+   "Amends the Agricultural Marketing Programs Act (s. 2).",
+   "Amends the Bank Act (s. 3 to 7) and the Bankruptcy and Insolvency Act (s. 8 to 21)."
+  ]
+ },
+ "act:N-0.5": {
+  "plain": "Changes the names of a number of federal electoral districts in Newfoundland and Labrador, Nova Scotia, New Brunswick, Ontario, Saskatchewan, British Columbia and Quebec, at the request of some members of Parliament. Only the names change.",
+  "who": "Voters and MPs in the renamed ridings",
+  "points": [
+   "Adds Mount Pearl and Paradise to the name of the Cape Spear riding (s. 2).",
+   "Renames Halifax West to include Peggy's Cove (s. 5).",
+   "Replaces Saint John and St. Croix in one riding's name with New Brunswick Southwest (s. 6).",
+   "Adds des-Sources to the name of the Richmond and Arthabaska riding (s. 17)."
+  ]
+ },
+ "act:N-16.85": {
+  "plain": "Requires the federal government to create a national strategy against environmental racism and for environmental justice. Its preamble says many people living in environmentally hazardous areas belong to Indigenous, racialized or other marginalized communities. The strategy must be tabled in Parliament, published and reviewed on a schedule.",
+  "who": "Indigenous, racialized and marginalized communities, and the federal government",
+  "points": [
+   "The Minister of the Environment must develop a national strategy, consulting or cooperating with interested parties including Indigenous communities (s. 3).",
+   "The strategy must be tabled in Parliament within two years and published online (s. 4).",
+   "A report on its effectiveness is due within five years and every five years after (s. 5)."
+  ]
+ },
+ "act:N-22.7": {
+  "plain": "Confirms a 1958 agreement between Canada and New Brunswick about Indian reserves, which aimed to settle problems with titles to surrendered reserve lands. It is a narrow, historical Act.",
+  "who": "New Brunswick, the federal government, First Nations and holders of affected land titles",
+  "points": [
+   "The agreement in the schedule is ratified and confirmed and takes effect according to its terms (s. 1)."
+  ]
+ },
+ "act:N-27.7": {
+  "plain": "Sets up how Canada manages used nuclear fuel over the long term. Nuclear energy companies must create a non-profit organization to propose and carry out an approach, and must set aside money in trust funds to pay for it. Regular reports keep the government and public informed.",
+  "who": "Nuclear energy corporations, Atomic Energy of Canada Limited and owners of fuel waste",
+  "points": [
+   "Nuclear energy corporations must establish a waste management organization that operates on a non-profit basis (s. 6).",
+   "Each producer and Atomic Energy of Canada must maintain a trust fund (s. 9).",
+   "Cabinet selects the management approach from those proposed in the organization's study (s. 15).",
+   "The organization must report to the Minister each year (s. 16)."
+  ]
+ },
+ "act:N-28.8": {
+  "plain": "Governs the use of water in Nunavut and creates the Nunavut Water Board to license water use and waste deposits. It also establishes the Nunavut Surface Rights Tribunal. It reflects commitments under the Nunavut Land Claims Agreement. Water licences can carry conditions and compensation for affected users.",
+  "who": "Nunavut residents, Inuit, and businesses using water or depositing waste",
+  "points": [
+   "Water rights are vested in the federal Crown, subject to Inuit rights under the Agreement (s. 8).",
+   "Using water generally requires a licence, with exceptions such as domestic use and firefighting (s. 11).",
+   "Depositing waste where it may enter water also requires a licence or regulatory authorization (s. 12).",
+   "The Water Board has nine members, half of them other than the chair nominated by the designated Inuit organization (s. 14)."
+  ]
+ },
+ "act:N-3.7": {
+  "plain": "Names the week that includes June 14 as National Blood Donor Week. It aims to raise awareness of the need for blood donors and to honour them.",
+  "who": "Blood donors and the public",
+  "points": [
+   "The week in which June 14 falls is National Blood Donor Week across Canada every year (s. 2)."
+  ]
+ },
+ "act:N-4.2": {
+  "plain": "Recognizes Beechwood Cemetery in Ottawa as the national cemetery of Canada. The recognition is honorary. This is a narrow Act. The area it covers is described by its lots and plan in Ottawa and Vanier.",
+  "who": "Beechwood Cemetery and the public",
+  "points": [
+   "Beechwood Cemetery is given honorary recognition as the national cemetery of Canada (s. 2).",
+   "The area covered is described by lot and plan in Ottawa and Vanier (s. 3)."
+  ]
+ },
+ "act:N-9.6": {
+  "plain": "Names the first Saturday in June as National Health and Fitness Day, to encourage Canadians to be more physically active and to use local recreation facilities. It is not a holiday.",
+  "who": "All Canadians and local governments",
+  "points": [
+   "The first Saturday in June is National Health and Fitness Day every year (s. 2).",
+   "It is not a legal holiday (s. 3)."
+  ]
+ },
+ "act:O-2.4": {
+  "plain": "Sets Canada's ocean zones, such as the territorial sea, contiguous zone, exclusive economic zone and continental shelf, and the rights Canada has in them. It also provides for an oceans management strategy, marine protected areas, enforcement, coast guard services and marine science. It also gives provincial law some reach into offshore areas by regulation.",
+  "who": "Coastal communities, fishers, shippers, offshore industry and governments",
+  "points": [
+   "The territorial sea generally extends 12 nautical miles from the baselines (s. 4).",
+   "The exclusive economic zone generally extends to 200 nautical miles (s. 13).",
+   "The Minister leads a national strategy for managing marine ecosystems (s. 29).",
+   "Areas can be designated as marine protected areas for conservation reasons (s. 35)."
+  ]
+ },
+ "act:O-7": {
+  "plain": "Regulates oil and gas exploration, drilling, production and transport in federally managed areas. It aims to promote safety, environmental protection, polluter-pays accountability and conservation. It requires licences and authorizations and covers spills and offences. It applies in places such as Nunavut, Sable Island and certain offshore areas.",
+  "who": "Oil and gas companies working onshore or offshore in federally managed areas",
+  "points": [
+   "Its purposes include safety, environmental protection, polluter pays and conservation (s. 2.1).",
+   "Oil and gas work requires an operating licence and authorization (s. 4).",
+   "The Canadian Energy Regulator's Commission may issue licences and authorizations (s. 5).",
+   "People at fault for spills can be liable for resulting losses and costs (s. 26)."
+  ]
+ },
+ "act:O-8.3": {
+  "plain": "Bans large oil tankers from stopping at ports or marine installations on British Columbia's north coast when carrying more than 12,500 metric tons of crude or persistent oil. It sets reporting, exemptions, enforcement and fines. Decisions under it must consider effects on Indigenous rights. The moratorium does not apply to National Defence vessels.",
+  "who": "Oil tanker owners and operators, marine installations and British Columbia's north coast",
+  "points": [
+   "Covered tankers cannot moor or anchor at ports or installations in the area north of 50°53′ latitude and west of 126°38′36″ longitude (s. 4).",
+   "The Minister may grant exemptions for community or industry resupply or other public interest reasons (s. 6).",
+   "Large tankers must report information before arriving (s. 7).",
+   "Contraventions carry fines up to $5,000,000 on indictment and $1,000,000 on summary conviction (s. 25)."
+  ]
+ },
+ "act:P-1": {
+  "plain": "Deals with the Senate and House of Commons: their privileges and powers, members' eligibility, resignation and vacancies, conflicts of interest, officers, administration and pay-related matters. It is the basic law on how Parliament and its members operate, including an ethics officer for the Senate and a budget officer.",
+  "who": "Senators, members of Parliament, their staff and officers of Parliament",
+  "points": [
+   "Both Houses and their members hold parliamentary privileges, immunities and powers (s. 4).",
+   "Senators cannot accept compensation for services connected to matters before Parliament or to influence members (s. 16).",
+   "Members of a provincial legislature cannot sit in the House of Commons (s. 22).",
+   "Sitting while ineligible carries a forfeiture of two thousand dollars for each day (s. 24)."
+  ]
+ },
+ "act:P-1.3": {
+  "plain": "Sets labour relations rules for people employed by the Senate, House of Commons, Library of Parliament and certain parliamentary offices, including union certification and collective bargaining. Parliamentary privileges are preserved. It also explains which staff are covered and which are left out. A federal labour board handles certification and disputes.",
+  "who": "Parliamentary employees, their unions and parliamentary employers",
+  "points": [
+   "Applies to employees of the Houses, the Library and listed parliamentary offices (s. 2).",
+   "Parliamentary privileges are unaffected, and some political staff are excluded (s. 4).",
+   "The Federal Public Sector Labour Relations and Employment Board administers the labour relations rules (s. 10).",
+   "Employee organizations may apply to be certified as bargaining agents (s. 18)."
+  ]
+ },
+ "act:P-12": {
+  "plain": "Imposed a federal revenue tax on petroleum and gas production, with a tax on royalties. It no longer applies to production after September 1986, so it mainly matters for past years.",
+  "who": "Past oil and gas producers and royalty recipients",
+  "points": [
+   "A tax is payable on every person's production revenue for each taxation year (s. 4).",
+   "The Act does not apply to production of petroleum or gas after September 1986 (s. 2.1).",
+   "A taxpayer may object to an assessment within ninety days of mailing (s. 19).",
+   "Appeals go to the Tax Court of Canada (s. 22)."
+  ]
+ },
+ "act:P-14.6": {
+  "plain": "Gives plant breeders exclusive rights over new plant varieties they develop, for a limited time. It sets the conditions, application process, exceptions, licences, enforcement and offences. Rights can be enforced in court, and breaking certain rules is an offence.",
+  "who": "Plant breeders, seed companies, farmers and researchers",
+  "points": [
+   "Rights go only to new, distinct varieties that meet the statutory conditions (s. 4).",
+   "Holders have exclusive rights to produce, sell, import and export propagating material, among others (s. 5).",
+   "Private non-commercial use, experiments and breeding other varieties are not covered by the rights (s. 5.3).",
+   "Rights last 25 years for trees, vines and listed categories, and 20 years otherwise (s. 6)."
+  ]
+ },
+ "act:P-15.4": {
+  "plain": "Names April 2 of each year as Pope John Paul II Day in Canada. It is not a legal holiday. The preamble points to his role in promoting peace and his visits to Canada.",
+  "who": "The public",
+  "points": [
+   "April 2 is known as Pope John Paul II Day across Canada every year (s. 2).",
+   "It is not a legal holiday (s. 3)."
+  ]
+ },
+ "act:P-16": {
+  "plain": "Lets a person ask a Federal Court judge for relief if a postal interruption of more than 48 hours caused them to miss a deadline or time limit under federal law, and they suffered loss or hardship. The relief can cover time limits set by any federal law.",
+  "who": "People who missed federal deadlines because of a mail disruption",
+  "points": [
+   "Relief is available for interruptions of more than forty-eight hours, however caused (s. 2).",
+   "The judge must be satisfied there was loss or hardship, reasonable efforts to comply and no undue delay (s. 3).",
+   "The judge may order public notice of the hearing (s. 4)."
+  ]
+ },
+ "act:P-16.5": {
+  "plain": "Ordered an end to a 2018 labour disruption at Canada Post by requiring postal services to resume or continue. It extended the expired collective agreements, banned strikes and lockouts, and sent disputed issues to a mediator-arbitrator. New collective agreements would follow from that process. A process followed to settle new collective agreements.",
+  "who": "Canada Post, the Canadian Union of Postal Workers and mail users",
+  "points": [
+   "Canada Post must resume postal services and employees must return to work when required (s. 3).",
+   "Strikes and lockouts are banned until the extended collective agreements expire (s. 7).",
+   "A mediator-arbitrator is appointed from the parties' lists or by the Minister (s. 8).",
+   "Matters still in dispute are referred to the mediator-arbitrator (s. 9)."
+  ]
+ },
+ "act:P-27.5": {
+  "plain": "Creates the Public Complaints and Review Commission to handle complaints about the conduct of RCMP employees and of the Canada Border Services Agency, and to review their specified activities. It also amends related laws and takes complaints from individuals or third parties.",
+  "who": "The public, RCMP employees and Canada Border Services Agency employees",
+  "points": [
+   "The Commission has a chairperson, vice-chairperson and up to three other members (s. 3).",
+   "Any individual or third party may make a complaint about covered conduct (s. 33).",
+   "The Commission must arrange help for people who want to complain (s. 35).",
+   "It submits a yearly activity report that is tabled in Parliament (s. 13)."
+  ]
+ },
+ "act:P-31.6": {
+  "plain": "Froze or limited pay in the federal public sector in the early 1990s by extending existing compensation plans and restricting wage increases. It also banned strikes while the extended plans were in force. It is a historical restraint measure.",
+  "who": "Federal public service and parliamentary employees and their bargaining agents",
+  "points": [
+   "Applies to listed departments, agencies and parliamentary employers (s. 3).",
+   "Plans in effect on February 26, 1991 were extended by seventy-two months, subject to exceptions (s. 5).",
+   "Wage rates were frozen for a twelve month period in the plans, followed by limited adjustments (s. 9).",
+   "Strikes are prohibited while an extended compensation plan is in force (s. 14)."
+  ]
+ },
+ "act:P-33.4": {
+  "plain": "Overhauled federal public service employment and labour relations in 2003. It enacted a new Public Service Labour Relations Act and a new Public Service Employment Act, amended the Financial Administration Act and related laws, and set transition rules. Much of its content now lives in the Acts it created or amended.",
+  "who": "Federal public service employees, managers and unions",
+  "points": [
+   "Enacts the Public Service Labour Relations Act (s. 2).",
+   "Sets out the schedule to the new Public Service Employment Act (s. 13)."
+  ]
+ },
+ "act:P-36": {
+  "plain": "Provides pensions for people employed in the federal public service. It covers who must contribute, what service counts, how annuities are calculated, different member groups, benefits, a pension fund and an advisory committee. It is a long, detailed Act that shapes retirement income for many federal workers.",
+  "who": "Federal public service employees, retirees and their survivors",
+  "points": [
+   "Persons employed in the public service generally must contribute, with listed exceptions (s. 5).",
+   "Sets which periods of service count as pensionable (s. 6).",
+   "Annuities are calculated from pensionable service and average salary (s. 11).",
+   "A Public Service Pension Advisory Committee advises the Minister (s. 41)."
+  ]
+ },
+ "act:Q-1.1": {
+  "plain": "Protects public health by preventing communicable diseases from entering or spreading through Canada. It sets duties for arriving and departing travellers and conveyance operators, gives quarantine officers powers to assess and detain people, and allows entry bans. It also allows places to be used as quarantine facilities and sets serious penalties for breaking the rules.",
+  "who": "Travellers, transport operators and quarantine officers",
+  "points": [
+   "People entering Canada must present themselves to a screening officer at the nearest entry point (s. 12).",
+   "Quarantine officers may detain travellers in listed circumstances, such as refusing a health assessment (s. 28).",
+   "Cabinet may restrict or ban entry from places with outbreaks that pose an imminent and severe risk (s. 58).",
+   "Recklessly or wilfully causing a risk of death or serious harm carries up to $1,000,000 or three years on indictment (s. 67).",
+   "Many other contraventions carry up to $750,000 or six months (s. 71)."
+  ]
+ },
+ "act:R-5.5": {
+  "plain": "Changed the constitutional rules on how House of Commons seats are divided among provinces and restarted the electoral boundary redrawing process after it had been suspended. This is a historical Act from 1974.",
+  "who": "Provinces, voters and electoral boundaries commissions",
+  "points": [
+   "Part I, cited as the Constitution Act, 1974, amended the British North America Act (s. 3).",
+   "The suspension of parts of the boundary readjustment law ended (s. 4).",
+   "The new formula applied as of the 1971 census, with new boundary commissions established (s. 5).",
+   "The Act came into force on December 31, 1974 (s. 8)."
+  ]
+ },
+ "act:R-7.3": {
+  "plain": "Ended a 2012 rail labour disruption by ordering rail service to continue or resume. It extended the expired collective agreements, banned strikes and lockouts, and sent disputes to an arbitrator. It also set penalties for breaking the order. It set fines for those who did not comply.",
+  "who": "A rail employer, its union, employees and rail shippers",
+  "points": [
+   "The employer must continue or resume service and employees must return to work (s. 3).",
+   "Strikes and lockouts are banned until the extended agreements expire (s. 7).",
+   "The Minister appoints an arbitrator to decide matters in dispute (s. 8).",
+   "Fines run up to $50,000 per day for union or employer officers and $1,000 for other individuals (s. 14)."
+  ]
+ },
+ "act:S-1.5": {
+  "plain": "Approves and gives legal effect to the 1993 land claim agreement between Canada and the Sahtu Dene and Metis of the Northwest Territories. It confirms rights and land title under the agreement and gives the agreement priority over conflicting laws. The agreement covers lands and resources and creates bodies such as a renewable resources board.",
+  "who": "Sahtu Dene and Metis, governments and others dealing with Sahtu lands",
+  "points": [
+   "The agreement is approved, given effect and declared valid, with title vesting in Sahtu organizations as it provides (s. 4).",
+   "A Renewable Resources Board set up by the agreement has the powers of a natural person (s. 5).",
+   "The Act or agreement prevails over conflicting laws (s. 8).",
+   "Federal money needed under certain chapters is paid from the Consolidated Revenue Fund (s. 10)."
+  ]
+ },
+ "act:S-10.4": {
+  "plain": "Names January 11 as Sir John A. Macdonald Day and November 20 as Sir Wilfrid Laurier Day, honouring two former prime ministers. The preamble notes Macdonald's part in Confederation and Laurier's years as Prime Minister.",
+  "who": "The public",
+  "points": [
+   "January 11 is Sir John A. Macdonald Day every year (s. 2).",
+   "November 20 is Sir Wilfrid Laurier Day every year (s. 3)."
+  ]
+ },
+ "act:S-3": {
+  "plain": "Sets the salaries of lieutenant governors, the Prime Minister and federal ministers, and lets cabinet provide departmental support to certain ministers. The money comes from the Consolidated Revenue Fund.",
+  "who": "Lieutenant governors, the Prime Minister and ministers",
+  "points": [
+   "Salaries are paid from the Consolidated Revenue Fund (s. 2).",
+   "Sets lieutenant governors' salaries, including $69,000 for 1985 and a formula for later years (s. 3).",
+   "The Prime Minister's salary formula is tied to a reference amount under the Parliament of Canada Act (s. 4), adjusted by an index (s. 4.1).",
+   "Cabinet may designate a department to support certain ministers (s. 5)."
+  ]
+ },
+ "act:S-4.3": {
+  "plain": "Carries out a 1992 treaty land entitlement agreement among Canada, Saskatchewan and a number of First Nations bands. It confirms related agreements, creates a fund and sets rules on money, water rights and mineral revenues. It also covers bands that join the framework agreement later.",
+  "who": "Listed Saskatchewan First Nations bands and the two governments",
+  "points": [
+   "Confirms an amendment to the Natural Resources Transfer Agreement (s. 3).",
+   "Creates the Treaty Land Entitlement (Saskatchewan) Fund in the accounts of Canada (s. 4).",
+   "Bands can enter into co-management and related agreements (s. 8).",
+   "Certain other bands are covered if they adhere to the framework agreement (s. 11)."
+  ]
+ },
+ "act:S-7": {
+  "plain": "Lets the Attorney General of Canada prosecute certain security-related offences, including those tied to threats to Canada's security or against internationally protected persons, and gives the RCMP primary responsibility for investigating them. A certificate from the federal Attorney General can give federal prosecutors exclusive authority.",
+  "who": "Accused people, federal and provincial prosecutors and police",
+  "points": [
+   "The federal Attorney General may conduct these proceedings despite other federal laws (s. 2).",
+   "A federal fiat served on a province gives the federal Attorney General exclusive authority over the matter (s. 4).",
+   "RCMP peace officers have primary responsibility for these offences (s. 6)."
+  ]
+ },
+ "act:S-8.3": {
+  "plain": "Manages property seized or frozen in connection with certain offences, handles its disposal when forfeited, and allows the proceeds to be shared with other law enforcement partners and foreign governments. It lets the Minister advise police and other bodies on handling such property. It covers both the care of seized property and what happens after forfeiture.",
+  "who": "Police, prosecutors, people with seized property and partner governments",
+  "points": [
+   "The Minister is responsible for custody and management of covered seized property (s. 4).",
+   "A judge can order the Minister to take control of seized property that may be forfeited (s. 7).",
+   "Proceeds can be shared within Canada where other agencies helped investigate (s. 10).",
+   "Agreements with foreign states can provide reciprocal sharing (s. 11)."
+  ]
+ },
+ "act:T-10": {
+  "plain": "Regulates the labelling, sale, importing and advertising of consumer textile articles, such as by requiring accurate fibre content information and banning false or misleading claims. It sets labelling rules, inspection powers and fines for dealers who break them.",
+  "who": "Dealers, importers, advertisers and buyers of textile products",
+  "points": [
+   "Prescribed textile articles must carry a fibre content label to be sold, imported or advertised (s. 3).",
+   "False or misleading representations on textile products are prohibited (s. 5).",
+   "Labels must name each fibre making up five per cent or more by mass, among other details (s. 6).",
+   "Dealers breaking the main rules face fines up to $5,000 on summary conviction or $10,000 on indictment (s. 12)."
+  ]
+ },
+ "act:T-10.4": {
+  "plain": "Creates the Lake of the Woods Control Board, run jointly by federal and provincial appointees, to control water levels and flows for the best use of the Winnipeg and English rivers. It dates from 1921. It also lets the Board enforce its orders.",
+  "who": "Dam and mill operators, and communities on these waters in Ontario and Manitoba",
+  "points": [
+   "The four-member Board must be qualified engineers, appointed by Canada, Ontario and Manitoba (s. 2).",
+   "The Board regulates outflow to maintain lake levels and get dependable river flow (s. 3).",
+   "Disobeying a Board order can bring a fine up to one thousand dollars or up to three months (s. 4).",
+   "The Board may take possession of works to enforce its orders (s. 6)."
+  ]
+ },
+ "act:T-16": {
+  "plain": "Creates the federal Translation Bureau, which handles translation, interpretation, sign-language interpretation and terminology for federal departments, agencies and both Houses of Parliament. Federal bodies must work with the Bureau on these matters.",
+  "who": "Federal departments, agencies, Parliament and Bureau staff",
+  "points": [
+   "Establishes the Translation Bureau under a designated minister (s. 3).",
+   "The Bureau acts for departments and Parliament on translation and interpretation, and they must work with it (s. 4).",
+   "The Minister may make regulations with cabinet approval (s. 7)."
+  ]
+ },
+ "act:T-2": {
+  "plain": "Sets up the Tax Court of Canada, which hears appeals on federal tax matters and programs such as income tax, excise tax, employment insurance and the Canada Pension Plan. It covers judges, jurisdiction and two kinds of procedure, general and informal. Taxpayers in smaller income tax cases can choose the simpler informal route.",
+  "who": "Taxpayers, benefit claimants, the federal government and lawyers",
+  "points": [
+   "The Court is a superior court of record (s. 3).",
+   "It has exclusive original jurisdiction over appeals under listed federal statutes (s. 12).",
+   "Income tax appeals may use informal procedure if the taxpayer chooses, for amounts up to $25,000 or losses up to $50,000 (s. 18).",
+   "Special costs rules apply to counsel who are Crown employees (s. 17.5)."
+  ]
+ },
+ "act:U-0.4": {
+  "plain": "Recognizes the Ukrainian Famine of 1932-33, known as the Holodomor, as an act of genocide and names the fourth Saturday in November as a memorial day. It is not a legal holiday.",
+  "who": "The public and Ukrainian Canadians",
+  "points": [
+   "The fourth Saturday in November is the Ukrainian Famine and Genocide (Holodomor) Memorial Day (s. 2).",
+   "The day is not a legal holiday (s. 3)."
+  ]
+ },
+ "act:U-3.2": {
+  "plain": "Created the Universal Child Care Benefit, a direct payment meant to help families pay for the child care they choose. It covered children under 18, with a higher yearly maximum for those under six. It also set rules on overpayments and protected the benefit from being assigned or seized.",
+  "who": "Families with children under 18 who received the benefit",
+  "points": [
+   "Its purpose was support of up to $1,920 a year per child under six and $720 for children six to under 18 (s. 3).",
+   "For months before 2015, the payment for a child under six was $100, or $50 for shared custody (s. 4).",
+   "The benefit cannot be assigned, attached or garnisheed (s. 5).",
+   "Overpayments must be repaid (s. 6)."
+  ]
+ },
+ "act:W-11.6": {
+  "plain": "Names April 2 of each year as World Autism Awareness Day in Canada, to raise awareness of autism and the value of early diagnosis and treatment.",
+  "who": "People with autism, their families and the public",
+  "points": [
+   "April 2 is World Autism Awareness Day across Canada every year (s. 2)."
+  ]
+ },
+ "act:W-11.8": {
+  "plain": "Puts the World Trade Organization Agreement into effect in Canada. It approves the Agreement, designates a minister, funds Canada's participation and lets cabinet suspend concessions in trade disputes. It also limits private lawsuits based on the Agreement. It also says the Agreement generally does not apply to natural water.",
+  "who": "Importers, exporters, the federal government and other WTO members",
+  "points": [
+   "Court proceedings to enforce rights under the Agreement need the Attorney General of Canada's consent (s. 6).",
+   "Natural surface and ground water is generally excluded, apart from one tariff schedule (s. 7).",
+   "The Agreement is approved (s. 8).",
+   "Cabinet may suspend trade concessions to another member under the dispute rules (s. 13)."
+  ]
+ },
+ "act:Y-4.3": {
+  "plain": "Creates the Yukon Surface Rights Board to settle disputes about access to land and surface rights in Yukon, including First Nation settlement land. Parties must try negotiating first. It can issue access orders that set terms for using land, and those orders bind later owners.",
+  "who": "Surface owners, First Nations, mineral rights holders and governments in Yukon",
+  "points": [
+   "The Board has a chairperson and two to ten other members appointed by the Minister (s. 8).",
+   "No one may apply for an order without first trying to negotiate (s. 26).",
+   "The Board must make access orders setting terms for certain rights of access (s. 42).",
+   "Orders also bind later owners of the land (s. 72)."
+  ]
+ },
+ "act:Z-0.98": {
+  "plain": "A federal Act from 1952 dealing with succession duty. Its text is not included in the database of consolidated federal legislation, so this app cannot summarize what it says. The source only points to regulations made under it.",
+  "who": "Anyone researching this historical Act",
+  "points": [
+   "The consolidated database does not include this Act's text and points readers to the regulations made under it."
+  ]
+ },
+ "act:F-27.3": {
+  "plain": "Names the Saturday before the first Monday in August as Food Day in Canada. Its preamble links the day to food security, supporting local farmers and celebrating local food.",
+  "who": "The public, farmers and food producers",
+  "points": [
+   "The Saturday before the first Monday in August is Food Day in Canada every year (s. 2)."
+  ]
+ }
+}

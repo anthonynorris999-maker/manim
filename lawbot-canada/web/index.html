@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<title>LawBot Canada</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Every federal law of Canada on your own computer, with plain-language summaries and full rundowns of automotive, insurance and business law. Works offline.">
+<meta name="theme-color" content="#113c34">
+<link rel="icon" href="img/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="manifest" href="app.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LawBot Canada">
+<meta property="og:description" content="Every federal law of Canada on your own computer, with plain-language summaries and full rundowns of automotive, insurance and business law.">
+<meta property="og:image" content="img/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="./">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LawBot Canada">
+<meta name="twitter:description" content="Every federal law of Canada on your own computer, summarised in plain language.">
+<meta name="twitter:image" content="img/preview.png">
+<script src="js/boot.js"></script>
+<link rel="preload" href="fonts/literata.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/parts.css">
+<link rel="stylesheet" href="css/pages.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<button class="skip" id="skip" type="button">Skip to the page</button>
+<div class="load" id="load" aria-hidden="true"></div>
+<div class="app">
+  <nav class="side" id="side" aria-label="Main"></nav>
+  <div class="main">
+    <header class="top"><div class="wrap" id="top"></div></header>
+    <main class="sheet" id="sheet" tabindex="-1"><div class="wrap page" id="page"></div></main>
+  </div>
+</div>
+<aside class="peek" id="peek" aria-label="Law preview" inert></aside>
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+<noscript>LawBot Canada needs JavaScript turned on in this browser.</noscript>
+</body>
+</html>
