@@ -120,7 +120,7 @@ func readContent(fsys fs.FS) *content {
 	}
 	// A list may come whole or in parts: provinces.json, or provinces-east.json
 	// and provinces-west.json.
-	for _, key := range []string{"timeline", "provinces", "parliaments"} {
+	for _, key := range []string{"timeline", "provinces", "parliaments", "programs"} {
 		var all []json.RawMessage
 		files := list(key + "*.json")
 		for _, f := range files {

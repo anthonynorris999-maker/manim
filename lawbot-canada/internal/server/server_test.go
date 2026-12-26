@@ -118,7 +118,7 @@ func (r *rig) want(status int, method, path, body string, pieces ...string) stri
 }
 
 var reads = []string{"dashboard", "docs", "doc?id=act:C-46", "sections?doc=act:C-46", "resolve?doc=act:C-46&section=347", "history?doc=act:C-46",
-	"search?q=vehicle", "suggest?q=veh", "ask?q=odometer", "terms?q=veh", "guide?topic=automotive", "questions?topic=automotive", "timeline", "provinces", "parliaments"}
+	"search?q=vehicle", "suggest?q=veh", "ask?q=odometer", "terms?q=veh", "guide?topic=automotive", "questions?topic=automotive", "timeline", "provinces", "parliaments", "programs"}
 
 func TestReadEndpoints(t *testing.T) {
 	t.Parallel()
@@ -141,6 +141,7 @@ func TestReadEndpoints(t *testing.T) {
 	r.want(200, "GET", "/api/questions?topic=automotive", "", `"groups":[{"group":"Buying","n":1}]`)
 	r.want(200, "GET", "/api/timeline", "", `"events":[]`)
 	r.want(200, "GET", "/api/parliaments", "", `[]`)
+	r.want(200, "GET", "/api/programs", "", `{}`)
 	for _, p := range reads {
 		if got := r.want(200, "GET", "/api/"+p, ""); strings.Contains(got, ":null") {
 			// bill, by and doc may be null by contract; lists may not.

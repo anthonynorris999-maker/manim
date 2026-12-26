@@ -92,6 +92,7 @@ func New(c Config) *Server {
 		"timeline":    {"GET": s.content("timeline", "{}")},
 		"provinces":   {"GET": s.content("provinces", "[]")},
 		"parliaments": {"GET": s.content("parliaments", "[]")},
+		"programs":    {"GET": s.content("programs", "{}")},
 
 		"me":      {"GET": s.me},
 		"star":    {"PUT": s.putStar},

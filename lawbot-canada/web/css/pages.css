@@ -302,3 +302,7 @@ a:hover > .art .rain path, .t-hero .art .rain path { animation-play-state: runni
   [data-print="section"] .chunk > :not(.print-me), [data-print="section"] .end-l { display: none; }
   [data-print="summary"] .col { display: none; } [data-print="summary"] .reader .sum { display: block !important; position: static; transform: none; width: auto; max-height: none; overflow: visible; box-shadow: none; padding: 0; } [data-print="summary"] .sum .sum-h, [data-print="summary"] .sum .jumps { display: none; }
 }
+
+/* Business: grants and funding */
+.fund-top { display: grid; gap: 14px; } .fund-f { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; } .fund-f .find { flex: 1 1 260px; max-width: 460px; } .fund-p { display: flex; align-items: center; gap: 10px; font-weight: 600; } .fund-p select { max-width: 230px; min-height: 46px; }
+.fund-n { margin: 24px 0 4px; } .funds { max-width: 900px; } .fund { padding: 20px 0; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; } .fund h3 { font-size: 1.125rem; line-height: 1.35; } .fund h3 .ic { margin-inline-start: 6px; opacity: .7; } .fund > p { margin-top: 6px; max-width: 78ch; } .fund-m { color: var(--ink-3); font-size: .9375rem; } .fund-t { display: flex; flex-wrap: wrap; gap: 6px; } #f-m { margin: 22px 0; } #fund > .legal { margin-top: 28px; }

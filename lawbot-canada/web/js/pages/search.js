@@ -21,6 +21,7 @@ export default async function search(route) {
     return html`<div class="s-grid"><div class="s-main">
         ${(r.corrected || a.corrected) && html`<p class="fixed">Nothing matched “${f.q}”, so these are results for <b>${r.corrected || a.corrected}</b>.</p>`}
         ${r.notice && html`<aside class="prov-n">${ic('map', 20)}<div><b>${r.notice.title}</b><p>${r.notice.text}</p><a href="#/provinces">Open the provinces page for your province's laws</a></div></aside>`}
+        ${/\b(grants?|funding|subsid(y|ies)|black[- ]?owned|startup money)\b/i.test(f.q) && html`<aside class="prov-n">${ic('store', 20)}<div><b>Looking for money for a business?</b><p>Government grants, loans and tax credits are programs, so they are listed apart from the law.</p><a href="${url.topic('business', 'funding', /\bblack\b/i.test(f.q) ? 'black' : '')}">Open Grants and funding</a></div></aside>`}
         ${qs.length > 0 && html`<section class="s-q"><h2>Answered questions</h2>${qs.map((q, i) => questionCard(q, { topic: true, open: i === 0 }))}</section>`}
         ${r.titles?.length > 0 && html`<section><h2>Laws with that name</h2><ul class="rows">${r.titles.slice(0, 5).map((d) => lawRow(d))}</ul></section>`}
         <section><h2>In the text of the law</h2><p class="count" aria-live="polite">${r.total ? html`<b>${plural(r.total, 'place')}</b> found in ${r.tookMs < 1000 ? `${(Math.max(1, Math.round(r.tookMs)) / 1000).toFixed(3)} seconds` : `${(r.tookMs / 1000).toFixed(1)} seconds`}` : 'No section has all of those words.'}</p>

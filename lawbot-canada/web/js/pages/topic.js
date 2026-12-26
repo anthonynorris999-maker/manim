@@ -4,6 +4,7 @@ import { get } from '../api.js';
 import { ic, setting, saveSetting, cites, editable, questionCard, lawRow, starButton, fileButton, noteBox, noteFor, empty, skeleton, oops, toast } from '../ui.js';
 import { ART } from '../art.js';
 import { quietly } from '../app.js';
+import { funding } from './funding.js';
 
 const CLEAR = html`<button type="button" class="btn small quiet" data-clear>Clear the ticks</button>`;
 const STATE = { 'in force': 'live', 'passed, not in force': 'wait', proposed: 'idea' };
@@ -13,7 +14,7 @@ export default async function topicPage(route) {
   const topic = route.name, T = TOPICS[topic], g = await get('guide', { topic }, { fresh: true });
   const user = g.user || {}, layer = (t) => user[t]?.edits || {}, root = 'g:' + topic;
   const chapters = g.chapters || [], lists = g.checklists || [], words = g.glossary || [], changes = g.changes || [], docs = (g.docs?.core || 0) + (g.docs?.related || 0);
-  const tabs = [['rundown', 'Rundown'], ['questions', 'Questions', g.questions], lists.length && ['checklists', 'Checklists', lists.length], (g.penalties?.length || g.deadlines?.length) && ['penalties', 'Penalties and deadlines'],
+  const tabs = [['rundown', 'Rundown'], ['questions', 'Questions', g.questions], topic === 'business' && ['funding', 'Grants and funding'], lists.length && ['checklists', 'Checklists', lists.length], (g.penalties?.length || g.deadlines?.length) && ['penalties', 'Penalties and deadlines'],
     changes.length && ['changes', 'What’s changing', changes.length], words.length && ['words', 'Words', words.length], ['law', 'The law', docs]].filter(Boolean);
   const wanted = (r) => tabs.some(([k]) => k === r.parts[0]) ? r.parts[0] : 'rundown';
   let tab = wanted(route), brief = setting('rundown.brief', false);
@@ -52,6 +53,7 @@ export default async function topicPage(route) {
   const panels = {
     rundown,
     questions: html`<div class="qs"><div class="q-top"><div class="find slim">${ic('search', 18)}<input type="search" id="q-f" placeholder="Filter these questions" aria-label="Filter these questions"></div><button type="button" class="btn" data-act="entry-new" data-topic="${topic}" data-type="question">${ic('plus', 18)}Add your own</button></div><div class="chips" id="q-g" role="group" aria-label="Groups"></div><div id="q-l">${skeleton(8)}</div></div>`,
+    funding: html`<div id="fund">${skeleton(8)}</div>`,
     checklists: html`<div class="checks">${lists.map(listCard)}</div>`,
     penalties: html`<div class="pens">${g.penalties?.length > 0 && html`<section><h2>Penalties</h2><p class="legal">The most a court or regulator can order. Real penalties are often lower.</p>${lawTable(g.penalties, ['What went wrong', 'what'], ['The most it can cost', 'max'])}</section>`}${g.deadlines?.length > 0 && html`<section><h2>Deadlines</h2>${lawTable(g.deadlines, ['What has to be done', 'what'], ['By when', 'when'])}</section>`}</div>`,
     changes: html`<div class="chg">${ahead.length > 0 && html`<h2>Coming up</h2><ol class="time">${ahead.map(change)}</ol>`}${past.length > 0 && html`<h2>Already changed</h2><ol class="time">${past.map(change)}</ol>`}</div>`,
@@ -92,6 +94,7 @@ export default async function topicPage(route) {
         }
         if (tab === 'questions') await once('q', loadQuestions);
         if (tab === 'law') await once('l', loadLaw);
+        if (tab === 'funding') { await once('f', async () => { loaded.fund = await funding($('#fund', page), signal); }); loaded.fund?.(item); }
         if (how.back && how.top !== undefined) return scrollTo(0, how.top);
         if (!item) return;
         if (tab === 'rundown') goChapter(item, !how.first);

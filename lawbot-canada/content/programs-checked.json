@@ -1,0 +1,30 @@
+{
+  "intro": "Government grants, loans, tax credits and other help for businesses. A grant is money you keep. A loan is money you pay back.",
+  "about": "From the Business Benefits Finder list that the Government of Canada publishes under the Open Government Licence – Canada, plus programs marked with a date, which were read on the official page that day. LawBot adds the type, place and owner labels by reading each program’s own description, so a label can be wrong. Programs open, close and change their amounts. Open the program’s page before you count on it.",
+  "finder": "https://ised-isde.canada.ca/site/innovation-canada/en",
+  "programs": [
+    {
+      "name": "Black Entrepreneurship Loan Fund",
+      "replaces": ["Black Entrepreneurship Program – Black Entrepreneurship Loan Fund"],
+      "org": "Federation of African Canadian Economics (FACE), with the Business Development Bank of Canada",
+      "where": [], "national": true, "kinds": ["loan"], "for": ["black"],
+      "what": "Loans for Black business owners and entrepreneurs across Canada to grow and maintain a business. You have to pay it back. You apply through FACE’s online loan portal, and FACE’s website has the rules on who qualifies.",
+      "amount": "Loans of $10,000 to $250,000",
+      "url": "https://facecoalition.com/en/loans", "checked": "2026-12-26"
+    },
+    {
+      "name": "Black Entrepreneurship Program Ecosystem Fund",
+      "org": "Canada’s regional development agencies",
+      "where": [], "national": true, "kinds": ["grant"], "for": ["black"],
+      "what": "Money for Black-led not-for-profit organizations that help Black entrepreneurs with mentorship, training, networking and financial planning. It does not go straight to a business. If you own a business, look for a funded group near you and use its services.",
+      "url": "https://ised-isde.canada.ca/site/ised/en/programs-and-initiatives/black-entrepreneurship-program/black-entrepreneurship-program-ecosystem-fund", "checked": "2026-12-26"
+    },
+    {
+      "name": "Canada Small Business Financing Program",
+      "org": "Innovation, Science and Economic Development Canada, through banks and other lenders",
+      "where": [], "national": true, "kinds": ["loan"], "for": [],
+      "what": "Makes it easier to get a loan or line of credit because the government shares the risk with the lender. You apply at a bank or other lender, not to the government, and you pay the loan back. The Business rundown explains the limits, under Borrowing, security and government financing.",
+      "url": "https://ised-isde.canada.ca/site/canada-small-business-financing-program/en", "checked": "2026-12-26"
+    }
+  ]
+}
